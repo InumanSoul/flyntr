@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="es-PY"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pedila · Cocina del barrio</title>
+<link rel="stylesheet" href="app.css"><script defer src="app.js"></script>
+<main><h1>Pedila · Cocina del barrio</h1>
+<label>Buscar <input type="search" id="q"></label>
+<label>Categoría <select id="group"><option value="">Todas</option><option value="food">Comidas</option><option value="drink">Bebidas</option></select></label>
+<p id="summary" role="status">Carrito · 0 · Gs. 0</p>
+<p id="empty" role="status" hidden>Sin resultados</p>
+<ul id="rows">
+<li data-group="food" data-unit="25000"><h2>Lomito árabe</h2><p>Gs. 25.000</p><button disabled data-step="-1" aria-label="Quitar Lomito árabe">−</button> <span>0</span> <button data-step="1" aria-label="Agregar Lomito árabe">+</button></li>
+<li data-group="food"><h2>Sopa paraguaya</h2><p>Gs. 8.000</p>Agotado</li>
+<li data-group="drink" data-unit="12000"><h2>Jugo de piña</h2><p>Gs. 12.000</p><button disabled data-step="-1" aria-label="Quitar Jugo de piña">−</button> <span>0</span> <button data-step="1" aria-label="Agregar Jugo de piña">+</button></li>
+</ul></main></html>
