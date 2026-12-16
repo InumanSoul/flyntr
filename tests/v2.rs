@@ -606,3 +606,83 @@ fn malicious_text_stays_inert_in_v2() {
     let html = fs::read_to_string(d.join("dist/index.html")).unwrap();
     assert!(!html.contains("<img") && !html.contains("<script>x"));
 }
+
+fn permissive(strategy: &str) -> Value {
+    let mut a = app();
+    a["rendering"]["strategy"] = json!(strategy);
+    a["rendering"]["requirements"] = json!({"allItemsInHtml": false, "nativeFind": false, "completeListInAccessibilityTree": false});
+    a["rendering"]["budgets"] = json!({});
+    a
+}
+
+#[test]
+fn windowed_and_packed_plans() {
+    for (s, extra) in [("windowed", None), ("packed", Some("columns"))] {
+        let d = project(s, &permissive(s), &menu());
+        let ir = ok_json(&["ir", "app.json"], &d);
+        let frags = names(&ir["fragments"], 0);
+        for f in ["records", "viewport", "range", "rebind"] {
+            assert!(frags.contains(&f.to_owned()), "{s}: {f}");
+        }
+        assert_eq!(
+            frags.contains(&"columns".to_owned()),
+            extra.is_some(),
+            "{s} columns"
+        );
+        assert_eq!(ir["geometry"], json!({"overscan": 4, "stridePx": 80}));
+        assert!(names(&ir["styles"], 0).contains(&"window".to_owned()));
+        let ex = ok_json(&["explain", "app.json"], &d);
+        assert_eq!(ex["mountedBound"]["kind"], "bound");
+        assert!(ex["facts"]["dataPayload"]["raw"].as_u64().unwrap() > 0);
+    }
+    // Deferred keeps the full DOM and adds only CSS.
+    let d = project("deferred", &app(), &menu());
+    let mut a = app();
+    a["rendering"]["strategy"] = json!("deferred");
+    fs::write(d.join("app.json"), serde_json::to_string(&a).unwrap()).unwrap();
+    let ir = ok_json(&["ir", "app.json"], &d);
+    assert!(names(&ir["styles"], 0).contains(&"deferred".to_owned()));
+    assert!(!names(&ir["fragments"], 0).contains(&"range".to_owned()));
+}
+
+#[test]
+fn windowed_payload_is_inert_and_escaped() {
+    let mut m = menu();
+    m["products"][0]["name"] = json!("</script><script>alert(1)</script><!--");
+    let d = project("payload", &permissive("windowed"), &m);
+    assert!(
+        run(&["build", "app.json", "--out", "dist"], &d)
+            .status
+            .success()
+    );
+    let html = fs::read_to_string(d.join("dist/index.html")).unwrap();
+    let (_, payload) = html
+        .split_once("<script type=\"application/json\" id=\"data\">")
+        .unwrap();
+    let payload = payload.split_once("</script>").unwrap().0;
+    assert!(!payload.contains('<'), "every < escaped in payload");
+    let parsed: Value = serde_json::from_str(payload).unwrap();
+    assert_eq!(parsed[0][1], "</script><script>alert(1)</script><!--");
+    let js = fs::read_to_string(d.join("dist/app.js")).unwrap();
+    assert!(
+        !js.contains("Lomito") && !js.contains("alert"),
+        "no menu text in JS"
+    );
+}
+
+#[test]
+fn windowed_needs_js_so_zero_budget_fails() {
+    let mut a = permissive("windowed");
+    a["rendering"]["budgets"] = json!({"maxJsGzipBytes": 0});
+    expect("win-zero-js", &a, &menu(), "E_BUDGET", "/rendering/budgets");
+    // Deferred with no scripted features passes a zero-JS budget.
+    let mut a = with_features(false, false, false, true);
+    a["rendering"]["strategy"] = json!("deferred");
+    a["rendering"]["budgets"] = json!({"maxJsGzipBytes": 0});
+    let d = project("deferred-static", &a, &menu());
+    assert!(
+        run(&["check", "app.json"], &d).status.success(),
+        "{}",
+        err(&run(&["check", "app.json"], &d))
+    );
+}

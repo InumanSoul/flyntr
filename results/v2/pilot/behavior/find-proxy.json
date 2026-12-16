@@ -1,0 +1,6 @@
+{
+  "note": "window.find() is a scripted proxy; manual Ctrl+F not performed",
+  "gen-A-200": true,
+  "gen-B-200": true,
+  "gen-C-200": false
+}

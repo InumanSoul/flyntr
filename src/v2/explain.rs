@@ -187,7 +187,13 @@ pub fn explain(ir: &IrV2, t: &PlanTrace, art: &ArtifactsV2) -> Explain {
         } else {
             u64::from(ir.kept.element(Element::SoldOutLabel))
         };
-        let shell = facts.initial_document_elements - 1; // payload script removed after parse
+        // Shell = document minus the payload script (removed after parse)
+        // minus the baked cold-window cards (counted by the card bound).
+        let baked = html_s
+            .split_once("<ul id=\"rows\"")
+            .and_then(|(_, rest)| rest.split_once("</ul>"))
+            .map_or(0, |(inner, _)| count_elements(inner) - 2);
+        let shell = facts.initial_document_elements - 1 - baked;
         let total = shell + cards * per_card;
         (
             total,

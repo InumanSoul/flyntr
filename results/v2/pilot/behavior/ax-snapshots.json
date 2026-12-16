@@ -1,0 +1,53 @@
+{
+  "gen-A-200": {
+    "axListItems": 200,
+    "ariaSnapshotHead": [
+      "- region \"Productos\":",
+      "  - list:",
+      "    - listitem:",
+      "      - heading \"Lomito árabe 0\" [level=2]",
+      "      - paragraph: Gs. 8.000",
+      "      - emphasis: Agotado",
+      "    - listitem:",
+      "      - heading \"Jugo de piña 1\" [level=2]",
+      "      - paragraph: Gs. 8.100",
+      "      - button \"Quitar Jugo de piña 1\" [disabled]: −",
+      "      - text: \"0\"",
+      "      - button \"Agregar Jugo de piña 1\": +"
+    ]
+  },
+  "gen-B-200": {
+    "axListItems": 200,
+    "ariaSnapshotHead": [
+      "- region \"Productos\":",
+      "  - list:",
+      "    - listitem:",
+      "      - heading \"Lomito árabe 0\" [level=2]",
+      "      - paragraph: Gs. 8.000",
+      "      - emphasis: Agotado",
+      "    - listitem:",
+      "      - heading \"Jugo de piña 1\" [level=2]",
+      "      - paragraph: Gs. 8.100",
+      "      - button \"Quitar Jugo de piña 1\" [disabled]: −",
+      "      - text: \"0\"",
+      "      - button \"Agregar Jugo de piña 1\": +"
+    ]
+  },
+  "gen-C-200": {
+    "axListItems": 12,
+    "ariaSnapshotHead": [
+      "- region \"Productos\":",
+      "  - list:",
+      "    - listitem:",
+      "      - heading \"Lomito árabe 0\" [level=2]",
+      "      - paragraph: Gs. 8.000",
+      "      - emphasis: Agotado",
+      "    - listitem:",
+      "      - heading \"Jugo de piña 1\" [level=2]",
+      "      - paragraph: Gs. 8.100",
+      "      - button \"Quitar Jugo de piña 1\" [disabled]: −",
+      "      - text: \"0\"",
+      "      - button \"Agregar Jugo de piña 1\": +"
+    ]
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "0": {
+    "products": 0,
+    "sha256": "d504a014ac8c4121c5d2416c1ab30f5ae5012b4e6de4313de1ae165347f798ed",
+    "bytes": 1080,
+    "available": 0,
+    "unavailable": 0,
+    "priceMin": null,
+    "priceMax": null,
+    "nameLength": null
+  },
+  "20": {
+    "products": 20,
+    "sha256": "e0e1059f7c36b28b6ff830fc99a3752a933d15b792b24dd5c0e01c041d632232",
+    "bytes": 3399,
+    "available": 18,
+    "unavailable": 2,
+    "priceMin": 8000,
+    "priceMax": 9900,
+    "nameLength": {
+      "min": 14,
+      "median": 15,
+      "max": 17
+    }
+  },
+  "200": {
+    "products": 200,
+    "sha256": "2800bba957c9d080ebac05958cc73a19a5e2bdfd7f3e14787241d0f203a81eb3",
+    "bytes": 24826,
+    "available": 181,
+    "unavailable": 19,
+    "priceMin": 8000,
+    "priceMax": 27900,
+    "nameLength": {
+      "min": 14,
+      "median": 16,
+      "max": 18
+    }
+  },
+  "1000": {
+    "products": 1000,
+    "sha256": "98dff625b3149204caef361ba3d8c73882316350cf2435f223462e277ff4942e",
+    "bytes": 120845,
+    "available": 909,
+    "unavailable": 91,
+    "priceMin": 8000,
+    "priceMax": 107900,
+    "nameLength": {
+      "min": 14,
+      "median": 16,
+      "max": 18
+    }
+  },
+  "5000": {
+    "products": 5000,
+    "sha256": "82cafc64133947666fbd9444ea4bcebe5231337edd4f4a046bce37d7438b22f4",
+    "bytes": 612542,
+    "available": 4545,
+    "unavailable": 455,
+    "priceMin": 8000,
+    "priceMax": 507900,
+    "nameLength": {
+      "min": 14,
+      "median": 17,
+      "max": 19
+    }
+  },
+  "10000": {
+    "products": 10000,
+    "sha256": "06010b2ed41ac1ebfe25f7a561eea5e6e8e64ae9ad56432cb7c8a8154e264130",
+    "bytes": 1227244,
+    "available": 9090,
+    "unavailable": 910,
+    "priceMin": 8000,
+    "priceMax": 1007900,
+    "nameLength": {
+      "min": 14,
+      "median": 17,
+      "max": 19
+    }
+  },
+  "holdout-2000": {
+    "products": 2000,
+    "sha256": "fdb2e48c57433cf7ef1e847d85cc38166ab0d1676facfcbecb425bb65746896e",
+    "bytes": 243769,
+    "available": 1818,
+    "unavailable": 182,
+    "priceMin": 8000,
+    "priceMax": 207900,
+    "nameLength": {
+      "min": 14,
+      "median": 17,
+      "max": 19
+    }
+  },
+  "holdout-2000-long": {
+    "products": 2000,
+    "sha256": "08d2ed06f2dec2c70da2943c9a3ce363921f8afa8ada60907a2e48b4e9d18027",
+    "bytes": 348437,
+    "available": 1818,
+    "unavailable": 182,
+    "priceMin": 8000,
+    "priceMax": 207900,
+    "nameLength": {
+      "min": 64,
+      "median": 69,
+      "max": 72
+    }
+  }
+}

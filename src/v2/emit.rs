@@ -151,49 +151,93 @@ pub fn emit_html(ir: &IrV2) -> String {
     }
     h.push_str("<section id=\"list\" aria-label=\"");
     escape_attr(s.products, &mut h);
-    h.push_str("\" tabindex=\"0\"><ul id=\"rows\">\n");
+    h.push_str("\" tabindex=\"0\"><ul id=\"rows\"");
     if ir.strategy.is_windowed() {
-        // Rows are bound at runtime from the inert payload below.
+        let rest = ir.rows.len() - cold_count(ir);
+        let stride = ir.geometry.map_or(super::WINDOW_STRIDE_PX, |g| g.stride_px);
+        let _ = write!(
+            h,
+            " style=\"padding-bottom:{}px\"",
+            rest as u64 * u64::from(stride)
+        );
+    }
+    h.push_str(">\n");
+    if ir.strategy.is_windowed() {
+        // Bake the cold window (positions 0..K) so the first viewport needs no
+        // script; the runtime adopts these nodes and binds the rest from the
+        // inert payload.
+        let n = ir.rows.len();
+        let k = cold_count(ir);
+        for (pos, r) in ir.rows.iter().take(k).enumerate() {
+            row_html(&mut h, ir, r, Some((pos, n)));
+        }
         h.push_str("</ul></section>\n<script type=\"application/json\" id=\"data\">");
         h.push_str(&inert_json(&super::explain::payload(ir)));
         h.push_str("</script></main></html>\n");
         return h;
     }
     for r in &ir.rows {
-        h.push_str("<li");
-        if let (true, Some(g)) = (k.element(Element::RowGroup), &r.group) {
-            h.push_str(" data-group=\"");
-            escape_attr(g, &mut h);
-            h.push('"');
-        }
-        let unit = r.unit.flatten().filter(|_| k.element(Element::RowPurchase));
-        if let Some(u) = unit {
-            let _ = write!(h, " data-unit=\"{u}\"");
-        }
-        h.push_str("><h2>");
-        escape_text(&r.title, &mut h);
-        h.push_str("</h2><p>");
-        escape_text(&r.display, &mut h);
-        h.push_str("</p>");
-        if unit.is_some() {
-            h.push_str("<button disabled data-step=\"-1\" aria-label=\"");
-            escape_attr(s.remove, &mut h);
-            h.push(' ');
-            escape_attr(&r.title, &mut h);
-            h.push_str("\">\u{2212}</button> <span>0</span> <button data-step=\"1\" aria-label=\"");
-            escape_attr(s.add, &mut h);
-            h.push(' ');
-            escape_attr(&r.title, &mut h);
-            h.push_str("\">+</button>");
-        } else if r.sold_out && k.element(Element::SoldOutLabel) {
-            h.push_str("<em>");
-            escape_text(s.sold_out, &mut h);
-            h.push_str("</em>");
-        }
-        h.push_str("</li>\n");
+        row_html(&mut h, ir, r, None);
     }
     h.push_str("</ul></section></main></html>\n");
     h
+}
+
+/// Cards baked into a windowed document: the visible rows for the declared
+/// maximum viewport plus one overscan side.
+pub fn cold_count(ir: &IrV2) -> usize {
+    let g = ir.geometry.unwrap_or(super::plan::Geometry {
+        overscan: super::WINDOW_OVERSCAN,
+        stride_px: super::WINDOW_STRIDE_PX,
+    });
+    let h = super::explain::DECLARED_MAX_VIEWPORT_PX * 7 / 10;
+    let visible = usize::try_from(h.div_ceil(u64::from(g.stride_px))).unwrap_or(usize::MAX);
+    ir.rows.len().min(visible + usize::from(g.overscan))
+}
+
+fn row_html(h: &mut String, ir: &IrV2, r: &super::plan::RowV2, pos: Option<(usize, usize)>) {
+    let s = strings(ir.document.lang);
+    let k = &ir.kept;
+    h.push_str("<li");
+    if let Some((p, n)) = pos {
+        let _ = write!(
+            h,
+            " aria-posinset=\"{}\" aria-setsize=\"{n}\" data-key=\"",
+            p + 1
+        );
+        escape_attr(&r.key, h);
+        h.push('"');
+    }
+    if let (true, Some(g)) = (k.element(Element::RowGroup) && pos.is_none(), &r.group) {
+        h.push_str(" data-group=\"");
+        escape_attr(g, h);
+        h.push('"');
+    }
+    let unit = r.unit.flatten().filter(|_| k.element(Element::RowPurchase));
+    if let (Some(u), None) = (unit, pos) {
+        let _ = write!(h, " data-unit=\"{u}\"");
+    }
+    h.push_str("><h2>");
+    escape_text(&r.title, h);
+    h.push_str("</h2><p>");
+    escape_text(&r.display, h);
+    h.push_str("</p>");
+    if unit.is_some() {
+        h.push_str("<button disabled data-step=\"-1\" aria-label=\"");
+        escape_attr(s.remove, h);
+        h.push(' ');
+        escape_attr(&r.title, h);
+        h.push_str("\">\u{2212}</button> <span>0</span> <button data-step=\"1\" aria-label=\"");
+        escape_attr(s.add, h);
+        h.push(' ');
+        escape_attr(&r.title, h);
+        h.push_str("\">+</button>");
+    } else if r.sold_out && k.element(Element::SoldOutLabel) {
+        h.push_str("<em>");
+        escape_text(s.sold_out, h);
+        h.push_str("</em>");
+    }
+    h.push_str("</li>\n");
 }
 
 /// Exact element count of the emitted document: start tags (all text is
