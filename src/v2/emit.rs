@@ -59,7 +59,7 @@ li button,li span{grid-row:1/3}\n\
 li [data-step=\"-1\"]{grid-column:2}\n\
 li span{grid-column:3;min-width:1.5em;text-align:center}\n\
 li [data-step=\"1\"]{grid-column:4}\n";
-const CSS_DEFERRED: &str = "li{content-visibility:auto;contain-intrinsic-size:auto 5rem}\n";
+const CSS_DEFERRED: &str = "li{content-visibility:auto;contain-intrinsic-size:auto calc(4rem - 1px)}\n";
 const CSS_WINDOW: &str = ".sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}\n";
 
 pub fn emit_css(ir: &IrV2) -> String {

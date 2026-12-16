@@ -3,235 +3,248 @@ TAP version 13
     # Subtest: empty source and zero matches
     ok 1 - empty source and zero matches
       ---
-      duration_ms: 211.571658
+      duration_ms: 294.35268
       type: 'test'
       ...
     # Subtest: 10,000: first/last item, rapid jumps, scroll back, bounded cards, stable listeners
     ok 2 - 10,000: first/last item, rapid jumps, scroll back, bounded cards, stable listeners
       ---
-      duration_ms: 285.558658
+      duration_ms: 263.490235
       type: 'test'
       ...
     # Subtest: resize mid-scroll recomputes the range
     ok 3 - resize mid-scroll recomputes the range
       ---
-      duration_ms: 299.427959
+      duration_ms: 267.349045
       type: 'test'
       ...
     # Subtest: accented search, category, zero matches, reset; focus stays in the filter
     ok 4 - accented search, category, zero matches, reset; focus stays in the filter
       ---
-      duration_ms: 334.553884
+      duration_ms: 255.559207
       type: 'test'
       ...
     # Subtest: recycling: X and Y share a node, both quantities and totals survive
     ok 5 - recycling: X and Y share a node, both quantities and totals survive
       ---
-      duration_ms: 388.353586
+      duration_ms: 346.898889
       type: 'test'
       ...
     # Subtest: cart limit, underflow guard, last available item
     ok 6 - cart limit, underflow guard, last available item
       ---
-      duration_ms: 559.662812
+      duration_ms: 515.045118
       type: 'test'
       ...
     # Subtest: keyboard: Tab and Shift+Tab across both window boundaries, Enter/Space, visible focus
     ok 7 - keyboard: Tab and Shift+Tab across both window boundaries, Enter/Space, visible focus
       ---
-      duration_ms: 30570.910528
+      duration_ms: 30539.494105
       type: 'test'
       ...
     # Subtest: focused card is pinned while scrolled away, Tab returns in order
     ok 8 - focused card is pinned while scrolled away, Tab returns in order
       ---
-      duration_ms: 203.642941
+      duration_ms: 220.098003
       type: 'test'
       ...
     1..8
 ok 1 - windowed behavior: gen-C
   ---
-  duration_ms: 32976.022445
+  duration_ms: 33002.517394
   type: 'suite'
   ...
 # Subtest: windowed behavior: gen-D
     # Subtest: empty source and zero matches
     ok 1 - empty source and zero matches
       ---
-      duration_ms: 169.98954
+      duration_ms: 160.658826
       type: 'test'
       ...
     # Subtest: 10,000: first/last item, rapid jumps, scroll back, bounded cards, stable listeners
     ok 2 - 10,000: first/last item, rapid jumps, scroll back, bounded cards, stable listeners
       ---
-      duration_ms: 271.395156
+      duration_ms: 243.186267
       type: 'test'
       ...
     # Subtest: resize mid-scroll recomputes the range
     ok 3 - resize mid-scroll recomputes the range
       ---
-      duration_ms: 302.840481
+      duration_ms: 302.280591
       type: 'test'
       ...
     # Subtest: accented search, category, zero matches, reset; focus stays in the filter
     ok 4 - accented search, category, zero matches, reset; focus stays in the filter
       ---
-      duration_ms: 311.178464
+      duration_ms: 243.695459
       type: 'test'
       ...
     # Subtest: recycling: X and Y share a node, both quantities and totals survive
     ok 5 - recycling: X and Y share a node, both quantities and totals survive
       ---
-      duration_ms: 355.789906
+      duration_ms: 355.116451
       type: 'test'
       ...
     # Subtest: cart limit, underflow guard, last available item
     ok 6 - cart limit, underflow guard, last available item
       ---
-      duration_ms: 619.274767
+      duration_ms: 474.86378
       type: 'test'
       ...
     # Subtest: keyboard: Tab and Shift+Tab across both window boundaries, Enter/Space, visible focus
     ok 7 - keyboard: Tab and Shift+Tab across both window boundaries, Enter/Space, visible focus
       ---
-      duration_ms: 30569.232148
+      duration_ms: 30520.345879
       type: 'test'
       ...
     # Subtest: focused card is pinned while scrolled away, Tab returns in order
     ok 8 - focused card is pinned while scrolled away, Tab returns in order
       ---
-      duration_ms: 193.486411
+      duration_ms: 209.91991
       type: 'test'
       ...
     1..8
 ok 2 - windowed behavior: gen-D
   ---
-  duration_ms: 32794.100726
+  duration_ms: 32510.802709
   type: 'suite'
   ...
 # Subtest: windowed behavior: hand-C
     # Subtest: empty source and zero matches
     ok 1 - empty source and zero matches
       ---
-      duration_ms: 169.090217
+      duration_ms: 171.430775
       type: 'test'
       ...
     # Subtest: 10,000: first/last item, rapid jumps, scroll back, bounded cards, stable listeners
     ok 2 - 10,000: first/last item, rapid jumps, scroll back, bounded cards, stable listeners
       ---
-      duration_ms: 242.147092
+      duration_ms: 253.133094
       type: 'test'
       ...
     # Subtest: resize mid-scroll recomputes the range
     ok 3 - resize mid-scroll recomputes the range
       ---
-      duration_ms: 284.027261
+      duration_ms: 301.031592
       type: 'test'
       ...
     # Subtest: accented search, category, zero matches, reset; focus stays in the filter
     ok 4 - accented search, category, zero matches, reset; focus stays in the filter
       ---
-      duration_ms: 294.17612
+      duration_ms: 316.500395
       type: 'test'
       ...
     # Subtest: recycling: X and Y share a node, both quantities and totals survive
     ok 5 - recycling: X and Y share a node, both quantities and totals survive
       ---
-      duration_ms: 337.959416
+      duration_ms: 350.363719
       type: 'test'
       ...
     # Subtest: cart limit, underflow guard, last available item
     ok 6 - cart limit, underflow guard, last available item
       ---
-      duration_ms: 498.947576
+      duration_ms: 514.059731
       type: 'test'
       ...
     # Subtest: keyboard: Tab and Shift+Tab across both window boundaries, Enter/Space, visible focus
     ok 7 - keyboard: Tab and Shift+Tab across both window boundaries, Enter/Space, visible focus
       ---
-      duration_ms: 30582.851127
+      duration_ms: 30522.404234
       type: 'test'
       ...
     # Subtest: focused card is pinned while scrolled away, Tab returns in order
     ok 8 - focused card is pinned while scrolled away, Tab returns in order
       ---
-      duration_ms: 194.962247
+      duration_ms: 184.250045
       type: 'test'
       ...
     1..8
 ok 3 - windowed behavior: hand-C
   ---
-  duration_ms: 32605.555843
+  duration_ms: 32614.017688
   type: 'suite'
   ...
 # Subtest: generated windowed edge cases
     # Subtest: single product, free product, unavailable
     ok 1 - single product, free product, unavailable
       ---
-      duration_ms: 389.45435
+      duration_ms: 318.887385
       type: 'test'
       ...
     # Subtest: limit 1
     ok 2 - limit 1
       ---
-      duration_ms: 224.89892
+      duration_ms: 178.553499
       type: 'test'
       ...
     # Subtest: malicious text in the payload stays inert
     ok 3 - malicious text in the payload stays inert
       ---
-      duration_ms: 244.257219
+      duration_ms: 247.577304
       type: 'test'
       ...
     # Subtest: long names at 390 px overflow the stride: visible fallback to all rows
     ok 4 - long names at 390 px overflow the stride: visible fallback to all rows
       ---
-      duration_ms: 358.964278
+      duration_ms: 339.059951
       type: 'test'
       ...
     # Subtest: short names at 390 px keep the window (no fallback)
     ok 5 - short names at 390 px keep the window (no fallback)
       ---
-      duration_ms: 189.506592
+      duration_ms: 192.652148
       type: 'test'
       ...
     # Subtest: text scaling and zoom: stride re-measured, window holds or falls back visibly
     ok 6 - text scaling and zoom: stride re-measured, window holds or falls back visibly
       ---
-      duration_ms: 262.385915
+      duration_ms: 247.460319
       type: 'test'
       ...
     1..6
 ok 4 - generated windowed edge cases
   ---
-  duration_ms: 1670.146861
+  duration_ms: 1524.690488
   type: 'suite'
   ...
 # Subtest: accessibility snapshots (A, B, C at 200)
     # Subtest: capture AX listitem counts and an aria snapshot
     ok 1 - capture AX listitem counts and an aria snapshot
       ---
-      duration_ms: 731.593141
+      duration_ms: 675.405439
       type: 'test'
       ...
     # Subtest: window.find() proxy for native Find (not real Ctrl+F)
     ok 2 - window.find() proxy for native Find (not real Ctrl+F)
       ---
-      duration_ms: 435.44618
+      duration_ms: 425.015463
       type: 'test'
       ...
     1..2
 ok 5 - accessibility snapshots (A, B, C at 200)
   ---
-  duration_ms: 1167.323503
+  duration_ms: 1100.676422
   type: 'suite'
   ...
-1..5
-# tests 32
-# suites 5
-# pass 32
+# Subtest: B geometry
+    # Subtest: placeholder size matches the rendered card: same scroll geometry as A
+    ok 1 - placeholder size matches the rendered card: same scroll geometry as A
+      ---
+      duration_ms: 335.492543
+      type: 'test'
+      ...
+    1..1
+ok 6 - B geometry
+  ---
+  duration_ms: 335.678902
+  type: 'suite'
+  ...
+1..6
+# tests 33
+# suites 6
+# pass 33
 # fail 0
 # cancelled 0
 # skipped 0
 # todo 0
-# duration_ms 102294.451639
+# duration_ms 102254.720426

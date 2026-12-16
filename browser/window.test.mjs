@@ -320,3 +320,24 @@ describe("accessibility snapshots (A, B, C at 200)", () => {
     assert.equal(out["gen-C-200"], false, "unmounted products are not findable");
   });
 });
+
+describe("B geometry", () => {
+  test("placeholder size matches the rendered card: same scroll geometry as A", async () => {
+    const out = {};
+    for (const name of ["gen-A-200", "gen-B-200"]) {
+      const { ctx, page } = await open(name);
+      out[name] = await page.evaluate(async () => {
+        const list = document.getElementById("list");
+        const sh0 = list.scrollHeight;
+        list.scrollTop = 100 * 80;
+        await new Promise(r => requestAnimationFrame(() => requestAnimationFrame(r)));
+        const l = list.getBoundingClientRect();
+        const first = [...document.querySelectorAll("#rows > li")].find(li => li.getBoundingClientRect().bottom > l.top + 1);
+        return { sh0, first: first.querySelector("h2").textContent };
+      });
+      await ctx.close();
+    }
+    assert.equal(out["gen-B-200"].sh0, out["gen-A-200"].sh0, "unrendered B cards must reserve the rendered height");
+    assert.equal(out["gen-B-200"].first, out["gen-A-200"].first);
+  });
+});
