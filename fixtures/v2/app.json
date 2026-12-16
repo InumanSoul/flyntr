@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "title": "Pedila · Cocina del barrio",
+  "lang": "es-PY",
+  "currency": "PYG",
+  "source": {"kind":"snapshot","file":"menu.json"},
+  "view": {
+    "kind":"catalogue",
+    "features":{"search":true,"categories":true,"cart":true,"availability":true},
+    "maxPerItem":9
+  },
+  "rendering": {
+    "strategy":"full",
+    "requirements":{"allItemsInHtml":true,"nativeFind":true,"completeListInAccessibilityTree":true},
+    "budgets":{"maxJsGzipBytes":10240,"maxMountedElements":2000}
+  }
+}

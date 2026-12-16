@@ -15,6 +15,10 @@ pub enum Code {
     Ref,
     /// Value outside its allowed range or pattern.
     Range,
+    /// An explicit strategy violates a hard requirement.
+    Requirement,
+    /// An emitted artifact exceeds a declared budget.
+    Budget,
     /// Filesystem failure, or a refused write.
     Io,
     /// Bad command-line usage.
@@ -29,6 +33,8 @@ impl Code {
             Code::Dup => "E_DUP",
             Code::Ref => "E_REF",
             Code::Range => "E_RANGE",
+            Code::Requirement => "E_REQUIREMENT",
+            Code::Budget => "E_BUDGET",
             Code::Io => "E_IO",
             Code::Usage => "E_USAGE",
         }

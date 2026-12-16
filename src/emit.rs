@@ -299,14 +299,49 @@ fn same_file(a: &Path, b: &Path) -> bool {
     }
 }
 
-/// Write artifacts into `out`. Creates `out` if needed; touches only the
-/// three output names (via temp file + rename); refuses to overwrite inputs
+/// Manifest of compiler-owned outputs in an output directory.
+pub const MANIFEST: &str = ".pedilac-manifest.json";
+
+/// Names the compiler may ever own. A manifest can only cause removal of
+/// these names, so a tampered manifest cannot delete arbitrary files.
+pub const OWNED: [&str; 3] = OUTPUTS;
+
+fn previous_outputs(out: &Path) -> Vec<String> {
+    let p = out.join(MANIFEST);
+    let Ok(meta) = fs::symlink_metadata(&p) else {
+        return Vec::new();
+    };
+    if !meta.is_file() {
+        return Vec::new();
+    }
+    let Ok(text) = fs::read_to_string(&p) else {
+        return Vec::new();
+    };
+    let Ok(v) = serde_json::from_str::<serde_json::Value>(&text) else {
+        return Vec::new();
+    };
+    v.get("outputs")
+        .and_then(|o| o.as_array())
+        .map(|a| {
+            a.iter()
+                .filter_map(|x| x.as_str())
+                .filter(|n| OWNED.contains(n))
+                .map(str::to_owned)
+                .collect()
+        })
+        .unwrap_or_default()
+}
+
+/// Write artifacts into `out`. Creates `out` if needed; touches only
+/// compiler-owned names (via temp file + rename); refuses to overwrite inputs
 /// or write through symlinks. All checks happen before the first write.
+/// Stale outputs listed in the previous manifest (and only compiler-owned
+/// names) are removed after the new files are in place.
 ///
 /// # Errors
 /// `E_USAGE` for refused targets, `E_IO` for filesystem failures.
-pub fn write_out(
-    art: &Artifacts,
+pub fn write_files(
+    files: &[(&str, &[u8])],
     out: &Path,
     inputs: &[std::path::PathBuf],
 ) -> Result<(), Failure> {
@@ -314,7 +349,9 @@ pub fn write_out(
         Diagnostic::new(Code::Io, "<out>", "", format!("{what}: {e}"))
     };
     fs::create_dir_all(out).map_err(|e| io("cannot create output directory", e))?;
-    for name in OUTPUTS {
+    let names: Vec<&str> = files.iter().map(|(n, _)| *n).collect();
+    let prev = previous_outputs(out);
+    for name in OWNED.iter().copied().chain([MANIFEST]) {
         let target = out.join(name);
         if let Ok(meta) = fs::symlink_metadata(&target) {
             if meta.file_type().is_symlink() {
@@ -337,7 +374,15 @@ pub fn write_out(
             }
         }
     }
-    for (name, bytes) in art.files() {
+    let manifest = format!(
+        "{{\"generator\":\"pedilac\",\"outputs\":{}}}\n",
+        serde_json::to_string(&names).expect("names serialize")
+    );
+    for (name, bytes) in files
+        .iter()
+        .copied()
+        .chain([(MANIFEST, manifest.as_bytes())])
+    {
         let target = out.join(name);
         let tmp = out.join(format!(".{name}.pedilac-tmp"));
         fs::write(&tmp, bytes).map_err(|e| io(&format!("cannot write {name}"), e))?;
@@ -346,7 +391,25 @@ pub fn write_out(
             return Err(io(&format!("cannot replace {name}"), e).into());
         }
     }
+    for stale in prev.iter().filter(|p| !names.contains(&p.as_str())) {
+        let target = out.join(stale);
+        if fs::symlink_metadata(&target).is_ok_and(|m| m.is_file()) {
+            fs::remove_file(&target).map_err(|e| io(&format!("cannot remove stale {stale}"), e))?;
+        }
+    }
     Ok(())
+}
+
+/// v1 entry point: always the three outputs.
+///
+/// # Errors
+/// See [`write_files`].
+pub fn write_out(
+    art: &Artifacts,
+    out: &Path,
+    inputs: &[std::path::PathBuf],
+) -> Result<(), Failure> {
+    write_files(&art.files(), out, inputs)
 }
 
 #[cfg(test)]

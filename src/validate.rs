@@ -7,7 +7,7 @@ use std::collections::HashMap;
 use serde_json::Number;
 
 use crate::diagnostics::{Code, Diagnostic, Failure};
-use crate::source::{CategoryRecord, Lang, ProductRecord, Sources};
+use crate::source::{CategoryRecord, Lang, MenuSnapshot, ProductRecord, Sources};
 
 pub const MAX_RECORDS: usize = 10_000;
 pub const MAX_PRICE: u64 = 1_000_000_000;
@@ -67,23 +67,24 @@ pub fn text_problem(s: &str) -> Option<&'static str> {
     }
 }
 
-fn quoted(s: &str) -> String {
+pub(crate) fn quoted(s: &str) -> String {
     // JSON quoting keeps diagnostics single-line even for hostile input.
     serde_json::to_string(s).unwrap_or_else(|_| "\"?\"".to_owned())
 }
 
 /// Integer value of a JSON number in `lo..=hi`, or `None`.
-fn int_in(n: &Number, lo: u64, hi: u64) -> Option<u64> {
+pub(crate) fn int_in(n: &Number, lo: u64, hi: u64) -> Option<u64> {
     n.as_u64().filter(|v| (lo..=hi).contains(v))
 }
 
-struct Sink<'a> {
-    file: &'a str,
-    out: Vec<Diagnostic>,
+pub(crate) struct Sink<'a> {
+    pub(crate) file: &'a str,
+    pub(crate) out: Vec<Diagnostic>,
+    pub(crate) text: TextRule,
 }
 
 impl Sink<'_> {
-    fn push(&mut self, code: Code, pointer: String, msg: String) {
+    pub(crate) fn push(&mut self, code: Code, pointer: String, msg: String) {
         self.out
             .push(Diagnostic::new(code, self.file, pointer, msg));
     }
@@ -93,6 +94,7 @@ fn validate_app(app: &crate::source::AppSpec, app_name: &str) -> (Option<u64>, V
     let mut a = Sink {
         file: app_name,
         out: Vec::new(),
+        text: text_problem,
     };
 
     if app.version.as_u64() != Some(1) {
@@ -139,7 +141,7 @@ fn index_categories<'a>(cats: &'a [CategoryRecord], m: &mut Sink<'_>) -> HashMap
                 format!("duplicate category id {}", quoted(&c.id)),
             );
         }
-        if let Some(p) = text_problem(&c.label) {
+        if let Some(p) = (m.text)(&c.label) {
             m.push(
                 Code::Range,
                 format!("/categories/{i}/label"),
@@ -176,7 +178,7 @@ fn resolve_products(
                 format!("duplicate product id {}", quoted(&p.id)),
             );
         }
-        if let Some(problem) = text_problem(&p.name) {
+        if let Some(problem) = (m.text)(&p.name) {
             m.push(
                 Code::Range,
                 format!("/products/{i}/name"),
@@ -234,25 +236,22 @@ fn check_max_total(
     }
 }
 
-/// Validate parsed sources. Collects every semantic error found.
-///
-/// # Errors
-/// Returns all `E_VERSION`, `E_DUP`, `E_REF` and `E_RANGE` diagnostics.
-pub fn validate(src: Sources) -> Result<Validated, Failure> {
-    let Sources {
-        app,
-        menu,
-        app_name,
-        menu_name,
-        ..
-    } = src;
-    let (limit, mut diags) = validate_app(&app, &app_name);
+/// Display-text rule used for menu strings (v1: [`text_problem`]).
+pub(crate) type TextRule = fn(&str) -> Option<&'static str>;
 
+/// Shared snapshot validation for v1 and v2. `limit` enables the aggregate
+/// cart-total check (only meaningful when a cart exists).
+pub(crate) fn validate_menu(
+    menu: MenuSnapshot,
+    menu_name: &str,
+    limit: Option<u64>,
+    text: TextRule,
+) -> Result<(Vec<Category>, Vec<Product>), Vec<Diagnostic>> {
     let mut m = Sink {
-        file: &menu_name,
+        file: menu_name,
         out: Vec::new(),
+        text,
     };
-
     if menu.categories.len() > MAX_RECORDS {
         m.push(
             Code::Range,
@@ -279,10 +278,9 @@ pub fn validate(src: Sources) -> Result<Validated, Failure> {
     if let Some(l) = limit {
         check_max_total(&menu.products, &resolved, l, &mut m);
     }
-
-    diags.extend(m.out);
-    if !diags.is_empty() {
-        return Err(Failure(diags));
+    drop(category_index);
+    if !m.out.is_empty() {
+        return Err(m.out);
     }
 
     // All checks passed: every Option below is Some.
@@ -299,7 +297,6 @@ pub fn validate(src: Sources) -> Result<Validated, Failure> {
             available: p.available,
         });
     }
-    drop(category_index);
     let categories = menu
         .categories
         .into_iter()
@@ -308,15 +305,39 @@ pub fn validate(src: Sources) -> Result<Validated, Failure> {
             label: c.label,
         })
         .collect();
-    let limit = limit
-        .and_then(|l| u8::try_from(l).ok())
-        .unwrap_or_else(|| unreachable!());
+    Ok((categories, products))
+}
 
-    Ok(Validated {
-        title: app.title,
-        lang: app.lang,
-        limit,
-        categories,
-        products,
-    })
+/// Validate parsed sources. Collects every semantic error found.
+///
+/// # Errors
+/// Returns all `E_VERSION`, `E_DUP`, `E_REF` and `E_RANGE` diagnostics.
+pub fn validate(src: Sources) -> Result<Validated, Failure> {
+    let Sources {
+        app,
+        menu,
+        app_name,
+        menu_name,
+        ..
+    } = src;
+    let (limit, mut diags) = validate_app(&app, &app_name);
+    match validate_menu(menu, &menu_name, limit, text_problem) {
+        Ok((categories, products)) if diags.is_empty() => {
+            let limit = limit
+                .and_then(|l| u8::try_from(l).ok())
+                .unwrap_or_else(|| unreachable!());
+            Ok(Validated {
+                title: app.title,
+                lang: app.lang,
+                limit,
+                categories,
+                products,
+            })
+        }
+        Ok(_) => Err(Failure(diags)),
+        Err(menu_diags) => {
+            diags.extend(menu_diags);
+            Err(Failure(diags))
+        }
+    }
 }

@@ -6,7 +6,7 @@ use std::process::ExitCode;
 
 use pedilac::diagnostics::{Code, Diagnostic, Failure};
 
-const USAGE: &str = "usage: pedilac check <app.json>\n       pedilac ir <app.json>\n       pedilac build <app.json> --out <dir>";
+const USAGE: &str = "usage: pedilac check <app.json>\n       pedilac ir <app.json>\n       pedilac explain <app.json>\n       pedilac build <app.json> --out <dir>";
 
 fn usage(msg: &str) -> Failure {
     Diagnostic::new(Code::Usage, "pedilac", "", format!("{msg}\n{USAGE}")).into()
@@ -17,6 +17,13 @@ fn run(args: &[String]) -> Result<(), Failure> {
         [cmd, app] if cmd == "check" => pedilac::check(&PathBuf::from(app)),
         [cmd, app] if cmd == "ir" => {
             let json = pedilac::ir_json(&PathBuf::from(app))?;
+            std::io::stdout()
+                .lock()
+                .write_all(json.as_bytes())
+                .map_err(|e| Diagnostic::new(Code::Io, "<stdout>", "", e.to_string()).into())
+        }
+        [cmd, app] if cmd == "explain" => {
+            let json = pedilac::explain_json(&PathBuf::from(app))?;
             std::io::stdout()
                 .lock()
                 .write_all(json.as_bytes())

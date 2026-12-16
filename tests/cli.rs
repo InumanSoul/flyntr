@@ -274,9 +274,16 @@ fn rejects_incorrect_types() {
 
 #[test]
 fn rejects_unsupported_version() {
+    // Version 2 is now a supported contract; v1 view syntax under it is mixed syntax.
     expect_error(
-        "v2",
+        "v2-mixed",
         |a, _| a["version"] = json!(2),
+        "E_PARSE",
+        "/view",
+    );
+    expect_error(
+        "v3",
+        |a, _| a["version"] = json!(3),
         "E_VERSION",
         "/version",
     );

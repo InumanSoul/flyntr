@@ -9,6 +9,7 @@ pub mod emit;
 pub mod ir;
 pub mod lower;
 pub mod source;
+pub mod v2;
 pub mod validate;
 
 use std::path::Path;
@@ -26,29 +27,66 @@ pub fn compile_ir(app_path: &Path) -> Result<(ir::Ir, Vec<std::path::PathBuf>), 
     Ok((lower::lower(valid), inputs))
 }
 
-/// `check`: validate both inputs, write nothing.
+use source::Loaded;
+
+/// `check`: validate both inputs (v1 or v2), write nothing. For v2 this
+/// also runs emission in memory so budgets and requirements are checked.
 ///
 /// # Errors
-/// See [`compile_ir`].
+/// See [`compile_ir`] and [`v2::compile_v2`].
 pub fn check(app_path: &Path) -> Result<(), Failure> {
-    compile_ir(app_path).map(|_| ())
+    match source::load_any(app_path)? {
+        Loaded::V1(s) => validate::validate(s).map(|_| ()),
+        Loaded::V2(s) => v2::compile_v2(s).map(|_| ()),
+    }
 }
 
-/// `ir`: pretty JSON of the lowered plan.
+/// `ir`: pretty JSON of the lowered (v1) or optimized (v2) plan.
 ///
 /// # Errors
-/// See [`compile_ir`].
+/// See [`check`].
 pub fn ir_json(app_path: &Path) -> Result<String, Failure> {
-    compile_ir(app_path).map(|(ir, _)| ir.to_pretty_json())
+    match source::load_any(app_path)? {
+        Loaded::V1(s) => Ok(lower::lower(validate::validate(s)?).to_pretty_json()),
+        Loaded::V2(s) => v2::compile_v2(s).map(|(ir, _, _)| ir.to_pretty_json()),
+    }
+}
+
+/// `explain` (v2 only): roots, kept/removed items, requirements, budgets.
+///
+/// # Errors
+/// See [`check`]; v1 specs are rejected with `E_VERSION`.
+pub fn explain_json(app_path: &Path) -> Result<String, Failure> {
+    match source::load_any(app_path)? {
+        Loaded::V1(s) => Err(diagnostics::Diagnostic::new(
+            diagnostics::Code::Version,
+            s.app_name,
+            "/version",
+            "explain requires version 2",
+        )
+        .into()),
+        Loaded::V2(s) => v2::compile_v2(s).map(|(_, _, ex)| ex.to_pretty_json()),
+    }
 }
 
 /// `build`: validate, lower, emit in memory, then write. Nothing is written
 /// unless every earlier stage succeeds.
 ///
 /// # Errors
-/// See [`compile_ir`] and [`emit::write_out`].
+/// See [`check`] and [`emit::write_files`].
 pub fn build(app_path: &Path, out: &Path) -> Result<(), Failure> {
-    let (ir, inputs) = compile_ir(app_path)?;
-    let art = emit::emit(&ir)?;
-    emit::write_out(&art, out, &inputs)
+    match source::load_any(app_path)? {
+        Loaded::V1(s) => {
+            let inputs = s.input_paths.clone();
+            let art = emit::emit(&lower::lower(validate::validate(s)?))?;
+            emit::write_out(&art, out, &inputs)
+        }
+        Loaded::V2(s) => {
+            let inputs = s.input_paths.clone();
+            let (_, art, _) = v2::compile_v2(s)?;
+            let files: Vec<(&str, &[u8])> =
+                art.files.iter().map(|(n, b)| (*n, b.as_slice())).collect();
+            emit::write_files(&files, out, &inputs)
+        }
+    }
 }

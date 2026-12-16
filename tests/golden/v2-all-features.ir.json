@@ -1,0 +1,129 @@
+{
+  "irVersion": 2,
+  "strategy": "full",
+  "document": {
+    "title": "Pedila · Cocina del barrio",
+    "lang": "es-PY"
+  },
+  "options": [
+    [
+      "",
+      "Todas"
+    ],
+    [
+      "food",
+      "Comidas"
+    ],
+    [
+      "drink",
+      "Bebidas"
+    ]
+  ],
+  "rows": [
+    {
+      "key": "lom",
+      "title": "Lomito árabe",
+      "group": "food",
+      "display": "Gs. 25.000",
+      "unit": 25000
+    },
+    {
+      "key": "sop",
+      "title": "Sopa paraguaya",
+      "group": "food",
+      "display": "Gs. 8.000",
+      "unit": null,
+      "soldOut": true
+    },
+    {
+      "key": "jug",
+      "title": "Jugo de piña",
+      "group": "drink",
+      "display": "Gs. 12.000",
+      "unit": 12000
+    }
+  ],
+  "slots": [
+    [
+      "query",
+      "string",
+      ""
+    ],
+    [
+      "group",
+      "string",
+      ""
+    ],
+    [
+      "qty",
+      "u8[]",
+      3
+    ],
+    [
+      "count",
+      "u32",
+      0
+    ],
+    [
+      "total",
+      "u64",
+      0
+    ]
+  ],
+  "events": [
+    [
+      "q",
+      "input",
+      "filter"
+    ],
+    [
+      "group",
+      "change",
+      "filter"
+    ],
+    [
+      "rows",
+      "click",
+      "adjust"
+    ]
+  ],
+  "effects": {
+    "filter": [
+      "row.hidden",
+      "empty.hidden"
+    ],
+    "adjust": [
+      "row.quantity",
+      "row.buttons",
+      "summary.text"
+    ]
+  },
+  "fragments": [
+    "normalize",
+    "filterByName",
+    "filterByGroup",
+    "adjust",
+    "formatMoney"
+  ],
+  "styles": [
+    "base",
+    "search",
+    "categories",
+    "cart"
+  ],
+  "outputs": [
+    "index.html",
+    "app.css",
+    "app.js"
+  ],
+  "limit": 9,
+  "requirements": {
+    "allItemsInHtml": true,
+    "nativeFind": true,
+    "completeListInAccessibilityTree": true
+  },
+  "budgets": {
+    "maxJsGzipBytes": 10240,
+    "maxMountedElements": 2000
+  }
+}

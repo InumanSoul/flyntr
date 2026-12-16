@@ -18,6 +18,7 @@ pub struct Strings {
     pub remove: &'static str,
     pub add: &'static str,
     pub currency_prefix: &'static str,
+    pub products: &'static str,
 }
 
 pub fn strings(lang: Lang) -> &'static Strings {
@@ -32,6 +33,7 @@ pub fn strings(lang: Lang) -> &'static Strings {
             remove: "Quitar",
             add: "Agregar",
             currency_prefix: "Gs. ",
+            products: "Productos",
         },
     }
 }

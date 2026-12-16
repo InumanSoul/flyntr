@@ -125,6 +125,78 @@ pub struct CartSpec {
     pub max_per_item: Number,
 }
 
+// ------------------------------------------------------------ app.json v2
+
+/// v2 spec: same document/source fields as v1, a feature-flag view and a
+/// rendering block. Mixed v1/v2 view syntax fails on unknown keys.
+#[derive(Debug, Deserialize)]
+#[serde(deny_unknown_fields)]
+pub struct AppSpecV2 {
+    pub version: Number,
+    pub title: String,
+    pub lang: Lang,
+    pub currency: Currency,
+    pub source: SourceSpec,
+    pub view: ViewSpecV2,
+    pub rendering: RenderingSpec,
+}
+
+#[derive(Debug, Deserialize)]
+#[serde(deny_unknown_fields)]
+pub struct ViewSpecV2 {
+    pub kind: ViewKind,
+    pub features: Features,
+    /// Required iff `features.cart`.
+    #[serde(rename = "maxPerItem", default)]
+    pub max_per_item: Option<Number>,
+}
+
+/// All four flags are mandatory booleans.
+#[derive(Debug, Clone, Copy, Deserialize, PartialEq, Eq)]
+#[serde(deny_unknown_fields)]
+pub struct Features {
+    pub search: bool,
+    pub categories: bool,
+    pub cart: bool,
+    pub availability: bool,
+}
+
+#[derive(Debug, Deserialize)]
+#[serde(deny_unknown_fields)]
+pub struct RenderingSpec {
+    pub strategy: StrategySpec,
+    pub requirements: Requirements,
+    #[serde(default)]
+    pub budgets: BudgetSpec,
+}
+
+#[derive(Debug, Clone, Copy, Deserialize, serde::Serialize, PartialEq, Eq, PartialOrd, Ord)]
+#[serde(rename_all = "lowercase")]
+pub enum StrategySpec {
+    Full,
+    Deferred,
+    Windowed,
+    Packed,
+    Auto,
+}
+
+#[derive(Debug, Clone, Copy, Deserialize, serde::Serialize, PartialEq, Eq)]
+#[serde(deny_unknown_fields, rename_all = "camelCase")]
+pub struct Requirements {
+    pub all_items_in_html: bool,
+    pub native_find: bool,
+    pub complete_list_in_accessibility_tree: bool,
+}
+
+#[derive(Debug, Default, Deserialize)]
+#[serde(deny_unknown_fields, rename_all = "camelCase")]
+pub struct BudgetSpec {
+    #[serde(default)]
+    pub max_js_gzip_bytes: Option<Number>,
+    #[serde(default)]
+    pub max_mounted_elements: Option<Number>,
+}
+
 // --------------------------------------------------------------- menu.json
 
 #[derive(Debug, Deserialize)]
@@ -257,6 +329,77 @@ fn to_pointer(path: &serde_path_to_error::Path) -> String {
     out
 }
 
+/// Parsed v2 inputs.
+#[derive(Debug)]
+pub struct SourcesV2 {
+    pub app: AppSpecV2,
+    pub menu: MenuSnapshot,
+    pub app_name: String,
+    pub menu_name: String,
+    pub input_paths: Vec<PathBuf>,
+}
+
+/// Either contract version, chosen by the integer `version` field.
+#[derive(Debug)]
+pub enum Loaded {
+    V1(Sources),
+    V2(SourcesV2),
+}
+
+#[derive(Deserialize)]
+struct VersionProbe {
+    version: serde_json::Value,
+}
+
+fn menu_beside(app_path: &Path) -> PathBuf {
+    let dir = app_path.parent().filter(|p| !p.as_os_str().is_empty());
+    dir.map_or_else(|| PathBuf::from(MENU_FILE), |d| d.join(MENU_FILE))
+}
+
+/// Load app.json of either version, then its sibling `menu.json`.
+/// `version` must be the integer 1 or 2; any other number is `E_VERSION`,
+/// a non-number is `E_PARSE` (via the typed parse below).
+///
+/// # Errors
+/// `E_IO`, `E_PARSE`, `E_VERSION`.
+pub fn load_any(app_path: &Path) -> Result<Loaded, Failure> {
+    let app_name = display_name(app_path);
+    let app_text = read_capped(app_path, &app_name)?;
+    // Untyped probe only to pick the typed schema; never used as data.
+    let probe: Option<VersionProbe> = serde_json::from_str(&app_text).ok();
+    let version = probe.as_ref().and_then(|p| p.version.as_u64());
+    let is_number = probe.as_ref().is_some_and(|p| p.version.is_number());
+    match version {
+        Some(2) => {
+            let app: AppSpecV2 = parse(&app_text, &app_name)?;
+            let menu_path = menu_beside(app_path);
+            let MenuPath::MenuJson = app.source.file;
+            let menu_name = MENU_FILE.to_owned();
+            let menu: MenuSnapshot = parse(&read_capped(&menu_path, &menu_name)?, &menu_name)?;
+            Ok(Loaded::V2(SourcesV2 {
+                app,
+                menu,
+                app_name,
+                menu_name,
+                input_paths: vec![app_path.to_path_buf(), menu_path],
+            }))
+        }
+        Some(1) => load(app_path).map(Loaded::V1),
+        _ if is_number => Err(Diagnostic::new(
+            Code::Version,
+            app_name,
+            "/version",
+            format!(
+                "unsupported version {}, expected 1 or 2",
+                probe.map(|p| p.version.to_string()).unwrap_or_default()
+            ),
+        )
+        .into()),
+        // Syntax errors, missing or non-numeric version: v1 typed parse reports it.
+        _ => load(app_path).map(Loaded::V1),
+    }
+}
+
 /// Load app.json, then `menu.json` from the same directory as app.json
 /// (independent of the working directory).
 ///
@@ -269,8 +412,7 @@ pub fn load(app_path: &Path) -> Result<Sources, Failure> {
 
     // `app.source.file` can only be MenuPath::MenuJson; resolve it beside app.json.
     let MenuPath::MenuJson = app.source.file;
-    let dir = app_path.parent().filter(|p| !p.as_os_str().is_empty());
-    let menu_path = dir.map_or_else(|| PathBuf::from(MENU_FILE), |d| d.join(MENU_FILE));
+    let menu_path = menu_beside(app_path);
     let menu_name = MENU_FILE.to_owned();
     let menu_text = read_capped(&menu_path, &menu_name)?;
     let menu: MenuSnapshot = parse(&menu_text, &menu_name)?;

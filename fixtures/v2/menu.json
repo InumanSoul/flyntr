@@ -1,0 +1,8 @@
+{
+  "categories":[{"id":"food","label":"Comidas"},{"id":"drink","label":"Bebidas"}],
+  "products":[
+    {"id":"lom","name":"Lomito árabe","category":"food","price":25000,"available":true},
+    {"id":"sop","name":"Sopa paraguaya","category":"food","price":8000,"available":false},
+    {"id":"jug","name":"Jugo de piña","category":"drink","price":12000,"available":true}
+  ]
+}
