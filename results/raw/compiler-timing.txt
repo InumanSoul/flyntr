@@ -1,0 +1,16 @@
+# clean release build of pedilac
+cargo build --release (pedilac crate only, deps cached): 5275 ms
+binary size: 776096 bytes
+build small (3 items): n=50 median=3.64 ms p95=4.58 ms min=2.87 ms
+build bench (200 items): n=50 median=4.19 ms p95=5.42 ms min=3.45 ms
+check bench (200 items): n=50 median=3.14 ms p95=4.47 ms min=2.58 ms
+stress menu.json: 1102918 bytes
+build stress (10,000 items): n=20 median=18.12 ms p95=23.12 ms min=16.68 ms
+# peak RSS per build (GNU time %M; apt-get install time). A python fork-based method was discarded: it counted the pre-exec fork.
+small: peak RSS 2516 KiB
+bench: peak RSS 2624 KiB
+stress-10k: peak RSS 8388 KiB
+baseline /bin/true: peak RSS 1312 KiB
+stress output sizes: tmp/stress/dist/app.css=537
+tmp/stress/dist/app.js=1666
+tmp/stress/dist/index.html=2866787

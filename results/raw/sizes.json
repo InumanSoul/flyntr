@@ -1,0 +1,46 @@
+{
+  "control": {
+    "index.html": {
+      "raw": 49109,
+      "gzip9": 3926,
+      "brotli11": 2365
+    },
+    "app.css": {
+      "raw": 537,
+      "gzip9": 335,
+      "brotli11": 263
+    },
+    "app.js": {
+      "raw": 1536,
+      "gzip9": 763,
+      "brotli11": 625
+    },
+    "total": {
+      "raw": 51182,
+      "gzip9": 5024,
+      "brotli11": 3253
+    }
+  },
+  "generated": {
+    "index.html": {
+      "raw": 49109,
+      "gzip9": 3926,
+      "brotli11": 2365
+    },
+    "app.css": {
+      "raw": 537,
+      "gzip9": 335,
+      "brotli11": 263
+    },
+    "app.js": {
+      "raw": 1664,
+      "gzip9": 827,
+      "brotli11": 685
+    },
+    "total": {
+      "raw": 51310,
+      "gzip9": 5088,
+      "brotli11": 3313
+    }
+  }
+}

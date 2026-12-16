@@ -1,0 +1,40 @@
+▶ contract: reference
+  ✔ initial rows, summary zero, no control on sop (189.999861ms)
+  ✔ readable prices with JS disabled (146.117614ms)
+  ✔ accessible labels, keyboard operation and visible focus (174.185036ms)
+  ✔ spec scenario: add, filter, empty state, clear, remove (353.728213ms)
+  ✔ search hides a selected row but keeps its quantity (207.592482ms)
+  ✔ prevents underflow and additions above the limit (841.626403ms)
+  ✔ add mutates only that row and the summary; row identity unchanged (263.107995ms)
+  ✔ no requests for menu JSON, IR, third-party JS or fonts (337.481858ms)
+✔ contract: reference (2638.733209ms)
+▶ contract: generated
+  ✔ initial rows, summary zero, no control on sop (203.751177ms)
+  ✔ readable prices with JS disabled (189.168785ms)
+  ✔ accessible labels, keyboard operation and visible focus (189.503772ms)
+  ✔ spec scenario: add, filter, empty state, clear, remove (335.276939ms)
+  ✔ search hides a selected row but keeps its quantity (202.29147ms)
+  ✔ prevents underflow and additions above the limit (747.071687ms)
+  ✔ add mutates only that row and the summary; row identity unchanged (202.757026ms)
+  ✔ no requests for menu JSON, IR, third-party JS or fonts (259.555197ms)
+✔ contract: generated (2330.19755ms)
+▶ variants: generated from modified inputs
+  ✔ limit 1 caps quantity at 1 (142.177899ms)
+  ✔ reordered products and new title (with & and quotes) (147.890931ms)
+  ✔ free product is purchasable and adds Gs. 0 (181.743427ms)
+  ✔ empty menu shows empty state, with and without JS (235.596172ms)
+  ✔ malicious name renders literally, no elements or handlers (249.821841ms)
+✔ variants: generated from modified inputs (957.763443ms)
+▶ 200-item fixture: handwritten control vs generated
+  ✔ identical DOM after load (286.058511ms)
+  ✔ control: benchmark cycle yields expected state (312.299606ms)
+  ✔ generated-bench: benchmark cycle yields expected state (319.132202ms)
+✔ 200-item fixture: handwritten control vs generated (917.921524ms)
+ℹ tests 24
+ℹ suites 4
+ℹ pass 24
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 7333.10761

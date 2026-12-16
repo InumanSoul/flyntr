@@ -1,0 +1,2894 @@
+{
+  "meta": {
+    "chrome": "158.0.8127.88",
+    "node": "v22.23.5",
+    "viewport": {
+      "width": 1280,
+      "height": 900
+    },
+    "headless": true,
+    "args": [
+      "--disable-background-networking",
+      "--disable-component-update",
+      "--no-first-run",
+      "--disable-default-apps",
+      "--disable-extensions",
+      "--disable-sync",
+      "--metrics-recording-only"
+    ],
+    "server": "browser/server.mjs: gzip level 9 precompressed, Cache-Control: no-store, 127.0.0.1",
+    "date": "2026-12-16T13:56:33.251Z"
+  },
+  "runOrder": [
+    "control",
+    "generated",
+    "generated",
+    "control",
+    "control",
+    "generated",
+    "generated",
+    "control",
+    "control",
+    "generated",
+    "generated",
+    "control",
+    "control",
+    "generated",
+    "generated",
+    "control",
+    "control",
+    "generated",
+    "generated",
+    "control",
+    "control",
+    "generated",
+    "generated",
+    "control",
+    "control",
+    "generated",
+    "generated",
+    "control",
+    "control",
+    "generated",
+    "generated",
+    "control",
+    "control",
+    "generated",
+    "generated",
+    "control",
+    "control",
+    "generated",
+    "generated",
+    "control"
+  ],
+  "summary": {
+    "control": {
+      "cold": {
+        "lcpMs": {
+          "n": 20,
+          "median": 48,
+          "p95": 60,
+          "min": 32,
+          "max": 60
+        },
+        "scriptMs": {
+          "n": 20,
+          "median": 1.046,
+          "p95": 1.454,
+          "min": 0.851,
+          "max": 2.145
+        },
+        "taskMs": {
+          "n": 20,
+          "median": 36.178000000000004,
+          "p95": 48.617,
+          "min": 29.895999999999997,
+          "max": 49.998
+        },
+        "loadEventMs": {
+          "n": 20,
+          "median": 32.60000000009313,
+          "p95": 42.90000000002328,
+          "min": 23.900000000023283,
+          "max": 51.40000000002328
+        },
+        "elements": {
+          "n": 20,
+          "median": 1181,
+          "p95": 1181,
+          "min": 1181,
+          "max": 1181
+        },
+        "cdpNodes": {
+          "n": 20,
+          "median": 2854,
+          "p95": 3055,
+          "min": 2854,
+          "max": 3055
+        },
+        "transferTotal": {
+          "n": 20,
+          "median": 5924,
+          "p95": 5924,
+          "min": 5924,
+          "max": 6224
+        }
+      },
+      "warm": {
+        "lcpMs": {
+          "n": 20,
+          "median": 44,
+          "p95": 60,
+          "min": 28,
+          "max": 64
+        },
+        "scriptMs": {
+          "n": 20,
+          "median": 0.433,
+          "p95": 0.642,
+          "min": 0.354,
+          "max": 0.66
+        },
+        "taskMs": {
+          "n": 20,
+          "median": 31.104,
+          "p95": 42.262,
+          "min": 26.764,
+          "max": 45.05
+        },
+        "loadEventMs": {
+          "n": 20,
+          "median": 31.5,
+          "p95": 44.20000000006985,
+          "min": 22.300000000046566,
+          "max": 46.59999999997672
+        },
+        "elements": {
+          "n": 20,
+          "median": 1181,
+          "p95": 1181,
+          "min": 1181,
+          "max": 1181
+        },
+        "cdpNodes": {
+          "n": 20,
+          "median": 5701,
+          "p95": 5902,
+          "min": 5700,
+          "max": 5902
+        },
+        "transferTotal": {
+          "n": 20,
+          "median": 5924,
+          "p95": 5924,
+          "min": 5924,
+          "max": 5924
+        }
+      }
+    },
+    "generated": {
+      "cold": {
+        "lcpMs": {
+          "n": 20,
+          "median": 44,
+          "p95": 56,
+          "min": 36,
+          "max": 76
+        },
+        "scriptMs": {
+          "n": 20,
+          "median": 1.063,
+          "p95": 1.449,
+          "min": 0.8899999999999999,
+          "max": 1.452
+        },
+        "taskMs": {
+          "n": 20,
+          "median": 33.916000000000004,
+          "p95": 51.249,
+          "min": 30.453999999999997,
+          "max": 60.943
+        },
+        "loadEventMs": {
+          "n": 20,
+          "median": 32.09999999997672,
+          "p95": 43.199999999953434,
+          "min": 25.599999999976717,
+          "max": 53.40000000002328
+        },
+        "elements": {
+          "n": 20,
+          "median": 1181,
+          "p95": 1181,
+          "min": 1181,
+          "max": 1181
+        },
+        "cdpNodes": {
+          "n": 20,
+          "median": 2854,
+          "p95": 2854,
+          "min": 2854,
+          "max": 3055
+        },
+        "transferTotal": {
+          "n": 20,
+          "median": 5988,
+          "p95": 5988,
+          "min": 5988,
+          "max": 5988
+        }
+      },
+      "warm": {
+        "lcpMs": {
+          "n": 20,
+          "median": 44,
+          "p95": 56,
+          "min": 28,
+          "max": 68
+        },
+        "scriptMs": {
+          "n": 20,
+          "median": 0.434,
+          "p95": 0.665,
+          "min": 0.354,
+          "max": 0.74
+        },
+        "taskMs": {
+          "n": 20,
+          "median": 29.713,
+          "p95": 45.492,
+          "min": 26.439,
+          "max": 65.30199999999999
+        },
+        "loadEventMs": {
+          "n": 20,
+          "median": 32.39999999990687,
+          "p95": 45.90000000002328,
+          "min": 23,
+          "max": 50.39999999990687
+        },
+        "elements": {
+          "n": 20,
+          "median": 1181,
+          "p95": 1181,
+          "min": 1181,
+          "max": 1181
+        },
+        "cdpNodes": {
+          "n": 20,
+          "median": 5701,
+          "p95": 5701,
+          "min": 5700,
+          "max": 5902
+        },
+        "transferTotal": {
+          "n": 20,
+          "median": 5988,
+          "p95": 5988,
+          "min": 5988,
+          "max": 5988
+        }
+      }
+    }
+  },
+  "samples": {
+    "control": {
+      "cold": [
+        {
+          "lcp": 60,
+          "elements": 1181,
+          "domContentLoaded": 49.40000000002328,
+          "load": 51.40000000002328,
+          "transfer": [
+            {
+              "name": "index.html",
+              "transfer": 4226,
+              "encoded": 3926,
+              "decoded": 49109
+            },
+            {
+              "name": "app.css",
+              "transfer": 635,
+              "encoded": 335,
+              "decoded": 537
+            },
+            {
+              "name": "app.js",
+              "transfer": 1063,
+              "encoded": 763,
+              "decoded": 1536
+            },
+            {
+              "name": "favicon.ico",
+              "transfer": 300,
+              "encoded": 0,
+              "decoded": 0
+            }
+          ],
+          "cdpNodes": 2854,
+          "scriptMs": 2.145,
+          "taskMs": 44.263,
+          "layoutMs": 6.952,
+          "styleMs": 2.7529999999999997,
+          "jsHeapUsed": 1779152
+        },
+        {
+          "lcp": 48,
+          "elements": 1181,
+          "domContentLoaded": 23,
+          "load": 34.09999999997672,
+          "transfer": [
+            {
+              "name": "index.html",
+              "transfer": 4226,
+              "encoded": 3926,
+              "decoded": 49109
+            },
+            {
+              "name": "app.css",
+              "transfer": 635,
+              "encoded": 335,
+              "decoded": 537
+            },
+            {
+              "name": "app.js",
+              "transfer": 1063,
+              "encoded": 763,
+              "decoded": 1536
+            }
+          ],
+          "cdpNodes": 2854,
+          "scriptMs": 0.851,
+          "taskMs": 38.592,
+          "layoutMs": 5.827,
+          "styleMs": 2.83,
+          "jsHeapUsed": 1779152
+        },
+        {
+          "lcp": 32,
+          "elements": 1181,
+          "domContentLoaded": 26.20000000006985,
+          "load": 27.100000000093132,
+          "transfer": [
+            {
+              "name": "index.html",
+              "transfer": 4226,
+              "encoded": 3926,
+              "decoded": 49109
+            },
+            {
+              "name": "app.css",
+              "transfer": 635,
+              "encoded": 335,
+              "decoded": 537
+            },
+            {
+              "name": "app.js",
+              "transfer": 1063,
+              "encoded": 763,
+              "decoded": 1536
+            }
+          ],
+          "cdpNodes": 2854,
+          "scriptMs": 0.9349999999999999,
+          "taskMs": 29.895999999999997,
+          "layoutMs": 5.915,
+          "styleMs": 2.1470000000000002,
+          "jsHeapUsed": 1779152
+        },
+        {
+          "lcp": 48,
+          "elements": 1181,
+          "domContentLoaded": 38.699999999953434,
+          "load": 39.90000000002328,
+          "transfer": [
+            {
+              "name": "index.html",
+              "transfer": 4226,
+              "encoded": 3926,
+              "decoded": 49109
+            },
+            {
+              "name": "app.css",
+              "transfer": 635,
+              "encoded": 335,
+              "decoded": 537
+            },
+            {
+              "name": "app.js",
+              "transfer": 1063,
+              "encoded": 763,
+              "decoded": 1536
+            }
+          ],
+          "cdpNodes": 2854,
+          "scriptMs": 1.271,
+          "taskMs": 33.841,
+          "layoutMs": 7.283,
+          "styleMs": 2.1919999999999997,
+          "jsHeapUsed": 1779152
+        },
+        {
+          "lcp": 48,
+          "elements": 1181,
+          "domContentLoaded": 19.400000000023283,
+          "load": 31.70000000006985,
+          "transfer": [
+            {
+              "name": "index.html",
+              "transfer": 4226,
+              "encoded": 3926,
+              "decoded": 49109
+            },
+            {
+              "name": "app.css",
+              "transfer": 635,
+              "encoded": 335,
+              "decoded": 537
+            },
+            {
+              "name": "app.js",
+              "transfer": 1063,
+              "encoded": 763,
+              "decoded": 1536
+            }
+          ],
+          "cdpNodes": 2854,
+          "scriptMs": 1.1520000000000001,
+          "taskMs": 36.322,
+          "layoutMs": 6.709,
+          "styleMs": 2.532,
+          "jsHeapUsed": 1779176
+        },
+        {
+          "lcp": 48,
+          "elements": 1181,
+          "domContentLoaded": 19.600000000093132,
+          "load": 32.60000000009313,
+          "transfer": [
+            {
+              "name": "index.html",
+              "transfer": 4226,
+              "encoded": 3926,
+              "decoded": 49109
+            },
+            {
+              "name": "app.css",
+              "transfer": 635,
+              "encoded": 335,
+              "decoded": 537
+            },
+            {
+              "name": "app.js",
+              "transfer": 1063,
+              "encoded": 763,
+              "decoded": 1536
+            }
+          ],
+          "cdpNodes": 2854,
+          "scriptMs": 1.0230000000000001,
+          "taskMs": 35.454,
+          "layoutMs": 7.907000000000001,
+          "styleMs": 2.854,
+          "jsHeapUsed": 1779152
+        },
+        {
+          "lcp": 60,
+          "elements": 1181,
+          "domContentLoaded": 24.29999999993015,
+          "load": 40.699999999953434,
+          "transfer": [
+            {
+              "name": "index.html",
+              "transfer": 4226,
+              "encoded": 3926,
+              "decoded": 49109
+            },
+            {
+              "name": "app.css",
+              "transfer": 635,
+              "encoded": 335,
+              "decoded": 537
+            },
+            {
+              "name": "app.js",
+              "transfer": 1063,
+              "encoded": 763,
+              "decoded": 1536
+            }
+          ],
+          "cdpNodes": 2854,
+          "scriptMs": 1.2979999999999998,
+          "taskMs": 49.998,
+          "layoutMs": 9.802999999999999,
+          "styleMs": 3.504,
+          "jsHeapUsed": 1779176
+        },
+        {
+          "lcp": 40,
+          "elements": 1181,
+          "domContentLoaded": 13.699999999953434,
+          "load": 23.900000000023283,
+          "transfer": [
+            {
+              "name": "index.html",
+              "transfer": 4226,
+              "encoded": 3926,
+              "decoded": 49109
+            },
+            {
+              "name": "app.css",
+              "transfer": 635,
+              "encoded": 335,
+              "decoded": 537
+            },
+            {
+              "name": "app.js",
+              "transfer": 1063,
+              "encoded": 763,
+              "decoded": 1536
+            }
+          ],
+          "cdpNodes": 2854,
+          "scriptMs": 0.8989999999999999,
+          "taskMs": 31.503000000000004,
+          "layoutMs": 5.994,
+          "styleMs": 2.278,
+          "jsHeapUsed": 1779164
+        },
+        {
+          "lcp": 52,
+          "elements": 1181,
+          "domContentLoaded": 28.199999999953434,
+          "load": 38.59999999997672,
+          "transfer": [
+            {
+              "name": "index.html",
+              "transfer": 4226,
+              "encoded": 3926,
+              "decoded": 49109
+            },
+            {
+              "name": "app.css",
+              "transfer": 635,
+              "encoded": 335,
+              "decoded": 537
+            },
+            {
+              "name": "app.js",
+              "transfer": 1063,
+              "encoded": 763,
+              "decoded": 1536
+            }
+          ],
+          "cdpNodes": 3055,
+          "scriptMs": 0.892,
+          "taskMs": 41.766999999999996,
+          "layoutMs": 13.985,
+          "styleMs": 5.024,
+          "jsHeapUsed": 1779164
+        },
+        {
+          "lcp": 48,
+          "elements": 1181,
+          "domContentLoaded": 20.20000000006985,
+          "load": 31.5,
+          "transfer": [
+            {
+              "name": "index.html",
+              "transfer": 4226,
+              "encoded": 3926,
+              "decoded": 49109
+            },
+            {
+              "name": "app.css",
+              "transfer": 635,
+              "encoded": 335,
+              "decoded": 537
+            },
+            {
+              "name": "app.js",
+              "transfer": 1063,
+              "encoded": 763,
+              "decoded": 1536
+            }
+          ],
+          "cdpNodes": 2854,
+          "scriptMs": 1.046,
+          "taskMs": 35.552,
+          "layoutMs": 6.388999999999999,
+          "styleMs": 2.522,
+          "jsHeapUsed": 1779164
+        },
+        {
+          "lcp": 48,
+          "elements": 1181,
+          "domContentLoaded": 17.70000000006985,
+          "load": 29.800000000046566,
+          "transfer": [
+            {
+              "name": "index.html",
+              "transfer": 4226,
+              "encoded": 3926,
+              "decoded": 49109
+            },
+            {
+              "name": "app.css",
+              "transfer": 635,
+              "encoded": 335,
+              "decoded": 537
+            },
+            {
+              "name": "app.js",
+              "transfer": 1063,
+              "encoded": 763,
+              "decoded": 1536
+            }
+          ],
+          "cdpNodes": 2854,
+          "scriptMs": 1.325,
+          "taskMs": 35.962,
+          "layoutMs": 6.412,
+          "styleMs": 2.415,
+          "jsHeapUsed": 1779164
+        },
+        {
+          "lcp": 44,
+          "elements": 1181,
+          "domContentLoaded": 34.09999999997672,
+          "load": 35.300000000046566,
+          "transfer": [
+            {
+              "name": "index.html",
+              "transfer": 4226,
+              "encoded": 3926,
+              "decoded": 49109
+            },
+            {
+              "name": "app.css",
+              "transfer": 635,
+              "encoded": 335,
+              "decoded": 537
+            },
+            {
+              "name": "app.js",
+              "transfer": 1063,
+              "encoded": 763,
+              "decoded": 1536
+            }
+          ],
+          "cdpNodes": 2854,
+          "scriptMs": 1.287,
+          "taskMs": 36.927,
+          "layoutMs": 7.118,
+          "styleMs": 2.5010000000000003,
+          "jsHeapUsed": 1779152
+        },
+        {
+          "lcp": 52,
+          "elements": 1181,
+          "domContentLoaded": 41.800000000046566,
+          "load": 42.90000000002328,
+          "transfer": [
+            {
+              "name": "index.html",
+              "transfer": 4226,
+              "encoded": 3926,
+              "decoded": 49109
+            },
+            {
+              "name": "app.css",
+              "transfer": 635,
+              "encoded": 335,
+              "decoded": 537
+            },
+            {
+              "name": "app.js",
+              "transfer": 1063,
+              "encoded": 763,
+              "decoded": 1536
+            }
+          ],
+          "cdpNodes": 2854,
+          "scriptMs": 1.302,
+          "taskMs": 48.61,
+          "layoutMs": 9.637,
+          "styleMs": 3.6670000000000003,
+          "jsHeapUsed": 1779152
+        },
+        {
+          "lcp": 60,
+          "elements": 1181,
+          "domContentLoaded": 22,
+          "load": 38.20000000006985,
+          "transfer": [
+            {
+              "name": "index.html",
+              "transfer": 4226,
+              "encoded": 3926,
+              "decoded": 49109
+            },
+            {
+              "name": "app.css",
+              "transfer": 635,
+              "encoded": 335,
+              "decoded": 537
+            },
+            {
+              "name": "app.js",
+              "transfer": 1063,
+              "encoded": 763,
+              "decoded": 1536
+            }
+          ],
+          "cdpNodes": 2854,
+          "scriptMs": 1.454,
+          "taskMs": 48.617,
+          "layoutMs": 9.457,
+          "styleMs": 4.081,
+          "jsHeapUsed": 1779164
+        },
+        {
+          "lcp": 56,
+          "elements": 1181,
+          "domContentLoaded": 25.79999999993015,
+          "load": 37.699999999953434,
+          "transfer": [
+            {
+              "name": "index.html",
+              "transfer": 4226,
+              "encoded": 3926,
+              "decoded": 49109
+            },
+            {
+              "name": "app.css",
+              "transfer": 635,
+              "encoded": 335,
+              "decoded": 537
+            },
+            {
+              "name": "app.js",
+              "transfer": 1063,
+              "encoded": 763,
+              "decoded": 1536
+            }
+          ],
+          "cdpNodes": 2854,
+          "scriptMs": 1.357,
+          "taskMs": 37.1,
+          "layoutMs": 5.958,
+          "styleMs": 3.441,
+          "jsHeapUsed": 1779164
+        },
+        {
+          "lcp": 40,
+          "elements": 1181,
+          "domContentLoaded": 16,
+          "load": 25.699999999953434,
+          "transfer": [
+            {
+              "name": "index.html",
+              "transfer": 4226,
+              "encoded": 3926,
+              "decoded": 49109
+            },
+            {
+              "name": "app.css",
+              "transfer": 635,
+              "encoded": 335,
+              "decoded": 537
+            },
+            {
+              "name": "app.js",
+              "transfer": 1063,
+              "encoded": 763,
+              "decoded": 1536
+            }
+          ],
+          "cdpNodes": 2854,
+          "scriptMs": 0.914,
+          "taskMs": 30.488999999999997,
+          "layoutMs": 5.986,
+          "styleMs": 2.143,
+          "jsHeapUsed": 1779152
+        },
+        {
+          "lcp": 40,
+          "elements": 1181,
+          "domContentLoaded": 28.699999999953434,
+          "load": 30.900000000023283,
+          "transfer": [
+            {
+              "name": "index.html",
+              "transfer": 4226,
+              "encoded": 3926,
+              "decoded": 49109
+            },
+            {
+              "name": "app.css",
+              "transfer": 635,
+              "encoded": 335,
+              "decoded": 537
+            },
+            {
+              "name": "app.js",
+              "transfer": 1063,
+              "encoded": 763,
+              "decoded": 1536
+            }
+          ],
+          "cdpNodes": 2854,
+          "scriptMs": 1.089,
+          "taskMs": 33.043000000000006,
+          "layoutMs": 6.199,
+          "styleMs": 2.354,
+          "jsHeapUsed": 1779176
+        },
+        {
+          "lcp": 48,
+          "elements": 1181,
+          "domContentLoaded": 19.20000000006985,
+          "load": 30.70000000006985,
+          "transfer": [
+            {
+              "name": "index.html",
+              "transfer": 4226,
+              "encoded": 3926,
+              "decoded": 49109
+            },
+            {
+              "name": "app.css",
+              "transfer": 635,
+              "encoded": 335,
+              "decoded": 537
+            },
+            {
+              "name": "app.js",
+              "transfer": 1063,
+              "encoded": 763,
+              "decoded": 1536
+            }
+          ],
+          "cdpNodes": 2854,
+          "scriptMs": 1.002,
+          "taskMs": 36.178000000000004,
+          "layoutMs": 6.002000000000001,
+          "styleMs": 2.307,
+          "jsHeapUsed": 1779176
+        },
+        {
+          "lcp": 36,
+          "elements": 1181,
+          "domContentLoaded": 28.29999999993015,
+          "load": 29.399999999906868,
+          "transfer": [
+            {
+              "name": "index.html",
+              "transfer": 4226,
+              "encoded": 3926,
+              "decoded": 49109
+            },
+            {
+              "name": "app.css",
+              "transfer": 635,
+              "encoded": 335,
+              "decoded": 537
+            },
+            {
+              "name": "app.js",
+              "transfer": 1063,
+              "encoded": 763,
+              "decoded": 1536
+            }
+          ],
+          "cdpNodes": 2854,
+          "scriptMs": 0.98,
+          "taskMs": 32.76,
+          "layoutMs": 6.13,
+          "styleMs": 2.381,
+          "jsHeapUsed": 1779152
+        },
+        {
+          "lcp": 52,
+          "elements": 1181,
+          "domContentLoaded": 28,
+          "load": 38.300000000046566,
+          "transfer": [
+            {
+              "name": "index.html",
+              "transfer": 4226,
+              "encoded": 3926,
+              "decoded": 49109
+            },
+            {
+              "name": "app.css",
+              "transfer": 635,
+              "encoded": 335,
+              "decoded": 537
+            },
+            {
+              "name": "app.js",
+              "transfer": 1063,
+              "encoded": 763,
+              "decoded": 1536
+            }
+          ],
+          "cdpNodes": 3055,
+          "scriptMs": 1.038,
+          "taskMs": 42.891,
+          "layoutMs": 13.919,
+          "styleMs": 5.646,
+          "jsHeapUsed": 1779176
+        }
+      ],
+      "warm": [
+        {
+          "lcp": 56,
+          "elements": 1181,
+          "domContentLoaded": 32,
+          "load": 41.09999999997672,
+          "transfer": [
+            {
+              "name": "index.html",
+              "transfer": 4226,
+              "encoded": 3926,
+              "decoded": 49109
+            },
+            {
+              "name": "app.css",
+              "transfer": 635,
+              "encoded": 335,
+              "decoded": 537
+            },
+            {
+              "name": "app.js",
+              "transfer": 1063,
+              "encoded": 763,
+              "decoded": 1536
+            }
+          ],
+          "cdpNodes": 5701,
+          "scriptMs": 0.45899999999999996,
+          "taskMs": 40.021,
+          "layoutMs": 6.441,
+          "styleMs": 2.028,
+          "jsHeapUsed": 2827672,
+          "preReloadScriptMs": 2.145
+        },
+        {
+          "lcp": 40,
+          "elements": 1181,
+          "domContentLoaded": 22.70000000006985,
+          "load": 29.400000000023283,
+          "transfer": [
+            {
+              "name": "index.html",
+              "transfer": 4226,
+              "encoded": 3926,
+              "decoded": 49109
+            },
+            {
+              "name": "app.css",
+              "transfer": 635,
+              "encoded": 335,
+              "decoded": 537
+            },
+            {
+              "name": "app.js",
+              "transfer": 1063,
+              "encoded": 763,
+              "decoded": 1536
+            }
+          ],
+          "cdpNodes": 5701,
+          "scriptMs": 0.474,
+          "taskMs": 27.212,
+          "layoutMs": 4.118,
+          "styleMs": 1.812,
+          "jsHeapUsed": 2823864,
+          "preReloadScriptMs": 0.851
+        },
+        {
+          "lcp": 32,
+          "elements": 1181,
+          "domContentLoaded": 26.600000000093132,
+          "load": 26.900000000023283,
+          "transfer": [
+            {
+              "name": "index.html",
+              "transfer": 4226,
+              "encoded": 3926,
+              "decoded": 49109
+            },
+            {
+              "name": "app.css",
+              "transfer": 635,
+              "encoded": 335,
+              "decoded": 537
+            },
+            {
+              "name": "app.js",
+              "transfer": 1063,
+              "encoded": 763,
+              "decoded": 1536
+            }
+          ],
+          "cdpNodes": 5700,
+          "scriptMs": 0.40099999999999997,
+          "taskMs": 28.629,
+          "layoutMs": 4.186,
+          "styleMs": 1.858,
+          "jsHeapUsed": 2824124,
+          "preReloadScriptMs": 0.9349999999999999
+        },
+        {
+          "lcp": 56,
+          "elements": 1181,
+          "domContentLoaded": 36.90000000002328,
+          "load": 44.20000000006985,
+          "transfer": [
+            {
+              "name": "index.html",
+              "transfer": 4226,
+              "encoded": 3926,
+              "decoded": 49109
+            },
+            {
+              "name": "app.css",
+              "transfer": 635,
+              "encoded": 335,
+              "decoded": 537
+            },
+            {
+              "name": "app.js",
+              "transfer": 1063,
+              "encoded": 763,
+              "decoded": 1536
+            }
+          ],
+          "cdpNodes": 5902,
+          "scriptMs": 0.47100000000000003,
+          "taskMs": 39.269,
+          "layoutMs": 12.067,
+          "styleMs": 5.061000000000001,
+          "jsHeapUsed": 2824136,
+          "preReloadScriptMs": 1.271
+        },
+        {
+          "lcp": 44,
+          "elements": 1181,
+          "domContentLoaded": 23.300000000046566,
+          "load": 30.400000000023283,
+          "transfer": [
+            {
+              "name": "index.html",
+              "transfer": 4226,
+              "encoded": 3926,
+              "decoded": 49109
+            },
+            {
+              "name": "app.css",
+              "transfer": 635,
+              "encoded": 335,
+              "decoded": 537
+            },
+            {
+              "name": "app.js",
+              "transfer": 1063,
+              "encoded": 763,
+              "decoded": 1536
+            }
+          ],
+          "cdpNodes": 5701,
+          "scriptMs": 0.398,
+          "taskMs": 30.016000000000002,
+          "layoutMs": 4.5440000000000005,
+          "styleMs": 2.0170000000000003,
+          "jsHeapUsed": 2824112,
+          "preReloadScriptMs": 1.1520000000000001
+        },
+        {
+          "lcp": 64,
+          "elements": 1181,
+          "domContentLoaded": 36.09999999997672,
+          "load": 46.59999999997672,
+          "transfer": [
+            {
+              "name": "index.html",
+              "transfer": 4226,
+              "encoded": 3926,
+              "decoded": 49109
+            },
+            {
+              "name": "app.css",
+              "transfer": 635,
+              "encoded": 335,
+              "decoded": 537
+            },
+            {
+              "name": "app.js",
+              "transfer": 1063,
+              "encoded": 763,
+              "decoded": 1536
+            }
+          ],
+          "cdpNodes": 5701,
+          "scriptMs": 0.642,
+          "taskMs": 37.92,
+          "layoutMs": 6.742,
+          "styleMs": 3.0959999999999996,
+          "jsHeapUsed": 2824112,
+          "preReloadScriptMs": 1.0230000000000001
+        },
+        {
+          "lcp": 60,
+          "elements": 1181,
+          "domContentLoaded": 33.5,
+          "load": 44.20000000006985,
+          "transfer": [
+            {
+              "name": "index.html",
+              "transfer": 4226,
+              "encoded": 3926,
+              "decoded": 49109
+            },
+            {
+              "name": "app.css",
+              "transfer": 635,
+              "encoded": 335,
+              "decoded": 537
+            },
+            {
+              "name": "app.js",
+              "transfer": 1063,
+              "encoded": 763,
+              "decoded": 1536
+            }
+          ],
+          "cdpNodes": 5701,
+          "scriptMs": 0.66,
+          "taskMs": 42.262,
+          "layoutMs": 6.955,
+          "styleMs": 3.0309999999999997,
+          "jsHeapUsed": 2824136,
+          "preReloadScriptMs": 1.2979999999999998
+        },
+        {
+          "lcp": 44,
+          "elements": 1181,
+          "domContentLoaded": 36.5,
+          "load": 37.199999999953434,
+          "transfer": [
+            {
+              "name": "index.html",
+              "transfer": 4226,
+              "encoded": 3926,
+              "decoded": 49109
+            },
+            {
+              "name": "app.css",
+              "transfer": 635,
+              "encoded": 335,
+              "decoded": 537
+            },
+            {
+              "name": "app.js",
+              "transfer": 1063,
+              "encoded": 763,
+              "decoded": 1536
+            }
+          ],
+          "cdpNodes": 5701,
+          "scriptMs": 0.375,
+          "taskMs": 27.491000000000003,
+          "layoutMs": 4.074000000000001,
+          "styleMs": 1.908,
+          "jsHeapUsed": 2824112,
+          "preReloadScriptMs": 0.8989999999999999
+        },
+        {
+          "lcp": 44,
+          "elements": 1181,
+          "domContentLoaded": 21.70000000006985,
+          "load": 27.900000000023283,
+          "transfer": [
+            {
+              "name": "index.html",
+              "transfer": 4226,
+              "encoded": 3926,
+              "decoded": 49109
+            },
+            {
+              "name": "app.css",
+              "transfer": 635,
+              "encoded": 335,
+              "decoded": 537
+            },
+            {
+              "name": "app.js",
+              "transfer": 1063,
+              "encoded": 763,
+              "decoded": 1536
+            }
+          ],
+          "cdpNodes": 5902,
+          "scriptMs": 0.40700000000000003,
+          "taskMs": 35.249,
+          "layoutMs": 4.135,
+          "styleMs": 1.728,
+          "jsHeapUsed": 2824124,
+          "preReloadScriptMs": 0.892
+        },
+        {
+          "lcp": 44,
+          "elements": 1181,
+          "domContentLoaded": 34.10000000009313,
+          "load": 34.5,
+          "transfer": [
+            {
+              "name": "index.html",
+              "transfer": 4226,
+              "encoded": 3926,
+              "decoded": 49109
+            },
+            {
+              "name": "app.css",
+              "transfer": 635,
+              "encoded": 335,
+              "decoded": 537
+            },
+            {
+              "name": "app.js",
+              "transfer": 1063,
+              "encoded": 763,
+              "decoded": 1536
+            }
+          ],
+          "cdpNodes": 5701,
+          "scriptMs": 0.354,
+          "taskMs": 26.764,
+          "layoutMs": 4.096,
+          "styleMs": 1.787,
+          "jsHeapUsed": 2824112,
+          "preReloadScriptMs": 1.046
+        },
+        {
+          "lcp": 44,
+          "elements": 1181,
+          "domContentLoaded": 24.79999999993015,
+          "load": 31.5,
+          "transfer": [
+            {
+              "name": "index.html",
+              "transfer": 4226,
+              "encoded": 3926,
+              "decoded": 49109
+            },
+            {
+              "name": "app.css",
+              "transfer": 635,
+              "encoded": 335,
+              "decoded": 537
+            },
+            {
+              "name": "app.js",
+              "transfer": 1063,
+              "encoded": 763,
+              "decoded": 1536
+            }
+          ],
+          "cdpNodes": 5701,
+          "scriptMs": 0.439,
+          "taskMs": 38.569,
+          "layoutMs": 4.346,
+          "styleMs": 1.95,
+          "jsHeapUsed": 2824112,
+          "preReloadScriptMs": 1.325
+        },
+        {
+          "lcp": 44,
+          "elements": 1181,
+          "domContentLoaded": 33.89999999990687,
+          "load": 34.39999999990687,
+          "transfer": [
+            {
+              "name": "index.html",
+              "transfer": 4226,
+              "encoded": 3926,
+              "decoded": 49109
+            },
+            {
+              "name": "app.css",
+              "transfer": 635,
+              "encoded": 335,
+              "decoded": 537
+            },
+            {
+              "name": "app.js",
+              "transfer": 1063,
+              "encoded": 763,
+              "decoded": 1536
+            }
+          ],
+          "cdpNodes": 5701,
+          "scriptMs": 0.491,
+          "taskMs": 31.392999999999997,
+          "layoutMs": 4.163,
+          "styleMs": 2.0820000000000003,
+          "jsHeapUsed": 2824112,
+          "preReloadScriptMs": 1.287
+        },
+        {
+          "lcp": 48,
+          "elements": 1181,
+          "domContentLoaded": 23.800000000046566,
+          "load": 30.5,
+          "transfer": [
+            {
+              "name": "index.html",
+              "transfer": 4226,
+              "encoded": 3926,
+              "decoded": 49109
+            },
+            {
+              "name": "app.css",
+              "transfer": 635,
+              "encoded": 335,
+              "decoded": 537
+            },
+            {
+              "name": "app.js",
+              "transfer": 1063,
+              "encoded": 763,
+              "decoded": 1536
+            }
+          ],
+          "cdpNodes": 5701,
+          "scriptMs": 0.48899999999999993,
+          "taskMs": 29.152,
+          "layoutMs": 4.25,
+          "styleMs": 1.9120000000000001,
+          "jsHeapUsed": 2824136,
+          "preReloadScriptMs": 1.302
+        },
+        {
+          "lcp": 48,
+          "elements": 1181,
+          "domContentLoaded": 38.09999999997672,
+          "load": 38.59999999997672,
+          "transfer": [
+            {
+              "name": "index.html",
+              "transfer": 4226,
+              "encoded": 3926,
+              "decoded": 49109
+            },
+            {
+              "name": "app.css",
+              "transfer": 635,
+              "encoded": 335,
+              "decoded": 537
+            },
+            {
+              "name": "app.js",
+              "transfer": 1063,
+              "encoded": 763,
+              "decoded": 1536
+            }
+          ],
+          "cdpNodes": 5701,
+          "scriptMs": 0.45,
+          "taskMs": 45.05,
+          "layoutMs": 5.364,
+          "styleMs": 2.28,
+          "jsHeapUsed": 2823840,
+          "preReloadScriptMs": 1.454
+        },
+        {
+          "lcp": 44,
+          "elements": 1181,
+          "domContentLoaded": 24.400000000023283,
+          "load": 31,
+          "transfer": [
+            {
+              "name": "index.html",
+              "transfer": 4226,
+              "encoded": 3926,
+              "decoded": 49109
+            },
+            {
+              "name": "app.css",
+              "transfer": 635,
+              "encoded": 335,
+              "decoded": 537
+            },
+            {
+              "name": "app.js",
+              "transfer": 1063,
+              "encoded": 763,
+              "decoded": 1536
+            }
+          ],
+          "cdpNodes": 5701,
+          "scriptMs": 0.357,
+          "taskMs": 26.802,
+          "layoutMs": 4.198,
+          "styleMs": 1.815,
+          "jsHeapUsed": 2824112,
+          "preReloadScriptMs": 1.357
+        },
+        {
+          "lcp": 44,
+          "elements": 1181,
+          "domContentLoaded": 26.600000000093132,
+          "load": 33.5,
+          "transfer": [
+            {
+              "name": "index.html",
+              "transfer": 4226,
+              "encoded": 3926,
+              "decoded": 49109
+            },
+            {
+              "name": "app.css",
+              "transfer": 635,
+              "encoded": 335,
+              "decoded": 537
+            },
+            {
+              "name": "app.js",
+              "transfer": 1063,
+              "encoded": 763,
+              "decoded": 1536
+            }
+          ],
+          "cdpNodes": 5701,
+          "scriptMs": 0.39599999999999996,
+          "taskMs": 38.507,
+          "layoutMs": 4.394,
+          "styleMs": 1.946,
+          "jsHeapUsed": 2823840,
+          "preReloadScriptMs": 0.914
+        },
+        {
+          "lcp": 28,
+          "elements": 1181,
+          "domContentLoaded": 22,
+          "load": 22.300000000046566,
+          "transfer": [
+            {
+              "name": "index.html",
+              "transfer": 4226,
+              "encoded": 3926,
+              "decoded": 49109
+            },
+            {
+              "name": "app.css",
+              "transfer": 635,
+              "encoded": 335,
+              "decoded": 537
+            },
+            {
+              "name": "app.js",
+              "transfer": 1063,
+              "encoded": 763,
+              "decoded": 1536
+            }
+          ],
+          "cdpNodes": 5700,
+          "scriptMs": 0.354,
+          "taskMs": 27.137999999999998,
+          "layoutMs": 4.215,
+          "styleMs": 1.8339999999999999,
+          "jsHeapUsed": 2824112,
+          "preReloadScriptMs": 1.089
+        },
+        {
+          "lcp": 48,
+          "elements": 1181,
+          "domContentLoaded": 25.899999999906868,
+          "load": 34,
+          "transfer": [
+            {
+              "name": "index.html",
+              "transfer": 4226,
+              "encoded": 3926,
+              "decoded": 49109
+            },
+            {
+              "name": "app.css",
+              "transfer": 635,
+              "encoded": 335,
+              "decoded": 537
+            },
+            {
+              "name": "app.js",
+              "transfer": 1063,
+              "encoded": 763,
+              "decoded": 1536
+            }
+          ],
+          "cdpNodes": 5701,
+          "scriptMs": 0.433,
+          "taskMs": 32.798,
+          "layoutMs": 5.098,
+          "styleMs": 2.5730000000000004,
+          "jsHeapUsed": 2824136,
+          "preReloadScriptMs": 1.002
+        },
+        {
+          "lcp": 44,
+          "elements": 1181,
+          "domContentLoaded": 24.300000000046566,
+          "load": 30.800000000046566,
+          "transfer": [
+            {
+              "name": "index.html",
+              "transfer": 4226,
+              "encoded": 3926,
+              "decoded": 49109
+            },
+            {
+              "name": "app.css",
+              "transfer": 635,
+              "encoded": 335,
+              "decoded": 537
+            },
+            {
+              "name": "app.js",
+              "transfer": 1063,
+              "encoded": 763,
+              "decoded": 1536
+            }
+          ],
+          "cdpNodes": 5701,
+          "scriptMs": 0.404,
+          "taskMs": 28.31,
+          "layoutMs": 4.158,
+          "styleMs": 1.81,
+          "jsHeapUsed": 2824136,
+          "preReloadScriptMs": 0.98
+        },
+        {
+          "lcp": 40,
+          "elements": 1181,
+          "domContentLoaded": 28.79999999993015,
+          "load": 29.399999999906868,
+          "transfer": [
+            {
+              "name": "index.html",
+              "transfer": 4226,
+              "encoded": 3926,
+              "decoded": 49109
+            },
+            {
+              "name": "app.css",
+              "transfer": 635,
+              "encoded": 335,
+              "decoded": 537
+            },
+            {
+              "name": "app.js",
+              "transfer": 1063,
+              "encoded": 763,
+              "decoded": 1536
+            }
+          ],
+          "cdpNodes": 5901,
+          "scriptMs": 0.44,
+          "taskMs": 31.104,
+          "layoutMs": 4.531999999999999,
+          "styleMs": 2.182,
+          "jsHeapUsed": 2823840,
+          "preReloadScriptMs": 1.038
+        }
+      ]
+    },
+    "generated": {
+      "cold": [
+        {
+          "lcp": 44,
+          "elements": 1181,
+          "domContentLoaded": 42,
+          "load": 43.199999999953434,
+          "transfer": [
+            {
+              "name": "index.html",
+              "transfer": 4226,
+              "encoded": 3926,
+              "decoded": 49109
+            },
+            {
+              "name": "app.css",
+              "transfer": 635,
+              "encoded": 335,
+              "decoded": 537
+            },
+            {
+              "name": "app.js",
+              "transfer": 1127,
+              "encoded": 827,
+              "decoded": 1664
+            }
+          ],
+          "cdpNodes": 2854,
+          "scriptMs": 1.452,
+          "taskMs": 36.761,
+          "layoutMs": 6.98,
+          "styleMs": 2.5,
+          "jsHeapUsed": 1779324
+        },
+        {
+          "lcp": 76,
+          "elements": 1181,
+          "domContentLoaded": 38.800000000046566,
+          "load": 53.40000000002328,
+          "transfer": [
+            {
+              "name": "index.html",
+              "transfer": 4226,
+              "encoded": 3926,
+              "decoded": 49109
+            },
+            {
+              "name": "app.css",
+              "transfer": 635,
+              "encoded": 335,
+              "decoded": 537
+            },
+            {
+              "name": "app.js",
+              "transfer": 1127,
+              "encoded": 827,
+              "decoded": 1664
+            }
+          ],
+          "cdpNodes": 3055,
+          "scriptMs": 1.177,
+          "taskMs": 60.943,
+          "layoutMs": 17.633,
+          "styleMs": 7.3309999999999995,
+          "jsHeapUsed": 1779324
+        },
+        {
+          "lcp": 40,
+          "elements": 1181,
+          "domContentLoaded": 17.5,
+          "load": 28.599999999976717,
+          "transfer": [
+            {
+              "name": "index.html",
+              "transfer": 4226,
+              "encoded": 3926,
+              "decoded": 49109
+            },
+            {
+              "name": "app.css",
+              "transfer": 635,
+              "encoded": 335,
+              "decoded": 537
+            },
+            {
+              "name": "app.js",
+              "transfer": 1127,
+              "encoded": 827,
+              "decoded": 1664
+            }
+          ],
+          "cdpNodes": 2854,
+          "scriptMs": 0.9859999999999999,
+          "taskMs": 31.654,
+          "layoutMs": 6.4590000000000005,
+          "styleMs": 2.2659999999999996,
+          "jsHeapUsed": 1779348
+        },
+        {
+          "lcp": 44,
+          "elements": 1181,
+          "domContentLoaded": 19,
+          "load": 29.099999999976717,
+          "transfer": [
+            {
+              "name": "index.html",
+              "transfer": 4226,
+              "encoded": 3926,
+              "decoded": 49109
+            },
+            {
+              "name": "app.css",
+              "transfer": 635,
+              "encoded": 335,
+              "decoded": 537
+            },
+            {
+              "name": "app.js",
+              "transfer": 1127,
+              "encoded": 827,
+              "decoded": 1664
+            }
+          ],
+          "cdpNodes": 2854,
+          "scriptMs": 0.939,
+          "taskMs": 33.326,
+          "layoutMs": 6.136,
+          "styleMs": 2.275,
+          "jsHeapUsed": 1779348
+        },
+        {
+          "lcp": 40,
+          "elements": 1181,
+          "domContentLoaded": 15.70000000006985,
+          "load": 25.599999999976717,
+          "transfer": [
+            {
+              "name": "index.html",
+              "transfer": 4226,
+              "encoded": 3926,
+              "decoded": 49109
+            },
+            {
+              "name": "app.css",
+              "transfer": 635,
+              "encoded": 335,
+              "decoded": 537
+            },
+            {
+              "name": "app.js",
+              "transfer": 1127,
+              "encoded": 827,
+              "decoded": 1664
+            }
+          ],
+          "cdpNodes": 2854,
+          "scriptMs": 0.8899999999999999,
+          "taskMs": 30.799,
+          "layoutMs": 5.754,
+          "styleMs": 2.118,
+          "jsHeapUsed": 1779336
+        },
+        {
+          "lcp": 56,
+          "elements": 1181,
+          "domContentLoaded": 24.29999999993015,
+          "load": 38.5,
+          "transfer": [
+            {
+              "name": "index.html",
+              "transfer": 4226,
+              "encoded": 3926,
+              "decoded": 49109
+            },
+            {
+              "name": "app.css",
+              "transfer": 635,
+              "encoded": 335,
+              "decoded": 537
+            },
+            {
+              "name": "app.js",
+              "transfer": 1127,
+              "encoded": 827,
+              "decoded": 1664
+            }
+          ],
+          "cdpNodes": 2854,
+          "scriptMs": 0.9790000000000001,
+          "taskMs": 39.268,
+          "layoutMs": 6.554,
+          "styleMs": 2.971,
+          "jsHeapUsed": 1779348
+        },
+        {
+          "lcp": 48,
+          "elements": 1181,
+          "domContentLoaded": 21.400000000023283,
+          "load": 32.59999999997672,
+          "transfer": [
+            {
+              "name": "index.html",
+              "transfer": 4226,
+              "encoded": 3926,
+              "decoded": 49109
+            },
+            {
+              "name": "app.css",
+              "transfer": 635,
+              "encoded": 335,
+              "decoded": 537
+            },
+            {
+              "name": "app.js",
+              "transfer": 1127,
+              "encoded": 827,
+              "decoded": 1664
+            }
+          ],
+          "cdpNodes": 2854,
+          "scriptMs": 1.032,
+          "taskMs": 36.723,
+          "layoutMs": 6.243,
+          "styleMs": 2.372,
+          "jsHeapUsed": 1779336
+        },
+        {
+          "lcp": 56,
+          "elements": 1181,
+          "domContentLoaded": 22.199999999953434,
+          "load": 33.79999999993015,
+          "transfer": [
+            {
+              "name": "index.html",
+              "transfer": 4226,
+              "encoded": 3926,
+              "decoded": 49109
+            },
+            {
+              "name": "app.css",
+              "transfer": 635,
+              "encoded": 335,
+              "decoded": 537
+            },
+            {
+              "name": "app.js",
+              "transfer": 1127,
+              "encoded": 827,
+              "decoded": 1664
+            }
+          ],
+          "cdpNodes": 2854,
+          "scriptMs": 1.108,
+          "taskMs": 39.293,
+          "layoutMs": 6.8180000000000005,
+          "styleMs": 2.691,
+          "jsHeapUsed": 1779348
+        },
+        {
+          "lcp": 40,
+          "elements": 1181,
+          "domContentLoaded": 30.199999999953434,
+          "load": 31.199999999953434,
+          "transfer": [
+            {
+              "name": "index.html",
+              "transfer": 4226,
+              "encoded": 3926,
+              "decoded": 49109
+            },
+            {
+              "name": "app.css",
+              "transfer": 635,
+              "encoded": 335,
+              "decoded": 537
+            },
+            {
+              "name": "app.js",
+              "transfer": 1127,
+              "encoded": 827,
+              "decoded": 1664
+            }
+          ],
+          "cdpNodes": 2854,
+          "scriptMs": 0.969,
+          "taskMs": 30.453999999999997,
+          "layoutMs": 5.921,
+          "styleMs": 2.15,
+          "jsHeapUsed": 1779324
+        },
+        {
+          "lcp": 44,
+          "elements": 1181,
+          "domContentLoaded": 32.699999999953434,
+          "load": 33.699999999953434,
+          "transfer": [
+            {
+              "name": "index.html",
+              "transfer": 4226,
+              "encoded": 3926,
+              "decoded": 49109
+            },
+            {
+              "name": "app.css",
+              "transfer": 635,
+              "encoded": 335,
+              "decoded": 537
+            },
+            {
+              "name": "app.js",
+              "transfer": 1127,
+              "encoded": 827,
+              "decoded": 1664
+            }
+          ],
+          "cdpNodes": 2854,
+          "scriptMs": 1.206,
+          "taskMs": 35.126999999999995,
+          "layoutMs": 6.594,
+          "styleMs": 2.4810000000000003,
+          "jsHeapUsed": 1779348
+        },
+        {
+          "lcp": 44,
+          "elements": 1181,
+          "domContentLoaded": 16.300000000046566,
+          "load": 26.5,
+          "transfer": [
+            {
+              "name": "index.html",
+              "transfer": 4226,
+              "encoded": 3926,
+              "decoded": 49109
+            },
+            {
+              "name": "app.css",
+              "transfer": 635,
+              "encoded": 335,
+              "decoded": 537
+            },
+            {
+              "name": "app.js",
+              "transfer": 1127,
+              "encoded": 827,
+              "decoded": 1664
+            }
+          ],
+          "cdpNodes": 2854,
+          "scriptMs": 0.9970000000000001,
+          "taskMs": 32.015,
+          "layoutMs": 6.071,
+          "styleMs": 2.148,
+          "jsHeapUsed": 1779336
+        },
+        {
+          "lcp": 36,
+          "elements": 1181,
+          "domContentLoaded": 29.300000000046566,
+          "load": 30.300000000046566,
+          "transfer": [
+            {
+              "name": "index.html",
+              "transfer": 4226,
+              "encoded": 3926,
+              "decoded": 49109
+            },
+            {
+              "name": "app.css",
+              "transfer": 635,
+              "encoded": 335,
+              "decoded": 537
+            },
+            {
+              "name": "app.js",
+              "transfer": 1127,
+              "encoded": 827,
+              "decoded": 1664
+            }
+          ],
+          "cdpNodes": 2854,
+          "scriptMs": 0.9169999999999999,
+          "taskMs": 31.319,
+          "layoutMs": 6.114,
+          "styleMs": 2.179,
+          "jsHeapUsed": 1779324
+        },
+        {
+          "lcp": 44,
+          "elements": 1181,
+          "domContentLoaded": 34.40000000002328,
+          "load": 35.59999999997672,
+          "transfer": [
+            {
+              "name": "index.html",
+              "transfer": 4226,
+              "encoded": 3926,
+              "decoded": 49109
+            },
+            {
+              "name": "app.css",
+              "transfer": 635,
+              "encoded": 335,
+              "decoded": 537
+            },
+            {
+              "name": "app.js",
+              "transfer": 1127,
+              "encoded": 827,
+              "decoded": 1664
+            }
+          ],
+          "cdpNodes": 2854,
+          "scriptMs": 1.174,
+          "taskMs": 35.717,
+          "layoutMs": 6.438,
+          "styleMs": 2.695,
+          "jsHeapUsed": 1779336
+        },
+        {
+          "lcp": 56,
+          "elements": 1181,
+          "domContentLoaded": 19.099999999976717,
+          "load": 37,
+          "transfer": [
+            {
+              "name": "index.html",
+              "transfer": 4226,
+              "encoded": 3926,
+              "decoded": 49109
+            },
+            {
+              "name": "app.css",
+              "transfer": 635,
+              "encoded": 335,
+              "decoded": 537
+            },
+            {
+              "name": "app.js",
+              "transfer": 1127,
+              "encoded": 827,
+              "decoded": 1664
+            }
+          ],
+          "cdpNodes": 2854,
+          "scriptMs": 1.449,
+          "taskMs": 51.249,
+          "layoutMs": 10.107,
+          "styleMs": 3.706,
+          "jsHeapUsed": 1779336
+        },
+        {
+          "lcp": 44,
+          "elements": 1181,
+          "domContentLoaded": 18.599999999976717,
+          "load": 29.900000000023283,
+          "transfer": [
+            {
+              "name": "index.html",
+              "transfer": 4226,
+              "encoded": 3926,
+              "decoded": 49109
+            },
+            {
+              "name": "app.css",
+              "transfer": 635,
+              "encoded": 335,
+              "decoded": 537
+            },
+            {
+              "name": "app.js",
+              "transfer": 1127,
+              "encoded": 827,
+              "decoded": 1664
+            }
+          ],
+          "cdpNodes": 2854,
+          "scriptMs": 1.1039999999999999,
+          "taskMs": 37.042,
+          "layoutMs": 6.535,
+          "styleMs": 2.949,
+          "jsHeapUsed": 1779348
+        },
+        {
+          "lcp": 44,
+          "elements": 1181,
+          "domContentLoaded": 34.300000000046566,
+          "load": 35.199999999953434,
+          "transfer": [
+            {
+              "name": "index.html",
+              "transfer": 4226,
+              "encoded": 3926,
+              "decoded": 49109
+            },
+            {
+              "name": "app.css",
+              "transfer": 635,
+              "encoded": 335,
+              "decoded": 537
+            },
+            {
+              "name": "app.js",
+              "transfer": 1127,
+              "encoded": 827,
+              "decoded": 1664
+            }
+          ],
+          "cdpNodes": 2854,
+          "scriptMs": 1.063,
+          "taskMs": 31.75,
+          "layoutMs": 5.856,
+          "styleMs": 2.211,
+          "jsHeapUsed": 1779324
+        },
+        {
+          "lcp": 40,
+          "elements": 1181,
+          "domContentLoaded": 31,
+          "load": 32.09999999997672,
+          "transfer": [
+            {
+              "name": "index.html",
+              "transfer": 4226,
+              "encoded": 3926,
+              "decoded": 49109
+            },
+            {
+              "name": "app.css",
+              "transfer": 635,
+              "encoded": 335,
+              "decoded": 537
+            },
+            {
+              "name": "app.js",
+              "transfer": 1127,
+              "encoded": 827,
+              "decoded": 1664
+            }
+          ],
+          "cdpNodes": 2854,
+          "scriptMs": 1.075,
+          "taskMs": 31.778000000000002,
+          "layoutMs": 5.995,
+          "styleMs": 2.2030000000000003,
+          "jsHeapUsed": 1779324
+        },
+        {
+          "lcp": 40,
+          "elements": 1181,
+          "domContentLoaded": 29.099999999976717,
+          "load": 30.099999999976717,
+          "transfer": [
+            {
+              "name": "index.html",
+              "transfer": 4226,
+              "encoded": 3926,
+              "decoded": 49109
+            },
+            {
+              "name": "app.css",
+              "transfer": 635,
+              "encoded": 335,
+              "decoded": 537
+            },
+            {
+              "name": "app.js",
+              "transfer": 1127,
+              "encoded": 827,
+              "decoded": 1664
+            }
+          ],
+          "cdpNodes": 2854,
+          "scriptMs": 1.064,
+          "taskMs": 33.916000000000004,
+          "layoutMs": 6.5009999999999994,
+          "styleMs": 2.375,
+          "jsHeapUsed": 1779336
+        },
+        {
+          "lcp": 52,
+          "elements": 1181,
+          "domContentLoaded": 20.5,
+          "load": 32.29999999993015,
+          "transfer": [
+            {
+              "name": "index.html",
+              "transfer": 4226,
+              "encoded": 3926,
+              "decoded": 49109
+            },
+            {
+              "name": "app.css",
+              "transfer": 635,
+              "encoded": 335,
+              "decoded": 537
+            },
+            {
+              "name": "app.js",
+              "transfer": 1127,
+              "encoded": 827,
+              "decoded": 1664
+            }
+          ],
+          "cdpNodes": 2854,
+          "scriptMs": 1.049,
+          "taskMs": 36.324000000000005,
+          "layoutMs": 6.2459999999999996,
+          "styleMs": 2.2520000000000002,
+          "jsHeapUsed": 1779336
+        },
+        {
+          "lcp": 36,
+          "elements": 1181,
+          "domContentLoaded": 28.5,
+          "load": 29.5,
+          "transfer": [
+            {
+              "name": "index.html",
+              "transfer": 4226,
+              "encoded": 3926,
+              "decoded": 49109
+            },
+            {
+              "name": "app.css",
+              "transfer": 635,
+              "encoded": 335,
+              "decoded": 537
+            },
+            {
+              "name": "app.js",
+              "transfer": 1127,
+              "encoded": 827,
+              "decoded": 1664
+            }
+          ],
+          "cdpNodes": 2854,
+          "scriptMs": 1.0859999999999999,
+          "taskMs": 32.25,
+          "layoutMs": 6.116,
+          "styleMs": 2.2950000000000004,
+          "jsHeapUsed": 1779324
+        }
+      ],
+      "warm": [
+        {
+          "lcp": 68,
+          "elements": 1181,
+          "domContentLoaded": 37.59999999997672,
+          "load": 50.39999999990687,
+          "transfer": [
+            {
+              "name": "index.html",
+              "transfer": 4226,
+              "encoded": 3926,
+              "decoded": 49109
+            },
+            {
+              "name": "app.css",
+              "transfer": 635,
+              "encoded": 335,
+              "decoded": 537
+            },
+            {
+              "name": "app.js",
+              "transfer": 1127,
+              "encoded": 827,
+              "decoded": 1664
+            }
+          ],
+          "cdpNodes": 5701,
+          "scriptMs": 0.665,
+          "taskMs": 65.30199999999999,
+          "layoutMs": 8.068999999999999,
+          "styleMs": 3.835,
+          "jsHeapUsed": 2824576,
+          "preReloadScriptMs": 1.452
+        },
+        {
+          "lcp": 56,
+          "elements": 1181,
+          "domContentLoaded": 44.10000000009313,
+          "load": 45.10000000009313,
+          "transfer": [
+            {
+              "name": "index.html",
+              "transfer": 4226,
+              "encoded": 3926,
+              "decoded": 49109
+            },
+            {
+              "name": "app.css",
+              "transfer": 635,
+              "encoded": 335,
+              "decoded": 537
+            },
+            {
+              "name": "app.js",
+              "transfer": 1127,
+              "encoded": 827,
+              "decoded": 1664
+            }
+          ],
+          "cdpNodes": 5902,
+          "scriptMs": 0.629,
+          "taskMs": 42.774,
+          "layoutMs": 7.027,
+          "styleMs": 2.745,
+          "jsHeapUsed": 2824948,
+          "preReloadScriptMs": 1.177
+        },
+        {
+          "lcp": 36,
+          "elements": 1181,
+          "domContentLoaded": 23.79999999993015,
+          "load": 24.29999999993015,
+          "transfer": [
+            {
+              "name": "index.html",
+              "transfer": 4226,
+              "encoded": 3926,
+              "decoded": 49109
+            },
+            {
+              "name": "app.css",
+              "transfer": 635,
+              "encoded": 335,
+              "decoded": 537
+            },
+            {
+              "name": "app.js",
+              "transfer": 1127,
+              "encoded": 827,
+              "decoded": 1664
+            }
+          ],
+          "cdpNodes": 5700,
+          "scriptMs": 0.354,
+          "taskMs": 29.713,
+          "layoutMs": 4.109,
+          "styleMs": 1.881,
+          "jsHeapUsed": 2824948,
+          "preReloadScriptMs": 0.9859999999999999
+        },
+        {
+          "lcp": 44,
+          "elements": 1181,
+          "domContentLoaded": 23.300000000046566,
+          "load": 30,
+          "transfer": [
+            {
+              "name": "index.html",
+              "transfer": 4226,
+              "encoded": 3926,
+              "decoded": 49109
+            },
+            {
+              "name": "app.css",
+              "transfer": 635,
+              "encoded": 335,
+              "decoded": 537
+            },
+            {
+              "name": "app.js",
+              "transfer": 1127,
+              "encoded": 827,
+              "decoded": 1664
+            }
+          ],
+          "cdpNodes": 5701,
+          "scriptMs": 0.421,
+          "taskMs": 28.247999999999998,
+          "layoutMs": 4.36,
+          "styleMs": 1.825,
+          "jsHeapUsed": 2824616,
+          "preReloadScriptMs": 0.939
+        },
+        {
+          "lcp": 40,
+          "elements": 1181,
+          "domContentLoaded": 32.10000000009313,
+          "load": 32.5,
+          "transfer": [
+            {
+              "name": "index.html",
+              "transfer": 4226,
+              "encoded": 3926,
+              "decoded": 49109
+            },
+            {
+              "name": "app.css",
+              "transfer": 635,
+              "encoded": 335,
+              "decoded": 537
+            },
+            {
+              "name": "app.js",
+              "transfer": 1127,
+              "encoded": 827,
+              "decoded": 1664
+            }
+          ],
+          "cdpNodes": 5701,
+          "scriptMs": 0.363,
+          "taskMs": 26.439,
+          "layoutMs": 4.061999999999999,
+          "styleMs": 1.794,
+          "jsHeapUsed": 2824948,
+          "preReloadScriptMs": 0.8899999999999999
+        },
+        {
+          "lcp": 56,
+          "elements": 1181,
+          "domContentLoaded": 30.79999999993015,
+          "load": 39.59999999997672,
+          "transfer": [
+            {
+              "name": "index.html",
+              "transfer": 4226,
+              "encoded": 3926,
+              "decoded": 49109
+            },
+            {
+              "name": "app.css",
+              "transfer": 635,
+              "encoded": 335,
+              "decoded": 537
+            },
+            {
+              "name": "app.js",
+              "transfer": 1127,
+              "encoded": 827,
+              "decoded": 1664
+            }
+          ],
+          "cdpNodes": 5701,
+          "scriptMs": 0.457,
+          "taskMs": 34.592999999999996,
+          "layoutMs": 5.863,
+          "styleMs": 2.388,
+          "jsHeapUsed": 2824948,
+          "preReloadScriptMs": 0.9790000000000001
+        },
+        {
+          "lcp": 44,
+          "elements": 1181,
+          "domContentLoaded": 34.09999999997672,
+          "load": 34.5,
+          "transfer": [
+            {
+              "name": "index.html",
+              "transfer": 4226,
+              "encoded": 3926,
+              "decoded": 49109
+            },
+            {
+              "name": "app.css",
+              "transfer": 635,
+              "encoded": 335,
+              "decoded": 537
+            },
+            {
+              "name": "app.js",
+              "transfer": 1127,
+              "encoded": 827,
+              "decoded": 1664
+            }
+          ],
+          "cdpNodes": 5700,
+          "scriptMs": 0.435,
+          "taskMs": 32.245000000000005,
+          "layoutMs": 4.543,
+          "styleMs": 2.154,
+          "jsHeapUsed": 2824948,
+          "preReloadScriptMs": 1.032
+        },
+        {
+          "lcp": 52,
+          "elements": 1181,
+          "domContentLoaded": 45.29999999993015,
+          "load": 45.90000000002328,
+          "transfer": [
+            {
+              "name": "index.html",
+              "transfer": 4226,
+              "encoded": 3926,
+              "decoded": 49109
+            },
+            {
+              "name": "app.css",
+              "transfer": 635,
+              "encoded": 335,
+              "decoded": 537
+            },
+            {
+              "name": "app.js",
+              "transfer": 1127,
+              "encoded": 827,
+              "decoded": 1664
+            }
+          ],
+          "cdpNodes": 5700,
+          "scriptMs": 0.424,
+          "taskMs": 45.492,
+          "layoutMs": 4.859,
+          "styleMs": 3.319,
+          "jsHeapUsed": 2824948,
+          "preReloadScriptMs": 1.108
+        },
+        {
+          "lcp": 44,
+          "elements": 1181,
+          "domContentLoaded": 24.100000000093132,
+          "load": 30.900000000023283,
+          "transfer": [
+            {
+              "name": "index.html",
+              "transfer": 4226,
+              "encoded": 3926,
+              "decoded": 49109
+            },
+            {
+              "name": "app.css",
+              "transfer": 635,
+              "encoded": 335,
+              "decoded": 537
+            },
+            {
+              "name": "app.js",
+              "transfer": 1127,
+              "encoded": 827,
+              "decoded": 1664
+            }
+          ],
+          "cdpNodes": 5701,
+          "scriptMs": 0.433,
+          "taskMs": 28.869,
+          "layoutMs": 4.486000000000001,
+          "styleMs": 1.856,
+          "jsHeapUsed": 2824972,
+          "preReloadScriptMs": 0.969
+        },
+        {
+          "lcp": 52,
+          "elements": 1181,
+          "domContentLoaded": 28.699999999953434,
+          "load": 35.699999999953434,
+          "transfer": [
+            {
+              "name": "index.html",
+              "transfer": 4226,
+              "encoded": 3926,
+              "decoded": 49109
+            },
+            {
+              "name": "app.css",
+              "transfer": 635,
+              "encoded": 335,
+              "decoded": 537
+            },
+            {
+              "name": "app.js",
+              "transfer": 1127,
+              "encoded": 827,
+              "decoded": 1664
+            }
+          ],
+          "cdpNodes": 5701,
+          "scriptMs": 0.5289999999999999,
+          "taskMs": 32.489999999999995,
+          "layoutMs": 4.2909999999999995,
+          "styleMs": 2.0309999999999997,
+          "jsHeapUsed": 2824960,
+          "preReloadScriptMs": 1.206
+        },
+        {
+          "lcp": 32,
+          "elements": 1181,
+          "domContentLoaded": 23.199999999953434,
+          "load": 23.79999999993015,
+          "transfer": [
+            {
+              "name": "index.html",
+              "transfer": 4226,
+              "encoded": 3926,
+              "decoded": 49109
+            },
+            {
+              "name": "app.css",
+              "transfer": 635,
+              "encoded": 335,
+              "decoded": 537
+            },
+            {
+              "name": "app.js",
+              "transfer": 1127,
+              "encoded": 827,
+              "decoded": 1664
+            }
+          ],
+          "cdpNodes": 5700,
+          "scriptMs": 0.358,
+          "taskMs": 29.676000000000002,
+          "layoutMs": 4.321000000000001,
+          "styleMs": 1.9,
+          "jsHeapUsed": 2824960,
+          "preReloadScriptMs": 0.9970000000000001
+        },
+        {
+          "lcp": 44,
+          "elements": 1181,
+          "domContentLoaded": 33.199999999953434,
+          "load": 33.59999999997672,
+          "transfer": [
+            {
+              "name": "index.html",
+              "transfer": 4226,
+              "encoded": 3926,
+              "decoded": 49109
+            },
+            {
+              "name": "app.css",
+              "transfer": 635,
+              "encoded": 335,
+              "decoded": 537
+            },
+            {
+              "name": "app.js",
+              "transfer": 1127,
+              "encoded": 827,
+              "decoded": 1664
+            }
+          ],
+          "cdpNodes": 5701,
+          "scriptMs": 0.367,
+          "taskMs": 26.984,
+          "layoutMs": 4.066,
+          "styleMs": 1.805,
+          "jsHeapUsed": 2824948,
+          "preReloadScriptMs": 0.9169999999999999
+        },
+        {
+          "lcp": 56,
+          "elements": 1181,
+          "domContentLoaded": 29.800000000046566,
+          "load": 39.90000000002328,
+          "transfer": [
+            {
+              "name": "index.html",
+              "transfer": 4226,
+              "encoded": 3926,
+              "decoded": 49109
+            },
+            {
+              "name": "app.css",
+              "transfer": 635,
+              "encoded": 335,
+              "decoded": 537
+            },
+            {
+              "name": "app.js",
+              "transfer": 1127,
+              "encoded": 827,
+              "decoded": 1664
+            }
+          ],
+          "cdpNodes": 5701,
+          "scriptMs": 0.512,
+          "taskMs": 35.534000000000006,
+          "layoutMs": 6.235,
+          "styleMs": 3.236,
+          "jsHeapUsed": 2824960,
+          "preReloadScriptMs": 1.174
+        },
+        {
+          "lcp": 48,
+          "elements": 1181,
+          "domContentLoaded": 21.099999999976717,
+          "load": 31.5,
+          "transfer": [
+            {
+              "name": "index.html",
+              "transfer": 4226,
+              "encoded": 3926,
+              "decoded": 49109
+            },
+            {
+              "name": "app.css",
+              "transfer": 635,
+              "encoded": 335,
+              "decoded": 537
+            },
+            {
+              "name": "app.js",
+              "transfer": 1127,
+              "encoded": 827,
+              "decoded": 1664
+            }
+          ],
+          "cdpNodes": 5700,
+          "scriptMs": 0.5770000000000001,
+          "taskMs": 45.003,
+          "layoutMs": 6.732,
+          "styleMs": 2.99,
+          "jsHeapUsed": 2824640,
+          "preReloadScriptMs": 1.449
+        },
+        {
+          "lcp": 40,
+          "elements": 1181,
+          "domContentLoaded": 23.29999999993015,
+          "load": 29.699999999953434,
+          "transfer": [
+            {
+              "name": "index.html",
+              "transfer": 4226,
+              "encoded": 3926,
+              "decoded": 49109
+            },
+            {
+              "name": "app.css",
+              "transfer": 635,
+              "encoded": 335,
+              "decoded": 537
+            },
+            {
+              "name": "app.js",
+              "transfer": 1127,
+              "encoded": 827,
+              "decoded": 1664
+            }
+          ],
+          "cdpNodes": 5701,
+          "scriptMs": 0.434,
+          "taskMs": 27.094,
+          "layoutMs": 4.159000000000001,
+          "styleMs": 1.849,
+          "jsHeapUsed": 2824948,
+          "preReloadScriptMs": 1.1039999999999999
+        },
+        {
+          "lcp": 28,
+          "elements": 1181,
+          "domContentLoaded": 22.699999999953434,
+          "load": 23,
+          "transfer": [
+            {
+              "name": "index.html",
+              "transfer": 4226,
+              "encoded": 3926,
+              "decoded": 49109
+            },
+            {
+              "name": "app.css",
+              "transfer": 635,
+              "encoded": 335,
+              "decoded": 537
+            },
+            {
+              "name": "app.js",
+              "transfer": 1127,
+              "encoded": 827,
+              "decoded": 1664
+            }
+          ],
+          "cdpNodes": 5700,
+          "scriptMs": 0.419,
+          "taskMs": 27.066,
+          "layoutMs": 4.225,
+          "styleMs": 1.879,
+          "jsHeapUsed": 2824948,
+          "preReloadScriptMs": 1.063
+        },
+        {
+          "lcp": 48,
+          "elements": 1181,
+          "domContentLoaded": 26.099999999976717,
+          "load": 32.39999999990687,
+          "transfer": [
+            {
+              "name": "index.html",
+              "transfer": 4226,
+              "encoded": 3926,
+              "decoded": 49109
+            },
+            {
+              "name": "app.css",
+              "transfer": 635,
+              "encoded": 335,
+              "decoded": 537
+            },
+            {
+              "name": "app.js",
+              "transfer": 1127,
+              "encoded": 827,
+              "decoded": 1664
+            }
+          ],
+          "cdpNodes": 5701,
+          "scriptMs": 0.388,
+          "taskMs": 26.619,
+          "layoutMs": 4.109,
+          "styleMs": 1.847,
+          "jsHeapUsed": 2824588,
+          "preReloadScriptMs": 1.075
+        },
+        {
+          "lcp": 44,
+          "elements": 1181,
+          "domContentLoaded": 24.70000000006985,
+          "load": 31.20000000006985,
+          "transfer": [
+            {
+              "name": "index.html",
+              "transfer": 4226,
+              "encoded": 3926,
+              "decoded": 49109
+            },
+            {
+              "name": "app.css",
+              "transfer": 635,
+              "encoded": 335,
+              "decoded": 537
+            },
+            {
+              "name": "app.js",
+              "transfer": 1127,
+              "encoded": 827,
+              "decoded": 1664
+            }
+          ],
+          "cdpNodes": 5701,
+          "scriptMs": 0.46099999999999997,
+          "taskMs": 27.028,
+          "layoutMs": 4.058,
+          "styleMs": 2.002,
+          "jsHeapUsed": 2824948,
+          "preReloadScriptMs": 1.064
+        },
+        {
+          "lcp": 44,
+          "elements": 1181,
+          "domContentLoaded": 26,
+          "load": 32.199999999953434,
+          "transfer": [
+            {
+              "name": "index.html",
+              "transfer": 4226,
+              "encoded": 3926,
+              "decoded": 49109
+            },
+            {
+              "name": "app.css",
+              "transfer": 635,
+              "encoded": 335,
+              "decoded": 537
+            },
+            {
+              "name": "app.js",
+              "transfer": 1127,
+              "encoded": 827,
+              "decoded": 1664
+            }
+          ],
+          "cdpNodes": 5701,
+          "scriptMs": 0.45399999999999996,
+          "taskMs": 38.772,
+          "layoutMs": 4.068,
+          "styleMs": 1.7440000000000002,
+          "jsHeapUsed": 2824972,
+          "preReloadScriptMs": 1.049
+        },
+        {
+          "lcp": 48,
+          "elements": 1181,
+          "domContentLoaded": 40.699999999953434,
+          "load": 41.300000000046566,
+          "transfer": [
+            {
+              "name": "index.html",
+              "transfer": 4226,
+              "encoded": 3926,
+              "decoded": 49109
+            },
+            {
+              "name": "app.css",
+              "transfer": 635,
+              "encoded": 335,
+              "decoded": 537
+            },
+            {
+              "name": "app.js",
+              "transfer": 1127,
+              "encoded": 827,
+              "decoded": 1664
+            }
+          ],
+          "cdpNodes": 5701,
+          "scriptMs": 0.74,
+          "taskMs": 35.857,
+          "layoutMs": 7.326,
+          "styleMs": 1.9629999999999999,
+          "jsHeapUsed": 2824972,
+          "preReloadScriptMs": 1.0859999999999999
+        }
+      ]
+    }
+  }
+}

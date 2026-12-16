@@ -1,0 +1,72 @@
+[
+  {
+    "variant": "control",
+    "label": "idle",
+    "heap": 701884,
+    "nodes": 2841,
+    "listeners": 3
+  },
+  {
+    "variant": "control",
+    "label": "cycle10",
+    "heap": 777676,
+    "nodes": 2841,
+    "listeners": 3
+  },
+  {
+    "variant": "control",
+    "label": "cycle100",
+    "heap": 777908,
+    "nodes": 2841,
+    "listeners": 3
+  },
+  {
+    "variant": "control",
+    "label": "cycle1000",
+    "heap": 1114360,
+    "nodes": 2841,
+    "listeners": 3
+  },
+  {
+    "variant": "control",
+    "label": "cycle5000",
+    "heap": 1117552,
+    "nodes": 2841,
+    "listeners": 3
+  },
+  {
+    "variant": "generated",
+    "label": "idle",
+    "heap": 702316,
+    "nodes": 2841,
+    "listeners": 3
+  },
+  {
+    "variant": "generated",
+    "label": "cycle10",
+    "heap": 777296,
+    "nodes": 2841,
+    "listeners": 3
+  },
+  {
+    "variant": "generated",
+    "label": "cycle100",
+    "heap": 777576,
+    "nodes": 2841,
+    "listeners": 3
+  },
+  {
+    "variant": "generated",
+    "label": "cycle1000",
+    "heap": 784820,
+    "nodes": 2841,
+    "listeners": 3
+  },
+  {
+    "variant": "generated",
+    "label": "cycle5000",
+    "heap": 1114140,
+    "nodes": 2841,
+    "listeners": 3
+  }
+]

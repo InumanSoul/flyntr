@@ -1,0 +1,351 @@
+{
+  "meta": {
+    "chrome": "158.0.8127.88",
+    "node": "v22.23.5",
+    "viewport": {
+      "width": 1280,
+      "height": 900
+    },
+    "headless": true,
+    "args": [
+      "--disable-background-networking",
+      "--disable-component-update",
+      "--no-first-run",
+      "--disable-default-apps",
+      "--disable-extensions",
+      "--disable-sync",
+      "--metrics-recording-only"
+    ],
+    "server": "browser/server.mjs: gzip level 9 precompressed, Cache-Control: no-store, 127.0.0.1",
+    "date": "2026-12-16T13:51:45.216Z"
+  },
+  "method": "3x HeapProfiler.collectGarbage, then Runtime.getHeapUsage; renderer via SystemInfo pid + /proc smaps_rollup",
+  "runOrder": [
+    "control",
+    "generated",
+    "generated",
+    "control"
+  ],
+  "runs": [
+    {
+      "variant": "control",
+      "points": [
+        {
+          "label": "idle",
+          "jsHeapUsed": 701884,
+          "jsHeapTotal": 1310720,
+          "dom": {
+            "documents": 1,
+            "nodes": 2841,
+            "jsEventListeners": 3
+          },
+          "detachedNodes": 0,
+          "renderer": [
+            {
+              "pid": 6885,
+              "rssKiB": 71984,
+              "pssKiB": 20550,
+              "privateDirtyKiB": 5384
+            },
+            {
+              "pid": 6887,
+              "rssKiB": 136700,
+              "pssKiB": 65077,
+              "privateDirtyKiB": 15636
+            }
+          ]
+        },
+        {
+          "label": "cycle10",
+          "jsHeapUsed": 2555724,
+          "jsHeapTotal": 3006464,
+          "dom": {
+            "documents": 1,
+            "nodes": 2858,
+            "jsEventListeners": 29
+          },
+          "detachedNodes": 0,
+          "renderer": [
+            {
+              "pid": 6885,
+              "rssKiB": 71984,
+              "pssKiB": 20544,
+              "privateDirtyKiB": 5384
+            },
+            {
+              "pid": 6887,
+              "rssKiB": 166620,
+              "pssKiB": 89128,
+              "privateDirtyKiB": 24872
+            }
+          ]
+        },
+        {
+          "label": "cycle100",
+          "jsHeapUsed": 2683496,
+          "jsHeapTotal": 3530752,
+          "dom": {
+            "documents": 1,
+            "nodes": 2948,
+            "jsEventListeners": 29
+          },
+          "detachedNodes": 0,
+          "renderer": [
+            {
+              "pid": 6885,
+              "rssKiB": 71988,
+              "pssKiB": 20542,
+              "privateDirtyKiB": 5384
+            },
+            {
+              "pid": 6887,
+              "rssKiB": 173776,
+              "pssKiB": 94960,
+              "privateDirtyKiB": 29176
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "generated",
+      "points": [
+        {
+          "label": "idle",
+          "jsHeapUsed": 702316,
+          "jsHeapTotal": 1310720,
+          "dom": {
+            "documents": 1,
+            "nodes": 2841,
+            "jsEventListeners": 3
+          },
+          "detachedNodes": 0,
+          "renderer": [
+            {
+              "pid": 6998,
+              "rssKiB": 71900,
+              "pssKiB": 20812,
+              "privateDirtyKiB": 5392
+            },
+            {
+              "pid": 7000,
+              "rssKiB": 136380,
+              "pssKiB": 64759,
+              "privateDirtyKiB": 15528
+            }
+          ]
+        },
+        {
+          "label": "cycle10",
+          "jsHeapUsed": 2565052,
+          "jsHeapTotal": 3006464,
+          "dom": {
+            "documents": 1,
+            "nodes": 2858,
+            "jsEventListeners": 29
+          },
+          "detachedNodes": 0,
+          "renderer": [
+            {
+              "pid": 6998,
+              "rssKiB": 71900,
+              "pssKiB": 20796,
+              "privateDirtyKiB": 5392
+            },
+            {
+              "pid": 7000,
+              "rssKiB": 166032,
+              "pssKiB": 87887,
+              "privateDirtyKiB": 23608
+            }
+          ]
+        },
+        {
+          "label": "cycle100",
+          "jsHeapUsed": 2684560,
+          "jsHeapTotal": 3530752,
+          "dom": {
+            "documents": 1,
+            "nodes": 2948,
+            "jsEventListeners": 29
+          },
+          "detachedNodes": 0,
+          "renderer": [
+            {
+              "pid": 6998,
+              "rssKiB": 71904,
+              "pssKiB": 20792,
+              "privateDirtyKiB": 5392
+            },
+            {
+              "pid": 7000,
+              "rssKiB": 173328,
+              "pssKiB": 94242,
+              "privateDirtyKiB": 28972
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "generated",
+      "points": [
+        {
+          "label": "idle",
+          "jsHeapUsed": 702316,
+          "jsHeapTotal": 1310720,
+          "dom": {
+            "documents": 1,
+            "nodes": 2841,
+            "jsEventListeners": 3
+          },
+          "detachedNodes": 0,
+          "renderer": [
+            {
+              "pid": 7112,
+              "rssKiB": 71208,
+              "pssKiB": 20523,
+              "privateDirtyKiB": 5376
+            },
+            {
+              "pid": 7113,
+              "rssKiB": 136492,
+              "pssKiB": 64733,
+              "privateDirtyKiB": 15728
+            }
+          ]
+        },
+        {
+          "label": "cycle10",
+          "jsHeapUsed": 2558376,
+          "jsHeapTotal": 3006464,
+          "dom": {
+            "documents": 1,
+            "nodes": 2858,
+            "jsEventListeners": 29
+          },
+          "detachedNodes": 0,
+          "renderer": [
+            {
+              "pid": 7112,
+              "rssKiB": 71208,
+              "pssKiB": 20507,
+              "privateDirtyKiB": 5376
+            },
+            {
+              "pid": 7113,
+              "rssKiB": 166784,
+              "pssKiB": 87811,
+              "privateDirtyKiB": 22636
+            }
+          ]
+        },
+        {
+          "label": "cycle100",
+          "jsHeapUsed": 2683792,
+          "jsHeapTotal": 3530752,
+          "dom": {
+            "documents": 1,
+            "nodes": 2948,
+            "jsEventListeners": 29
+          },
+          "detachedNodes": 0,
+          "renderer": [
+            {
+              "pid": 7112,
+              "rssKiB": 71212,
+              "pssKiB": 20503,
+              "privateDirtyKiB": 5376
+            },
+            {
+              "pid": 7113,
+              "rssKiB": 172772,
+              "pssKiB": 93769,
+              "privateDirtyKiB": 28388
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "variant": "control",
+      "points": [
+        {
+          "label": "idle",
+          "jsHeapUsed": 701884,
+          "jsHeapTotal": 1310720,
+          "dom": {
+            "documents": 1,
+            "nodes": 2841,
+            "jsEventListeners": 3
+          },
+          "detachedNodes": 0,
+          "renderer": [
+            {
+              "pid": 7223,
+              "rssKiB": 71748,
+              "pssKiB": 20557,
+              "privateDirtyKiB": 5376
+            },
+            {
+              "pid": 7224,
+              "rssKiB": 134708,
+              "pssKiB": 63721,
+              "privateDirtyKiB": 15500
+            }
+          ]
+        },
+        {
+          "label": "cycle10",
+          "jsHeapUsed": 2564152,
+          "jsHeapTotal": 3268608,
+          "dom": {
+            "documents": 1,
+            "nodes": 2858,
+            "jsEventListeners": 29
+          },
+          "detachedNodes": 0,
+          "renderer": [
+            {
+              "pid": 7223,
+              "rssKiB": 71748,
+              "pssKiB": 20551,
+              "privateDirtyKiB": 5376
+            },
+            {
+              "pid": 7224,
+              "rssKiB": 163812,
+              "pssKiB": 86824,
+              "privateDirtyKiB": 24608
+            }
+          ]
+        },
+        {
+          "label": "cycle100",
+          "jsHeapUsed": 2684328,
+          "jsHeapTotal": 3530752,
+          "dom": {
+            "documents": 1,
+            "nodes": 2948,
+            "jsEventListeners": 29
+          },
+          "detachedNodes": 0,
+          "renderer": [
+            {
+              "pid": 7223,
+              "rssKiB": 71752,
+              "pssKiB": 20548,
+              "privateDirtyKiB": 5376
+            },
+            {
+              "pid": 7224,
+              "rssKiB": 170304,
+              "pssKiB": 91930,
+              "privateDirtyKiB": 28268
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
