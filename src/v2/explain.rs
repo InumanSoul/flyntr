@@ -78,6 +78,8 @@ pub struct Explain {
     #[serde(skip_serializing_if = "Option::is_none")]
     pub mounted_bound: Option<Value>,
     pub unknowns: Vec<&'static str>,
+    #[serde(skip_serializing_if = "Option::is_none")]
+    pub selection: Option<super::select::Selection>,
 }
 
 impl Explain {
@@ -252,6 +254,7 @@ pub fn explain(ir: &IrV2, t: &PlanTrace, art: &ArtifactsV2) -> Explain {
         facts,
         mounted_bound: bound,
         unknowns,
+        selection: None,
     }
 }
 

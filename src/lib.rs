@@ -29,15 +29,20 @@ pub fn compile_ir(app_path: &Path) -> Result<(ir::Ir, Vec<std::path::PathBuf>), 
 
 use source::Loaded;
 
+fn load_profile(p: Option<&Path>) -> Result<Option<v2::select::LoadedProfile>, Failure> {
+    p.map(v2::select::load_profile).transpose()
+}
+
 /// `check`: validate both inputs (v1 or v2), write nothing. For v2 this
 /// also runs emission in memory so budgets and requirements are checked.
+/// `profile` is only used by v2 `auto`.
 ///
 /// # Errors
 /// See [`compile_ir`] and [`v2::compile_v2`].
-pub fn check(app_path: &Path) -> Result<(), Failure> {
+pub fn check(app_path: &Path, profile: Option<&Path>) -> Result<(), Failure> {
     match source::load_any(app_path)? {
         Loaded::V1(s) => validate::validate(s).map(|_| ()),
-        Loaded::V2(s) => v2::compile_v2(s).map(|_| ()),
+        Loaded::V2(s) => v2::compile_v2(s, load_profile(profile)?.as_ref()).map(|_| ()),
     }
 }
 
@@ -45,10 +50,10 @@ pub fn check(app_path: &Path) -> Result<(), Failure> {
 ///
 /// # Errors
 /// See [`check`].
-pub fn ir_json(app_path: &Path) -> Result<String, Failure> {
+pub fn ir_json(app_path: &Path, profile: Option<&Path>) -> Result<String, Failure> {
     match source::load_any(app_path)? {
         Loaded::V1(s) => Ok(lower::lower(validate::validate(s)?).to_pretty_json()),
-        Loaded::V2(s) => v2::compile_v2(s).map(|(ir, _, _)| ir.to_pretty_json()),
+        Loaded::V2(s) => v2::compile_v2(s, load_profile(profile)?.as_ref()).map(|(ir, _, _)| ir.to_pretty_json()),
     }
 }
 
@@ -56,7 +61,7 @@ pub fn ir_json(app_path: &Path) -> Result<String, Failure> {
 ///
 /// # Errors
 /// See [`check`]; v1 specs are rejected with `E_VERSION`.
-pub fn explain_json(app_path: &Path) -> Result<String, Failure> {
+pub fn explain_json(app_path: &Path, profile: Option<&Path>) -> Result<String, Failure> {
     match source::load_any(app_path)? {
         Loaded::V1(s) => Err(diagnostics::Diagnostic::new(
             diagnostics::Code::Version,
@@ -65,7 +70,7 @@ pub fn explain_json(app_path: &Path) -> Result<String, Failure> {
             "explain requires version 2",
         )
         .into()),
-        Loaded::V2(s) => v2::compile_v2(s).map(|(_, _, ex)| ex.to_pretty_json()),
+        Loaded::V2(s) => v2::compile_v2(s, load_profile(profile)?.as_ref()).map(|(_, _, ex)| ex.to_pretty_json()),
     }
 }
 
@@ -74,7 +79,7 @@ pub fn explain_json(app_path: &Path) -> Result<String, Failure> {
 ///
 /// # Errors
 /// See [`check`] and [`emit::write_files`].
-pub fn build(app_path: &Path, out: &Path) -> Result<(), Failure> {
+pub fn build(app_path: &Path, out: &Path, profile: Option<&Path>) -> Result<(), Failure> {
     match source::load_any(app_path)? {
         Loaded::V1(s) => {
             let inputs = s.input_paths.clone();
@@ -83,7 +88,7 @@ pub fn build(app_path: &Path, out: &Path) -> Result<(), Failure> {
         }
         Loaded::V2(s) => {
             let inputs = s.input_paths.clone();
-            let (_, art, _) = v2::compile_v2(s)?;
+            let (_, art, _) = v2::compile_v2(s, load_profile(profile)?.as_ref())?;
             let files: Vec<(&str, &[u8])> =
                 art.files.iter().map(|(n, b)| (*n, b.as_slice())).collect();
             emit::write_files(&files, out, &inputs)

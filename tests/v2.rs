@@ -564,9 +564,6 @@ fn requirements_reject_incompatible_explicit_strategies() {
         let e = expect(s, &a, &menu(), "E_REQUIREMENT", "/rendering/strategy");
         assert!(e.contains("allItemsInHtml required"), "{e}");
     }
-    let mut a = app();
-    a["rendering"]["strategy"] = json!("auto");
-    expect("auto", &a, &menu(), "E_REQUIREMENT", "/rendering/strategy");
 }
 
 #[test]

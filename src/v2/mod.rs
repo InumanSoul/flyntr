@@ -8,6 +8,7 @@
 pub mod emit;
 pub mod explain;
 pub mod plan;
+pub mod select;
 pub mod window;
 
 use crate::diagnostics::{Code, Diagnostic, Failure};
@@ -197,7 +198,7 @@ pub fn rejections(s: Strategy, r: &Requirements) -> Vec<&'static str> {
 ///
 /// # Errors
 /// `E_REQUIREMENT` if the explicit strategy violates a hard requirement;
-/// `auto` is resolved by the selector (M4) and is rejected here.
+/// `auto` is resolved by [`select::select`] before this is called.
 pub fn resolve_strategy(v: &ValidatedV2) -> Result<Strategy, Diagnostic> {
     let s = match v.requested {
         StrategySpec::Full => Strategy::Full,
@@ -209,7 +210,7 @@ pub fn resolve_strategy(v: &ValidatedV2) -> Result<Strategy, Diagnostic> {
                 Code::Requirement,
                 "app.json",
                 "/rendering/strategy",
-                "auto selection is not enabled: no strategy other than full passed the decision gates",
+                "auto must be resolved by the selector",
             ));
         }
     };
@@ -305,12 +306,19 @@ pub fn lower_v2(v: ValidatedV2, strategy: Strategy) -> (IrV2, explain::PlanTrace
     (ir, trace)
 }
 
-/// Full v2 compile in memory: plan, artifacts and explanation.
+/// Full v2 compile in memory: plan, artifacts and explanation. `profile`
+/// is consulted only for `auto`; explicit strategies ignore it.
 ///
 /// # Errors
 /// Validation, requirement and budget failures.
-pub fn compile_v2(src: SourcesV2) -> Result<(IrV2, emit::ArtifactsV2, explain::Explain), Failure> {
+pub fn compile_v2(
+    src: SourcesV2,
+    profile: Option<&select::LoadedProfile>,
+) -> Result<(IrV2, emit::ArtifactsV2, explain::Explain), Failure> {
     let v = validate_v2(src)?;
+    if v.requested == StrategySpec::Auto {
+        return select::select(&v, profile);
+    }
     let strategy = resolve_strategy(&v)?;
     let (ir, trace) = lower_v2(v, strategy);
     let art = emit::emit_v2(&ir)?;

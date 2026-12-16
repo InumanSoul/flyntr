@@ -6,31 +6,40 @@ use std::process::ExitCode;
 
 use pedilac::diagnostics::{Code, Diagnostic, Failure};
 
-const USAGE: &str = "usage: pedilac check <app.json>\n       pedilac ir <app.json>\n       pedilac explain <app.json>\n       pedilac build <app.json> --out <dir>";
+const USAGE: &str = "usage: pedilac check <app.json> [--profile <profile.json>]\n       pedilac ir <app.json> [--profile <profile.json>]\n       pedilac explain <app.json> [--profile <profile.json>]\n       pedilac build <app.json> --out <dir> [--profile <profile.json>]";
 
 fn usage(msg: &str) -> Failure {
     Diagnostic::new(Code::Usage, "pedilac", "", format!("{msg}\n{USAGE}")).into()
 }
 
-fn run(args: &[String]) -> Result<(), Failure> {
+fn run(all: &[String]) -> Result<(), Failure> {
+    // `--profile <file>` may only appear once, as the last two arguments.
+    let (args, profile) = match all {
+        [rest @ .., flag, p] if flag == "--profile" => (rest, Some(PathBuf::from(p))),
+        _ => (all, None),
+    };
+    if args.iter().any(|a| a == "--profile") {
+        return Err(usage("--profile <file> must come last, once"));
+    }
+    let profile = profile.as_deref();
     match args {
-        [cmd, app] if cmd == "check" => pedilac::check(&PathBuf::from(app)),
+        [cmd, app] if cmd == "check" => pedilac::check(&PathBuf::from(app), profile),
         [cmd, app] if cmd == "ir" => {
-            let json = pedilac::ir_json(&PathBuf::from(app))?;
+            let json = pedilac::ir_json(&PathBuf::from(app), profile)?;
             std::io::stdout()
                 .lock()
                 .write_all(json.as_bytes())
                 .map_err(|e| Diagnostic::new(Code::Io, "<stdout>", "", e.to_string()).into())
         }
         [cmd, app] if cmd == "explain" => {
-            let json = pedilac::explain_json(&PathBuf::from(app))?;
+            let json = pedilac::explain_json(&PathBuf::from(app), profile)?;
             std::io::stdout()
                 .lock()
                 .write_all(json.as_bytes())
                 .map_err(|e| Diagnostic::new(Code::Io, "<stdout>", "", e.to_string()).into())
         }
         [cmd, app, flag, out] if cmd == "build" && flag == "--out" => {
-            pedilac::build(&PathBuf::from(app), &PathBuf::from(out))
+            pedilac::build(&PathBuf::from(app), &PathBuf::from(out), profile)
         }
         [cmd, ..] if cmd == "build" => Err(usage("build requires --out <dir>")),
         [cmd, ..] => Err(usage(&format!("unknown or malformed command {cmd:?}"))),

@@ -19,6 +19,10 @@ pub enum Code {
     Requirement,
     /// An emitted artifact exceeds a declared budget.
     Budget,
+    /// `auto`: no strategy is feasible, or none may be chosen.
+    BudgetConflict,
+    /// A selection profile is malformed, stale or unsupported.
+    Profile,
     /// Filesystem failure, or a refused write.
     Io,
     /// Bad command-line usage.
@@ -35,6 +39,8 @@ impl Code {
             Code::Range => "E_RANGE",
             Code::Requirement => "E_REQUIREMENT",
             Code::Budget => "E_BUDGET",
+            Code::BudgetConflict => "E_BUDGET_CONFLICT",
+            Code::Profile => "E_PROFILE",
             Code::Io => "E_IO",
             Code::Usage => "E_USAGE",
         }
