@@ -1,0 +1,222 @@
+{
+ "date": "2026-12-16T15:30:10.049Z",
+ "method": "post-GC (3x collectGarbage) DOM nodes, JS heap, single-renderer PSS",
+ "rows": [
+  {
+   "session": 0,
+   "arm": "cdp-keys",
+   "cycles": 0,
+   "domNodes": 20,
+   "heapUsedBytes": 1326096,
+   "rendererPssKiB": 61793,
+   "value": ""
+  },
+  {
+   "session": 0,
+   "arm": "cdp-keys",
+   "cycles": 100,
+   "domNodes": 120,
+   "heapUsedBytes": 1326096,
+   "rendererPssKiB": 66924,
+   "value": ""
+  },
+  {
+   "session": 0,
+   "arm": "cdp-keys",
+   "cycles": 1000,
+   "domNodes": 520,
+   "heapUsedBytes": 1332752,
+   "rendererPssKiB": 70773,
+   "value": ""
+  },
+  {
+   "session": 0,
+   "arm": "inpage-value",
+   "cycles": 0,
+   "domNodes": 20,
+   "heapUsedBytes": 1406140,
+   "rendererPssKiB": 62046,
+   "value": ""
+  },
+  {
+   "session": 0,
+   "arm": "inpage-value",
+   "cycles": 100,
+   "domNodes": 20,
+   "heapUsedBytes": 1399700,
+   "rendererPssKiB": 61738,
+   "value": ""
+  },
+  {
+   "session": 0,
+   "arm": "inpage-value",
+   "cycles": 1000,
+   "domNodes": 20,
+   "heapUsedBytes": 1404204,
+   "rendererPssKiB": 61802,
+   "value": ""
+  },
+  {
+   "session": 0,
+   "arm": "inpage-exec",
+   "cycles": 0,
+   "domNodes": 20,
+   "heapUsedBytes": 1406140,
+   "rendererPssKiB": 62538,
+   "value": ""
+  },
+  {
+   "session": 0,
+   "arm": "inpage-exec",
+   "cycles": 100,
+   "domNodes": 120,
+   "heapUsedBytes": 1396904,
+   "rendererPssKiB": 64373,
+   "value": ""
+  },
+  {
+   "session": 0,
+   "arm": "inpage-exec",
+   "cycles": 1000,
+   "domNodes": 1020,
+   "heapUsedBytes": 1401408,
+   "rendererPssKiB": 71631,
+   "value": ""
+  },
+  {
+   "session": 0,
+   "arm": "idle",
+   "cycles": 0,
+   "domNodes": 20,
+   "heapUsedBytes": 1326096,
+   "rendererPssKiB": 61728,
+   "value": ""
+  },
+  {
+   "session": 0,
+   "arm": "idle",
+   "cycles": 100,
+   "domNodes": 20,
+   "heapUsedBytes": 1326096,
+   "rendererPssKiB": 61499,
+   "value": ""
+  },
+  {
+   "session": 0,
+   "arm": "idle",
+   "cycles": 1000,
+   "domNodes": 20,
+   "heapUsedBytes": 1332752,
+   "rendererPssKiB": 61555,
+   "value": ""
+  },
+  {
+   "session": 1,
+   "arm": "cdp-keys",
+   "cycles": 0,
+   "domNodes": 20,
+   "heapUsedBytes": 1326096,
+   "rendererPssKiB": 62685,
+   "value": ""
+  },
+  {
+   "session": 1,
+   "arm": "cdp-keys",
+   "cycles": 100,
+   "domNodes": 120,
+   "heapUsedBytes": 1326096,
+   "rendererPssKiB": 67995,
+   "value": ""
+  },
+  {
+   "session": 1,
+   "arm": "cdp-keys",
+   "cycles": 1000,
+   "domNodes": 520,
+   "heapUsedBytes": 1332752,
+   "rendererPssKiB": 72370,
+   "value": ""
+  },
+  {
+   "session": 1,
+   "arm": "inpage-value",
+   "cycles": 0,
+   "domNodes": 20,
+   "heapUsedBytes": 1406140,
+   "rendererPssKiB": 61810,
+   "value": ""
+  },
+  {
+   "session": 1,
+   "arm": "inpage-value",
+   "cycles": 100,
+   "domNodes": 20,
+   "heapUsedBytes": 1399700,
+   "rendererPssKiB": 61703,
+   "value": ""
+  },
+  {
+   "session": 1,
+   "arm": "inpage-value",
+   "cycles": 1000,
+   "domNodes": 20,
+   "heapUsedBytes": 1404204,
+   "rendererPssKiB": 61687,
+   "value": ""
+  },
+  {
+   "session": 1,
+   "arm": "inpage-exec",
+   "cycles": 0,
+   "domNodes": 20,
+   "heapUsedBytes": 1406140,
+   "rendererPssKiB": 62103,
+   "value": ""
+  },
+  {
+   "session": 1,
+   "arm": "inpage-exec",
+   "cycles": 100,
+   "domNodes": 120,
+   "heapUsedBytes": 1396904,
+   "rendererPssKiB": 64309,
+   "value": ""
+  },
+  {
+   "session": 1,
+   "arm": "inpage-exec",
+   "cycles": 1000,
+   "domNodes": 1020,
+   "heapUsedBytes": 1401408,
+   "rendererPssKiB": 71431,
+   "value": ""
+  },
+  {
+   "session": 1,
+   "arm": "idle",
+   "cycles": 0,
+   "domNodes": 20,
+   "heapUsedBytes": 1326096,
+   "rendererPssKiB": 61932,
+   "value": ""
+  },
+  {
+   "session": 1,
+   "arm": "idle",
+   "cycles": 100,
+   "domNodes": 20,
+   "heapUsedBytes": 1326096,
+   "rendererPssKiB": 61751,
+   "value": ""
+  },
+  {
+   "session": 1,
+   "arm": "idle",
+   "cycles": 1000,
+   "domNodes": 20,
+   "heapUsedBytes": 1332752,
+   "rendererPssKiB": 61775,
+   "value": ""
+  }
+ ]
+}

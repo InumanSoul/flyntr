@@ -1,0 +1,115 @@
+{
+  "date": "2026-12-16T15:08:17.454Z",
+  "checkpoints": [
+    0,
+    10,
+    100,
+    1000
+  ],
+  "quietMs": 30000,
+  "sessions": 2,
+  "args": [
+    "--disable-background-networking",
+    "--disable-component-update",
+    "--no-first-run",
+    "--disable-default-apps",
+    "--disable-extensions",
+    "--disable-sync",
+    "--metrics-recording-only",
+    "--disable-features=SpareRendererForSitePerProcess"
+  ],
+  "cycle": "+ first card, - first card, search 'Sopa', clear",
+  "plan": [
+    {
+      "v": "blank",
+      "driver": "idle-blank",
+      "s": 0
+    },
+    {
+      "v": "A",
+      "driver": "idle",
+      "s": 0
+    },
+    {
+      "v": "A",
+      "driver": "playwright",
+      "s": 0
+    },
+    {
+      "v": "A",
+      "driver": "cdp",
+      "s": 0
+    },
+    {
+      "v": "A",
+      "driver": "inpage",
+      "s": 0
+    },
+    {
+      "v": "C",
+      "driver": "idle",
+      "s": 0
+    },
+    {
+      "v": "C",
+      "driver": "playwright",
+      "s": 0
+    },
+    {
+      "v": "C",
+      "driver": "cdp",
+      "s": 0
+    },
+    {
+      "v": "C",
+      "driver": "inpage",
+      "s": 0
+    },
+    {
+      "v": "blank",
+      "driver": "idle-blank",
+      "s": 1
+    },
+    {
+      "v": "A",
+      "driver": "idle",
+      "s": 1
+    },
+    {
+      "v": "A",
+      "driver": "playwright",
+      "s": 1
+    },
+    {
+      "v": "A",
+      "driver": "cdp",
+      "s": 1
+    },
+    {
+      "v": "A",
+      "driver": "inpage",
+      "s": 1
+    },
+    {
+      "v": "C",
+      "driver": "idle",
+      "s": 1
+    },
+    {
+      "v": "C",
+      "driver": "playwright",
+      "s": 1
+    },
+    {
+      "v": "C",
+      "driver": "cdp",
+      "s": 1
+    },
+    {
+      "v": "C",
+      "driver": "inpage",
+      "s": 1
+    }
+  ],
+  "chrome": "158.0.8127.88"
+}
