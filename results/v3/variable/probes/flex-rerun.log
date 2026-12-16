@@ -1,0 +1,32 @@
+✔ document: empty and one-row lists (530.706782ms)
+✔ document: narrow long names mount a bounded window with no fallback (2996.534615ms)
+✔ document: jump to last, then top; the end is reachable and stable (665.830646ms)
+✔ document: upward scrolling over unmeasured rows keeps the anchor (<= 2 px) (2368.624978ms)
+✔ document: focus survives far scrolling; Tab and Shift+Tab continue from the pin (620.497976ms)
+✔ document: recycle X -> Y -> X rebinds every field and keeps quantities (410.602453ms)
+✔ document: font change, delayed content, orientation and zoom re-measure (850.162076ms)
+✔ document: a real delayed image grows a card without moving the anchor (1264.587796ms)
+✔ document: rapid scroll + filter + zero matches (603.590825ms)
+✔ document: missing ResizeObserver falls back to full before init, flagged (202.385557ms)
+✔ document: invalid heights and stale callbacks are rejected; a flood degrades to pages (308.611596ms)
+✔ document: 100 mount/unmount cycles stay bounded (DOM nodes, pool, live rows) (6863.195595ms)
+✔ inner: empty and one-row lists (408.901182ms)
+✔ inner: narrow long names mount a bounded window with no fallback (2998.630422ms)
+✔ inner: jump to last, then top; the end is reachable and stable (648.906737ms)
+✔ inner: upward scrolling over unmeasured rows keeps the anchor (<= 2 px) (2366.598285ms)
+✔ inner: focus survives far scrolling; Tab and Shift+Tab continue from the pin (621.04888ms)
+✔ inner: recycle X -> Y -> X rebinds every field and keeps quantities (413.703433ms)
+✔ inner: font change, delayed content, orientation and zoom re-measure (863.768673ms)
+✔ inner: a real delayed image grows a card without moving the anchor (1283.68038ms)
+✔ inner: rapid scroll + filter + zero matches (602.495792ms)
+✔ inner: missing ResizeObserver falls back to full before init, flagged (212.911121ms)
+✔ inner: invalid heights and stale callbacks are rejected; a flood degrades to pages (295.604863ms)
+✔ inner: 100 mount/unmount cycles stay bounded (DOM nodes, pool, live rows) (6863.143275ms)
+ℹ tests 24
+ℹ suites 0
+ℹ pass 24
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 36183.653432

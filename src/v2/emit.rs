@@ -184,14 +184,16 @@ pub fn emit_css_with(ir: &IrV2, p: Presentation) -> String {
         // Our anchor restore replaces native scroll anchoring inside the
         // list (rows are never native anchors, so there is no double
         // compensation). On the document root the page keeps native
-        // anchoring for content above the list, whose shifts our row model
-        // cannot see. The pinned focus slot is positioned against the list.
+        // anchoring outside the list; when only rows are in view there is no
+        // native candidate, so the runtime restores its own last anchor
+        // after a width or font change. The pinned focus slot is positioned against the list.
         match p.root {
             ScrollRoot::Inner => {
                 let _ = writeln!(c, "#{}{{overflow-anchor:none}}", p.list_id());
             }
-            ScrollRoot::Document => c.push_str("#rows{overflow-anchor:none}\n"),
+            ScrollRoot::Document => {}
         }
+        c.push_str("#rows{overflow-anchor:none}\n");
         c.push_str("#rows{position:relative}\n");
     }
     push_groups(&mut c, ir, p);

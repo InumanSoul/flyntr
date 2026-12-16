@@ -1,0 +1,46 @@
+TAP version 13
+# Subtest: brief example: prefix sums, range, gaps
+ok 1 - brief example: prefix sums, range, gaps
+  ---
+  duration_ms: 1.250994
+  type: 'test'
+  ...
+# Subtest: brief example: row 0 grows to 110, the anchored start moves 80 -> 110
+ok 2 - brief example: row 0 grows to 110, the anchored start moves 80 -> 110
+  ---
+  duration_ms: 0.148802
+  type: 'test'
+  ...
+# Subtest: end clamp and beyond-the-end viewports
+ok 3 - end clamp and beyond-the-end viewports
+  ---
+  duration_ms: 0.207511
+  type: 'test'
+  ...
+# Subtest: empty, one row, exact boundaries
+ok 4 - empty, one row, exact boundaries
+  ---
+  duration_ms: 0.154629
+  type: 'test'
+  ...
+# Subtest: seeded random oracle vs brute force (range, anchor, cap)
+ok 5 - seeded random oracle vs brute force (range, anchor, cap)
+  ---
+  duration_ms: 16.541324
+  type: 'test'
+  ...
+# Subtest: mount cap formula
+ok 6 - mount cap formula
+  ---
+  duration_ms: 0.323478
+  type: 'test'
+  ...
+1..6
+# tests 6
+# suites 0
+# pass 6
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 71.776077

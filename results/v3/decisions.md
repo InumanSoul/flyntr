@@ -37,3 +37,8 @@
 - Result (`layout/confirm-desktop.md`, `layout/p2-gates.json`): 1,000 **fail** for both, holdout-500 **fail** for both, 200 **inconclusive** (Lgd 10% [−0%, 33%], Lfd 12% [3%, 30%]).
 - Shell-only effect, reported separately: the document root shell is 1.2–1.3 MiB smaller than A0's inner-root shell (56.0–56.1 vs 57.3 MiB). Total populated PSS is 2.0–3.7 MiB lower. That is a fixed saving, not a per-row one.
 - **A1 = A0** (grid card, inner 70vh root, section wrappers, no containment), as the brief prescribes when P2 has no winner. **C1 = C0**. V is built on the A0 presentation, which is also the only one that matches Exact's inner-root constraint.
+
+## P3 probe re-run (after P2)
+- Two further failures after the first fixes, both real: (1) inner root: `#rows` still had `overflow-anchor:auto` (harmless inside a `none` scroller, but the contract says rows are never native anchors) — `#rows{overflow-anchor:none}` is now emitted for both roots; (2) document root: a 125% font change still moved the reader one row. Native anchoring cannot help: when only list rows are in view, every candidate is inside the opted-out subtree. The runtime now records its anchor every frame and a new geometry generation restores that pre-change anchor instead of reading one after the shift.
+- Re-run: grid 24/24, flex 24/24 (`variable/probes/*-rerun.log`); core oracle 6/6. The first-run logs are kept.
+- V JS size is re-measured from the P4 builds.

@@ -20,6 +20,10 @@ const hs = new Float64Array(N), hg = new Uint32Array(N), P = new Float64Array(N 
 let GEN = 1, minH = EST0, est = EST0, sumH = 0, nH = 0;
 const mounted = new Map(), pool = [];
 let first = 0, end = 0, pending = 0, mode = "measured", page = 0, pager = null, seq = 0;
+// Anchor as of the last frame. A width or font change can move content above
+// the list (document root) before the observer runs, so a new generation
+// restores this anchor rather than one read after the shift.
+let lastA = null;
 const stats = { frames: 0, maxLive: 0, stale: 0, invalid: 0, anchorFixes: 0, capClamps: 0, generations: 1 };
 const money = n => PREFIX + String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ".");
 const norm = s => s.trim().toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
@@ -96,6 +100,7 @@ function frame() {
   if (mode !== "measured") return;
   stats.frames++;
   const [vs, H] = view();
+  lastA = [anchorAt(P, M, vs), vs > 0 && M > 0 && vs + H >= P[M] - 1];
   const pin = pinned();
   let [f, e] = range(P, M, vs, vs + H, H);
   const cap = flowCap(M, H, H, minH);
@@ -128,8 +133,7 @@ function now() { if (pending) cancelAnimationFrame(pending); pending = 0; frame(
 function absorb(entries, regen) {
   if (mode !== "measured") return;
   const [vs, H] = view();
-  const atEnd = vs > 0 && M > 0 && vs + H >= P[M] - 1;
-  const [ap, off] = anchorAt(P, M, vs);
+  const [[ap, off], atEnd] = regen && lastA ? lastA : [anchorAt(P, M, vs), vs > 0 && M > 0 && vs + H >= P[M] - 1];
   if (regen) {
     GEN++; stats.generations++;
     sumH = 0; nH = 0;
