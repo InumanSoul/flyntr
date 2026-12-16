@@ -1,0 +1,19 @@
+{
+  "profileVersion": 1,
+  "name": "desktop-chromium158-1280x900-headless-vm",
+  "layoutRevision": "v2-list-80px-overscan4-ci-calc",
+  "environment": {
+    "browser": "Chrome for Testing 158, headless, Playwright 1.63",
+    "viewport": "1280x900 CSS px, DPR 1",
+    "device": "4-core Linux VM, no GPU, no throttling"
+  },
+  "features": {"search": true, "categories": true, "cart": true, "availability": true},
+  "bands": [
+    {
+      "minProducts": 1000,
+      "maxProducts": 10000,
+      "prefer": ["windowed"],
+      "evidence": "results/v2/confirmation/gates.json (20 cold blocks, 5 sessions per size at 1000/5000/10000) and results/v2/holdout/gates.json (2000, short and long names): incremental PSS savings >= 73.7% (CI low >= 72.8%), elements -98%, first viewport >= 55.6% faster (CI low), no usability guardrail regressions"
+    }
+  ]
+}

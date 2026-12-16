@@ -1,0 +1,56 @@
+{
+ "case": "auto-200-open",
+ "profile": "noprofile",
+ "selected": "full",
+ "selection": {
+  "mode": "auto",
+  "profile": null,
+  "products": 200,
+  "band": null,
+  "selected": "full",
+  "reason": "no profile: default full",
+  "candidates": [
+   {
+    "strategy": "full",
+    "status": "selected",
+    "reasons": []
+   },
+   {
+    "strategy": "deferred",
+    "status": "feasible",
+    "reasons": []
+   },
+   {
+    "strategy": "windowed",
+    "status": "feasible",
+    "reasons": []
+   },
+   {
+    "strategy": "packed",
+    "status": "rejected",
+    "reasons": [
+     "retired in M3: not at least 10% lower incremental renderer PSS than windowed at 10,000"
+    ]
+   }
+  ]
+ },
+ "budgets": [
+  {
+   "name": "maxJsGzipBytes",
+   "limit": null,
+   "value": 833,
+   "kind": "measured",
+   "status": "unchecked",
+   "method": "gzip level 9, miniz_oxide (flate2 rust backend), mtime 0, OS 255; app.js only (no inline scripts)"
+  },
+  {
+   "name": "maxMountedElements",
+   "limit": null,
+   "value": 1201,
+   "kind": "measured",
+   "status": "unchecked",
+   "method": "start tags in emitted HTML + implied head/body; windowed adds the card bound"
+  }
+ ],
+ "mountedBound": null
+}

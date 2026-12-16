@@ -341,3 +341,18 @@ describe("B geometry", () => {
     assert.equal(out["gen-B-200"].first, out["gen-A-200"].first);
   });
 });
+
+describe("pinned focus stays bounded (M3 session defect)", () => {
+  for (const name of ["gen-C", "gen-D", "hand-C"]) {
+    test(`${name}: focus a far card, return to top, mounted cards stay bounded`, async () => {
+      const { ctx, page } = await open(`${name}-10000`);
+      await page.evaluate(async () => { document.getElementById("list").scrollTop = 80 * 9990; for (let i = 0; i < 4; i++) await new Promise(r => requestAnimationFrame(r)); });
+      await page.locator('#rows > li[data-key="p9995"] [data-step="1"]').click();
+      await page.evaluate(async () => { document.getElementById("list").scrollTop = 0; for (let i = 0; i < 4; i++) await new Promise(r => requestAnimationFrame(r)); });
+      const s = await page.evaluate(() => ({ mounted: document.querySelectorAll("#rows > li").length, focused: document.activeElement.closest("li")?.dataset.key }));
+      assert.equal(s.focused, "p9995", "focus is kept on the pinned card");
+      assert.ok(s.mounted <= 30, `mounted ${s.mounted} cards`);
+      await ctx.close();
+    });
+  }
+});

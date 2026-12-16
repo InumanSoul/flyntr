@@ -124,8 +124,15 @@ async function session(srv, cell, s, order) {
     }, { idx: E.lastIndex, id: E.lastId });
     if (!found) failures.scroll++;
     else {
-      const card = page.locator(`#rows > li:has(h2:text-is("${(await page.evaluate(i => [...document.querySelectorAll("#rows > li h2")].map(h => h.textContent).find(t => t.endsWith(" " + i)), E.lastId.slice(1)))}"))`);
-      await card.locator('[data-step="1"]').click(); await card.locator('[data-step="-1"]').click();
+      // real pointer clicks at the buttons' centres (no selector engine over N cards)
+      for (const step of ["1", "-1"]) {
+        const pt = await page.evaluate(({ num, step }) => {
+          const li = [...document.querySelectorAll("#rows > li")].find(l => l.querySelector("h2")?.textContent.endsWith(" " + num));
+          const r = li.querySelector(`[data-step="${step}"]`).getBoundingClientRect();
+          return { x: r.left + r.width / 2, y: r.top + r.height / 2 };
+        }, { num: E.lastId.slice(1), step });
+        await page.mouse.click(pt.x, pt.y);
+      }
     }
     await page.evaluate(() => { document.getElementById("list").scrollTop = 0; });
     await page.evaluate(() => new Promise(r => requestAnimationFrame(() => requestAnimationFrame(r))));

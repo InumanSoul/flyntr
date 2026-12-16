@@ -1,0 +1,5044 @@
+{
+ "method": {
+  "seed": 20261216,
+  "bootstrapResamples": 2000,
+  "statistic": "median",
+  "ci": "percentile 95%",
+  "missing": "excluded and counted"
+ },
+ "summary": [
+  {
+   "profile": "desktop",
+   "variant": "blank",
+   "impl": "blank",
+   "strategy": null,
+   "label": null,
+   "size": null,
+   "metric": "clearCorrect",
+   "n": 0,
+   "missing": 10,
+   "median": null,
+   "p95": null,
+   "min": null,
+   "max": null,
+   "ci95": null
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-full-0",
+   "impl": "generated",
+   "strategy": "full",
+   "label": "A",
+   "size": 0,
+   "metric": "clearCorrect",
+   "n": 0,
+   "missing": 10,
+   "median": null,
+   "p95": null,
+   "min": null,
+   "max": null,
+   "ci95": null
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-0",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 0,
+   "metric": "clearCorrect",
+   "n": 0,
+   "missing": 10,
+   "median": null,
+   "p95": null,
+   "min": null,
+   "max": null,
+   "ci95": null
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-full-holdout-2000",
+   "impl": "generated",
+   "strategy": "full",
+   "label": "A",
+   "size": 2000,
+   "metric": "clearCorrect",
+   "n": 10,
+   "missing": 0,
+   "median": 1,
+   "p95": 1,
+   "min": 1,
+   "max": 1,
+   "ci95": [
+    1,
+    1
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-full-holdout-2000-long",
+   "impl": "generated",
+   "strategy": "full",
+   "label": "A",
+   "size": 2000,
+   "metric": "clearCorrect",
+   "n": 10,
+   "missing": 0,
+   "median": 1,
+   "p95": 1,
+   "min": 1,
+   "max": 1,
+   "ci95": [
+    1,
+    1
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-holdout-2000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 2000,
+   "metric": "clearCorrect",
+   "n": 10,
+   "missing": 0,
+   "median": 1,
+   "p95": 1,
+   "min": 1,
+   "max": 1,
+   "ci95": [
+    1,
+    1
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-holdout-2000-long",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 2000,
+   "metric": "clearCorrect",
+   "n": 10,
+   "missing": 0,
+   "median": 1,
+   "p95": 1,
+   "min": 1,
+   "max": 1,
+   "ci95": [
+    1,
+    1
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "blank",
+   "impl": "blank",
+   "strategy": null,
+   "label": null,
+   "size": null,
+   "metric": "clearLayoutMs",
+   "n": 0,
+   "missing": 10,
+   "median": null,
+   "p95": null,
+   "min": null,
+   "max": null,
+   "ci95": null
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-full-0",
+   "impl": "generated",
+   "strategy": "full",
+   "label": "A",
+   "size": 0,
+   "metric": "clearLayoutMs",
+   "n": 0,
+   "missing": 10,
+   "median": null,
+   "p95": null,
+   "min": null,
+   "max": null,
+   "ci95": null
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-0",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 0,
+   "metric": "clearLayoutMs",
+   "n": 0,
+   "missing": 10,
+   "median": null,
+   "p95": null,
+   "min": null,
+   "max": null,
+   "ci95": null
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-full-holdout-2000",
+   "impl": "generated",
+   "strategy": "full",
+   "label": "A",
+   "size": 2000,
+   "metric": "clearLayoutMs",
+   "n": 10,
+   "missing": 0,
+   "median": 42.63550000000001,
+   "p95": 46.858999999999995,
+   "min": 39.11200000000001,
+   "max": 46.858999999999995,
+   "ci95": [
+    40.419,
+    43.69999999999999
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-full-holdout-2000-long",
+   "impl": "generated",
+   "strategy": "full",
+   "label": "A",
+   "size": 2000,
+   "metric": "clearLayoutMs",
+   "n": 10,
+   "missing": 0,
+   "median": 53.40350000000001,
+   "p95": 58.63299999999999,
+   "min": 50.378,
+   "max": 58.63299999999999,
+   "ci95": [
+    50.916000000000004,
+    57.0865
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-holdout-2000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 2000,
+   "metric": "clearLayoutMs",
+   "n": 10,
+   "missing": 0,
+   "median": 0.9240000000000002,
+   "p95": 1.1270000000000004,
+   "min": 0.8180000000000002,
+   "max": 1.1270000000000004,
+   "ci95": [
+    0.8440000000000003,
+    1.0354999999999994
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-holdout-2000-long",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 2000,
+   "metric": "clearLayoutMs",
+   "n": 10,
+   "missing": 0,
+   "median": 1.1405000000000005,
+   "p95": 1.556,
+   "min": 0.983,
+   "max": 1.556,
+   "ci95": [
+    1.0700000000000003,
+    1.361999999999999
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "blank",
+   "impl": "blank",
+   "strategy": null,
+   "label": null,
+   "size": null,
+   "metric": "clearMs",
+   "n": 0,
+   "missing": 10,
+   "median": null,
+   "p95": null,
+   "min": null,
+   "max": null,
+   "ci95": null
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-full-0",
+   "impl": "generated",
+   "strategy": "full",
+   "label": "A",
+   "size": 0,
+   "metric": "clearMs",
+   "n": 0,
+   "missing": 10,
+   "median": null,
+   "p95": null,
+   "min": null,
+   "max": null,
+   "ci95": null
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-0",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 0,
+   "metric": "clearMs",
+   "n": 0,
+   "missing": 10,
+   "median": null,
+   "p95": null,
+   "min": null,
+   "max": null,
+   "ci95": null
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-full-holdout-2000",
+   "impl": "generated",
+   "strategy": "full",
+   "label": "A",
+   "size": 2000,
+   "metric": "clearMs",
+   "n": 10,
+   "missing": 0,
+   "median": 58.799999999813735,
+   "p95": 66.19999999925494,
+   "min": 53.80000000074506,
+   "max": 66.19999999925494,
+   "ci95": [
+    56.29999999888241,
+    61.14999999944121
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-full-holdout-2000-long",
+   "impl": "generated",
+   "strategy": "full",
+   "label": "A",
+   "size": 2000,
+   "metric": "clearMs",
+   "n": 10,
+   "missing": 0,
+   "median": 71.75000000093132,
+   "p95": 82.19999999925494,
+   "min": 66.19999999925494,
+   "max": 82.19999999925494,
+   "ci95": [
+    67.30000000074506,
+    74.20000000111759
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-holdout-2000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 2000,
+   "metric": "clearMs",
+   "n": 10,
+   "missing": 0,
+   "median": 27.649999999441206,
+   "p95": 29.09999999962747,
+   "min": 24.800000000745058,
+   "max": 29.09999999962747,
+   "ci95": [
+    26.049999998882413,
+    28.050000000745058
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-holdout-2000-long",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 2000,
+   "metric": "clearMs",
+   "n": 10,
+   "missing": 0,
+   "median": 28,
+   "p95": 29.199999999254942,
+   "min": 21.800000000745058,
+   "max": 29.199999999254942,
+   "ci95": [
+    27.15000000037253,
+    28.649999999441206
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "blank",
+   "impl": "blank",
+   "strategy": null,
+   "label": null,
+   "size": null,
+   "metric": "clearScriptMs",
+   "n": 0,
+   "missing": 10,
+   "median": null,
+   "p95": null,
+   "min": null,
+   "max": null,
+   "ci95": null
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-full-0",
+   "impl": "generated",
+   "strategy": "full",
+   "label": "A",
+   "size": 0,
+   "metric": "clearScriptMs",
+   "n": 0,
+   "missing": 10,
+   "median": null,
+   "p95": null,
+   "min": null,
+   "max": null,
+   "ci95": null
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-0",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 0,
+   "metric": "clearScriptMs",
+   "n": 0,
+   "missing": 10,
+   "median": null,
+   "p95": null,
+   "min": null,
+   "max": null,
+   "ci95": null
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-full-holdout-2000",
+   "impl": "generated",
+   "strategy": "full",
+   "label": "A",
+   "size": 2000,
+   "metric": "clearScriptMs",
+   "n": 10,
+   "missing": 0,
+   "median": 0.8094999999999994,
+   "p95": 0.9249999999999996,
+   "min": 0.6490000000000002,
+   "max": 0.9249999999999996,
+   "ci95": [
+    0.7299999999999998,
+    0.8990000000000005
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-full-holdout-2000-long",
+   "impl": "generated",
+   "strategy": "full",
+   "label": "A",
+   "size": 2000,
+   "metric": "clearScriptMs",
+   "n": 10,
+   "missing": 0,
+   "median": 0.8170000000000001,
+   "p95": 1.7910000000000008,
+   "min": 0.7069999999999993,
+   "max": 1.7910000000000008,
+   "ci95": [
+    0.758,
+    0.9484999999999997
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-holdout-2000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 2000,
+   "metric": "clearScriptMs",
+   "n": 10,
+   "missing": 0,
+   "median": 0.5065000000000005,
+   "p95": 1.0919999999999992,
+   "min": 0.42799999999999955,
+   "max": 1.0919999999999992,
+   "ci95": [
+    0.4330000000000002,
+    0.804
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-holdout-2000-long",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 2000,
+   "metric": "clearScriptMs",
+   "n": 10,
+   "missing": 0,
+   "median": 0.546,
+   "p95": 0.7799999999999995,
+   "min": 0.3409999999999993,
+   "max": 0.7799999999999995,
+   "ci95": [
+    0.4534999999999999,
+    0.627
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "blank",
+   "impl": "blank",
+   "strategy": null,
+   "label": null,
+   "size": null,
+   "metric": "clearTaskMs",
+   "n": 0,
+   "missing": 10,
+   "median": null,
+   "p95": null,
+   "min": null,
+   "max": null,
+   "ci95": null
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-full-0",
+   "impl": "generated",
+   "strategy": "full",
+   "label": "A",
+   "size": 0,
+   "metric": "clearTaskMs",
+   "n": 0,
+   "missing": 10,
+   "median": null,
+   "p95": null,
+   "min": null,
+   "max": null,
+   "ci95": null
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-0",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 0,
+   "metric": "clearTaskMs",
+   "n": 0,
+   "missing": 10,
+   "median": null,
+   "p95": null,
+   "min": null,
+   "max": null,
+   "ci95": null
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-full-holdout-2000",
+   "impl": "generated",
+   "strategy": "full",
+   "label": "A",
+   "size": 2000,
+   "metric": "clearTaskMs",
+   "n": 10,
+   "missing": 0,
+   "median": 59.43150000000003,
+   "p95": 66.85900000000001,
+   "min": 54.213999999999984,
+   "max": 66.85900000000001,
+   "ci95": [
+    56.743000000000016,
+    61.217999999999996
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-full-holdout-2000-long",
+   "impl": "generated",
+   "strategy": "full",
+   "label": "A",
+   "size": 2000,
+   "metric": "clearTaskMs",
+   "n": 10,
+   "missing": 0,
+   "median": 72.18800000000003,
+   "p95": 82.62000000000003,
+   "min": 66.61500000000004,
+   "max": 82.62000000000003,
+   "ci95": [
+    67.764,
+    76.50450000000001
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-holdout-2000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 2000,
+   "metric": "clearTaskMs",
+   "n": 10,
+   "missing": 0,
+   "median": 3.4295000000000018,
+   "p95": 4.279999999999992,
+   "min": 2.853000000000008,
+   "max": 4.279999999999992,
+   "ci95": [
+    3.039,
+    4.042000000000003
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-holdout-2000-long",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 2000,
+   "metric": "clearTaskMs",
+   "n": 10,
+   "missing": 0,
+   "median": 3.8585000000000007,
+   "p95": 4.294999999999993,
+   "min": 2.834000000000003,
+   "max": 4.294999999999993,
+   "ci95": [
+    3.254999999999994,
+    4.1794999999999956
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "blank",
+   "impl": "blank",
+   "strategy": null,
+   "label": null,
+   "size": null,
+   "metric": "documents",
+   "n": 10,
+   "missing": 0,
+   "median": 4,
+   "p95": 4,
+   "min": 4,
+   "max": 4,
+   "ci95": [
+    4,
+    4
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-full-0",
+   "impl": "generated",
+   "strategy": "full",
+   "label": "A",
+   "size": 0,
+   "metric": "documents",
+   "n": 10,
+   "missing": 0,
+   "median": 4,
+   "p95": 4,
+   "min": 4,
+   "max": 4,
+   "ci95": [
+    4,
+    4
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-0",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 0,
+   "metric": "documents",
+   "n": 10,
+   "missing": 0,
+   "median": 4,
+   "p95": 4,
+   "min": 4,
+   "max": 4,
+   "ci95": [
+    4,
+    4
+   ],
+   "diffVsA": 0,
+   "diffVsAci95": [
+    0,
+    0
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-full-holdout-2000",
+   "impl": "generated",
+   "strategy": "full",
+   "label": "A",
+   "size": 2000,
+   "metric": "documents",
+   "n": 10,
+   "missing": 0,
+   "median": 4,
+   "p95": 4,
+   "min": 4,
+   "max": 4,
+   "ci95": [
+    4,
+    4
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-full-holdout-2000-long",
+   "impl": "generated",
+   "strategy": "full",
+   "label": "A",
+   "size": 2000,
+   "metric": "documents",
+   "n": 10,
+   "missing": 0,
+   "median": 4,
+   "p95": 4,
+   "min": 4,
+   "max": 4,
+   "ci95": [
+    4,
+    4
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-holdout-2000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 2000,
+   "metric": "documents",
+   "n": 10,
+   "missing": 0,
+   "median": 4,
+   "p95": 4,
+   "min": 4,
+   "max": 4,
+   "ci95": [
+    4,
+    4
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-holdout-2000-long",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 2000,
+   "metric": "documents",
+   "n": 10,
+   "missing": 0,
+   "median": 4,
+   "p95": 4,
+   "min": 4,
+   "max": 4,
+   "ci95": [
+    4,
+    4
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "blank",
+   "impl": "blank",
+   "strategy": null,
+   "label": null,
+   "size": null,
+   "metric": "domContentLoadedMs",
+   "n": 10,
+   "missing": 0,
+   "median": 12.649999999441206,
+   "p95": 15.599999999627471,
+   "min": 9.800000000745058,
+   "max": 15.599999999627471,
+   "ci95": [
+    10.700000001117587,
+    13.899999999441206
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-full-0",
+   "impl": "generated",
+   "strategy": "full",
+   "label": "A",
+   "size": 0,
+   "metric": "domContentLoadedMs",
+   "n": 10,
+   "missing": 0,
+   "median": 23.09999999962747,
+   "p95": 26.90000000037253,
+   "min": 16.699999999254942,
+   "max": 26.90000000037253,
+   "ci95": [
+    21.050000000745058,
+    24.949999999254942
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-0",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 0,
+   "metric": "domContentLoadedMs",
+   "n": 10,
+   "missing": 0,
+   "median": 23.700000000186265,
+   "p95": 35.79999999888241,
+   "min": 20.90000000037253,
+   "max": 35.79999999888241,
+   "ci95": [
+    21.799999998882413,
+    26.999999999068677
+   ],
+   "diffVsA": 0.6000000005587935,
+   "diffVsAci95": [
+    -2.2999999998137355,
+    4.7999999998137355
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-full-holdout-2000",
+   "impl": "generated",
+   "strategy": "full",
+   "label": "A",
+   "size": 2000,
+   "metric": "domContentLoadedMs",
+   "n": 10,
+   "missing": 0,
+   "median": 34.549999999813735,
+   "p95": 45.80000000074506,
+   "min": 30.59999999962747,
+   "max": 45.80000000074506,
+   "ci95": [
+    32.5,
+    36.30000000074506
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-full-holdout-2000-long",
+   "impl": "generated",
+   "strategy": "full",
+   "label": "A",
+   "size": 2000,
+   "metric": "domContentLoadedMs",
+   "n": 10,
+   "missing": 0,
+   "median": 39.15000000037253,
+   "p95": 43.90000000037253,
+   "min": 32.59999999962747,
+   "max": 43.90000000037253,
+   "ci95": [
+    35.600000001490116,
+    42.65000000037253
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-holdout-2000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 2000,
+   "metric": "domContentLoadedMs",
+   "n": 10,
+   "missing": 0,
+   "median": 29.5,
+   "p95": 40.90000000037253,
+   "min": 25.899999998509884,
+   "max": 40.90000000037253,
+   "ci95": [
+    28.15000000037253,
+    33.200000000186265
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-holdout-2000-long",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 2000,
+   "metric": "domContentLoadedMs",
+   "n": 10,
+   "missing": 0,
+   "median": 29.200000000186265,
+   "p95": 39.5,
+   "min": 26.799999998882413,
+   "max": 39.5,
+   "ci95": [
+    27.600000000558794,
+    36.65000000037253
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "blank",
+   "impl": "blank",
+   "strategy": null,
+   "label": null,
+   "size": null,
+   "metric": "domNodes",
+   "n": 10,
+   "missing": 0,
+   "median": 21,
+   "p95": 21,
+   "min": 21,
+   "max": 21,
+   "ci95": [
+    21,
+    21
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-full-0",
+   "impl": "generated",
+   "strategy": "full",
+   "label": "A",
+   "size": 0,
+   "metric": "domNodes",
+   "n": 10,
+   "missing": 0,
+   "median": 188,
+   "p95": 188,
+   "min": 188,
+   "max": 188,
+   "ci95": [
+    188,
+    188
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-0",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 0,
+   "metric": "domNodes",
+   "n": 10,
+   "missing": 0,
+   "median": 193,
+   "p95": 194,
+   "min": 193,
+   "max": 194,
+   "ci95": [
+    193,
+    193
+   ],
+   "diffVsA": 5,
+   "diffVsAci95": [
+    5,
+    5
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-full-holdout-2000",
+   "impl": "generated",
+   "strategy": "full",
+   "label": "A",
+   "size": 2000,
+   "metric": "domNodes",
+   "n": 10,
+   "missing": 0,
+   "median": 27096,
+   "p95": 27096,
+   "min": 27096,
+   "max": 27096,
+   "ci95": [
+    27096,
+    27096
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-full-holdout-2000-long",
+   "impl": "generated",
+   "strategy": "full",
+   "label": "A",
+   "size": 2000,
+   "metric": "domNodes",
+   "n": 10,
+   "missing": 0,
+   "median": 27096,
+   "p95": 27096,
+   "min": 27096,
+   "max": 27096,
+   "ci95": [
+    27096,
+    27096
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-holdout-2000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 2000,
+   "metric": "domNodes",
+   "n": 10,
+   "missing": 0,
+   "median": 377,
+   "p95": 377,
+   "min": 377,
+   "max": 377,
+   "ci95": [
+    377,
+    377
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-holdout-2000-long",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 2000,
+   "metric": "domNodes",
+   "n": 10,
+   "missing": 0,
+   "median": 377,
+   "p95": 377,
+   "min": 377,
+   "max": 377,
+   "ci95": [
+    377,
+    377
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "blank",
+   "impl": "blank",
+   "strategy": null,
+   "label": null,
+   "size": null,
+   "metric": "elements",
+   "n": 10,
+   "missing": 0,
+   "median": 5,
+   "p95": 5,
+   "min": 5,
+   "max": 5,
+   "ci95": [
+    5,
+    5
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-full-0",
+   "impl": "generated",
+   "strategy": "full",
+   "label": "A",
+   "size": 0,
+   "metric": "elements",
+   "n": 10,
+   "missing": 0,
+   "median": 39,
+   "p95": 39,
+   "min": 39,
+   "max": 39,
+   "ci95": [
+    39,
+    39
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-0",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 0,
+   "metric": "elements",
+   "n": 10,
+   "missing": 0,
+   "median": 40,
+   "p95": 40,
+   "min": 40,
+   "max": 40,
+   "ci95": [
+    40,
+    40
+   ],
+   "diffVsA": 1,
+   "diffVsAci95": [
+    1,
+    1
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-full-holdout-2000",
+   "impl": "generated",
+   "strategy": "full",
+   "label": "A",
+   "size": 2000,
+   "metric": "elements",
+   "n": 10,
+   "missing": 0,
+   "median": 11675,
+   "p95": 11675,
+   "min": 11675,
+   "max": 11675,
+   "ci95": [
+    11675,
+    11675
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-full-holdout-2000-long",
+   "impl": "generated",
+   "strategy": "full",
+   "label": "A",
+   "size": 2000,
+   "metric": "elements",
+   "n": 10,
+   "missing": 0,
+   "median": 11675,
+   "p95": 11675,
+   "min": 11675,
+   "max": 11675,
+   "ci95": [
+    11675,
+    11675
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-holdout-2000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 2000,
+   "metric": "elements",
+   "n": 10,
+   "missing": 0,
+   "median": 108,
+   "p95": 108,
+   "min": 108,
+   "max": 108,
+   "ci95": [
+    108,
+    108
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-holdout-2000-long",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 2000,
+   "metric": "elements",
+   "n": 10,
+   "missing": 0,
+   "median": 108,
+   "p95": 108,
+   "min": 108,
+   "max": 108,
+   "ci95": [
+    108,
+    108
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "blank",
+   "impl": "blank",
+   "strategy": null,
+   "label": null,
+   "size": null,
+   "metric": "heapUsedAfterInteractionBytes",
+   "n": 10,
+   "missing": 0,
+   "median": 1175752,
+   "p95": 1175752,
+   "min": 1175740,
+   "max": 1175752,
+   "ci95": [
+    1175752,
+    1175752
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-full-0",
+   "impl": "generated",
+   "strategy": "full",
+   "label": "A",
+   "size": 0,
+   "metric": "heapUsedAfterInteractionBytes",
+   "n": 10,
+   "missing": 0,
+   "median": 1263404,
+   "p95": 1263404,
+   "min": 1263404,
+   "max": 1263404,
+   "ci95": [
+    1263404,
+    1263404
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-0",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 0,
+   "metric": "heapUsedAfterInteractionBytes",
+   "n": 10,
+   "missing": 0,
+   "median": 1286672,
+   "p95": 1286672,
+   "min": 1286660,
+   "max": 1286672,
+   "ci95": [
+    1286660,
+    1286672
+   ],
+   "diffVsA": 23268,
+   "diffVsAci95": [
+    23256,
+    23268
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-full-holdout-2000",
+   "impl": "generated",
+   "strategy": "full",
+   "label": "A",
+   "size": 2000,
+   "metric": "heapUsedAfterInteractionBytes",
+   "n": 10,
+   "missing": 0,
+   "median": 1347648,
+   "p95": 1347648,
+   "min": 1347432,
+   "max": 1347648,
+   "ci95": [
+    1347636,
+    1347648
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-full-holdout-2000-long",
+   "impl": "generated",
+   "strategy": "full",
+   "label": "A",
+   "size": 2000,
+   "metric": "heapUsedAfterInteractionBytes",
+   "n": 10,
+   "missing": 0,
+   "median": 1316024,
+   "p95": 1316024,
+   "min": 1315808,
+   "max": 1316024,
+   "ci95": [
+    1316018,
+    1316024
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-holdout-2000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 2000,
+   "metric": "heapUsedAfterInteractionBytes",
+   "n": 10,
+   "missing": 0,
+   "median": 1620844,
+   "p95": 1620844,
+   "min": 1620764,
+   "max": 1620844,
+   "ci95": [
+    1620838,
+    1620844
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-holdout-2000-long",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 2000,
+   "metric": "heapUsedAfterInteractionBytes",
+   "n": 10,
+   "missing": 0,
+   "median": 1722904,
+   "p95": 1722904,
+   "min": 1722904,
+   "max": 1722904,
+   "ci95": [
+    1722904,
+    1722904
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "blank",
+   "impl": "blank",
+   "strategy": null,
+   "label": null,
+   "size": null,
+   "metric": "heapUsedPostGcBytes",
+   "n": 10,
+   "missing": 0,
+   "median": 1175752,
+   "p95": 1175752,
+   "min": 1175740,
+   "max": 1175752,
+   "ci95": [
+    1175752,
+    1175752
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-full-0",
+   "impl": "generated",
+   "strategy": "full",
+   "label": "A",
+   "size": 0,
+   "metric": "heapUsedPostGcBytes",
+   "n": 10,
+   "missing": 0,
+   "median": 1263404,
+   "p95": 1263404,
+   "min": 1263404,
+   "max": 1263404,
+   "ci95": [
+    1263404,
+    1263404
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-0",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 0,
+   "metric": "heapUsedPostGcBytes",
+   "n": 10,
+   "missing": 0,
+   "median": 1286672,
+   "p95": 1286672,
+   "min": 1286660,
+   "max": 1286672,
+   "ci95": [
+    1286660,
+    1286672
+   ],
+   "diffVsA": 23268,
+   "diffVsAci95": [
+    23256,
+    23268
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-full-holdout-2000",
+   "impl": "generated",
+   "strategy": "full",
+   "label": "A",
+   "size": 2000,
+   "metric": "heapUsedPostGcBytes",
+   "n": 10,
+   "missing": 0,
+   "median": 1299324,
+   "p95": 1299324,
+   "min": 1299312,
+   "max": 1299324,
+   "ci95": [
+    1299312,
+    1299324
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-full-holdout-2000-long",
+   "impl": "generated",
+   "strategy": "full",
+   "label": "A",
+   "size": 2000,
+   "metric": "heapUsedPostGcBytes",
+   "n": 10,
+   "missing": 0,
+   "median": 1299324,
+   "p95": 1299324,
+   "min": 1299312,
+   "max": 1299324,
+   "ci95": [
+    1299324,
+    1299324
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-holdout-2000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 2000,
+   "metric": "heapUsedPostGcBytes",
+   "n": 10,
+   "missing": 0,
+   "median": 1530940,
+   "p95": 1530940,
+   "min": 1530928,
+   "max": 1530940,
+   "ci95": [
+    1530940,
+    1530940
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-holdout-2000-long",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 2000,
+   "metric": "heapUsedPostGcBytes",
+   "n": 10,
+   "missing": 0,
+   "median": 1634808,
+   "p95": 1634808,
+   "min": 1634808,
+   "max": 1634808,
+   "ci95": [
+    1634808,
+    1634808
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "blank",
+   "impl": "blank",
+   "strategy": null,
+   "label": null,
+   "size": null,
+   "metric": "jsListeners",
+   "n": 10,
+   "missing": 0,
+   "median": 13,
+   "p95": 13,
+   "min": 13,
+   "max": 13,
+   "ci95": [
+    13,
+    13
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-full-0",
+   "impl": "generated",
+   "strategy": "full",
+   "label": "A",
+   "size": 0,
+   "metric": "jsListeners",
+   "n": 10,
+   "missing": 0,
+   "median": 16,
+   "p95": 16,
+   "min": 16,
+   "max": 16,
+   "ci95": [
+    16,
+    16
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-0",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 0,
+   "metric": "jsListeners",
+   "n": 10,
+   "missing": 0,
+   "median": 20,
+   "p95": 20,
+   "min": 20,
+   "max": 20,
+   "ci95": [
+    20,
+    20
+   ],
+   "diffVsA": 4,
+   "diffVsAci95": [
+    4,
+    4
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-full-holdout-2000",
+   "impl": "generated",
+   "strategy": "full",
+   "label": "A",
+   "size": 2000,
+   "metric": "jsListeners",
+   "n": 10,
+   "missing": 0,
+   "median": 16,
+   "p95": 16,
+   "min": 16,
+   "max": 16,
+   "ci95": [
+    16,
+    16
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-full-holdout-2000-long",
+   "impl": "generated",
+   "strategy": "full",
+   "label": "A",
+   "size": 2000,
+   "metric": "jsListeners",
+   "n": 10,
+   "missing": 0,
+   "median": 16,
+   "p95": 16,
+   "min": 16,
+   "max": 16,
+   "ci95": [
+    16,
+    16
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-holdout-2000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 2000,
+   "metric": "jsListeners",
+   "n": 10,
+   "missing": 0,
+   "median": 20,
+   "p95": 20,
+   "min": 20,
+   "max": 20,
+   "ci95": [
+    20,
+    20
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-holdout-2000-long",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 2000,
+   "metric": "jsListeners",
+   "n": 10,
+   "missing": 0,
+   "median": 20,
+   "p95": 20,
+   "min": 20,
+   "max": 20,
+   "ci95": [
+    20,
+    20
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "blank",
+   "impl": "blank",
+   "strategy": null,
+   "label": null,
+   "size": null,
+   "metric": "layoutMs",
+   "n": 10,
+   "missing": 0,
+   "median": 0.074,
+   "p95": 0.09000000000000001,
+   "min": 0.044,
+   "max": 0.09000000000000001,
+   "ci95": [
+    0.051,
+    0.08
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-full-0",
+   "impl": "generated",
+   "strategy": "full",
+   "label": "A",
+   "size": 0,
+   "metric": "layoutMs",
+   "n": 10,
+   "missing": 0,
+   "median": 2.0949999999999998,
+   "p95": 2.545,
+   "min": 1.748,
+   "max": 2.545,
+   "ci95": [
+    1.843,
+    2.3739999999999997
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-0",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 0,
+   "metric": "layoutMs",
+   "n": 10,
+   "missing": 0,
+   "median": 2.157,
+   "p95": 3.9690000000000003,
+   "min": 1.684,
+   "max": 3.9690000000000003,
+   "ci95": [
+    1.881,
+    2.9459999999999997
+   ],
+   "diffVsA": 0.06200000000000028,
+   "diffVsAci95": [
+    -0.36199999999999966,
+    0.9559999999999995
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-full-holdout-2000",
+   "impl": "generated",
+   "strategy": "full",
+   "label": "A",
+   "size": 2000,
+   "metric": "layoutMs",
+   "n": 10,
+   "missing": 0,
+   "median": 64.804,
+   "p95": 99.292,
+   "min": 60.935,
+   "max": 99.292,
+   "ci95": [
+    61.154,
+    67.09450000000001
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-full-holdout-2000-long",
+   "impl": "generated",
+   "strategy": "full",
+   "label": "A",
+   "size": 2000,
+   "metric": "layoutMs",
+   "n": 10,
+   "missing": 0,
+   "median": 74.0295,
+   "p95": 105.66799999999999,
+   "min": 72.065,
+   "max": 105.66799999999999,
+   "ci95": [
+    72.7945,
+    77.762
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-holdout-2000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 2000,
+   "metric": "layoutMs",
+   "n": 10,
+   "missing": 0,
+   "median": 4.54,
+   "p95": 5.685,
+   "min": 3.42,
+   "max": 5.685,
+   "ci95": [
+    4.127,
+    5.123
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-holdout-2000-long",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 2000,
+   "metric": "layoutMs",
+   "n": 10,
+   "missing": 0,
+   "median": 4.527000000000001,
+   "p95": 6.88,
+   "min": 3.973,
+   "max": 6.88,
+   "ci95": [
+    4.0945,
+    5.462
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "blank",
+   "impl": "blank",
+   "strategy": null,
+   "label": null,
+   "size": null,
+   "metric": "lcpMs",
+   "n": 0,
+   "missing": 10,
+   "median": null,
+   "p95": null,
+   "min": null,
+   "max": null,
+   "ci95": null
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-full-0",
+   "impl": "generated",
+   "strategy": "full",
+   "label": "A",
+   "size": 0,
+   "metric": "lcpMs",
+   "n": 10,
+   "missing": 0,
+   "median": 38,
+   "p95": 52,
+   "min": 28,
+   "max": 52,
+   "ci95": [
+    34,
+    48
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-0",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 0,
+   "metric": "lcpMs",
+   "n": 10,
+   "missing": 0,
+   "median": 38,
+   "p95": 48,
+   "min": 28,
+   "max": 48,
+   "ci95": [
+    30,
+    44
+   ],
+   "diffVsA": 0,
+   "diffVsAci95": [
+    -16,
+    8
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-full-holdout-2000",
+   "impl": "generated",
+   "strategy": "full",
+   "label": "A",
+   "size": 2000,
+   "metric": "lcpMs",
+   "n": 10,
+   "missing": 0,
+   "median": 156,
+   "p95": 200,
+   "min": 144,
+   "max": 200,
+   "ci95": [
+    150,
+    172
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-full-holdout-2000-long",
+   "impl": "generated",
+   "strategy": "full",
+   "label": "A",
+   "size": 2000,
+   "metric": "lcpMs",
+   "n": 10,
+   "missing": 0,
+   "median": 174,
+   "p95": 224,
+   "min": 156,
+   "max": 224,
+   "ci95": [
+    168,
+    182
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-holdout-2000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 2000,
+   "metric": "lcpMs",
+   "n": 10,
+   "missing": 0,
+   "median": 42,
+   "p95": 52,
+   "min": 32,
+   "max": 52,
+   "ci95": [
+    40,
+    48
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-holdout-2000-long",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 2000,
+   "metric": "lcpMs",
+   "n": 10,
+   "missing": 0,
+   "median": 44,
+   "p95": 60,
+   "min": 36,
+   "max": 60,
+   "ci95": [
+    40,
+    52
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "blank",
+   "impl": "blank",
+   "strategy": null,
+   "label": null,
+   "size": null,
+   "metric": "listItems",
+   "n": 10,
+   "missing": 0,
+   "median": 0,
+   "p95": 0,
+   "min": 0,
+   "max": 0,
+   "ci95": [
+    0,
+    0
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-full-0",
+   "impl": "generated",
+   "strategy": "full",
+   "label": "A",
+   "size": 0,
+   "metric": "listItems",
+   "n": 10,
+   "missing": 0,
+   "median": 0,
+   "p95": 0,
+   "min": 0,
+   "max": 0,
+   "ci95": [
+    0,
+    0
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-0",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 0,
+   "metric": "listItems",
+   "n": 10,
+   "missing": 0,
+   "median": 0,
+   "p95": 0,
+   "min": 0,
+   "max": 0,
+   "ci95": [
+    0,
+    0
+   ],
+   "diffVsA": 0,
+   "diffVsAci95": [
+    0,
+    0
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-full-holdout-2000",
+   "impl": "generated",
+   "strategy": "full",
+   "label": "A",
+   "size": 2000,
+   "metric": "listItems",
+   "n": 10,
+   "missing": 0,
+   "median": 2000,
+   "p95": 2000,
+   "min": 2000,
+   "max": 2000,
+   "ci95": [
+    2000,
+    2000
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-full-holdout-2000-long",
+   "impl": "generated",
+   "strategy": "full",
+   "label": "A",
+   "size": 2000,
+   "metric": "listItems",
+   "n": 10,
+   "missing": 0,
+   "median": 2000,
+   "p95": 2000,
+   "min": 2000,
+   "max": 2000,
+   "ci95": [
+    2000,
+    2000
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-holdout-2000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 2000,
+   "metric": "listItems",
+   "n": 10,
+   "missing": 0,
+   "median": 12,
+   "p95": 12,
+   "min": 12,
+   "max": 12,
+   "ci95": [
+    12,
+    12
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-holdout-2000-long",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 2000,
+   "metric": "listItems",
+   "n": 10,
+   "missing": 0,
+   "median": 12,
+   "p95": 12,
+   "min": 12,
+   "max": 12,
+   "ci95": [
+    12,
+    12
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "blank",
+   "impl": "blank",
+   "strategy": null,
+   "label": null,
+   "size": null,
+   "metric": "loadMs",
+   "n": 10,
+   "missing": 0,
+   "median": 13,
+   "p95": 15.900000000372529,
+   "min": 10,
+   "max": 15.900000000372529,
+   "ci95": [
+    10.900000000372529,
+    14.200000000186265
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-full-0",
+   "impl": "generated",
+   "strategy": "full",
+   "label": "A",
+   "size": 0,
+   "metric": "loadMs",
+   "n": 10,
+   "missing": 0,
+   "median": 25.899999999441206,
+   "p95": 32.40000000037253,
+   "min": 21.399999998509884,
+   "max": 32.40000000037253,
+   "ci95": [
+    23.200000001117587,
+    28.149999999441206
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-0",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 0,
+   "metric": "loadMs",
+   "n": 10,
+   "missing": 0,
+   "median": 24.65000000037253,
+   "p95": 36.79999999888241,
+   "min": 22.09999999962747,
+   "max": 36.79999999888241,
+   "ci95": [
+    22.59999999962747,
+    27.899999999441206
+   ],
+   "diffVsA": -1.2499999990686774,
+   "diffVsAci95": [
+    -3.7999999998137355,
+    2.7000000001862645
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-full-holdout-2000",
+   "impl": "generated",
+   "strategy": "full",
+   "label": "A",
+   "size": 2000,
+   "metric": "loadMs",
+   "n": 10,
+   "missing": 0,
+   "median": 137.54999999981374,
+   "p95": 185,
+   "min": 128.2999999988824,
+   "max": 185,
+   "ci95": [
+    129.69999999925494,
+    143.45000000018626
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-full-holdout-2000-long",
+   "impl": "generated",
+   "strategy": "full",
+   "label": "A",
+   "size": 2000,
+   "metric": "loadMs",
+   "n": 10,
+   "missing": 0,
+   "median": 151.40000000037253,
+   "p95": 203,
+   "min": 141.7000000011176,
+   "max": 203,
+   "ci95": [
+    148.29999999981374,
+    163.09999999962747
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-holdout-2000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 2000,
+   "metric": "loadMs",
+   "n": 10,
+   "missing": 0,
+   "median": 30.500000000931323,
+   "p95": 42.69999999925494,
+   "min": 26.799999998882413,
+   "max": 42.69999999925494,
+   "ci95": [
+    29.050000000745058,
+    34.200000000186265
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-holdout-2000-long",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 2000,
+   "metric": "loadMs",
+   "n": 10,
+   "missing": 0,
+   "median": 30.299999999813735,
+   "p95": 41,
+   "min": 28.09999999962747,
+   "max": 41,
+   "ci95": [
+    28.899999998509884,
+    36.34999999962747
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "blank",
+   "impl": "blank",
+   "strategy": null,
+   "label": null,
+   "size": null,
+   "metric": "nodesAfterInteraction",
+   "n": 10,
+   "missing": 0,
+   "median": 9,
+   "p95": 9,
+   "min": 9,
+   "max": 9,
+   "ci95": [
+    9,
+    9
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-full-0",
+   "impl": "generated",
+   "strategy": "full",
+   "label": "A",
+   "size": 0,
+   "metric": "nodesAfterInteraction",
+   "n": 10,
+   "missing": 0,
+   "median": 175,
+   "p95": 175,
+   "min": 175,
+   "max": 175,
+   "ci95": [
+    175,
+    175
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-0",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 0,
+   "metric": "nodesAfterInteraction",
+   "n": 10,
+   "missing": 0,
+   "median": 180,
+   "p95": 180,
+   "min": 180,
+   "max": 180,
+   "ci95": [
+    180,
+    180
+   ],
+   "diffVsA": 5,
+   "diffVsAci95": [
+    5,
+    5
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-full-holdout-2000",
+   "impl": "generated",
+   "strategy": "full",
+   "label": "A",
+   "size": 2000,
+   "metric": "nodesAfterInteraction",
+   "n": 10,
+   "missing": 0,
+   "median": 27083,
+   "p95": 27083,
+   "min": 27083,
+   "max": 27083,
+   "ci95": [
+    27083,
+    27083
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-full-holdout-2000-long",
+   "impl": "generated",
+   "strategy": "full",
+   "label": "A",
+   "size": 2000,
+   "metric": "nodesAfterInteraction",
+   "n": 10,
+   "missing": 0,
+   "median": 27083,
+   "p95": 27083,
+   "min": 27083,
+   "max": 27083,
+   "ci95": [
+    27083,
+    27083
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-holdout-2000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 2000,
+   "metric": "nodesAfterInteraction",
+   "n": 10,
+   "missing": 0,
+   "median": 391,
+   "p95": 391,
+   "min": 391,
+   "max": 391,
+   "ci95": [
+    391,
+    391
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-holdout-2000-long",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 2000,
+   "metric": "nodesAfterInteraction",
+   "n": 10,
+   "missing": 0,
+   "median": 391,
+   "p95": 391,
+   "min": 391,
+   "max": 391,
+   "ci95": [
+    391,
+    391
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "blank",
+   "impl": "blank",
+   "strategy": null,
+   "label": null,
+   "size": null,
+   "metric": "pageErrors",
+   "n": 10,
+   "missing": 0,
+   "median": 0,
+   "p95": 0,
+   "min": 0,
+   "max": 0,
+   "ci95": [
+    0,
+    0
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-full-0",
+   "impl": "generated",
+   "strategy": "full",
+   "label": "A",
+   "size": 0,
+   "metric": "pageErrors",
+   "n": 10,
+   "missing": 0,
+   "median": 0,
+   "p95": 0,
+   "min": 0,
+   "max": 0,
+   "ci95": [
+    0,
+    0
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-0",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 0,
+   "metric": "pageErrors",
+   "n": 10,
+   "missing": 0,
+   "median": 0,
+   "p95": 0,
+   "min": 0,
+   "max": 0,
+   "ci95": [
+    0,
+    0
+   ],
+   "diffVsA": 0,
+   "diffVsAci95": [
+    0,
+    0
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-full-holdout-2000",
+   "impl": "generated",
+   "strategy": "full",
+   "label": "A",
+   "size": 2000,
+   "metric": "pageErrors",
+   "n": 10,
+   "missing": 0,
+   "median": 0,
+   "p95": 0,
+   "min": 0,
+   "max": 0,
+   "ci95": [
+    0,
+    0
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-full-holdout-2000-long",
+   "impl": "generated",
+   "strategy": "full",
+   "label": "A",
+   "size": 2000,
+   "metric": "pageErrors",
+   "n": 10,
+   "missing": 0,
+   "median": 0,
+   "p95": 0,
+   "min": 0,
+   "max": 0,
+   "ci95": [
+    0,
+    0
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-holdout-2000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 2000,
+   "metric": "pageErrors",
+   "n": 10,
+   "missing": 0,
+   "median": 0,
+   "p95": 0,
+   "min": 0,
+   "max": 0,
+   "ci95": [
+    0,
+    0
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-holdout-2000-long",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 2000,
+   "metric": "pageErrors",
+   "n": 10,
+   "missing": 0,
+   "median": 0,
+   "p95": 0,
+   "min": 0,
+   "max": 0,
+   "ci95": [
+    0,
+    0
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "blank",
+   "impl": "blank",
+   "strategy": null,
+   "label": null,
+   "size": null,
+   "metric": "readyMs",
+   "n": 10,
+   "missing": 0,
+   "median": 13.800000000745058,
+   "p95": 16.5,
+   "min": 10.400000000372529,
+   "max": 16.5,
+   "ci95": [
+    11.700000001117587,
+    15
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-full-0",
+   "impl": "generated",
+   "strategy": "full",
+   "label": "A",
+   "size": 0,
+   "metric": "readyMs",
+   "n": 10,
+   "missing": 0,
+   "median": 22.75,
+   "p95": 38.69999999925494,
+   "min": 19.600000001490116,
+   "max": 38.69999999925494,
+   "ci95": [
+    21.249999999068677,
+    33.5
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-0",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 0,
+   "metric": "readyMs",
+   "n": 10,
+   "missing": 0,
+   "median": 21.09999999962747,
+   "p95": 33.29999999888241,
+   "min": 19,
+   "max": 33.29999999888241,
+   "ci95": [
+    19.899999998509884,
+    24.749999999068677
+   ],
+   "diffVsA": -1.650000000372529,
+   "diffVsAci95": [
+    -12.5,
+    1.599999999627471
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-full-holdout-2000",
+   "impl": "generated",
+   "strategy": "full",
+   "label": "A",
+   "size": 2000,
+   "metric": "readyMs",
+   "n": 10,
+   "missing": 0,
+   "median": 117.09999999962747,
+   "p95": 156.40000000037253,
+   "min": 109.39999999850988,
+   "max": 156.40000000037253,
+   "ci95": [
+    111.19999999925494,
+    125.65000000037253
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-full-holdout-2000-long",
+   "impl": "generated",
+   "strategy": "full",
+   "label": "A",
+   "size": 2000,
+   "metric": "readyMs",
+   "n": 10,
+   "missing": 0,
+   "median": 130.40000000037253,
+   "p95": 173.40000000037253,
+   "min": 121.70000000111759,
+   "max": 173.40000000037253,
+   "ci95": [
+    128.09999999962747,
+    138.40000000037253
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-holdout-2000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 2000,
+   "metric": "readyMs",
+   "n": 10,
+   "missing": 0,
+   "median": 28.550000000745058,
+   "p95": 37.80000000074506,
+   "min": 22.600000001490116,
+   "max": 37.80000000074506,
+   "ci95": [
+    24.199999999254942,
+    32.15000000037253
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-holdout-2000-long",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 2000,
+   "metric": "readyMs",
+   "n": 10,
+   "missing": 0,
+   "median": 29.5,
+   "p95": 41.69999999925494,
+   "min": 24.200000001117587,
+   "max": 41.69999999925494,
+   "ci95": [
+    28.40000000037253,
+    34.950000000186265
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "blank",
+   "impl": "blank",
+   "strategy": null,
+   "label": null,
+   "size": null,
+   "metric": "rendererCount",
+   "n": 10,
+   "missing": 0,
+   "median": 1,
+   "p95": 1,
+   "min": 1,
+   "max": 1,
+   "ci95": [
+    1,
+    1
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-full-0",
+   "impl": "generated",
+   "strategy": "full",
+   "label": "A",
+   "size": 0,
+   "metric": "rendererCount",
+   "n": 10,
+   "missing": 0,
+   "median": 1,
+   "p95": 1,
+   "min": 1,
+   "max": 1,
+   "ci95": [
+    1,
+    1
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-0",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 0,
+   "metric": "rendererCount",
+   "n": 10,
+   "missing": 0,
+   "median": 1,
+   "p95": 1,
+   "min": 1,
+   "max": 1,
+   "ci95": [
+    1,
+    1
+   ],
+   "diffVsA": 0,
+   "diffVsAci95": [
+    0,
+    0
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-full-holdout-2000",
+   "impl": "generated",
+   "strategy": "full",
+   "label": "A",
+   "size": 2000,
+   "metric": "rendererCount",
+   "n": 10,
+   "missing": 0,
+   "median": 1,
+   "p95": 1,
+   "min": 1,
+   "max": 1,
+   "ci95": [
+    1,
+    1
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-full-holdout-2000-long",
+   "impl": "generated",
+   "strategy": "full",
+   "label": "A",
+   "size": 2000,
+   "metric": "rendererCount",
+   "n": 10,
+   "missing": 0,
+   "median": 1,
+   "p95": 1,
+   "min": 1,
+   "max": 1,
+   "ci95": [
+    1,
+    1
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-holdout-2000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 2000,
+   "metric": "rendererCount",
+   "n": 10,
+   "missing": 0,
+   "median": 1,
+   "p95": 1,
+   "min": 1,
+   "max": 1,
+   "ci95": [
+    1,
+    1
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-holdout-2000-long",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 2000,
+   "metric": "rendererCount",
+   "n": 10,
+   "missing": 0,
+   "median": 1,
+   "p95": 1,
+   "min": 1,
+   "max": 1,
+   "ci95": [
+    1,
+    1
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "blank",
+   "impl": "blank",
+   "strategy": null,
+   "label": null,
+   "size": null,
+   "metric": "rendererPrivateDirtyKiB",
+   "n": 10,
+   "missing": 0,
+   "median": 9876,
+   "p95": 9932,
+   "min": 9852,
+   "max": 9932,
+   "ci95": [
+    9870,
+    9904
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-full-0",
+   "impl": "generated",
+   "strategy": "full",
+   "label": "A",
+   "size": 0,
+   "metric": "rendererPrivateDirtyKiB",
+   "n": 10,
+   "missing": 0,
+   "median": 11654,
+   "p95": 11820,
+   "min": 11576,
+   "max": 11820,
+   "ci95": [
+    11612,
+    11676
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-0",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 0,
+   "metric": "rendererPrivateDirtyKiB",
+   "n": 10,
+   "missing": 0,
+   "median": 11730,
+   "p95": 11884,
+   "min": 11672,
+   "max": 11884,
+   "ci95": [
+    11708,
+    11762
+   ],
+   "diffVsA": 76,
+   "diffVsAci95": [
+    44,
+    134
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-full-holdout-2000",
+   "impl": "generated",
+   "strategy": "full",
+   "label": "A",
+   "size": 2000,
+   "metric": "rendererPrivateDirtyKiB",
+   "n": 10,
+   "missing": 0,
+   "median": 58820,
+   "p95": 58992,
+   "min": 58660,
+   "max": 58992,
+   "ci95": [
+    58728,
+    58894
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-full-holdout-2000-long",
+   "impl": "generated",
+   "strategy": "full",
+   "label": "A",
+   "size": 2000,
+   "metric": "rendererPrivateDirtyKiB",
+   "n": 10,
+   "missing": 0,
+   "median": 61174,
+   "p95": 61272,
+   "min": 61024,
+   "max": 61272,
+   "ci95": [
+    61048,
+    61230
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-holdout-2000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 2000,
+   "metric": "rendererPrivateDirtyKiB",
+   "n": 10,
+   "missing": 0,
+   "median": 16362,
+   "p95": 16460,
+   "min": 16212,
+   "max": 16460,
+   "ci95": [
+    16270,
+    16404
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-holdout-2000-long",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 2000,
+   "metric": "rendererPrivateDirtyKiB",
+   "n": 10,
+   "missing": 0,
+   "median": 16844,
+   "p95": 17256,
+   "min": 16732,
+   "max": 17256,
+   "ci95": [
+    16768,
+    17032
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "blank",
+   "impl": "blank",
+   "strategy": null,
+   "label": null,
+   "size": null,
+   "metric": "rendererPssAggregateKiB",
+   "n": 10,
+   "missing": 0,
+   "median": 59230,
+   "p95": 59709,
+   "min": 58678,
+   "max": 59709,
+   "ci95": [
+    58867,
+    59531
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-full-0",
+   "impl": "generated",
+   "strategy": "full",
+   "label": "A",
+   "size": 0,
+   "metric": "rendererPssAggregateKiB",
+   "n": 10,
+   "missing": 0,
+   "median": 67489.5,
+   "p95": 68056,
+   "min": 66603,
+   "max": 68056,
+   "ci95": [
+    66924,
+    67849
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-0",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 0,
+   "metric": "rendererPssAggregateKiB",
+   "n": 10,
+   "missing": 0,
+   "median": 67911,
+   "p95": 68322,
+   "min": 66852,
+   "max": 68322,
+   "ci95": [
+    67431,
+    68085
+   ],
+   "diffVsA": 421.5,
+   "diffVsAci95": [
+    -189,
+    1064.5
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-full-holdout-2000",
+   "impl": "generated",
+   "strategy": "full",
+   "label": "A",
+   "size": 2000,
+   "metric": "rendererPssAggregateKiB",
+   "n": 10,
+   "missing": 0,
+   "median": 118005.5,
+   "p95": 118472,
+   "min": 117094,
+   "max": 118472,
+   "ci95": [
+    117612.5,
+    118271
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-full-holdout-2000-long",
+   "impl": "generated",
+   "strategy": "full",
+   "label": "A",
+   "size": 2000,
+   "metric": "rendererPssAggregateKiB",
+   "n": 10,
+   "missing": 0,
+   "median": 120070,
+   "p95": 120644,
+   "min": 119148,
+   "max": 120644,
+   "ci95": [
+    119672,
+    120513
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-holdout-2000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 2000,
+   "metric": "rendererPssAggregateKiB",
+   "n": 10,
+   "missing": 0,
+   "median": 75129,
+   "p95": 75598,
+   "min": 74501,
+   "max": 75598,
+   "ci95": [
+    74826.5,
+    75256.5
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-holdout-2000-long",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 2000,
+   "metric": "rendererPssAggregateKiB",
+   "n": 10,
+   "missing": 0,
+   "median": 75592.5,
+   "p95": 76213,
+   "min": 74380,
+   "max": 76213,
+   "ci95": [
+    75146,
+    75987.5
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "blank",
+   "impl": "blank",
+   "strategy": null,
+   "label": null,
+   "size": null,
+   "metric": "rendererPssKiB",
+   "n": 10,
+   "missing": 0,
+   "median": 59230,
+   "p95": 59709,
+   "min": 58678,
+   "max": 59709,
+   "ci95": [
+    58867,
+    59531
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-full-0",
+   "impl": "generated",
+   "strategy": "full",
+   "label": "A",
+   "size": 0,
+   "metric": "rendererPssKiB",
+   "n": 10,
+   "missing": 0,
+   "median": 67489.5,
+   "p95": 68056,
+   "min": 66603,
+   "max": 68056,
+   "ci95": [
+    66883.5,
+    67865
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-0",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 0,
+   "metric": "rendererPssKiB",
+   "n": 10,
+   "missing": 0,
+   "median": 67911,
+   "p95": 68322,
+   "min": 66852,
+   "max": 68322,
+   "ci95": [
+    67386,
+    68076
+   ],
+   "diffVsA": 421.5,
+   "diffVsAci95": [
+    -136.5,
+    1065
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-full-holdout-2000",
+   "impl": "generated",
+   "strategy": "full",
+   "label": "A",
+   "size": 2000,
+   "metric": "rendererPssKiB",
+   "n": 10,
+   "missing": 0,
+   "median": 118005.5,
+   "p95": 118472,
+   "min": 117094,
+   "max": 118472,
+   "ci95": [
+    117612.5,
+    118271
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-full-holdout-2000-long",
+   "impl": "generated",
+   "strategy": "full",
+   "label": "A",
+   "size": 2000,
+   "metric": "rendererPssKiB",
+   "n": 10,
+   "missing": 0,
+   "median": 120070,
+   "p95": 120644,
+   "min": 119148,
+   "max": 120644,
+   "ci95": [
+    119764,
+    120513
+   ],
+   "incrementalOverShellKiB": 0
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-holdout-2000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 2000,
+   "metric": "rendererPssKiB",
+   "n": 10,
+   "missing": 0,
+   "median": 75129,
+   "p95": 75598,
+   "min": 74501,
+   "max": 75598,
+   "ci95": [
+    74789.5,
+    75256.5
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-holdout-2000-long",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 2000,
+   "metric": "rendererPssKiB",
+   "n": 10,
+   "missing": 0,
+   "median": 75592.5,
+   "p95": 76213,
+   "min": 74380,
+   "max": 76213,
+   "ci95": [
+    75137,
+    75843
+   ],
+   "incrementalOverShellKiB": 0
+  },
+  {
+   "profile": "desktop",
+   "variant": "blank",
+   "impl": "blank",
+   "strategy": null,
+   "label": null,
+   "size": null,
+   "metric": "scriptMs",
+   "n": 10,
+   "missing": 0,
+   "median": 8.2305,
+   "p95": 11.134,
+   "min": 5.267,
+   "max": 11.134,
+   "ci95": [
+    6.694,
+    10.266
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-full-0",
+   "impl": "generated",
+   "strategy": "full",
+   "label": "A",
+   "size": 0,
+   "metric": "scriptMs",
+   "n": 10,
+   "missing": 0,
+   "median": 1.3424999999999998,
+   "p95": 2.225,
+   "min": 0.925,
+   "max": 2.225,
+   "ci95": [
+    1.2045,
+    1.502
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-0",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 0,
+   "metric": "scriptMs",
+   "n": 10,
+   "missing": 0,
+   "median": 1.8025,
+   "p95": 4.221,
+   "min": 1.454,
+   "max": 4.221,
+   "ci95": [
+    1.633,
+    2.2230000000000003
+   ],
+   "diffVsA": 0.4600000000000002,
+   "diffVsAci95": [
+    0.2270000000000001,
+    0.9085000000000001
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-full-holdout-2000",
+   "impl": "generated",
+   "strategy": "full",
+   "label": "A",
+   "size": 2000,
+   "metric": "scriptMs",
+   "n": 10,
+   "missing": 0,
+   "median": 2.739,
+   "p95": 2.975,
+   "min": 1.955,
+   "max": 2.975,
+   "ci95": [
+    2.117,
+    2.903
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-full-holdout-2000-long",
+   "impl": "generated",
+   "strategy": "full",
+   "label": "A",
+   "size": 2000,
+   "metric": "scriptMs",
+   "n": 10,
+   "missing": 0,
+   "median": 2.29,
+   "p95": 2.601,
+   "min": 1.839,
+   "max": 2.601,
+   "ci95": [
+    2.0730000000000004,
+    2.56
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-holdout-2000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 2000,
+   "metric": "scriptMs",
+   "n": 10,
+   "missing": 0,
+   "median": 3.3335,
+   "p95": 4.762,
+   "min": 2.77,
+   "max": 4.762,
+   "ci95": [
+    3.137,
+    3.9225000000000003
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-holdout-2000-long",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 2000,
+   "metric": "scriptMs",
+   "n": 10,
+   "missing": 0,
+   "median": 3.5975,
+   "p95": 6.284,
+   "min": 2.847,
+   "max": 6.284,
+   "ci95": [
+    3.153,
+    4.455
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "blank",
+   "impl": "blank",
+   "strategy": null,
+   "label": null,
+   "size": null,
+   "metric": "scrollJumpCorrect",
+   "n": 0,
+   "missing": 10,
+   "median": null,
+   "p95": null,
+   "min": null,
+   "max": null,
+   "ci95": null
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-full-0",
+   "impl": "generated",
+   "strategy": "full",
+   "label": "A",
+   "size": 0,
+   "metric": "scrollJumpCorrect",
+   "n": 0,
+   "missing": 10,
+   "median": null,
+   "p95": null,
+   "min": null,
+   "max": null,
+   "ci95": null
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-0",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 0,
+   "metric": "scrollJumpCorrect",
+   "n": 0,
+   "missing": 10,
+   "median": null,
+   "p95": null,
+   "min": null,
+   "max": null,
+   "ci95": null
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-full-holdout-2000",
+   "impl": "generated",
+   "strategy": "full",
+   "label": "A",
+   "size": 2000,
+   "metric": "scrollJumpCorrect",
+   "n": 10,
+   "missing": 0,
+   "median": 1,
+   "p95": 1,
+   "min": 1,
+   "max": 1,
+   "ci95": [
+    1,
+    1
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-full-holdout-2000-long",
+   "impl": "generated",
+   "strategy": "full",
+   "label": "A",
+   "size": 2000,
+   "metric": "scrollJumpCorrect",
+   "n": 10,
+   "missing": 0,
+   "median": 1,
+   "p95": 1,
+   "min": 1,
+   "max": 1,
+   "ci95": [
+    1,
+    1
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-holdout-2000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 2000,
+   "metric": "scrollJumpCorrect",
+   "n": 10,
+   "missing": 0,
+   "median": 1,
+   "p95": 1,
+   "min": 1,
+   "max": 1,
+   "ci95": [
+    1,
+    1
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-holdout-2000-long",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 2000,
+   "metric": "scrollJumpCorrect",
+   "n": 10,
+   "missing": 0,
+   "median": 1,
+   "p95": 1,
+   "min": 1,
+   "max": 1,
+   "ci95": [
+    1,
+    1
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "blank",
+   "impl": "blank",
+   "strategy": null,
+   "label": null,
+   "size": null,
+   "metric": "scrollJumpLayoutMs",
+   "n": 0,
+   "missing": 10,
+   "median": null,
+   "p95": null,
+   "min": null,
+   "max": null,
+   "ci95": null
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-full-0",
+   "impl": "generated",
+   "strategy": "full",
+   "label": "A",
+   "size": 0,
+   "metric": "scrollJumpLayoutMs",
+   "n": 0,
+   "missing": 10,
+   "median": null,
+   "p95": null,
+   "min": null,
+   "max": null,
+   "ci95": null
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-0",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 0,
+   "metric": "scrollJumpLayoutMs",
+   "n": 0,
+   "missing": 10,
+   "median": null,
+   "p95": null,
+   "min": null,
+   "max": null,
+   "ci95": null
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-full-holdout-2000",
+   "impl": "generated",
+   "strategy": "full",
+   "label": "A",
+   "size": 2000,
+   "metric": "scrollJumpLayoutMs",
+   "n": 10,
+   "missing": 0,
+   "median": 0,
+   "p95": 0,
+   "min": 0,
+   "max": 0,
+   "ci95": [
+    0,
+    0
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-full-holdout-2000-long",
+   "impl": "generated",
+   "strategy": "full",
+   "label": "A",
+   "size": 2000,
+   "metric": "scrollJumpLayoutMs",
+   "n": 10,
+   "missing": 0,
+   "median": 0,
+   "p95": 0,
+   "min": 0,
+   "max": 0,
+   "ci95": [
+    0,
+    0
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-holdout-2000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 2000,
+   "metric": "scrollJumpLayoutMs",
+   "n": 10,
+   "missing": 0,
+   "median": 1.0165000000000002,
+   "p95": 2.001,
+   "min": 0.8980000000000008,
+   "max": 2.001,
+   "ci95": [
+    0.9475000000000007,
+    1.479999999999999
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-holdout-2000-long",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 2000,
+   "metric": "scrollJumpLayoutMs",
+   "n": 10,
+   "missing": 0,
+   "median": 1.1034999999999997,
+   "p95": 1.4269999999999998,
+   "min": 1.0370000000000004,
+   "max": 1.4269999999999998,
+   "ci95": [
+    1.0489999999999995,
+    1.2499999999999998
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "blank",
+   "impl": "blank",
+   "strategy": null,
+   "label": null,
+   "size": null,
+   "metric": "scrollJumpMs",
+   "n": 0,
+   "missing": 10,
+   "median": null,
+   "p95": null,
+   "min": null,
+   "max": null,
+   "ci95": null
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-full-0",
+   "impl": "generated",
+   "strategy": "full",
+   "label": "A",
+   "size": 0,
+   "metric": "scrollJumpMs",
+   "n": 0,
+   "missing": 10,
+   "median": null,
+   "p95": null,
+   "min": null,
+   "max": null,
+   "ci95": null
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-0",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 0,
+   "metric": "scrollJumpMs",
+   "n": 0,
+   "missing": 10,
+   "median": null,
+   "p95": null,
+   "min": null,
+   "max": null,
+   "ci95": null
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-full-holdout-2000",
+   "impl": "generated",
+   "strategy": "full",
+   "label": "A",
+   "size": 2000,
+   "metric": "scrollJumpMs",
+   "n": 10,
+   "missing": 0,
+   "median": 30.100000000558794,
+   "p95": 31,
+   "min": 28.700000001117587,
+   "max": 31,
+   "ci95": [
+    29.450000000186265,
+    30.699999999254942
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-full-holdout-2000-long",
+   "impl": "generated",
+   "strategy": "full",
+   "label": "A",
+   "size": 2000,
+   "metric": "scrollJumpMs",
+   "n": 10,
+   "missing": 0,
+   "median": 30.09999999962747,
+   "p95": 31.09999999962747,
+   "min": 29.300000000745058,
+   "max": 31.09999999962747,
+   "ci95": [
+    29.84999999962747,
+    30.450000000186265
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-holdout-2000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 2000,
+   "metric": "scrollJumpMs",
+   "n": 10,
+   "missing": 0,
+   "median": 30.09999999962747,
+   "p95": 30.699999999254942,
+   "min": 29.200000001117587,
+   "max": 30.699999999254942,
+   "ci95": [
+    29.75,
+    30.5
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-holdout-2000-long",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 2000,
+   "metric": "scrollJumpMs",
+   "n": 10,
+   "missing": 0,
+   "median": 30.15000000130385,
+   "p95": 31.200000001117587,
+   "min": 29.40000000037253,
+   "max": 31.200000001117587,
+   "ci95": [
+    29.84999999962747,
+    30.59999999962747
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "blank",
+   "impl": "blank",
+   "strategy": null,
+   "label": null,
+   "size": null,
+   "metric": "scrollJumpScriptMs",
+   "n": 0,
+   "missing": 10,
+   "median": null,
+   "p95": null,
+   "min": null,
+   "max": null,
+   "ci95": null
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-full-0",
+   "impl": "generated",
+   "strategy": "full",
+   "label": "A",
+   "size": 0,
+   "metric": "scrollJumpScriptMs",
+   "n": 0,
+   "missing": 10,
+   "median": null,
+   "p95": null,
+   "min": null,
+   "max": null,
+   "ci95": null
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-0",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 0,
+   "metric": "scrollJumpScriptMs",
+   "n": 0,
+   "missing": 10,
+   "median": null,
+   "p95": null,
+   "min": null,
+   "max": null,
+   "ci95": null
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-full-holdout-2000",
+   "impl": "generated",
+   "strategy": "full",
+   "label": "A",
+   "size": 2000,
+   "metric": "scrollJumpScriptMs",
+   "n": 10,
+   "missing": 0,
+   "median": 0.08949999999999995,
+   "p95": 0.25099999999999995,
+   "min": 0.053000000000000096,
+   "max": 0.25099999999999995,
+   "ci95": [
+    0.05400000000000023,
+    0.10000000000000005
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-full-holdout-2000-long",
+   "impl": "generated",
+   "strategy": "full",
+   "label": "A",
+   "size": 2000,
+   "metric": "scrollJumpScriptMs",
+   "n": 10,
+   "missing": 0,
+   "median": 0.0694999999999999,
+   "p95": 0.10299999999999979,
+   "min": 0.03000000000000008,
+   "max": 0.10299999999999979,
+   "ci95": [
+    0.05199999999999996,
+    0.08800000000000019
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-holdout-2000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 2000,
+   "metric": "scrollJumpScriptMs",
+   "n": 10,
+   "missing": 0,
+   "median": 1.089,
+   "p95": 1.5659999999999996,
+   "min": 0.8159999999999995,
+   "max": 1.5659999999999996,
+   "ci95": [
+    0.9239999999999999,
+    1.202
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-holdout-2000-long",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 2000,
+   "metric": "scrollJumpScriptMs",
+   "n": 10,
+   "missing": 0,
+   "median": 1.004,
+   "p95": 1.1559999999999995,
+   "min": 0.8270000000000001,
+   "max": 1.1559999999999995,
+   "ci95": [
+    0.935,
+    1.1064999999999998
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "blank",
+   "impl": "blank",
+   "strategy": null,
+   "label": null,
+   "size": null,
+   "metric": "scrollJumpTaskMs",
+   "n": 0,
+   "missing": 10,
+   "median": null,
+   "p95": null,
+   "min": null,
+   "max": null,
+   "ci95": null
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-full-0",
+   "impl": "generated",
+   "strategy": "full",
+   "label": "A",
+   "size": 0,
+   "metric": "scrollJumpTaskMs",
+   "n": 0,
+   "missing": 10,
+   "median": null,
+   "p95": null,
+   "min": null,
+   "max": null,
+   "ci95": null
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-0",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 0,
+   "metric": "scrollJumpTaskMs",
+   "n": 0,
+   "missing": 10,
+   "median": null,
+   "p95": null,
+   "min": null,
+   "max": null,
+   "ci95": null
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-full-holdout-2000",
+   "impl": "generated",
+   "strategy": "full",
+   "label": "A",
+   "size": 2000,
+   "metric": "scrollJumpTaskMs",
+   "n": 10,
+   "missing": 0,
+   "median": 4.39150000000002,
+   "p95": 6.462000000000023,
+   "min": 3.4009999999999874,
+   "max": 6.462000000000023,
+   "ci95": [
+    3.6640000000000006,
+    5.029999999999979
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-full-holdout-2000-long",
+   "impl": "generated",
+   "strategy": "full",
+   "label": "A",
+   "size": 2000,
+   "metric": "scrollJumpTaskMs",
+   "n": 10,
+   "missing": 0,
+   "median": 4.5820000000000025,
+   "p95": 5.980000000000041,
+   "min": 3.0879999999999797,
+   "max": 5.980000000000041,
+   "ci95": [
+    3.6140000000000336,
+    4.911999999999972
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-holdout-2000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 2000,
+   "metric": "scrollJumpTaskMs",
+   "n": 10,
+   "missing": 0,
+   "median": 4.696499999999996,
+   "p95": 5.8329999999999975,
+   "min": 3.795,
+   "max": 5.8329999999999975,
+   "ci95": [
+    3.9859999999999967,
+    5.433000000000001
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-holdout-2000-long",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 2000,
+   "metric": "scrollJumpTaskMs",
+   "n": 10,
+   "missing": 0,
+   "median": 4.401499999999999,
+   "p95": 5.269999999999997,
+   "min": 3.8730000000000016,
+   "max": 5.269999999999997,
+   "ci95": [
+    4.1290000000000076,
+    4.592999999999996
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "blank",
+   "impl": "blank",
+   "strategy": null,
+   "label": null,
+   "size": null,
+   "metric": "searchCorrect",
+   "n": 0,
+   "missing": 10,
+   "median": null,
+   "p95": null,
+   "min": null,
+   "max": null,
+   "ci95": null
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-full-0",
+   "impl": "generated",
+   "strategy": "full",
+   "label": "A",
+   "size": 0,
+   "metric": "searchCorrect",
+   "n": 0,
+   "missing": 10,
+   "median": null,
+   "p95": null,
+   "min": null,
+   "max": null,
+   "ci95": null
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-0",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 0,
+   "metric": "searchCorrect",
+   "n": 0,
+   "missing": 10,
+   "median": null,
+   "p95": null,
+   "min": null,
+   "max": null,
+   "ci95": null
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-full-holdout-2000",
+   "impl": "generated",
+   "strategy": "full",
+   "label": "A",
+   "size": 2000,
+   "metric": "searchCorrect",
+   "n": 10,
+   "missing": 0,
+   "median": 1,
+   "p95": 1,
+   "min": 1,
+   "max": 1,
+   "ci95": [
+    1,
+    1
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-full-holdout-2000-long",
+   "impl": "generated",
+   "strategy": "full",
+   "label": "A",
+   "size": 2000,
+   "metric": "searchCorrect",
+   "n": 10,
+   "missing": 0,
+   "median": 1,
+   "p95": 1,
+   "min": 1,
+   "max": 1,
+   "ci95": [
+    1,
+    1
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-holdout-2000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 2000,
+   "metric": "searchCorrect",
+   "n": 10,
+   "missing": 0,
+   "median": 1,
+   "p95": 1,
+   "min": 1,
+   "max": 1,
+   "ci95": [
+    1,
+    1
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-holdout-2000-long",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 2000,
+   "metric": "searchCorrect",
+   "n": 10,
+   "missing": 0,
+   "median": 1,
+   "p95": 1,
+   "min": 1,
+   "max": 1,
+   "ci95": [
+    1,
+    1
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "blank",
+   "impl": "blank",
+   "strategy": null,
+   "label": null,
+   "size": null,
+   "metric": "searchLayoutMs",
+   "n": 0,
+   "missing": 10,
+   "median": null,
+   "p95": null,
+   "min": null,
+   "max": null,
+   "ci95": null
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-full-0",
+   "impl": "generated",
+   "strategy": "full",
+   "label": "A",
+   "size": 0,
+   "metric": "searchLayoutMs",
+   "n": 0,
+   "missing": 10,
+   "median": null,
+   "p95": null,
+   "min": null,
+   "max": null,
+   "ci95": null
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-0",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 0,
+   "metric": "searchLayoutMs",
+   "n": 0,
+   "missing": 10,
+   "median": null,
+   "p95": null,
+   "min": null,
+   "max": null,
+   "ci95": null
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-full-holdout-2000",
+   "impl": "generated",
+   "strategy": "full",
+   "label": "A",
+   "size": 2000,
+   "metric": "searchLayoutMs",
+   "n": 10,
+   "missing": 0,
+   "median": 8.263500000000004,
+   "p95": 12.758999999999991,
+   "min": 7.6010000000000035,
+   "max": 12.758999999999991,
+   "ci95": [
+    7.853999999999996,
+    10.548999999999994
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-full-holdout-2000-long",
+   "impl": "generated",
+   "strategy": "full",
+   "label": "A",
+   "size": 2000,
+   "metric": "searchLayoutMs",
+   "n": 10,
+   "missing": 0,
+   "median": 8.1785,
+   "p95": 13.395000000000007,
+   "min": 7.308999999999999,
+   "max": 13.395000000000007,
+   "ci95": [
+    7.701500000000001,
+    9.913499999999999
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-holdout-2000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 2000,
+   "metric": "searchLayoutMs",
+   "n": 10,
+   "missing": 0,
+   "median": 1.0825,
+   "p95": 2.1430000000000002,
+   "min": 0.9490000000000002,
+   "max": 2.1430000000000002,
+   "ci95": [
+    1.0290000000000004,
+    1.2925
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-holdout-2000-long",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 2000,
+   "metric": "searchLayoutMs",
+   "n": 10,
+   "missing": 0,
+   "median": 1.1790000000000007,
+   "p95": 1.3160000000000007,
+   "min": 1.0109999999999997,
+   "max": 1.3160000000000007,
+   "ci95": [
+    1.05,
+    1.2395000000000005
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "blank",
+   "impl": "blank",
+   "strategy": null,
+   "label": null,
+   "size": null,
+   "metric": "searchMs",
+   "n": 0,
+   "missing": 10,
+   "median": null,
+   "p95": null,
+   "min": null,
+   "max": null,
+   "ci95": null
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-full-0",
+   "impl": "generated",
+   "strategy": "full",
+   "label": "A",
+   "size": 0,
+   "metric": "searchMs",
+   "n": 0,
+   "missing": 10,
+   "median": null,
+   "p95": null,
+   "min": null,
+   "max": null,
+   "ci95": null
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-0",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 0,
+   "metric": "searchMs",
+   "n": 0,
+   "missing": 10,
+   "median": null,
+   "p95": null,
+   "min": null,
+   "max": null,
+   "ci95": null
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-full-holdout-2000",
+   "impl": "generated",
+   "strategy": "full",
+   "label": "A",
+   "size": 2000,
+   "metric": "searchMs",
+   "n": 10,
+   "missing": 0,
+   "median": 25.050000000745058,
+   "p95": 27.699999999254942,
+   "min": 23.699999999254942,
+   "max": 27.699999999254942,
+   "ci95": [
+    24.40000000037253,
+    26.90000000037253
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-full-holdout-2000-long",
+   "impl": "generated",
+   "strategy": "full",
+   "label": "A",
+   "size": 2000,
+   "metric": "searchMs",
+   "n": 10,
+   "missing": 0,
+   "median": 25.40000000037253,
+   "p95": 29.90000000037253,
+   "min": 23.59999999962747,
+   "max": 29.90000000037253,
+   "ci95": [
+    24.5,
+    27
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-holdout-2000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 2000,
+   "metric": "searchMs",
+   "n": 10,
+   "missing": 0,
+   "median": 26.75,
+   "p95": 29,
+   "min": 25,
+   "max": 29,
+   "ci95": [
+    26.199999999254942,
+    28.199999999254942
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-holdout-2000-long",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 2000,
+   "metric": "searchMs",
+   "n": 10,
+   "missing": 0,
+   "median": 28.000000000931323,
+   "p95": 29.300000000745058,
+   "min": 22.800000000745058,
+   "max": 29.300000000745058,
+   "ci95": [
+    26.699999999254942,
+    28.649999999441206
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "blank",
+   "impl": "blank",
+   "strategy": null,
+   "label": null,
+   "size": null,
+   "metric": "searchScriptMs",
+   "n": 0,
+   "missing": 10,
+   "median": null,
+   "p95": null,
+   "min": null,
+   "max": null,
+   "ci95": null
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-full-0",
+   "impl": "generated",
+   "strategy": "full",
+   "label": "A",
+   "size": 0,
+   "metric": "searchScriptMs",
+   "n": 0,
+   "missing": 10,
+   "median": null,
+   "p95": null,
+   "min": null,
+   "max": null,
+   "ci95": null
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-0",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 0,
+   "metric": "searchScriptMs",
+   "n": 0,
+   "missing": 10,
+   "median": null,
+   "p95": null,
+   "min": null,
+   "max": null,
+   "ci95": null
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-full-holdout-2000",
+   "impl": "generated",
+   "strategy": "full",
+   "label": "A",
+   "size": 2000,
+   "metric": "searchScriptMs",
+   "n": 10,
+   "missing": 0,
+   "median": 3.545,
+   "p95": 4.493,
+   "min": 3.1130000000000004,
+   "max": 4.493,
+   "ci95": [
+    3.393,
+    3.9509999999999996
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-full-holdout-2000-long",
+   "impl": "generated",
+   "strategy": "full",
+   "label": "A",
+   "size": 2000,
+   "metric": "searchScriptMs",
+   "n": 10,
+   "missing": 0,
+   "median": 4.834499999999999,
+   "p95": 6.856,
+   "min": 4.005999999999999,
+   "max": 6.856,
+   "ci95": [
+    4.338999999999999,
+    5.6615
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-holdout-2000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 2000,
+   "metric": "searchScriptMs",
+   "n": 10,
+   "missing": 0,
+   "median": 1.8815000000000004,
+   "p95": 2.8719999999999994,
+   "min": 1.4590000000000003,
+   "max": 2.8719999999999994,
+   "ci95": [
+    1.6340000000000006,
+    2.0865
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-holdout-2000-long",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 2000,
+   "metric": "searchScriptMs",
+   "n": 10,
+   "missing": 0,
+   "median": 2.189,
+   "p95": 3.261,
+   "min": 1.8370000000000002,
+   "max": 3.261,
+   "ci95": [
+    2.0305,
+    2.4265000000000003
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "blank",
+   "impl": "blank",
+   "strategy": null,
+   "label": null,
+   "size": null,
+   "metric": "searchTaskMs",
+   "n": 0,
+   "missing": 10,
+   "median": null,
+   "p95": null,
+   "min": null,
+   "max": null,
+   "ci95": null
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-full-0",
+   "impl": "generated",
+   "strategy": "full",
+   "label": "A",
+   "size": 0,
+   "metric": "searchTaskMs",
+   "n": 0,
+   "missing": 10,
+   "median": null,
+   "p95": null,
+   "min": null,
+   "max": null,
+   "ci95": null
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-0",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 0,
+   "metric": "searchTaskMs",
+   "n": 0,
+   "missing": 10,
+   "median": null,
+   "p95": null,
+   "min": null,
+   "max": null,
+   "ci95": null
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-full-holdout-2000",
+   "impl": "generated",
+   "strategy": "full",
+   "label": "A",
+   "size": 2000,
+   "metric": "searchTaskMs",
+   "n": 10,
+   "missing": 0,
+   "median": 19.61399999999999,
+   "p95": 23.762000000000004,
+   "min": 17.100999999999978,
+   "max": 23.762000000000004,
+   "ci95": [
+    17.778000000000016,
+    22.355000000000015
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-full-holdout-2000-long",
+   "impl": "generated",
+   "strategy": "full",
+   "label": "A",
+   "size": 2000,
+   "metric": "searchTaskMs",
+   "n": 10,
+   "missing": 0,
+   "median": 21.42199999999997,
+   "p95": 30.474999999999973,
+   "min": 18.181000000000004,
+   "max": 30.474999999999973,
+   "ci95": [
+    19.489000000000033,
+    23.575000000000014
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-holdout-2000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 2000,
+   "metric": "searchTaskMs",
+   "n": 10,
+   "missing": 0,
+   "median": 5.199999999999996,
+   "p95": 8.024000000000003,
+   "min": 4.167999999999998,
+   "max": 8.024000000000003,
+   "ci95": [
+    4.321000000000005,
+    5.662500000000001
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-holdout-2000-long",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 2000,
+   "metric": "searchTaskMs",
+   "n": 10,
+   "missing": 0,
+   "median": 5.2030000000000065,
+   "p95": 9.373000000000006,
+   "min": 4.333999999999998,
+   "max": 9.373000000000006,
+   "ci95": [
+    4.736499999999994,
+    5.552000000000005
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "blank",
+   "impl": "blank",
+   "strategy": null,
+   "label": null,
+   "size": null,
+   "metric": "styleMs",
+   "n": 10,
+   "missing": 0,
+   "median": 0.1795,
+   "p95": 0.263,
+   "min": 0.134,
+   "max": 0.263,
+   "ci95": [
+    0.147,
+    0.24000000000000002
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-full-0",
+   "impl": "generated",
+   "strategy": "full",
+   "label": "A",
+   "size": 0,
+   "metric": "styleMs",
+   "n": 10,
+   "missing": 0,
+   "median": 2.2235,
+   "p95": 2.505,
+   "min": 1.74,
+   "max": 2.505,
+   "ci95": [
+    1.9559999999999997,
+    2.403
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-0",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 0,
+   "metric": "styleMs",
+   "n": 10,
+   "missing": 0,
+   "median": 2.3945,
+   "p95": 4.1770000000000005,
+   "min": 1.802,
+   "max": 4.1770000000000005,
+   "ci95": [
+    2.13,
+    3.0985
+   ],
+   "diffVsA": 0.17099999999999982,
+   "diffVsAci95": [
+    -0.16200000000000037,
+    0.8494999999999999
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-full-holdout-2000",
+   "impl": "generated",
+   "strategy": "full",
+   "label": "A",
+   "size": 2000,
+   "metric": "styleMs",
+   "n": 10,
+   "missing": 0,
+   "median": 14.3925,
+   "p95": 15.771,
+   "min": 13.338,
+   "max": 15.771,
+   "ci95": [
+    13.559,
+    14.741
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-full-holdout-2000-long",
+   "impl": "generated",
+   "strategy": "full",
+   "label": "A",
+   "size": 2000,
+   "metric": "styleMs",
+   "n": 10,
+   "missing": 0,
+   "median": 14.65,
+   "p95": 20.018,
+   "min": 13.873,
+   "max": 20.018,
+   "ci95": [
+    14.027,
+    15.0235
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-holdout-2000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 2000,
+   "metric": "styleMs",
+   "n": 10,
+   "missing": 0,
+   "median": 2.4485,
+   "p95": 3.0469999999999997,
+   "min": 1.879,
+   "max": 3.0469999999999997,
+   "ci95": [
+    2.155,
+    2.592
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-holdout-2000-long",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 2000,
+   "metric": "styleMs",
+   "n": 10,
+   "missing": 0,
+   "median": 2.198,
+   "p95": 5.803,
+   "min": 1.942,
+   "max": 5.803,
+   "ci95": [
+    2.047,
+    2.7315
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "blank",
+   "impl": "blank",
+   "strategy": null,
+   "label": null,
+   "size": null,
+   "metric": "taskMs",
+   "n": 10,
+   "missing": 0,
+   "median": 51.909499999999994,
+   "p95": 65.20700000000001,
+   "min": 40.359,
+   "max": 65.20700000000001,
+   "ci95": [
+    45.736,
+    63.281000000000006
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-full-0",
+   "impl": "generated",
+   "strategy": "full",
+   "label": "A",
+   "size": 0,
+   "metric": "taskMs",
+   "n": 10,
+   "missing": 0,
+   "median": 28.737499999999997,
+   "p95": 36.125,
+   "min": 24.927,
+   "max": 36.125,
+   "ci95": [
+    26.573,
+    33.495
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-0",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 0,
+   "metric": "taskMs",
+   "n": 10,
+   "missing": 0,
+   "median": 29.32,
+   "p95": 39.326,
+   "min": 25.42,
+   "max": 39.326,
+   "ci95": [
+    27.762,
+    30.848
+   ],
+   "diffVsA": 0.5825000000000031,
+   "diffVsAci95": [
+    -4.895999999999997,
+    3.308500000000002
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-full-holdout-2000",
+   "impl": "generated",
+   "strategy": "full",
+   "label": "A",
+   "size": 2000,
+   "metric": "taskMs",
+   "n": 10,
+   "missing": 0,
+   "median": 150.5795,
+   "p95": 202.094,
+   "min": 139.859,
+   "max": 202.094,
+   "ci95": [
+    141.043,
+    159.065
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-full-holdout-2000-long",
+   "impl": "generated",
+   "strategy": "full",
+   "label": "A",
+   "size": 2000,
+   "metric": "taskMs",
+   "n": 10,
+   "missing": 0,
+   "median": 164.02499999999998,
+   "p95": 219.701,
+   "min": 154.111,
+   "max": 219.701,
+   "ci95": [
+    161.279,
+    177.348
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-holdout-2000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 2000,
+   "metric": "taskMs",
+   "n": 10,
+   "missing": 0,
+   "median": 36.900999999999996,
+   "p95": 43.785,
+   "min": 30.07,
+   "max": 43.785,
+   "ci95": [
+    33.605000000000004,
+    38.534
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-holdout-2000-long",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 2000,
+   "metric": "taskMs",
+   "n": 10,
+   "missing": 0,
+   "median": 38.89,
+   "p95": 51.642,
+   "min": 33.732,
+   "max": 51.642,
+   "ci95": [
+    35.339,
+    46.074
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "blank",
+   "impl": "blank",
+   "strategy": null,
+   "label": null,
+   "size": null,
+   "metric": "transferBytes",
+   "n": 10,
+   "missing": 0,
+   "median": 690,
+   "p95": 690,
+   "min": 690,
+   "max": 690,
+   "ci95": [
+    690,
+    690
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-full-0",
+   "impl": "generated",
+   "strategy": "full",
+   "label": "A",
+   "size": 0,
+   "metric": "transferBytes",
+   "n": 10,
+   "missing": 0,
+   "median": 3042,
+   "p95": 3042,
+   "min": 3042,
+   "max": 3042,
+   "ci95": [
+    3042,
+    3042
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-0",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 0,
+   "metric": "transferBytes",
+   "n": 10,
+   "missing": 0,
+   "median": 4861,
+   "p95": 4861,
+   "min": 4861,
+   "max": 4861,
+   "ci95": [
+    4861,
+    4861
+   ],
+   "diffVsA": 1819,
+   "diffVsAci95": [
+    1819,
+    1819
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-full-holdout-2000",
+   "impl": "generated",
+   "strategy": "full",
+   "label": "A",
+   "size": 2000,
+   "metric": "transferBytes",
+   "n": 10,
+   "missing": 0,
+   "median": 34044,
+   "p95": 34044,
+   "min": 34044,
+   "max": 34044,
+   "ci95": [
+    34044,
+    34044
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-full-holdout-2000-long",
+   "impl": "generated",
+   "strategy": "full",
+   "label": "A",
+   "size": 2000,
+   "metric": "transferBytes",
+   "n": 10,
+   "missing": 0,
+   "median": 34673,
+   "p95": 34673,
+   "min": 34673,
+   "max": 34673,
+   "ci95": [
+    34673,
+    34673
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-holdout-2000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 2000,
+   "metric": "transferBytes",
+   "n": 10,
+   "missing": 0,
+   "median": 27362,
+   "p95": 27362,
+   "min": 27362,
+   "max": 27362,
+   "ci95": [
+    27362,
+    27362
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-holdout-2000-long",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 2000,
+   "metric": "transferBytes",
+   "n": 10,
+   "missing": 0,
+   "median": 28405,
+   "p95": 28405,
+   "min": 28405,
+   "max": 28405,
+   "ci95": [
+    28405,
+    28405
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "blank",
+   "impl": "blank",
+   "strategy": null,
+   "label": null,
+   "size": null,
+   "metric": "wallMs",
+   "n": 10,
+   "missing": 0,
+   "median": 3562.5,
+   "p95": 3588,
+   "min": 3532,
+   "max": 3588,
+   "ci95": [
+    3551.5,
+    3573.5
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-full-0",
+   "impl": "generated",
+   "strategy": "full",
+   "label": "A",
+   "size": 0,
+   "metric": "wallMs",
+   "n": 10,
+   "missing": 0,
+   "median": 585.5,
+   "p95": 621,
+   "min": 546,
+   "max": 621,
+   "ci95": [
+    565,
+    596
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-0",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 0,
+   "metric": "wallMs",
+   "n": 10,
+   "missing": 0,
+   "median": 585,
+   "p95": 608,
+   "min": 544,
+   "max": 608,
+   "ci95": [
+    563,
+    597
+   ],
+   "diffVsA": -0.5,
+   "diffVsAci95": [
+    -29,
+    26
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-full-holdout-2000",
+   "impl": "generated",
+   "strategy": "full",
+   "label": "A",
+   "size": 2000,
+   "metric": "wallMs",
+   "n": 10,
+   "missing": 0,
+   "median": 1163,
+   "p95": 1274,
+   "min": 1122,
+   "max": 1274,
+   "ci95": [
+    1153,
+    1231
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-full-holdout-2000-long",
+   "impl": "generated",
+   "strategy": "full",
+   "label": "A",
+   "size": 2000,
+   "metric": "wallMs",
+   "n": 10,
+   "missing": 0,
+   "median": 1200,
+   "p95": 1305,
+   "min": 1121,
+   "max": 1305,
+   "ci95": [
+    1168.5,
+    1218
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-holdout-2000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 2000,
+   "metric": "wallMs",
+   "n": 10,
+   "missing": 0,
+   "median": 717,
+   "p95": 746,
+   "min": 698,
+   "max": 746,
+   "ci95": [
+    704.5,
+    734
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-holdout-2000-long",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 2000,
+   "metric": "wallMs",
+   "n": 10,
+   "missing": 0,
+   "median": 708.5,
+   "p95": 746,
+   "min": 687,
+   "max": 746,
+   "ci95": [
+    690,
+    722
+   ]
+  }
+ ]
+}

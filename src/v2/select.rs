@@ -54,7 +54,9 @@ pub struct Band {
     /// Inclusive bounds. Only tested sizes, never extrapolated.
     pub min_products: u32,
     pub max_products: u32,
-    pub strategy: BandStrategy,
+    /// Validated strategies in order of preference; the first one that
+    /// survives requirements and budgets is chosen.
+    pub prefer: Vec<BandStrategy>,
     pub evidence: String,
 }
 
@@ -121,7 +123,11 @@ pub fn parse_profile(file: &str, bytes: &[u8]) -> Result<LoadedProfile, Failure>
         let p = e.path().to_string();
         profile_error(
             file,
-            &if p == "." { String::new() } else { format!("/{}", p.replace('.', "/")) },
+            &if p == "." {
+                String::new()
+            } else {
+                format!("/{}", p.replace('.', "/"))
+            },
             format!("invalid profile: {}", e.inner()),
         )
     })?;
@@ -142,7 +148,18 @@ pub fn parse_profile(file: &str, bytes: &[u8]) -> Result<LoadedProfile, Failure>
     bands.sort_by_key(|b| b.min_products);
     for (i, b) in profile.bands.iter().enumerate() {
         if b.min_products > b.max_products {
-            return Err(profile_error(file, &format!("/bands/{i}"), "minProducts exceeds maxProducts"));
+            return Err(profile_error(
+                file,
+                &format!("/bands/{i}"),
+                "minProducts exceeds maxProducts",
+            ));
+        }
+        if b.prefer.is_empty() {
+            return Err(profile_error(
+                file,
+                &format!("/bands/{i}/prefer"),
+                "a band must prefer at least one strategy",
+            ));
         }
     }
     for w in bands.windows(2) {
@@ -154,7 +171,11 @@ pub fn parse_profile(file: &str, bytes: &[u8]) -> Result<LoadedProfile, Failure>
     for b in Sha256::digest(bytes) {
         let _ = write!(sha, "{b:02x}");
     }
-    Ok(LoadedProfile { profile, sha256: sha, file: file.to_owned() })
+    Ok(LoadedProfile {
+        profile,
+        sha256: sha,
+        file: file.to_owned(),
+    })
 }
 
 /// Read a profile file.
@@ -162,9 +183,10 @@ pub fn parse_profile(file: &str, bytes: &[u8]) -> Result<LoadedProfile, Failure>
 /// # Errors
 /// `E_IO` if unreadable, then see [`parse_profile`].
 pub fn load_profile(path: &Path) -> Result<LoadedProfile, Failure> {
-    let name = path
-        .file_name()
-        .map_or_else(|| "profile".to_owned(), |n| n.to_string_lossy().into_owned());
+    let name = path.file_name().map_or_else(
+        || "profile".to_owned(),
+        |n| n.to_string_lossy().into_owned(),
+    );
     let bytes = std::fs::read(path)
         .map_err(|e| Failure::from(Diagnostic::new(Code::Io, name.clone(), "", e.to_string())))?;
     parse_profile(&name, &bytes)
@@ -205,30 +227,42 @@ type Compiled = (IrV2, ArtifactsV2, Explain);
 const RETIRED_PACKED: &str =
     "retired in M3: not at least 10% lower incremental renderer PSS than windowed at 10,000";
 
-/// Resolve `auto`. Returns the chosen plan, artifacts and explanation (with
-/// the selection record attached).
-///
-/// # Errors
-/// `E_BUDGET_CONFLICT` when no candidate is feasible or none may be chosen.
-pub fn select(v: &ValidatedV2, profile: Option<&LoadedProfile>) -> Result<Compiled, Failure> {
-    let n = v.products.len();
+/// Steps 1–2: eliminate by requirements, then emit and eliminate by budgets.
+fn evaluate(v: &ValidatedV2) -> (Vec<Candidate>, Vec<(Strategy, Compiled)>) {
     let mut candidates = Vec::new();
     let mut feasible: Vec<(Strategy, Compiled)> = Vec::new();
-    for s in [Strategy::Full, Strategy::Deferred, Strategy::Windowed, Strategy::Packed] {
+    for s in [
+        Strategy::Full,
+        Strategy::Deferred,
+        Strategy::Windowed,
+        Strategy::Packed,
+    ] {
         if s == Strategy::Packed {
-            candidates.push(Candidate { strategy: s, status: "rejected", reasons: vec![RETIRED_PACKED.to_owned()] });
+            candidates.push(Candidate {
+                strategy: s,
+                status: "rejected",
+                reasons: vec![RETIRED_PACKED.to_owned()],
+            });
             continue;
         }
         let why = rejections(s, &v.requirements);
         if !why.is_empty() {
-            candidates.push(Candidate { strategy: s, status: "rejected", reasons: why.iter().map(|w| (*w).to_owned()).collect() });
+            candidates.push(Candidate {
+                strategy: s,
+                status: "rejected",
+                reasons: why.iter().map(|w| (*w).to_owned()).collect(),
+            });
             continue;
         }
         let (ir, trace) = lower_v2(v.clone(), s);
         let art = match emit::emit_v2(&ir) {
             Ok(a) => a,
             Err(f) => {
-                candidates.push(Candidate { strategy: s, status: "rejected", reasons: vec![f.message] });
+                candidates.push(Candidate {
+                    strategy: s,
+                    status: "rejected",
+                    reasons: vec![f.message],
+                });
                 continue;
             }
         };
@@ -237,41 +271,96 @@ pub fn select(v: &ValidatedV2, profile: Option<&LoadedProfile>) -> Result<Compil
             .budgets
             .iter()
             .filter(|b| b.status == "fail")
-            .map(|b| format!("{} {} {} exceeds {}", b.name, b.kind, b.value.unwrap_or_default(), b.limit.unwrap_or_default()))
+            .map(|b| {
+                format!(
+                    "{} {} {} exceeds {}",
+                    b.name,
+                    b.kind,
+                    b.value.unwrap_or_default(),
+                    b.limit.unwrap_or_default()
+                )
+            })
             .collect();
         if over.is_empty() {
-            candidates.push(Candidate { strategy: s, status: "feasible", reasons: Vec::new() });
+            candidates.push(Candidate {
+                strategy: s,
+                status: "feasible",
+                reasons: Vec::new(),
+            });
             feasible.push((s, (ir, art, ex)));
         } else {
-            candidates.push(Candidate { strategy: s, status: "rejected", reasons: over });
+            candidates.push(Candidate {
+                strategy: s,
+                status: "rejected",
+                reasons: over,
+            });
         }
     }
+    (candidates, feasible)
+}
+
+/// Resolve `auto`. Returns the chosen plan, artifacts and explanation (with
+/// the selection record attached).
+///
+/// # Errors
+/// `E_BUDGET_CONFLICT` when no candidate is feasible or none may be chosen.
+#[allow(clippy::many_single_char_names)]
+pub fn select(v: &ValidatedV2, profile: Option<&LoadedProfile>) -> Result<Compiled, Failure> {
+    let n = v.products.len();
+    let (mut candidates, feasible) = evaluate(v);
     let is_feasible = |s: Strategy| feasible.iter().any(|(f, _)| *f == s);
 
     let mut band = None;
     let (choice, reason) = match profile {
-        None => (is_feasible(Strategy::Full).then_some(Strategy::Full), "no profile: default full".to_owned()),
+        None => (
+            is_feasible(Strategy::Full).then_some(Strategy::Full),
+            "no profile: default full".to_owned(),
+        ),
         Some(p) if !p.profile.features.matches(v.features) => (
             is_feasible(Strategy::Full).then_some(Strategy::Full),
             "profile was measured with a different feature set: default full".to_owned(),
         ),
         Some(p) => {
             let n32 = u32::try_from(n).unwrap_or(u32::MAX);
-            match p.profile.bands.iter().find(|b| b.min_products <= n32 && n32 <= b.max_products) {
+            match p
+                .profile
+                .bands
+                .iter()
+                .find(|b| b.min_products <= n32 && n32 <= b.max_products)
+            {
                 None => (
                     is_feasible(Strategy::Full).then_some(Strategy::Full),
                     format!("{n} products is outside every validated band: default full"),
                 ),
                 Some(b) => {
                     band = Some(b.clone());
-                    let s = b.strategy.strategy();
-                    if is_feasible(s) {
-                        (Some(s), format!("validated band {}..={} selects {}", b.min_products, b.max_products, s.as_str()))
-                    } else {
-                        (
+                    let names = b
+                        .prefer
+                        .iter()
+                        .map(|s| s.strategy().as_str())
+                        .collect::<Vec<_>>()
+                        .join(", ");
+                    match b
+                        .prefer
+                        .iter()
+                        .map(|s| s.strategy())
+                        .find(|s| is_feasible(*s))
+                    {
+                        Some(s) => (
+                            Some(s),
+                            format!(
+                                "validated band {}..={} (prefers {names}) selects {}",
+                                b.min_products,
+                                b.max_products,
+                                s.as_str()
+                            ),
+                        ),
+                        None => (
                             is_feasible(Strategy::Full).then_some(Strategy::Full),
-                            format!("band strategy {} is not feasible here: default full", s.as_str()),
-                        )
+                            format!(
+                                "no preferred strategy of the band ({names}) is feasible here: default full"
+                            ),
+                        ),
                     }
                 }
             }
@@ -279,7 +368,11 @@ pub fn select(v: &ValidatedV2, profile: Option<&LoadedProfile>) -> Result<Compil
     };
 
     let Some(choice) = choice else {
-        return Err(conflict(n, &candidates, &feasible.iter().map(|(s, _)| *s).collect::<Vec<_>>()));
+        return Err(conflict(
+            n,
+            &candidates,
+            &feasible.iter().map(|(s, _)| *s).collect::<Vec<_>>(),
+        ));
     };
     for c in &mut candidates {
         if c.strategy == choice {
@@ -312,7 +405,12 @@ fn conflict(n: usize, candidates: &[Candidate], feasible: &[Strategy]) -> Failur
     let mut diags = Vec::new();
     let mut summary = format!("no strategy may be selected for {n} products; rejected:");
     for c in candidates.iter().filter(|c| c.status == "rejected") {
-        let _ = write!(summary, " {}: {};", c.strategy.as_str(), c.reasons.join(", "));
+        let _ = write!(
+            summary,
+            " {}: {};",
+            c.strategy.as_str(),
+            c.reasons.join(", ")
+        );
     }
     let mut suggestions: Vec<String> = Vec::new();
     let all = candidates.iter().flat_map(|c| c.reasons.iter());
@@ -322,7 +420,10 @@ fn conflict(n: usize, candidates: &[Candidate], feasible: &[Strategy]) -> Failur
         } else if r.starts_with("maxJsGzipBytes") {
             "raise maxJsGzipBytes".to_owned()
         } else if r.ends_with(" required") {
-            format!("review {} with the product owner", r.trim_end_matches(" required"))
+            format!(
+                "review {} with the product owner",
+                r.trim_end_matches(" required")
+            )
         } else {
             continue;
         };
@@ -339,6 +440,11 @@ fn conflict(n: usize, candidates: &[Candidate], feasible: &[Strategy]) -> Failur
     if !suggestions.is_empty() {
         let _ = write!(summary, " suggestions: {}", suggestions.join("; "));
     }
-    diags.push(Diagnostic::new(Code::BudgetConflict, "app.json", "/rendering/strategy", summary));
+    diags.push(Diagnostic::new(
+        Code::BudgetConflict,
+        "app.json",
+        "/rendering/strategy",
+        summary,
+    ));
     Failure(diags)
 }

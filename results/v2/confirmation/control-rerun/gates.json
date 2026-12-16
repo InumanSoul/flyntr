@@ -1,0 +1,634 @@
+{
+ "method": {
+  "seed": 61,
+  "draws": 4000,
+  "resampling": "whole blocks (cold) / whole sessions (interaction)",
+  "savings": "1 - median(incX)/median(incA)"
+ },
+ "profiles": {
+  "desktop": {
+   "blocks": 20,
+   "sizes": {
+    "200": {
+     "gen-windowed-200": {
+      "incPssKiB": {
+       "A": null,
+       "X": 5766.5
+      },
+      "pssSavings": {
+       "point": null,
+       "ci95": null
+      },
+      "populatedPssDeltaKiB": {
+       "point": 73283,
+       "ci95": [
+        72698.5,
+        73513
+       ]
+      },
+      "fewerElements": {
+       "point": null,
+       "ci95": null
+      },
+      "fasterReady": {
+       "point": null,
+       "ci95": null
+      },
+      "readyMs": {
+       "A": null,
+       "X": 24.75
+      },
+      "functionalFailures": 0,
+      "pageErrors": 0
+     },
+     "hand-windowed-200": {
+      "incPssKiB": {
+       "A": null,
+       "X": 6334.5
+      },
+      "pssSavings": {
+       "point": null,
+       "ci95": null
+      },
+      "populatedPssDeltaKiB": {
+       "point": 74172,
+       "ci95": [
+        73877,
+        74808.5
+       ]
+      },
+      "fewerElements": {
+       "point": null,
+       "ci95": null
+      },
+      "fasterReady": {
+       "point": null,
+       "ci95": null
+      },
+      "readyMs": {
+       "A": null,
+       "X": 27.549999999813735
+      },
+      "functionalFailures": 0,
+      "pageErrors": 0
+     },
+     "compilerVsHandwritten": {
+      "readyMs": {
+       "point": -0.10163339382332726,
+       "ci95": [
+        -0.23652173909922403,
+        0.10424710425654515
+       ]
+      },
+      "rendererPssKiB": {
+       "point": -0.011985654964137393,
+       "ci95": [
+        -0.024648379517150043,
+        -0.0066022881625095176
+       ]
+      },
+      "scrollJumpTaskMs": {
+       "point": -0.008266414737836625,
+       "ci95": [
+        -0.11030277094254803,
+        0.10323127193513337
+       ]
+      },
+      "searchTaskMs": {
+       "point": 0.14139204156981044,
+       "ci95": [
+        -0.07508188460569398,
+        0.2509494595384172
+       ]
+      },
+      "clearTaskMs": {
+       "point": 0.04320372216683466,
+       "ci95": [
+        -0.10836528902144393,
+        0.18965517241379493
+       ]
+      },
+      "heapUsedPostGcBytes": {
+       "point": 0.008115112460085339,
+       "ci95": [
+        0.008115112460085339,
+        0.008115112460085339
+       ]
+      }
+     }
+    },
+    "1000": {
+     "gen-windowed-1000": {
+      "incPssKiB": {
+       "A": null,
+       "X": 7258.5
+      },
+      "pssSavings": {
+       "point": null,
+       "ci95": null
+      },
+      "populatedPssDeltaKiB": {
+       "point": 74654.5,
+       "ci95": [
+        74471.5,
+        75111
+       ]
+      },
+      "fewerElements": {
+       "point": null,
+       "ci95": null
+      },
+      "fasterReady": {
+       "point": null,
+       "ci95": null
+      },
+      "readyMs": {
+       "A": null,
+       "X": 25.949999999254942
+      },
+      "functionalFailures": 0,
+      "pageErrors": 0
+     },
+     "hand-windowed-1000": {
+      "incPssKiB": {
+       "A": null,
+       "X": 7444
+      },
+      "pssSavings": {
+       "point": null,
+       "ci95": null
+      },
+      "populatedPssDeltaKiB": {
+       "point": 75679,
+       "ci95": [
+        74681.5,
+        76205
+       ]
+      },
+      "fewerElements": {
+       "point": null,
+       "ci95": null
+      },
+      "fasterReady": {
+       "point": null,
+       "ci95": null
+      },
+      "readyMs": {
+       "A": null,
+       "X": 28.699999999254942
+      },
+      "functionalFailures": 0,
+      "pageErrors": 0
+     },
+     "compilerVsHandwritten": {
+      "readyMs": {
+       "point": -0.0958188153334979,
+       "ci95": [
+        -0.19751166409546383,
+        0.03441682594635043
+       ]
+      },
+      "rendererPssKiB": {
+       "point": -0.013537441033840247,
+       "ci95": [
+        -0.01984040981184121,
+        0.0005900337928443911
+       ]
+      },
+      "scrollJumpTaskMs": {
+       "point": -0.029888492930221444,
+       "ci95": [
+        -0.14375458067218083,
+        0.09001058948111584
+       ]
+      },
+      "searchTaskMs": {
+       "point": -0.03835932986713031,
+       "ci95": [
+        -0.14935132330046663,
+        0.13258317025440158
+       ]
+      },
+      "clearTaskMs": {
+       "point": -0.09231189403250084,
+       "ci95": [
+        -0.1927042030134818,
+        0.04403534609720183
+       ]
+      },
+      "heapUsedPostGcBytes": {
+       "point": -0.0013297346741726335,
+       "ci95": [
+        -0.0013297346741726335,
+        -0.0013297346741726335
+       ]
+      }
+     }
+    },
+    "5000": {
+     "gen-windowed-5000": {
+      "incPssKiB": {
+       "A": null,
+       "X": 8507.5
+      },
+      "pssSavings": {
+       "point": null,
+       "ci95": null
+      },
+      "populatedPssDeltaKiB": {
+       "point": 76352.5,
+       "ci95": [
+        75728.5,
+        76580
+       ]
+      },
+      "fewerElements": {
+       "point": null,
+       "ci95": null
+      },
+      "fasterReady": {
+       "point": null,
+       "ci95": null
+      },
+      "readyMs": {
+       "A": null,
+       "X": 32.20000000111759
+      },
+      "functionalFailures": 0,
+      "pageErrors": 0
+     },
+     "hand-windowed-5000": {
+      "incPssKiB": {
+       "A": null,
+       "X": 8963
+      },
+      "pssSavings": {
+       "point": null,
+       "ci95": null
+      },
+      "populatedPssDeltaKiB": {
+       "point": 76701,
+       "ci95": [
+        75580.5,
+        77591.5
+       ]
+      },
+      "fewerElements": {
+       "point": null,
+       "ci95": null
+      },
+      "fasterReady": {
+       "point": null,
+       "ci95": null
+      },
+      "readyMs": {
+       "A": null,
+       "X": 27.799999999813735
+      },
+      "functionalFailures": 0,
+      "pageErrors": 0
+     },
+     "compilerVsHandwritten": {
+      "readyMs": {
+       "point": 0.15827338134292557,
+       "ci95": [
+        0.04712041883455198,
+        0.2349726776087917
+       ]
+      },
+      "rendererPssKiB": {
+       "point": -0.0045436174235016225,
+       "ci95": [
+        -0.020905294633190685,
+        0.010762349614497735
+       ]
+      },
+      "scrollJumpTaskMs": {
+       "point": 0.044051250762659366,
+       "ci95": [
+        -0.029760547320410002,
+        0.2577160493827182
+       ]
+      },
+      "searchTaskMs": {
+       "point": 0.0923174488131906,
+       "ci95": [
+        -0.09251336898395723,
+        0.15052356020942548
+       ]
+      },
+      "clearTaskMs": {
+       "point": -0.06028656393620102,
+       "ci95": [
+        -0.14124145186744075,
+        0.054932245373747746
+       ]
+      },
+      "heapUsedPostGcBytes": {
+       "point": -0.03399484991958146,
+       "ci95": [
+        -0.034008218738559415,
+        -0.03399176480750954
+       ]
+      }
+     }
+    },
+    "10000": {
+     "gen-windowed-10000": {
+      "incPssKiB": {
+       "A": null,
+       "X": 10991
+      },
+      "pssSavings": {
+       "point": null,
+       "ci95": null
+      },
+      "populatedPssDeltaKiB": {
+       "point": 78511.5,
+       "ci95": [
+        78291.5,
+        78936.5
+       ]
+      },
+      "fewerElements": {
+       "point": null,
+       "ci95": null
+      },
+      "fasterReady": {
+       "point": null,
+       "ci95": null
+      },
+      "readyMs": {
+       "A": null,
+       "X": 40.85000000055879
+      },
+      "functionalFailures": 0,
+      "pageErrors": 0
+     },
+     "hand-windowed-10000": {
+      "incPssKiB": {
+       "A": null,
+       "X": 9463.5
+      },
+      "pssSavings": {
+       "point": null,
+       "ci95": null
+      },
+      "populatedPssDeltaKiB": {
+       "point": 77241.5,
+       "ci95": [
+        77047,
+        77400.5
+       ]
+      },
+      "fewerElements": {
+       "point": null,
+       "ci95": null
+      },
+      "fasterReady": {
+       "point": null,
+       "ci95": null
+      },
+      "readyMs": {
+       "A": null,
+       "X": 41.450000000186265
+      },
+      "functionalFailures": 0,
+      "pageErrors": 0
+     },
+     "compilerVsHandwritten": {
+      "readyMs": {
+       "point": -0.014475271402286438,
+       "ci95": [
+        -0.06521739129554516,
+        0.07360406092246463
+       ]
+      },
+      "rendererPssKiB": {
+       "point": 0.01644193859518528,
+       "ci95": [
+        0.012080805731599309,
+        0.024058102587380947
+       ]
+      },
+      "scrollJumpTaskMs": {
+       "point": -0.10099889012208596,
+       "ci95": [
+        -0.23414910705848957,
+        0.046160774600317644
+       ]
+      },
+      "searchTaskMs": {
+       "point": -0.028081417263475572,
+       "ci95": [
+        -0.12050400916380255,
+        0.04253643166601084
+       ]
+      },
+      "clearTaskMs": {
+       "point": -0.15518155314073756,
+       "ci95": [
+        -0.24214866011883074,
+        -0.003558168316833199
+       ]
+      },
+      "heapUsedPostGcBytes": {
+       "point": -0.055998096086228855,
+       "ci95": [
+        -0.055998096086228855,
+        -0.055998096086228855
+       ]
+      }
+     }
+    }
+   },
+   "windowingGate": {
+    "perSize": {
+     "1000": false,
+     "5000": false,
+     "10000": false
+    },
+    "adjacentPairs": [
+     {
+      "sizes": [
+       "1000",
+       "5000"
+      ],
+      "pass": false
+     },
+     {
+      "sizes": [
+       "5000",
+       "10000"
+      ],
+      "pass": false
+     }
+    ],
+    "rule": "lower CI bound of PSS savings >= 40%, elements >= 80% fewer, lower CI bound of faster-ready >= 25%"
+   },
+   "deferredGateColdOnly": {}
+  }
+ },
+ "sessions": {
+  "desktop|gen-windowed-1000": {
+   "profile": "desktop",
+   "variant": "gen-windowed-1000",
+   "sessions": 5,
+   "searchP95": 23.799999998882413,
+   "categoryP95": 13.699999999254942,
+   "clickP95": 17.700000001117587,
+   "searchP50": 11.399999998509884,
+   "categoryP50": 11,
+   "clickP50": 15.899999998509884,
+   "wheelBlankFrames": 0,
+   "wheelLongFrames": 0,
+   "wheelLongFramesMax": 0,
+   "failures": 0,
+   "pageErrors": 0,
+   "endGcPssKiB": 93615,
+   "startGcPssKiB": 72463,
+   "unforcedPeakPssKiB": 112611,
+   "endGcHeapBytes": 2497800
+  },
+  "desktop|gen-windowed-10000": {
+   "profile": "desktop",
+   "variant": "gen-windowed-10000",
+   "sessions": 5,
+   "searchP95": 21.699999999254942,
+   "categoryP95": 14,
+   "clickP95": 17.699999999254942,
+   "searchP50": 11.699999999254942,
+   "categoryP50": 11.299999998882413,
+   "clickP50": 15.800000000745058,
+   "wheelBlankFrames": 0,
+   "wheelLongFrames": 0,
+   "wheelLongFramesMax": 0,
+   "failures": 0,
+   "pageErrors": 0,
+   "endGcPssKiB": 97779,
+   "startGcPssKiB": 76185,
+   "unforcedPeakPssKiB": 117878,
+   "endGcHeapBytes": 3543956
+  },
+  "desktop|hand-windowed-5000": {
+   "profile": "desktop",
+   "variant": "hand-windowed-5000",
+   "sessions": 5,
+   "searchP95": 23.59999999962747,
+   "categoryP95": 14,
+   "clickP95": 17.799999998882413,
+   "searchP50": 12.199999999254942,
+   "categoryP50": 11.099999999627471,
+   "clickP50": 15.900000000372529,
+   "wheelBlankFrames": 0,
+   "wheelLongFrames": 0,
+   "wheelLongFramesMax": 0,
+   "failures": 0,
+   "pageErrors": 0,
+   "endGcPssKiB": 95770,
+   "startGcPssKiB": 72561,
+   "unforcedPeakPssKiB": 119378,
+   "endGcHeapBytes": 3044188
+  },
+  "desktop|gen-windowed-200": {
+   "profile": "desktop",
+   "variant": "gen-windowed-200",
+   "sessions": 5,
+   "searchP95": 23.09999999962747,
+   "categoryP95": 13.699999999254942,
+   "clickP95": 17.800000000745058,
+   "searchP50": 10.5,
+   "categoryP50": 10.600000001490116,
+   "clickP50": 15.900000000372529,
+   "wheelBlankFrames": 0,
+   "wheelLongFrames": 0,
+   "wheelLongFramesMax": 0,
+   "failures": 0,
+   "pageErrors": 0,
+   "endGcPssKiB": 93130,
+   "startGcPssKiB": 71128,
+   "unforcedPeakPssKiB": 117608,
+   "endGcHeapBytes": 2411484
+  },
+  "desktop|hand-windowed-1000": {
+   "profile": "desktop",
+   "variant": "hand-windowed-1000",
+   "sessions": 5,
+   "searchP95": 25,
+   "categoryP95": 13.699999999254942,
+   "clickP95": 17.800000000745058,
+   "searchP50": 11.699999999254942,
+   "categoryP50": 10.799999998882413,
+   "clickP50": 15.700000001117587,
+   "wheelBlankFrames": 0,
+   "wheelLongFrames": 0,
+   "wheelLongFramesMax": 0,
+   "failures": 0,
+   "pageErrors": 0,
+   "endGcPssKiB": 93694,
+   "startGcPssKiB": 73406,
+   "unforcedPeakPssKiB": 110332,
+   "endGcHeapBytes": 2510188
+  },
+  "desktop|gen-windowed-5000": {
+   "profile": "desktop",
+   "variant": "gen-windowed-5000",
+   "sessions": 5,
+   "searchP95": 23.59999999962747,
+   "categoryP95": 14,
+   "clickP95": 17.5,
+   "searchP50": 12,
+   "categoryP50": 10.900000000372529,
+   "clickP50": 15.599999999627471,
+   "wheelBlankFrames": 0,
+   "wheelLongFrames": 0,
+   "wheelLongFramesMax": 0,
+   "failures": 0,
+   "pageErrors": 0,
+   "endGcPssKiB": 95153,
+   "startGcPssKiB": 73659,
+   "unforcedPeakPssKiB": 112474,
+   "endGcHeapBytes": 2962180
+  },
+  "desktop|hand-windowed-10000": {
+   "profile": "desktop",
+   "variant": "hand-windowed-10000",
+   "sessions": 5,
+   "searchP95": 21.299999998882413,
+   "categoryP95": 14.199999999254942,
+   "clickP95": 17.59999999962747,
+   "searchP50": 11.400000000372529,
+   "categoryP50": 11.300000000745058,
+   "clickP50": 15.900000000372529,
+   "wheelBlankFrames": 0,
+   "wheelLongFrames": 0,
+   "wheelLongFramesMax": 0,
+   "failures": 0,
+   "pageErrors": 0,
+   "endGcPssKiB": 96485,
+   "startGcPssKiB": 73519,
+   "unforcedPeakPssKiB": 123566,
+   "endGcHeapBytes": 3698508
+  },
+  "desktop|hand-windowed-200": {
+   "profile": "desktop",
+   "variant": "hand-windowed-200",
+   "sessions": 5,
+   "searchP95": 23.700000001117587,
+   "categoryP95": 13.099999999627471,
+   "clickP95": 17.700000001117587,
+   "searchP50": 10.799999998882413,
+   "categoryP50": 10.199999999254942,
+   "clickP50": 15.799999998882413,
+   "wheelBlankFrames": 0,
+   "wheelLongFrames": 0,
+   "wheelLongFramesMax": 0,
+   "failures": 0,
+   "pageErrors": 0,
+   "endGcPssKiB": 93064,
+   "startGcPssKiB": 72710,
+   "unforcedPeakPssKiB": 107461,
+   "endGcHeapBytes": 2408496
+  }
+ }
+}

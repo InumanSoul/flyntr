@@ -1,0 +1,8698 @@
+{
+ "method": {
+  "seed": 20261216,
+  "bootstrapResamples": 2000,
+  "statistic": "median",
+  "ci": "percentile 95%",
+  "missing": "excluded and counted"
+ },
+ "summary": [
+  {
+   "profile": "desktop",
+   "variant": "blank",
+   "impl": "blank",
+   "strategy": null,
+   "label": null,
+   "size": null,
+   "metric": "clearCorrect",
+   "n": 0,
+   "missing": 20,
+   "median": null,
+   "p95": null,
+   "min": null,
+   "max": null,
+   "ci95": null
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-0",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 0,
+   "metric": "clearCorrect",
+   "n": 0,
+   "missing": 20,
+   "median": null,
+   "p95": null,
+   "min": null,
+   "max": null,
+   "ci95": null
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-0",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 0,
+   "metric": "clearCorrect",
+   "n": 0,
+   "missing": 20,
+   "median": null,
+   "p95": null,
+   "min": null,
+   "max": null,
+   "ci95": null
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-200",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 200,
+   "metric": "clearCorrect",
+   "n": 20,
+   "missing": 0,
+   "median": 1,
+   "p95": 1,
+   "min": 1,
+   "max": 1,
+   "ci95": [
+    1,
+    1
+   ],
+   "diffVsHandC": 0,
+   "diffVsHandCci95": [
+    0,
+    0
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-200",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 200,
+   "metric": "clearCorrect",
+   "n": 20,
+   "missing": 0,
+   "median": 1,
+   "p95": 1,
+   "min": 1,
+   "max": 1,
+   "ci95": [
+    1,
+    1
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-1000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 1000,
+   "metric": "clearCorrect",
+   "n": 20,
+   "missing": 0,
+   "median": 1,
+   "p95": 1,
+   "min": 1,
+   "max": 1,
+   "ci95": [
+    1,
+    1
+   ],
+   "diffVsHandC": 0,
+   "diffVsHandCci95": [
+    0,
+    0
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-1000",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 1000,
+   "metric": "clearCorrect",
+   "n": 20,
+   "missing": 0,
+   "median": 1,
+   "p95": 1,
+   "min": 1,
+   "max": 1,
+   "ci95": [
+    1,
+    1
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-5000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 5000,
+   "metric": "clearCorrect",
+   "n": 20,
+   "missing": 0,
+   "median": 1,
+   "p95": 1,
+   "min": 1,
+   "max": 1,
+   "ci95": [
+    1,
+    1
+   ],
+   "diffVsHandC": 0,
+   "diffVsHandCci95": [
+    0,
+    0
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-5000",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 5000,
+   "metric": "clearCorrect",
+   "n": 20,
+   "missing": 0,
+   "median": 1,
+   "p95": 1,
+   "min": 1,
+   "max": 1,
+   "ci95": [
+    1,
+    1
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-10000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 10000,
+   "metric": "clearCorrect",
+   "n": 20,
+   "missing": 0,
+   "median": 1,
+   "p95": 1,
+   "min": 1,
+   "max": 1,
+   "ci95": [
+    1,
+    1
+   ],
+   "diffVsHandC": 0,
+   "diffVsHandCci95": [
+    0,
+    0
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-10000",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 10000,
+   "metric": "clearCorrect",
+   "n": 20,
+   "missing": 0,
+   "median": 1,
+   "p95": 1,
+   "min": 1,
+   "max": 1,
+   "ci95": [
+    1,
+    1
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "blank",
+   "impl": "blank",
+   "strategy": null,
+   "label": null,
+   "size": null,
+   "metric": "clearLayoutMs",
+   "n": 0,
+   "missing": 20,
+   "median": null,
+   "p95": null,
+   "min": null,
+   "max": null,
+   "ci95": null
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-0",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 0,
+   "metric": "clearLayoutMs",
+   "n": 0,
+   "missing": 20,
+   "median": null,
+   "p95": null,
+   "min": null,
+   "max": null,
+   "ci95": null
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-0",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 0,
+   "metric": "clearLayoutMs",
+   "n": 0,
+   "missing": 20,
+   "median": null,
+   "p95": null,
+   "min": null,
+   "max": null,
+   "ci95": null
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-200",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 200,
+   "metric": "clearLayoutMs",
+   "n": 20,
+   "missing": 0,
+   "median": 0.8510000000000006,
+   "p95": 1.1800000000000002,
+   "min": 0.7329999999999993,
+   "max": 1.1979999999999995,
+   "ci95": [
+    0.7704999999999991,
+    0.9130000000000005
+   ],
+   "diffVsHandC": 0.022500000000000187,
+   "diffVsHandCci95": [
+    -0.10849999999999937,
+    0.10050000000000014
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-200",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 200,
+   "metric": "clearLayoutMs",
+   "n": 20,
+   "missing": 0,
+   "median": 0.8285000000000005,
+   "p95": 1.1549999999999998,
+   "min": 0.6890000000000004,
+   "max": 1.3549999999999995,
+   "ci95": [
+    0.7834999999999999,
+    0.9475
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-1000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 1000,
+   "metric": "clearLayoutMs",
+   "n": 20,
+   "missing": 0,
+   "median": 0.9164999999999995,
+   "p95": 1.2219999999999995,
+   "min": 0.7060000000000001,
+   "max": 1.2699999999999994,
+   "ci95": [
+    0.8100000000000002,
+    1.005
+   ],
+   "diffVsHandC": -0.059000000000000496,
+   "diffVsHandCci95": [
+    -0.22049999999999947,
+    0.0680000000000005
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-1000",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 1000,
+   "metric": "clearLayoutMs",
+   "n": 20,
+   "missing": 0,
+   "median": 0.9755,
+   "p95": 1.164000000000001,
+   "min": 0.6250000000000006,
+   "max": 1.2970000000000008,
+   "ci95": [
+    0.8754999999999997,
+    1.0835
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-5000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 5000,
+   "metric": "clearLayoutMs",
+   "n": 20,
+   "missing": 0,
+   "median": 0.8975000000000005,
+   "p95": 1.089000000000001,
+   "min": 0.7669999999999999,
+   "max": 1.2509999999999994,
+   "ci95": [
+    0.8535000000000001,
+    0.9730000000000008
+   ],
+   "diffVsHandC": 0.06500000000000028,
+   "diffVsHandCci95": [
+    -0.048000000000000265,
+    0.15250000000000052
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-5000",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 5000,
+   "metric": "clearLayoutMs",
+   "n": 20,
+   "missing": 0,
+   "median": 0.8325000000000002,
+   "p95": 1.1720000000000004,
+   "min": 0.66,
+   "max": 1.3909999999999998,
+   "ci95": [
+    0.7955000000000004,
+    0.9339999999999999
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-10000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 10000,
+   "metric": "clearLayoutMs",
+   "n": 20,
+   "missing": 0,
+   "median": 0.8665,
+   "p95": 1.2270000000000003,
+   "min": 0.7000000000000001,
+   "max": 1.8239999999999996,
+   "ci95": [
+    0.817,
+    0.9269999999999992
+   ],
+   "diffVsHandC": -0.12050000000000005,
+   "diffVsHandCci95": [
+    -0.2380000000000002,
+    0.0034999999999993925
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-10000",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 10000,
+   "metric": "clearLayoutMs",
+   "n": 20,
+   "missing": 0,
+   "median": 0.9870000000000001,
+   "p95": 1.223,
+   "min": 0.722,
+   "max": 1.2910000000000004,
+   "ci95": [
+    0.8879999999999999,
+    1.0790000000000006
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "blank",
+   "impl": "blank",
+   "strategy": null,
+   "label": null,
+   "size": null,
+   "metric": "clearMs",
+   "n": 0,
+   "missing": 20,
+   "median": null,
+   "p95": null,
+   "min": null,
+   "max": null,
+   "ci95": null
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-0",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 0,
+   "metric": "clearMs",
+   "n": 0,
+   "missing": 20,
+   "median": null,
+   "p95": null,
+   "min": null,
+   "max": null,
+   "ci95": null
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-0",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 0,
+   "metric": "clearMs",
+   "n": 0,
+   "missing": 20,
+   "median": null,
+   "p95": null,
+   "min": null,
+   "max": null,
+   "ci95": null
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-200",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 200,
+   "metric": "clearMs",
+   "n": 20,
+   "missing": 0,
+   "median": 28.049999999813735,
+   "p95": 29.59999999962747,
+   "min": 26.299999998882413,
+   "max": 29.700000001117587,
+   "ci95": [
+    27.100000000558794,
+    28.850000000558794
+   ],
+   "diffVsHandC": -0.4000000013038516,
+   "diffVsHandCci95": [
+    -1.599999999627471,
+    0.6000000014901161
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-200",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 200,
+   "metric": "clearMs",
+   "n": 20,
+   "missing": 0,
+   "median": 28.450000001117587,
+   "p95": 29.5,
+   "min": 26.299999998882413,
+   "max": 29.699999999254942,
+   "ci95": [
+    27.90000000037253,
+    29.09999999962747
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-1000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 1000,
+   "metric": "clearMs",
+   "n": 20,
+   "missing": 0,
+   "median": 28.049999999813735,
+   "p95": 29.40000000037253,
+   "min": 26.09999999962747,
+   "max": 29.699999999254942,
+   "ci95": [
+    27.199999999254942,
+    28.700000000186265
+   ],
+   "diffVsHandC": -0.25,
+   "diffVsHandCci95": [
+    -1.200000001117587,
+    0.9000000013038516
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-1000",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 1000,
+   "metric": "clearMs",
+   "n": 20,
+   "missing": 0,
+   "median": 28.299999999813735,
+   "p95": 29.600000001490116,
+   "min": 25.09999999962747,
+   "max": 29.699999999254942,
+   "ci95": [
+    27.40000000037253,
+    28.59999999962747
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-5000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 5000,
+   "metric": "clearMs",
+   "n": 20,
+   "missing": 0,
+   "median": 28.299999999813735,
+   "p95": 29.09999999962747,
+   "min": 26.40000000037253,
+   "max": 29.40000000037253,
+   "ci95": [
+    27.700000000186265,
+    28.65000000037253
+   ],
+   "diffVsHandC": -0.14999999944120646,
+   "diffVsHandCci95": [
+    -1.150000000372529,
+    1.050000000745058
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-5000",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 5000,
+   "metric": "clearMs",
+   "n": 20,
+   "missing": 0,
+   "median": 28.449999999254942,
+   "p95": 29.699999999254942,
+   "min": 26.09999999962747,
+   "max": 29.90000000037253,
+   "ci95": [
+    27.40000000037253,
+    29.299999999813735
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-10000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 10000,
+   "metric": "clearMs",
+   "n": 20,
+   "missing": 0,
+   "median": 28.549999999813735,
+   "p95": 29.40000000037253,
+   "min": 26.299999998882413,
+   "max": 29.40000000037253,
+   "ci95": [
+    28.149999999441206,
+    28.84999999962747
+   ],
+   "diffVsHandC": 0.39999999944120646,
+   "diffVsHandCci95": [
+    -0.25,
+    0.8999999994412065
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-10000",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 10000,
+   "metric": "clearMs",
+   "n": 20,
+   "missing": 0,
+   "median": 28.15000000037253,
+   "p95": 29.5,
+   "min": 22.300000000745058,
+   "max": 29.700000001117587,
+   "ci95": [
+    27.700000000186265,
+    28.700000000186265
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "blank",
+   "impl": "blank",
+   "strategy": null,
+   "label": null,
+   "size": null,
+   "metric": "clearScriptMs",
+   "n": 0,
+   "missing": 20,
+   "median": null,
+   "p95": null,
+   "min": null,
+   "max": null,
+   "ci95": null
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-0",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 0,
+   "metric": "clearScriptMs",
+   "n": 0,
+   "missing": 20,
+   "median": null,
+   "p95": null,
+   "min": null,
+   "max": null,
+   "ci95": null
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-0",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 0,
+   "metric": "clearScriptMs",
+   "n": 0,
+   "missing": 20,
+   "median": null,
+   "p95": null,
+   "min": null,
+   "max": null,
+   "ci95": null
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-200",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 200,
+   "metric": "clearScriptMs",
+   "n": 20,
+   "missing": 0,
+   "median": 0.44050000000000034,
+   "p95": 0.6169999999999995,
+   "min": 0.3300000000000004,
+   "max": 0.6579999999999997,
+   "ci95": [
+    0.40499999999999997,
+    0.5005000000000005
+   ],
+   "diffVsHandC": -0.017500000000000182,
+   "diffVsHandCci95": [
+    -0.09600000000000064,
+    0.06600000000000011
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-200",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 200,
+   "metric": "clearScriptMs",
+   "n": 20,
+   "missing": 0,
+   "median": 0.4580000000000005,
+   "p95": 0.581,
+   "min": 0.3590000000000004,
+   "max": 0.6319999999999998,
+   "ci95": [
+    0.4035000000000002,
+    0.5270000000000006
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-1000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 1000,
+   "metric": "clearScriptMs",
+   "n": 20,
+   "missing": 0,
+   "median": 0.4814999999999997,
+   "p95": 0.6169999999999995,
+   "min": 0.33900000000000075,
+   "max": 0.6960000000000004,
+   "ci95": [
+    0.4289999999999997,
+    0.5340000000000003
+   ],
+   "diffVsHandC": -0.08250000000000013,
+   "diffVsHandCci95": [
+    -0.16900000000000026,
+    0.01700000000000046
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-1000",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 1000,
+   "metric": "clearScriptMs",
+   "n": 20,
+   "missing": 0,
+   "median": 0.5639999999999998,
+   "p95": 0.6899999999999996,
+   "min": 0.37500000000000033,
+   "max": 0.7239999999999999,
+   "ci95": [
+    0.4879999999999997,
+    0.6305000000000005
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-5000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 5000,
+   "metric": "clearScriptMs",
+   "n": 20,
+   "missing": 0,
+   "median": 0.49949999999999994,
+   "p95": 0.7089999999999995,
+   "min": 0.40699999999999936,
+   "max": 0.7289999999999988,
+   "ci95": [
+    0.45750000000000046,
+    0.5834999999999998
+   ],
+   "diffVsHandC": 0.0030000000000003912,
+   "diffVsHandCci95": [
+    -0.08799999999999858,
+    0.07850000000000135
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-5000",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 5000,
+   "metric": "clearScriptMs",
+   "n": 20,
+   "missing": 0,
+   "median": 0.49649999999999955,
+   "p95": 0.7079999999999994,
+   "min": 0.4169999999999998,
+   "max": 0.9030000000000001,
+   "ci95": [
+    0.4614999999999997,
+    0.5634999999999998
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-10000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 10000,
+   "metric": "clearScriptMs",
+   "n": 20,
+   "missing": 0,
+   "median": 0.48250000000000115,
+   "p95": 0.6700000000000005,
+   "min": 0.3620000000000012,
+   "max": 0.7349999999999995,
+   "ci95": [
+    0.4699999999999999,
+    0.5309999999999994
+   ],
+   "diffVsHandC": -0.177499999999998,
+   "diffVsHandCci95": [
+    -0.249000000000001,
+    -0.07749999999999946
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-10000",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 10000,
+   "metric": "clearScriptMs",
+   "n": 20,
+   "missing": 0,
+   "median": 0.6599999999999991,
+   "p95": 0.837000000000001,
+   "min": 0.4590000000000011,
+   "max": 0.8479999999999998,
+   "ci95": [
+    0.5734999999999993,
+    0.725
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "blank",
+   "impl": "blank",
+   "strategy": null,
+   "label": null,
+   "size": null,
+   "metric": "clearTaskMs",
+   "n": 0,
+   "missing": 20,
+   "median": null,
+   "p95": null,
+   "min": null,
+   "max": null,
+   "ci95": null
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-0",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 0,
+   "metric": "clearTaskMs",
+   "n": 0,
+   "missing": 20,
+   "median": null,
+   "p95": null,
+   "min": null,
+   "max": null,
+   "ci95": null
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-0",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 0,
+   "metric": "clearTaskMs",
+   "n": 0,
+   "missing": 20,
+   "median": null,
+   "p95": null,
+   "min": null,
+   "max": null,
+   "ci95": null
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-200",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 200,
+   "metric": "clearTaskMs",
+   "n": 20,
+   "missing": 0,
+   "median": 3.139000000000003,
+   "p95": 3.806999999999991,
+   "min": 2.4199999999999986,
+   "max": 4.4140000000000015,
+   "ci95": [
+    2.749499999999995,
+    3.461499999999999
+   ],
+   "diffVsHandC": 0.13000000000000522,
+   "diffVsHandCci95": [
+    -0.49599999999998934,
+    0.5830000000000002
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-200",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 200,
+   "metric": "clearTaskMs",
+   "n": 20,
+   "missing": 0,
+   "median": 3.0089999999999977,
+   "p95": 3.8529999999999953,
+   "min": 2.4130000000000056,
+   "max": 3.8949999999999956,
+   "ci95": [
+    2.803999999999994,
+    3.4624999999999932
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-1000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 1000,
+   "metric": "clearTaskMs",
+   "n": 20,
+   "missing": 0,
+   "median": 3.3234999999999966,
+   "p95": 3.959000000000004,
+   "min": 2.607000000000005,
+   "max": 4.071999999999999,
+   "ci95": [
+    2.9735000000000005,
+    3.5635000000000043
+   ],
+   "diffVsHandC": -0.33800000000000185,
+   "diffVsHandCci95": [
+    -0.6975000000000069,
+    0.13050000000000894
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-1000",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 1000,
+   "metric": "clearTaskMs",
+   "n": 20,
+   "missing": 0,
+   "median": 3.6614999999999984,
+   "p95": 4.166000000000003,
+   "min": 2.4949999999999974,
+   "max": 5.0089999999999995,
+   "ci95": [
+    3.292499999999997,
+    3.811999999999996
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-5000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 5000,
+   "metric": "clearTaskMs",
+   "n": 20,
+   "missing": 0,
+   "median": 3.476,
+   "p95": 4.138000000000003,
+   "min": 2.791999999999996,
+   "max": 4.5690000000000035,
+   "ci95": [
+    3.2604999999999924,
+    3.6315000000000097
+   ],
+   "diffVsHandC": -0.22300000000000786,
+   "diffVsHandCci95": [
+    -0.5275000000000074,
+    0.18200000000001548
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-5000",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 5000,
+   "metric": "clearTaskMs",
+   "n": 20,
+   "missing": 0,
+   "median": 3.699000000000008,
+   "p95": 4.710000000000006,
+   "min": 2.939000000000004,
+   "max": 5.401000000000003,
+   "ci95": [
+    3.374499999999996,
+    3.8255000000000026
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-10000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 10000,
+   "metric": "clearTaskMs",
+   "n": 20,
+   "missing": 0,
+   "median": 3.187499999999996,
+   "p95": 4.272999999999999,
+   "min": 2.5499999999999967,
+   "max": 5.384,
+   "ci95": [
+    3.0454999999999997,
+    3.530499999999999
+   ],
+   "diffVsHandC": -0.5855000000000028,
+   "diffVsHandCci95": [
+    -0.9154999999999927,
+    -0.043500000000008754
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-10000",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 10000,
+   "metric": "clearTaskMs",
+   "n": 20,
+   "missing": 0,
+   "median": 3.772999999999999,
+   "p95": 4.484000000000002,
+   "min": 2.8019999999999987,
+   "max": 4.862000000000005,
+   "ci95": [
+    3.2445000000000044,
+    4.089999999999996
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "blank",
+   "impl": "blank",
+   "strategy": null,
+   "label": null,
+   "size": null,
+   "metric": "documents",
+   "n": 20,
+   "missing": 0,
+   "median": 4,
+   "p95": 4,
+   "min": 4,
+   "max": 4,
+   "ci95": [
+    4,
+    4
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-0",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 0,
+   "metric": "documents",
+   "n": 20,
+   "missing": 0,
+   "median": 4,
+   "p95": 4,
+   "min": 4,
+   "max": 4,
+   "ci95": [
+    4,
+    4
+   ],
+   "diffVsHandC": 0,
+   "diffVsHandCci95": [
+    0,
+    0
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-0",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 0,
+   "metric": "documents",
+   "n": 20,
+   "missing": 0,
+   "median": 4,
+   "p95": 4,
+   "min": 4,
+   "max": 4,
+   "ci95": [
+    4,
+    4
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-200",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 200,
+   "metric": "documents",
+   "n": 20,
+   "missing": 0,
+   "median": 4,
+   "p95": 4,
+   "min": 4,
+   "max": 4,
+   "ci95": [
+    4,
+    4
+   ],
+   "diffVsHandC": 0,
+   "diffVsHandCci95": [
+    0,
+    0
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-200",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 200,
+   "metric": "documents",
+   "n": 20,
+   "missing": 0,
+   "median": 4,
+   "p95": 4,
+   "min": 4,
+   "max": 4,
+   "ci95": [
+    4,
+    4
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-1000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 1000,
+   "metric": "documents",
+   "n": 20,
+   "missing": 0,
+   "median": 4,
+   "p95": 4,
+   "min": 4,
+   "max": 4,
+   "ci95": [
+    4,
+    4
+   ],
+   "diffVsHandC": 0,
+   "diffVsHandCci95": [
+    0,
+    0
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-1000",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 1000,
+   "metric": "documents",
+   "n": 20,
+   "missing": 0,
+   "median": 4,
+   "p95": 4,
+   "min": 4,
+   "max": 4,
+   "ci95": [
+    4,
+    4
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-5000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 5000,
+   "metric": "documents",
+   "n": 20,
+   "missing": 0,
+   "median": 4,
+   "p95": 4,
+   "min": 4,
+   "max": 4,
+   "ci95": [
+    4,
+    4
+   ],
+   "diffVsHandC": 0,
+   "diffVsHandCci95": [
+    0,
+    0
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-5000",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 5000,
+   "metric": "documents",
+   "n": 20,
+   "missing": 0,
+   "median": 4,
+   "p95": 4,
+   "min": 4,
+   "max": 4,
+   "ci95": [
+    4,
+    4
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-10000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 10000,
+   "metric": "documents",
+   "n": 20,
+   "missing": 0,
+   "median": 4,
+   "p95": 4,
+   "min": 4,
+   "max": 4,
+   "ci95": [
+    4,
+    4
+   ],
+   "diffVsHandC": 0,
+   "diffVsHandCci95": [
+    0,
+    0
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-10000",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 10000,
+   "metric": "documents",
+   "n": 20,
+   "missing": 0,
+   "median": 4,
+   "p95": 4,
+   "min": 4,
+   "max": 4,
+   "ci95": [
+    4,
+    4
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "blank",
+   "impl": "blank",
+   "strategy": null,
+   "label": null,
+   "size": null,
+   "metric": "domContentLoadedMs",
+   "n": 20,
+   "missing": 0,
+   "median": 11.849999999627471,
+   "p95": 14,
+   "min": 9.699999999254942,
+   "max": 16,
+   "ci95": [
+    11.050000000745058,
+    12.300000000745058
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-0",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 0,
+   "metric": "domContentLoadedMs",
+   "n": 20,
+   "missing": 0,
+   "median": 24.149999999441206,
+   "p95": 28.40000000037253,
+   "min": 20.09999999962747,
+   "max": 28.59999999962747,
+   "ci95": [
+    23.100000000558794,
+    25.700000000186265
+   ],
+   "diffVsHandC": -0.35000000055879354,
+   "diffVsHandCci95": [
+    -1.5499999998137355,
+    2.3999999994412065
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-0",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 0,
+   "metric": "domContentLoadedMs",
+   "n": 20,
+   "missing": 0,
+   "median": 24.5,
+   "p95": 30.600000001490116,
+   "min": 18.199999999254942,
+   "max": 32.29999999888241,
+   "ci95": [
+    22.600000000558794,
+    25.40000000037253
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-200",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 200,
+   "metric": "domContentLoadedMs",
+   "n": 20,
+   "missing": 0,
+   "median": 27.350000000558794,
+   "p95": 32.09999999962747,
+   "min": 22.399999998509884,
+   "max": 33.19999999925494,
+   "ci95": [
+    25.300000000745058,
+    28.34999999962747
+   ],
+   "diffVsHandC": -1.8499999986961484,
+   "diffVsHandCci95": [
+    -5.300000000745058,
+    0.14999999944120646
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-200",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 200,
+   "metric": "domContentLoadedMs",
+   "n": 20,
+   "missing": 0,
+   "median": 29.199999999254942,
+   "p95": 33.79999999888241,
+   "min": 22,
+   "max": 35.5,
+   "ci95": [
+    27.5,
+    32.00000000093132
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-1000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 1000,
+   "metric": "domContentLoadedMs",
+   "n": 20,
+   "missing": 0,
+   "median": 26.649999999441206,
+   "p95": 33.30000000074506,
+   "min": 24.300000000745058,
+   "max": 34.59999999962747,
+   "ci95": [
+    25.749999999068677,
+    29.25
+   ],
+   "diffVsHandC": -3.2000000001862645,
+   "diffVsHandCci95": [
+    -6.599999999627471,
+    0.15000000037252903
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-1000",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 1000,
+   "metric": "domContentLoadedMs",
+   "n": 20,
+   "missing": 0,
+   "median": 29.84999999962747,
+   "p95": 38.20000000111759,
+   "min": 23.09999999962747,
+   "max": 40.70000000111759,
+   "ci95": [
+    28.299999999813735,
+    33.049999999813735
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-5000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 5000,
+   "metric": "domContentLoadedMs",
+   "n": 20,
+   "missing": 0,
+   "median": 33.450000000186265,
+   "p95": 38.90000000037253,
+   "min": 25.09999999962747,
+   "max": 44.40000000037253,
+   "ci95": [
+    30.800000000745058,
+    35.700000000186265
+   ],
+   "diffVsHandC": 2.900000000372529,
+   "diffVsHandCci95": [
+    -0.30000000074505806,
+    5.8999999994412065
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-5000",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 5000,
+   "metric": "domContentLoadedMs",
+   "n": 20,
+   "missing": 0,
+   "median": 30.549999999813735,
+   "p95": 34.19999999925494,
+   "min": 26.09999999962747,
+   "max": 36.19999999925494,
+   "ci95": [
+    27.75,
+    31.59999999962747
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-10000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 10000,
+   "metric": "domContentLoadedMs",
+   "n": 20,
+   "missing": 0,
+   "median": 39.20000000111759,
+   "p95": 50.5,
+   "min": 35.100000001490116,
+   "max": 56.59999999962747,
+   "ci95": [
+    37.700000000186265,
+    41.14999999944121
+   ],
+   "diffVsHandC": -0.6499999985098839,
+   "diffVsHandCci95": [
+    -2.5,
+    3.0499999998137355
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-10000",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 10000,
+   "metric": "domContentLoadedMs",
+   "n": 20,
+   "missing": 0,
+   "median": 39.84999999962747,
+   "p95": 48.20000000111759,
+   "min": 32.899999998509884,
+   "max": 52.70000000111759,
+   "ci95": [
+    36.950000000186265,
+    40.799999999813735
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "blank",
+   "impl": "blank",
+   "strategy": null,
+   "label": null,
+   "size": null,
+   "metric": "domNodes",
+   "n": 20,
+   "missing": 0,
+   "median": 21,
+   "p95": 21,
+   "min": 21,
+   "max": 21,
+   "ci95": [
+    21,
+    21
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-0",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 0,
+   "metric": "domNodes",
+   "n": 20,
+   "missing": 0,
+   "median": 193,
+   "p95": 193,
+   "min": 193,
+   "max": 193,
+   "ci95": [
+    193,
+    193
+   ],
+   "diffVsHandC": 0,
+   "diffVsHandCci95": [
+    0,
+    0
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-0",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 0,
+   "metric": "domNodes",
+   "n": 20,
+   "missing": 0,
+   "median": 193,
+   "p95": 193,
+   "min": 193,
+   "max": 193,
+   "ci95": [
+    193,
+    193
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-200",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 200,
+   "metric": "domNodes",
+   "n": 20,
+   "missing": 0,
+   "median": 377,
+   "p95": 392,
+   "min": 377,
+   "max": 392,
+   "ci95": [
+    377,
+    377
+   ],
+   "diffVsHandC": 0,
+   "diffVsHandCci95": [
+    0,
+    0
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-200",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 200,
+   "metric": "domNodes",
+   "n": 20,
+   "missing": 0,
+   "median": 377,
+   "p95": 392,
+   "min": 377,
+   "max": 392,
+   "ci95": [
+    377,
+    377
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-1000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 1000,
+   "metric": "domNodes",
+   "n": 20,
+   "missing": 0,
+   "median": 377,
+   "p95": 392,
+   "min": 377,
+   "max": 392,
+   "ci95": [
+    377,
+    377
+   ],
+   "diffVsHandC": 0,
+   "diffVsHandCci95": [
+    0,
+    0
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-1000",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 1000,
+   "metric": "domNodes",
+   "n": 20,
+   "missing": 0,
+   "median": 377,
+   "p95": 377,
+   "min": 377,
+   "max": 392,
+   "ci95": [
+    377,
+    377
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-5000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 5000,
+   "metric": "domNodes",
+   "n": 20,
+   "missing": 0,
+   "median": 377,
+   "p95": 377,
+   "min": 377,
+   "max": 392,
+   "ci95": [
+    377,
+    377
+   ],
+   "diffVsHandC": 0,
+   "diffVsHandCci95": [
+    0,
+    0
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-5000",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 5000,
+   "metric": "domNodes",
+   "n": 20,
+   "missing": 0,
+   "median": 377,
+   "p95": 377,
+   "min": 377,
+   "max": 377,
+   "ci95": [
+    377,
+    377
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-10000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 10000,
+   "metric": "domNodes",
+   "n": 20,
+   "missing": 0,
+   "median": 377,
+   "p95": 377,
+   "min": 377,
+   "max": 377,
+   "ci95": [
+    377,
+    377
+   ],
+   "diffVsHandC": 0,
+   "diffVsHandCci95": [
+    0,
+    0
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-10000",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 10000,
+   "metric": "domNodes",
+   "n": 20,
+   "missing": 0,
+   "median": 377,
+   "p95": 377,
+   "min": 377,
+   "max": 377,
+   "ci95": [
+    377,
+    377
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "blank",
+   "impl": "blank",
+   "strategy": null,
+   "label": null,
+   "size": null,
+   "metric": "elements",
+   "n": 20,
+   "missing": 0,
+   "median": 5,
+   "p95": 5,
+   "min": 5,
+   "max": 5,
+   "ci95": [
+    5,
+    5
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-0",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 0,
+   "metric": "elements",
+   "n": 20,
+   "missing": 0,
+   "median": 40,
+   "p95": 40,
+   "min": 40,
+   "max": 40,
+   "ci95": [
+    40,
+    40
+   ],
+   "diffVsHandC": 0,
+   "diffVsHandCci95": [
+    0,
+    0
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-0",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 0,
+   "metric": "elements",
+   "n": 20,
+   "missing": 0,
+   "median": 40,
+   "p95": 40,
+   "min": 40,
+   "max": 40,
+   "ci95": [
+    40,
+    40
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-200",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 200,
+   "metric": "elements",
+   "n": 20,
+   "missing": 0,
+   "median": 108,
+   "p95": 108,
+   "min": 108,
+   "max": 108,
+   "ci95": [
+    108,
+    108
+   ],
+   "diffVsHandC": 0,
+   "diffVsHandCci95": [
+    0,
+    0
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-200",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 200,
+   "metric": "elements",
+   "n": 20,
+   "missing": 0,
+   "median": 108,
+   "p95": 108,
+   "min": 108,
+   "max": 108,
+   "ci95": [
+    108,
+    108
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-1000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 1000,
+   "metric": "elements",
+   "n": 20,
+   "missing": 0,
+   "median": 108,
+   "p95": 108,
+   "min": 108,
+   "max": 108,
+   "ci95": [
+    108,
+    108
+   ],
+   "diffVsHandC": 0,
+   "diffVsHandCci95": [
+    0,
+    0
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-1000",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 1000,
+   "metric": "elements",
+   "n": 20,
+   "missing": 0,
+   "median": 108,
+   "p95": 108,
+   "min": 108,
+   "max": 108,
+   "ci95": [
+    108,
+    108
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-5000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 5000,
+   "metric": "elements",
+   "n": 20,
+   "missing": 0,
+   "median": 108,
+   "p95": 108,
+   "min": 108,
+   "max": 108,
+   "ci95": [
+    108,
+    108
+   ],
+   "diffVsHandC": 0,
+   "diffVsHandCci95": [
+    0,
+    0
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-5000",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 5000,
+   "metric": "elements",
+   "n": 20,
+   "missing": 0,
+   "median": 108,
+   "p95": 108,
+   "min": 108,
+   "max": 108,
+   "ci95": [
+    108,
+    108
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-10000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 10000,
+   "metric": "elements",
+   "n": 20,
+   "missing": 0,
+   "median": 108,
+   "p95": 108,
+   "min": 108,
+   "max": 108,
+   "ci95": [
+    108,
+    108
+   ],
+   "diffVsHandC": 0,
+   "diffVsHandCci95": [
+    0,
+    0
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-10000",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 10000,
+   "metric": "elements",
+   "n": 20,
+   "missing": 0,
+   "median": 108,
+   "p95": 108,
+   "min": 108,
+   "max": 108,
+   "ci95": [
+    108,
+    108
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "blank",
+   "impl": "blank",
+   "strategy": null,
+   "label": null,
+   "size": null,
+   "metric": "heapUsedAfterInteractionBytes",
+   "n": 20,
+   "missing": 0,
+   "median": 1175752,
+   "p95": 1175752,
+   "min": 1175740,
+   "max": 1175752,
+   "ci95": [
+    1175752,
+    1175752
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-0",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 0,
+   "metric": "heapUsedAfterInteractionBytes",
+   "n": 20,
+   "missing": 0,
+   "median": 1286672,
+   "p95": 1286672,
+   "min": 1286672,
+   "max": 1286672,
+   "ci95": [
+    1286672,
+    1286672
+   ],
+   "diffVsHandC": 3208,
+   "diffVsHandCci95": [
+    3208,
+    3208
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-0",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 0,
+   "metric": "heapUsedAfterInteractionBytes",
+   "n": 20,
+   "missing": 0,
+   "median": 1283464,
+   "p95": 1283464,
+   "min": 1283452,
+   "max": 1283464,
+   "ci95": [
+    1283464,
+    1283464
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-200",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 200,
+   "metric": "heapUsedAfterInteractionBytes",
+   "n": 20,
+   "missing": 0,
+   "median": 1415152,
+   "p95": 1415152,
+   "min": 1415152,
+   "max": 1415152,
+   "ci95": [
+    1415152,
+    1415152
+   ],
+   "diffVsHandC": -4272,
+   "diffVsHandCci95": [
+    -4272,
+    -4272
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-200",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 200,
+   "metric": "heapUsedAfterInteractionBytes",
+   "n": 20,
+   "missing": 0,
+   "median": 1419424,
+   "p95": 1419424,
+   "min": 1419412,
+   "max": 1419536,
+   "ci95": [
+    1419424,
+    1419424
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-1000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 1000,
+   "metric": "heapUsedAfterInteractionBytes",
+   "n": 20,
+   "missing": 0,
+   "median": 1504876,
+   "p95": 1504876,
+   "min": 1504864,
+   "max": 1504876,
+   "ci95": [
+    1504876,
+    1504876
+   ],
+   "diffVsHandC": -17244,
+   "diffVsHandCci95": [
+    -17244,
+    -17244
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-1000",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 1000,
+   "metric": "heapUsedAfterInteractionBytes",
+   "n": 20,
+   "missing": 0,
+   "median": 1522120,
+   "p95": 1522120,
+   "min": 1522108,
+   "max": 1522120,
+   "ci95": [
+    1522120,
+    1522120
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-5000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 5000,
+   "metric": "heapUsedAfterInteractionBytes",
+   "n": 20,
+   "missing": 0,
+   "median": 1969144,
+   "p95": 1969184,
+   "min": 1968672,
+   "max": 1969184,
+   "ci95": [
+    1969138,
+    1969144
+   ],
+   "diffVsHandC": -85162,
+   "diffVsHandCci95": [
+    -85174,
+    -85156
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-5000",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 5000,
+   "metric": "heapUsedAfterInteractionBytes",
+   "n": 20,
+   "missing": 0,
+   "median": 2054306,
+   "p95": 2054312,
+   "min": 2053992,
+   "max": 2054312,
+   "ci95": [
+    2054300,
+    2054312
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-10000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 10000,
+   "metric": "heapUsedAfterInteractionBytes",
+   "n": 20,
+   "missing": 0,
+   "median": 2548744,
+   "p95": 2548744,
+   "min": 2548732,
+   "max": 2548744,
+   "ci95": [
+    2548744,
+    2548744
+   ],
+   "diffVsHandC": -160532,
+   "diffVsHandCci95": [
+    -160532,
+    -160532
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-10000",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 10000,
+   "metric": "heapUsedAfterInteractionBytes",
+   "n": 20,
+   "missing": 0,
+   "median": 2709276,
+   "p95": 2709276,
+   "min": 2709264,
+   "max": 2709276,
+   "ci95": [
+    2709276,
+    2709276
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "blank",
+   "impl": "blank",
+   "strategy": null,
+   "label": null,
+   "size": null,
+   "metric": "heapUsedPostGcBytes",
+   "n": 20,
+   "missing": 0,
+   "median": 1175752,
+   "p95": 1175752,
+   "min": 1175740,
+   "max": 1175752,
+   "ci95": [
+    1175752,
+    1175752
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-0",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 0,
+   "metric": "heapUsedPostGcBytes",
+   "n": 20,
+   "missing": 0,
+   "median": 1286672,
+   "p95": 1286672,
+   "min": 1286672,
+   "max": 1286672,
+   "ci95": [
+    1286672,
+    1286672
+   ],
+   "diffVsHandC": 3208,
+   "diffVsHandCci95": [
+    3208,
+    3208
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-0",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 0,
+   "metric": "heapUsedPostGcBytes",
+   "n": 20,
+   "missing": 0,
+   "median": 1283464,
+   "p95": 1283464,
+   "min": 1283452,
+   "max": 1283464,
+   "ci95": [
+    1283464,
+    1283464
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-200",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 200,
+   "metric": "heapUsedPostGcBytes",
+   "n": 20,
+   "missing": 0,
+   "median": 1327240,
+   "p95": 1327240,
+   "min": 1327240,
+   "max": 1327240,
+   "ci95": [
+    1327240,
+    1327240
+   ],
+   "diffVsHandC": 10684,
+   "diffVsHandCci95": [
+    10684,
+    10684
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-200",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 200,
+   "metric": "heapUsedPostGcBytes",
+   "n": 20,
+   "missing": 0,
+   "median": 1316556,
+   "p95": 1316556,
+   "min": 1316544,
+   "max": 1316556,
+   "ci95": [
+    1316556,
+    1316556
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-1000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 1000,
+   "metric": "heapUsedPostGcBytes",
+   "n": 20,
+   "missing": 0,
+   "median": 1414940,
+   "p95": 1414940,
+   "min": 1414928,
+   "max": 1414940,
+   "ci95": [
+    1414940,
+    1414940
+   ],
+   "diffVsHandC": -1884,
+   "diffVsHandCci95": [
+    -1884,
+    -1884
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-1000",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 1000,
+   "metric": "heapUsedPostGcBytes",
+   "n": 20,
+   "missing": 0,
+   "median": 1416824,
+   "p95": 1416824,
+   "min": 1416812,
+   "max": 1416824,
+   "ci95": [
+    1416824,
+    1416824
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-5000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 5000,
+   "metric": "heapUsedPostGcBytes",
+   "n": 20,
+   "missing": 0,
+   "median": 1878710,
+   "p95": 1878716,
+   "min": 1878672,
+   "max": 1878716,
+   "ci95": [
+    1878684,
+    1878716
+   ],
+   "diffVsHandC": -66114,
+   "diffVsHandCci95": [
+    -66140,
+    -66108
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-5000",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 5000,
+   "metric": "heapUsedPostGcBytes",
+   "n": 20,
+   "missing": 0,
+   "median": 1944824,
+   "p95": 1944824,
+   "min": 1944812,
+   "max": 1944824,
+   "ci95": [
+    1944824,
+    1944824
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-10000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 10000,
+   "metric": "heapUsedPostGcBytes",
+   "n": 20,
+   "missing": 0,
+   "median": 2459276,
+   "p95": 2459276,
+   "min": 2459264,
+   "max": 2459276,
+   "ci95": [
+    2459276,
+    2459276
+   ],
+   "diffVsHandC": -145884,
+   "diffVsHandCci95": [
+    -145884,
+    -145884
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-10000",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 10000,
+   "metric": "heapUsedPostGcBytes",
+   "n": 20,
+   "missing": 0,
+   "median": 2605160,
+   "p95": 2605160,
+   "min": 2605148,
+   "max": 2605160,
+   "ci95": [
+    2605160,
+    2605160
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "blank",
+   "impl": "blank",
+   "strategy": null,
+   "label": null,
+   "size": null,
+   "metric": "jsListeners",
+   "n": 20,
+   "missing": 0,
+   "median": 13,
+   "p95": 13,
+   "min": 13,
+   "max": 13,
+   "ci95": [
+    13,
+    13
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-0",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 0,
+   "metric": "jsListeners",
+   "n": 20,
+   "missing": 0,
+   "median": 20,
+   "p95": 20,
+   "min": 20,
+   "max": 20,
+   "ci95": [
+    20,
+    20
+   ],
+   "diffVsHandC": 0,
+   "diffVsHandCci95": [
+    0,
+    0
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-0",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 0,
+   "metric": "jsListeners",
+   "n": 20,
+   "missing": 0,
+   "median": 20,
+   "p95": 20,
+   "min": 20,
+   "max": 20,
+   "ci95": [
+    20,
+    20
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-200",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 200,
+   "metric": "jsListeners",
+   "n": 20,
+   "missing": 0,
+   "median": 20,
+   "p95": 20,
+   "min": 20,
+   "max": 20,
+   "ci95": [
+    20,
+    20
+   ],
+   "diffVsHandC": 0,
+   "diffVsHandCci95": [
+    0,
+    0
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-200",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 200,
+   "metric": "jsListeners",
+   "n": 20,
+   "missing": 0,
+   "median": 20,
+   "p95": 20,
+   "min": 20,
+   "max": 20,
+   "ci95": [
+    20,
+    20
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-1000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 1000,
+   "metric": "jsListeners",
+   "n": 20,
+   "missing": 0,
+   "median": 20,
+   "p95": 20,
+   "min": 20,
+   "max": 20,
+   "ci95": [
+    20,
+    20
+   ],
+   "diffVsHandC": 0,
+   "diffVsHandCci95": [
+    0,
+    0
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-1000",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 1000,
+   "metric": "jsListeners",
+   "n": 20,
+   "missing": 0,
+   "median": 20,
+   "p95": 20,
+   "min": 20,
+   "max": 20,
+   "ci95": [
+    20,
+    20
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-5000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 5000,
+   "metric": "jsListeners",
+   "n": 20,
+   "missing": 0,
+   "median": 20,
+   "p95": 20,
+   "min": 20,
+   "max": 20,
+   "ci95": [
+    20,
+    20
+   ],
+   "diffVsHandC": 0,
+   "diffVsHandCci95": [
+    0,
+    0
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-5000",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 5000,
+   "metric": "jsListeners",
+   "n": 20,
+   "missing": 0,
+   "median": 20,
+   "p95": 20,
+   "min": 20,
+   "max": 20,
+   "ci95": [
+    20,
+    20
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-10000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 10000,
+   "metric": "jsListeners",
+   "n": 20,
+   "missing": 0,
+   "median": 20,
+   "p95": 20,
+   "min": 20,
+   "max": 20,
+   "ci95": [
+    20,
+    20
+   ],
+   "diffVsHandC": 0,
+   "diffVsHandCci95": [
+    0,
+    0
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-10000",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 10000,
+   "metric": "jsListeners",
+   "n": 20,
+   "missing": 0,
+   "median": 20,
+   "p95": 20,
+   "min": 20,
+   "max": 20,
+   "ci95": [
+    20,
+    20
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "blank",
+   "impl": "blank",
+   "strategy": null,
+   "label": null,
+   "size": null,
+   "metric": "layoutMs",
+   "n": 20,
+   "missing": 0,
+   "median": 0.059,
+   "p95": 0.102,
+   "min": 0.041999999999999996,
+   "max": 0.104,
+   "ci95": [
+    0.053,
+    0.067
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-0",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 0,
+   "metric": "layoutMs",
+   "n": 20,
+   "missing": 0,
+   "median": 2.1185,
+   "p95": 2.827,
+   "min": 1.758,
+   "max": 3.0660000000000003,
+   "ci95": [
+    2.003,
+    2.3415
+   ],
+   "diffVsHandC": -0.15399999999999991,
+   "diffVsHandCci95": [
+    -0.6239999999999997,
+    0.1609999999999996
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-0",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 0,
+   "metric": "layoutMs",
+   "n": 20,
+   "missing": 0,
+   "median": 2.2725,
+   "p95": 3.797,
+   "min": 1.683,
+   "max": 4.811,
+   "ci95": [
+    2.013,
+    2.834
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-200",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 200,
+   "metric": "layoutMs",
+   "n": 20,
+   "missing": 0,
+   "median": 4.4915,
+   "p95": 8.98,
+   "min": 3.408,
+   "max": 10.312999999999999,
+   "ci95": [
+    4.1305,
+    5.1015
+   ],
+   "diffVsHandC": -0.4919999999999991,
+   "diffVsHandCci95": [
+    -1.1025,
+    0.43299999999999983
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-200",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 200,
+   "metric": "layoutMs",
+   "n": 20,
+   "missing": 0,
+   "median": 4.983499999999999,
+   "p95": 10.177,
+   "min": 3.453,
+   "max": 10.427999999999999,
+   "ci95": [
+    4.4375,
+    5.3985
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-1000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 1000,
+   "metric": "layoutMs",
+   "n": 20,
+   "missing": 0,
+   "median": 4.524,
+   "p95": 8.779,
+   "min": 3.714,
+   "max": 10.408000000000001,
+   "ci95": [
+    4.0115,
+    5.003
+   ],
+   "diffVsHandC": -0.29800000000000004,
+   "diffVsHandCci95": [
+    -1.392500000000001,
+    0.2785000000000002
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-1000",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 1000,
+   "metric": "layoutMs",
+   "n": 20,
+   "missing": 0,
+   "median": 4.822,
+   "p95": 8.040000000000001,
+   "min": 4.0889999999999995,
+   "max": 8.418999999999999,
+   "ci95": [
+    4.554500000000001,
+    5.7395000000000005
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-5000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 5000,
+   "metric": "layoutMs",
+   "n": 20,
+   "missing": 0,
+   "median": 4.869999999999999,
+   "p95": 7.802,
+   "min": 3.9189999999999996,
+   "max": 8.486,
+   "ci95": [
+    4.4254999999999995,
+    5.218
+   ],
+   "diffVsHandC": 0.668499999999999,
+   "diffVsHandCci95": [
+    0.08499999999999996,
+    1.0465
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-5000",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 5000,
+   "metric": "layoutMs",
+   "n": 20,
+   "missing": 0,
+   "median": 4.2015,
+   "p95": 5.721,
+   "min": 3.5860000000000003,
+   "max": 7.672,
+   "ci95": [
+    4.032,
+    4.625
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-10000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 10000,
+   "metric": "layoutMs",
+   "n": 20,
+   "missing": 0,
+   "median": 4.159,
+   "p95": 6.563000000000001,
+   "min": 3.624,
+   "max": 7.409,
+   "ci95": [
+    4.082000000000001,
+    4.741
+   ],
+   "diffVsHandC": -0.3460000000000001,
+   "diffVsHandCci95": [
+    -0.9590000000000005,
+    0.3185000000000002
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-10000",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 10000,
+   "metric": "layoutMs",
+   "n": 20,
+   "missing": 0,
+   "median": 4.505,
+   "p95": 5.587,
+   "min": 3.527,
+   "max": 5.8,
+   "ci95": [
+    4.197,
+    5.1385
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "blank",
+   "impl": "blank",
+   "strategy": null,
+   "label": null,
+   "size": null,
+   "metric": "lcpMs",
+   "n": 0,
+   "missing": 20,
+   "median": null,
+   "p95": null,
+   "min": null,
+   "max": null,
+   "ci95": null
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-0",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 0,
+   "metric": "lcpMs",
+   "n": 20,
+   "missing": 0,
+   "median": 40,
+   "p95": 48,
+   "min": 28,
+   "max": 48,
+   "ci95": [
+    36,
+    44
+   ],
+   "diffVsHandC": 4,
+   "diffVsHandCci95": [
+    -2,
+    8
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-0",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 0,
+   "metric": "lcpMs",
+   "n": 20,
+   "missing": 0,
+   "median": 36,
+   "p95": 44,
+   "min": 28,
+   "max": 48,
+   "ci95": [
+    32,
+    40
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-200",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 200,
+   "metric": "lcpMs",
+   "n": 20,
+   "missing": 0,
+   "median": 40,
+   "p95": 48,
+   "min": 32,
+   "max": 48,
+   "ci95": [
+    36,
+    44
+   ],
+   "diffVsHandC": -2,
+   "diffVsHandCci95": [
+    -8,
+    2
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-200",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 200,
+   "metric": "lcpMs",
+   "n": 20,
+   "missing": 0,
+   "median": 42,
+   "p95": 48,
+   "min": 36,
+   "max": 52,
+   "ci95": [
+    40,
+    46
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-1000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 1000,
+   "metric": "lcpMs",
+   "n": 20,
+   "missing": 0,
+   "median": 40,
+   "p95": 48,
+   "min": 32,
+   "max": 48,
+   "ci95": [
+    40,
+    44
+   ],
+   "diffVsHandC": -4,
+   "diffVsHandCci95": [
+    -6,
+    0
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-1000",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 1000,
+   "metric": "lcpMs",
+   "n": 20,
+   "missing": 0,
+   "median": 44,
+   "p95": 48,
+   "min": 32,
+   "max": 52,
+   "ci95": [
+    40,
+    46
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-5000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 5000,
+   "metric": "lcpMs",
+   "n": 20,
+   "missing": 0,
+   "median": 46,
+   "p95": 56,
+   "min": 36,
+   "max": 68,
+   "ci95": [
+    44,
+    48
+   ],
+   "diffVsHandC": 6,
+   "diffVsHandCci95": [
+    0,
+    8
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-5000",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 5000,
+   "metric": "lcpMs",
+   "n": 20,
+   "missing": 0,
+   "median": 40,
+   "p95": 48,
+   "min": 36,
+   "max": 48,
+   "ci95": [
+    40,
+    44
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-10000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 10000,
+   "metric": "lcpMs",
+   "n": 20,
+   "missing": 0,
+   "median": 52,
+   "p95": 64,
+   "min": 48,
+   "max": 76,
+   "ci95": [
+    52,
+    56
+   ],
+   "diffVsHandC": -4,
+   "diffVsHandCci95": [
+    -4,
+    4
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-10000",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 10000,
+   "metric": "lcpMs",
+   "n": 20,
+   "missing": 0,
+   "median": 56,
+   "p95": 68,
+   "min": 52,
+   "max": 92,
+   "ci95": [
+    52,
+    56
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "blank",
+   "impl": "blank",
+   "strategy": null,
+   "label": null,
+   "size": null,
+   "metric": "listItems",
+   "n": 20,
+   "missing": 0,
+   "median": 0,
+   "p95": 0,
+   "min": 0,
+   "max": 0,
+   "ci95": [
+    0,
+    0
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-0",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 0,
+   "metric": "listItems",
+   "n": 20,
+   "missing": 0,
+   "median": 0,
+   "p95": 0,
+   "min": 0,
+   "max": 0,
+   "ci95": [
+    0,
+    0
+   ],
+   "diffVsHandC": 0,
+   "diffVsHandCci95": [
+    0,
+    0
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-0",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 0,
+   "metric": "listItems",
+   "n": 20,
+   "missing": 0,
+   "median": 0,
+   "p95": 0,
+   "min": 0,
+   "max": 0,
+   "ci95": [
+    0,
+    0
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-200",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 200,
+   "metric": "listItems",
+   "n": 20,
+   "missing": 0,
+   "median": 12,
+   "p95": 12,
+   "min": 12,
+   "max": 12,
+   "ci95": [
+    12,
+    12
+   ],
+   "diffVsHandC": 0,
+   "diffVsHandCci95": [
+    0,
+    0
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-200",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 200,
+   "metric": "listItems",
+   "n": 20,
+   "missing": 0,
+   "median": 12,
+   "p95": 12,
+   "min": 12,
+   "max": 12,
+   "ci95": [
+    12,
+    12
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-1000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 1000,
+   "metric": "listItems",
+   "n": 20,
+   "missing": 0,
+   "median": 12,
+   "p95": 12,
+   "min": 12,
+   "max": 12,
+   "ci95": [
+    12,
+    12
+   ],
+   "diffVsHandC": 0,
+   "diffVsHandCci95": [
+    0,
+    0
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-1000",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 1000,
+   "metric": "listItems",
+   "n": 20,
+   "missing": 0,
+   "median": 12,
+   "p95": 12,
+   "min": 12,
+   "max": 12,
+   "ci95": [
+    12,
+    12
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-5000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 5000,
+   "metric": "listItems",
+   "n": 20,
+   "missing": 0,
+   "median": 12,
+   "p95": 12,
+   "min": 12,
+   "max": 12,
+   "ci95": [
+    12,
+    12
+   ],
+   "diffVsHandC": 0,
+   "diffVsHandCci95": [
+    0,
+    0
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-5000",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 5000,
+   "metric": "listItems",
+   "n": 20,
+   "missing": 0,
+   "median": 12,
+   "p95": 12,
+   "min": 12,
+   "max": 12,
+   "ci95": [
+    12,
+    12
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-10000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 10000,
+   "metric": "listItems",
+   "n": 20,
+   "missing": 0,
+   "median": 12,
+   "p95": 12,
+   "min": 12,
+   "max": 12,
+   "ci95": [
+    12,
+    12
+   ],
+   "diffVsHandC": 0,
+   "diffVsHandCci95": [
+    0,
+    0
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-10000",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 10000,
+   "metric": "listItems",
+   "n": 20,
+   "missing": 0,
+   "median": 12,
+   "p95": 12,
+   "min": 12,
+   "max": 12,
+   "ci95": [
+    12,
+    12
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "blank",
+   "impl": "blank",
+   "strategy": null,
+   "label": null,
+   "size": null,
+   "metric": "loadMs",
+   "n": 20,
+   "missing": 0,
+   "median": 12.149999999441206,
+   "p95": 14.299999998882413,
+   "min": 9.899999998509884,
+   "max": 16.199999999254942,
+   "ci95": [
+    11.349999999627471,
+    12.550000000745058
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-0",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 0,
+   "metric": "loadMs",
+   "n": 20,
+   "missing": 0,
+   "median": 25.450000000186265,
+   "p95": 29.59999999962747,
+   "min": 21.5,
+   "max": 31.800000000745058,
+   "ci95": [
+    24.149999999441206,
+    27.049999999813735
+   ],
+   "diffVsHandC": 0,
+   "diffVsHandCci95": [
+    -1.550000000745058,
+    2.800000000745058
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-0",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 0,
+   "metric": "loadMs",
+   "n": 20,
+   "missing": 0,
+   "median": 25.450000000186265,
+   "p95": 31.40000000037253,
+   "min": 19.09999999962747,
+   "max": 34.09999999962747,
+   "ci95": [
+    23.399999999441206,
+    26.40000000037253
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-200",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 200,
+   "metric": "loadMs",
+   "n": 20,
+   "missing": 0,
+   "median": 28.25,
+   "p95": 33,
+   "min": 23.299999998882413,
+   "max": 34.40000000037253,
+   "ci95": [
+    26.200000000186265,
+    29.34999999962747
+   ],
+   "diffVsHandC": -1.7999999998137355,
+   "diffVsHandCci95": [
+    -5.75,
+    0.34999999962747097
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-200",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 200,
+   "metric": "loadMs",
+   "n": 20,
+   "missing": 0,
+   "median": 30.049999999813735,
+   "p95": 34.899999998509884,
+   "min": 22.90000000037253,
+   "max": 36.5,
+   "ci95": [
+    28.299999999813735,
+    33.00000000093132
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-1000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 1000,
+   "metric": "loadMs",
+   "n": 20,
+   "missing": 0,
+   "median": 28.149999999441206,
+   "p95": 34.30000000074506,
+   "min": 25.200000001117587,
+   "max": 37.40000000037253,
+   "ci95": [
+    26.699999999254942,
+    30.700000001117587
+   ],
+   "diffVsHandC": -2.7000000001862645,
+   "diffVsHandCci95": [
+    -6.850000002421439,
+    0.15000000223517418
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-1000",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 1000,
+   "metric": "loadMs",
+   "n": 20,
+   "missing": 0,
+   "median": 30.84999999962747,
+   "p95": 39.5,
+   "min": 24,
+   "max": 42.80000000074506,
+   "ci95": [
+    29.65000000037253,
+    34.55000000074506
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-5000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 5000,
+   "metric": "loadMs",
+   "n": 20,
+   "missing": 0,
+   "median": 34.450000000186265,
+   "p95": 42,
+   "min": 26.09999999962747,
+   "max": 46,
+   "ci95": [
+    31.90000000037253,
+    37
+   ],
+   "diffVsHandC": 2.599999999627471,
+   "diffVsHandCci95": [
+    -0.3499999986961484,
+    6.300000000745058
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-5000",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 5000,
+   "metric": "loadMs",
+   "n": 20,
+   "missing": 0,
+   "median": 31.850000000558794,
+   "p95": 35.30000000074506,
+   "min": 27.09999999962747,
+   "max": 37.69999999925494,
+   "ci95": [
+    28.700000000186265,
+    32.90000000037253
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-10000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 10000,
+   "metric": "loadMs",
+   "n": 20,
+   "missing": 0,
+   "median": 40.25000000093132,
+   "p95": 51.600000001490116,
+   "min": 36,
+   "max": 58,
+   "ci95": [
+    38.549999999813735,
+    42.35000000055879
+   ],
+   "diffVsHandC": -0.6499999985098839,
+   "diffVsHandCci95": [
+    -2.799999998882413,
+    3.099999999627471
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-10000",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 10000,
+   "metric": "loadMs",
+   "n": 20,
+   "missing": 0,
+   "median": 40.89999999944121,
+   "p95": 49.5,
+   "min": 33.899999998509884,
+   "max": 54,
+   "ci95": [
+    38,
+    42.450000000186265
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "blank",
+   "impl": "blank",
+   "strategy": null,
+   "label": null,
+   "size": null,
+   "metric": "nodesAfterInteraction",
+   "n": 20,
+   "missing": 0,
+   "median": 9,
+   "p95": 9,
+   "min": 9,
+   "max": 9,
+   "ci95": [
+    9,
+    9
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-0",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 0,
+   "metric": "nodesAfterInteraction",
+   "n": 20,
+   "missing": 0,
+   "median": 180,
+   "p95": 180,
+   "min": 180,
+   "max": 180,
+   "ci95": [
+    180,
+    180
+   ],
+   "diffVsHandC": 2,
+   "diffVsHandCci95": [
+    2,
+    2
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-0",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 0,
+   "metric": "nodesAfterInteraction",
+   "n": 20,
+   "missing": 0,
+   "median": 178,
+   "p95": 178,
+   "min": 178,
+   "max": 178,
+   "ci95": [
+    178,
+    178
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-200",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 200,
+   "metric": "nodesAfterInteraction",
+   "n": 20,
+   "missing": 0,
+   "median": 385,
+   "p95": 385,
+   "min": 385,
+   "max": 385,
+   "ci95": [
+    385,
+    385
+   ],
+   "diffVsHandC": -4,
+   "diffVsHandCci95": [
+    -4,
+    -4
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-200",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 200,
+   "metric": "nodesAfterInteraction",
+   "n": 20,
+   "missing": 0,
+   "median": 389,
+   "p95": 389,
+   "min": 389,
+   "max": 389,
+   "ci95": [
+    389,
+    389
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-1000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 1000,
+   "metric": "nodesAfterInteraction",
+   "n": 20,
+   "missing": 0,
+   "median": 391,
+   "p95": 391,
+   "min": 391,
+   "max": 391,
+   "ci95": [
+    391,
+    391
+   ],
+   "diffVsHandC": -11,
+   "diffVsHandCci95": [
+    -11,
+    -11
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-1000",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 1000,
+   "metric": "nodesAfterInteraction",
+   "n": 20,
+   "missing": 0,
+   "median": 402,
+   "p95": 402,
+   "min": 402,
+   "max": 402,
+   "ci95": [
+    402,
+    402
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-5000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 5000,
+   "metric": "nodesAfterInteraction",
+   "n": 20,
+   "missing": 0,
+   "median": 385,
+   "p95": 385,
+   "min": 385,
+   "max": 385,
+   "ci95": [
+    385,
+    385
+   ],
+   "diffVsHandC": -4,
+   "diffVsHandCci95": [
+    -4,
+    -4
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-5000",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 5000,
+   "metric": "nodesAfterInteraction",
+   "n": 20,
+   "missing": 0,
+   "median": 389,
+   "p95": 389,
+   "min": 389,
+   "max": 389,
+   "ci95": [
+    389,
+    389
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-10000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 10000,
+   "metric": "nodesAfterInteraction",
+   "n": 20,
+   "missing": 0,
+   "median": 391,
+   "p95": 391,
+   "min": 391,
+   "max": 391,
+   "ci95": [
+    391,
+    391
+   ],
+   "diffVsHandC": -11,
+   "diffVsHandCci95": [
+    -11,
+    -11
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-10000",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 10000,
+   "metric": "nodesAfterInteraction",
+   "n": 20,
+   "missing": 0,
+   "median": 402,
+   "p95": 402,
+   "min": 402,
+   "max": 402,
+   "ci95": [
+    402,
+    402
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "blank",
+   "impl": "blank",
+   "strategy": null,
+   "label": null,
+   "size": null,
+   "metric": "pageErrors",
+   "n": 20,
+   "missing": 0,
+   "median": 0,
+   "p95": 0,
+   "min": 0,
+   "max": 0,
+   "ci95": [
+    0,
+    0
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-0",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 0,
+   "metric": "pageErrors",
+   "n": 20,
+   "missing": 0,
+   "median": 0,
+   "p95": 0,
+   "min": 0,
+   "max": 0,
+   "ci95": [
+    0,
+    0
+   ],
+   "diffVsHandC": 0,
+   "diffVsHandCci95": [
+    0,
+    0
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-0",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 0,
+   "metric": "pageErrors",
+   "n": 20,
+   "missing": 0,
+   "median": 0,
+   "p95": 0,
+   "min": 0,
+   "max": 0,
+   "ci95": [
+    0,
+    0
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-200",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 200,
+   "metric": "pageErrors",
+   "n": 20,
+   "missing": 0,
+   "median": 0,
+   "p95": 0,
+   "min": 0,
+   "max": 0,
+   "ci95": [
+    0,
+    0
+   ],
+   "diffVsHandC": 0,
+   "diffVsHandCci95": [
+    0,
+    0
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-200",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 200,
+   "metric": "pageErrors",
+   "n": 20,
+   "missing": 0,
+   "median": 0,
+   "p95": 0,
+   "min": 0,
+   "max": 0,
+   "ci95": [
+    0,
+    0
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-1000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 1000,
+   "metric": "pageErrors",
+   "n": 20,
+   "missing": 0,
+   "median": 0,
+   "p95": 0,
+   "min": 0,
+   "max": 0,
+   "ci95": [
+    0,
+    0
+   ],
+   "diffVsHandC": 0,
+   "diffVsHandCci95": [
+    0,
+    0
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-1000",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 1000,
+   "metric": "pageErrors",
+   "n": 20,
+   "missing": 0,
+   "median": 0,
+   "p95": 0,
+   "min": 0,
+   "max": 0,
+   "ci95": [
+    0,
+    0
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-5000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 5000,
+   "metric": "pageErrors",
+   "n": 20,
+   "missing": 0,
+   "median": 0,
+   "p95": 0,
+   "min": 0,
+   "max": 0,
+   "ci95": [
+    0,
+    0
+   ],
+   "diffVsHandC": 0,
+   "diffVsHandCci95": [
+    0,
+    0
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-5000",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 5000,
+   "metric": "pageErrors",
+   "n": 20,
+   "missing": 0,
+   "median": 0,
+   "p95": 0,
+   "min": 0,
+   "max": 0,
+   "ci95": [
+    0,
+    0
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-10000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 10000,
+   "metric": "pageErrors",
+   "n": 20,
+   "missing": 0,
+   "median": 0,
+   "p95": 0,
+   "min": 0,
+   "max": 0,
+   "ci95": [
+    0,
+    0
+   ],
+   "diffVsHandC": 0,
+   "diffVsHandCci95": [
+    0,
+    0
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-10000",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 10000,
+   "metric": "pageErrors",
+   "n": 20,
+   "missing": 0,
+   "median": 0,
+   "p95": 0,
+   "min": 0,
+   "max": 0,
+   "ci95": [
+    0,
+    0
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "blank",
+   "impl": "blank",
+   "strategy": null,
+   "label": null,
+   "size": null,
+   "metric": "readyMs",
+   "n": 20,
+   "missing": 0,
+   "median": 13.299999999813735,
+   "p95": 15.799999998882413,
+   "min": 10.299999998882413,
+   "max": 17.699999999254942,
+   "ci95": [
+    12.249999999068677,
+    14.200000000186265
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-0",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 0,
+   "metric": "readyMs",
+   "n": 20,
+   "missing": 0,
+   "median": 22.450000000186265,
+   "p95": 28.699999999254942,
+   "min": 17.800000000745058,
+   "max": 36.90000000037253,
+   "ci95": [
+    20.399999999441206,
+    25.200000000186265
+   ],
+   "diffVsHandC": 0.5499999998137355,
+   "diffVsHandCci95": [
+    -2.300000000745058,
+    3.8500000005587935
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-0",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 0,
+   "metric": "readyMs",
+   "n": 20,
+   "missing": 0,
+   "median": 21.90000000037253,
+   "p95": 28.40000000037253,
+   "min": 18.699999999254942,
+   "max": 33.899999998509884,
+   "ci95": [
+    19.549999999813735,
+    23.750000000931323
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-200",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 200,
+   "metric": "readyMs",
+   "n": 20,
+   "missing": 0,
+   "median": 24.75,
+   "p95": 33.59999999962747,
+   "min": 18.90000000037253,
+   "max": 35.5,
+   "ci95": [
+    22.050000000745058,
+    28.149999999441206
+   ],
+   "diffVsHandC": -2.7999999998137355,
+   "diffVsHandCci95": [
+    -6.249999999068677,
+    2.099999999627471
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-200",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 200,
+   "metric": "readyMs",
+   "n": 20,
+   "missing": 0,
+   "median": 27.549999999813735,
+   "p95": 34.59999999962747,
+   "min": 22.5,
+   "max": 35.40000000037253,
+   "ci95": [
+    24.34999999962747,
+    30.199999999254942
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-1000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 1000,
+   "metric": "readyMs",
+   "n": 20,
+   "missing": 0,
+   "median": 25.949999999254942,
+   "p95": 35.09999999962747,
+   "min": 20.700000001117587,
+   "max": 35.20000000111759,
+   "ci95": [
+    23.25,
+    28.09999999962747
+   ],
+   "diffVsHandC": -2.75,
+   "diffVsHandCci95": [
+    -6.150000000372529,
+    1.1499999994412065
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-1000",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 1000,
+   "metric": "readyMs",
+   "n": 20,
+   "missing": 0,
+   "median": 28.699999999254942,
+   "p95": 34.69999999925494,
+   "min": 21.40000000037253,
+   "max": 35.600000001490116,
+   "ci95": [
+    24.799999999813735,
+    30.350000000558794
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-5000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 5000,
+   "metric": "readyMs",
+   "n": 20,
+   "missing": 0,
+   "median": 32.20000000111759,
+   "p95": 42.40000000037253,
+   "min": 24.299999998882413,
+   "max": 47,
+   "ci95": [
+    29.450000000186265,
+    33.89999999944121
+   ],
+   "diffVsHandC": 4.400000001303852,
+   "diffVsHandCci95": [
+    1.2499999990686774,
+    6.500000000931323
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-5000",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 5000,
+   "metric": "readyMs",
+   "n": 20,
+   "missing": 0,
+   "median": 27.799999999813735,
+   "p95": 34,
+   "min": 22.299999998882413,
+   "max": 36,
+   "ci95": [
+    26.799999999813735,
+    29.5
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-10000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 10000,
+   "metric": "readyMs",
+   "n": 20,
+   "missing": 0,
+   "median": 40.85000000055879,
+   "p95": 52.20000000111759,
+   "min": 36.40000000037253,
+   "max": 58.59999999962747,
+   "ci95": [
+    39.40000000037253,
+    43.05000000074506
+   ],
+   "diffVsHandC": -0.599999999627471,
+   "diffVsHandCci95": [
+    -2.800000000745058,
+    2.950000001117587
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-10000",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 10000,
+   "metric": "readyMs",
+   "n": 20,
+   "missing": 0,
+   "median": 41.450000000186265,
+   "p95": 50.09999999962747,
+   "min": 34.399999998509884,
+   "max": 54.70000000111759,
+   "ci95": [
+    38.64999999944121,
+    43.049999999813735
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "blank",
+   "impl": "blank",
+   "strategy": null,
+   "label": null,
+   "size": null,
+   "metric": "rendererCount",
+   "n": 20,
+   "missing": 0,
+   "median": 1,
+   "p95": 1,
+   "min": 1,
+   "max": 1,
+   "ci95": [
+    1,
+    1
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-0",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 0,
+   "metric": "rendererCount",
+   "n": 20,
+   "missing": 0,
+   "median": 1,
+   "p95": 1,
+   "min": 1,
+   "max": 1,
+   "ci95": [
+    1,
+    1
+   ],
+   "diffVsHandC": 0,
+   "diffVsHandCci95": [
+    0,
+    0
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-0",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 0,
+   "metric": "rendererCount",
+   "n": 20,
+   "missing": 0,
+   "median": 1,
+   "p95": 1,
+   "min": 1,
+   "max": 1,
+   "ci95": [
+    1,
+    1
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-200",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 200,
+   "metric": "rendererCount",
+   "n": 20,
+   "missing": 0,
+   "median": 1,
+   "p95": 1,
+   "min": 1,
+   "max": 1,
+   "ci95": [
+    1,
+    1
+   ],
+   "diffVsHandC": 0,
+   "diffVsHandCci95": [
+    0,
+    0
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-200",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 200,
+   "metric": "rendererCount",
+   "n": 20,
+   "missing": 0,
+   "median": 1,
+   "p95": 1,
+   "min": 1,
+   "max": 1,
+   "ci95": [
+    1,
+    1
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-1000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 1000,
+   "metric": "rendererCount",
+   "n": 20,
+   "missing": 0,
+   "median": 1,
+   "p95": 1,
+   "min": 1,
+   "max": 1,
+   "ci95": [
+    1,
+    1
+   ],
+   "diffVsHandC": 0,
+   "diffVsHandCci95": [
+    0,
+    0
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-1000",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 1000,
+   "metric": "rendererCount",
+   "n": 20,
+   "missing": 0,
+   "median": 1,
+   "p95": 1,
+   "min": 1,
+   "max": 1,
+   "ci95": [
+    1,
+    1
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-5000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 5000,
+   "metric": "rendererCount",
+   "n": 20,
+   "missing": 0,
+   "median": 1,
+   "p95": 1,
+   "min": 1,
+   "max": 1,
+   "ci95": [
+    1,
+    1
+   ],
+   "diffVsHandC": 0,
+   "diffVsHandCci95": [
+    0,
+    0
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-5000",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 5000,
+   "metric": "rendererCount",
+   "n": 20,
+   "missing": 0,
+   "median": 1,
+   "p95": 1,
+   "min": 1,
+   "max": 1,
+   "ci95": [
+    1,
+    1
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-10000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 10000,
+   "metric": "rendererCount",
+   "n": 20,
+   "missing": 0,
+   "median": 1,
+   "p95": 1,
+   "min": 1,
+   "max": 1,
+   "ci95": [
+    1,
+    1
+   ],
+   "diffVsHandC": 0,
+   "diffVsHandCci95": [
+    0,
+    0
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-10000",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 10000,
+   "metric": "rendererCount",
+   "n": 20,
+   "missing": 0,
+   "median": 1,
+   "p95": 1,
+   "min": 1,
+   "max": 1,
+   "ci95": [
+    1,
+    1
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "blank",
+   "impl": "blank",
+   "strategy": null,
+   "label": null,
+   "size": null,
+   "metric": "rendererPrivateDirtyKiB",
+   "n": 20,
+   "missing": 0,
+   "median": 9888,
+   "p95": 10072,
+   "min": 9824,
+   "max": 10272,
+   "ci95": [
+    9840,
+    9906
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-0",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 0,
+   "metric": "rendererPrivateDirtyKiB",
+   "n": 20,
+   "missing": 0,
+   "median": 11714,
+   "p95": 11792,
+   "min": 11604,
+   "max": 11972,
+   "ci95": [
+    11692,
+    11738
+   ],
+   "diffVsHandC": -24,
+   "diffVsHandCci95": [
+    -58,
+    6
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-0",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 0,
+   "metric": "rendererPrivateDirtyKiB",
+   "n": 20,
+   "missing": 0,
+   "median": 11738,
+   "p95": 12488,
+   "min": 11640,
+   "max": 12524,
+   "ci95": [
+    11724,
+    11760
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-200",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 200,
+   "metric": "rendererPrivateDirtyKiB",
+   "n": 20,
+   "missing": 0,
+   "median": 16010,
+   "p95": 16332,
+   "min": 15744,
+   "max": 18072,
+   "ci95": [
+    15918,
+    16088
+   ],
+   "diffVsHandC": -82,
+   "diffVsHandCci95": [
+    -528,
+    116
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-200",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 200,
+   "metric": "rendererPrivateDirtyKiB",
+   "n": 20,
+   "missing": 0,
+   "median": 16092,
+   "p95": 19184,
+   "min": 15684,
+   "max": 19192,
+   "ci95": [
+    15906,
+    16490
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-1000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 1000,
+   "metric": "rendererPrivateDirtyKiB",
+   "n": 20,
+   "missing": 0,
+   "median": 16170,
+   "p95": 16368,
+   "min": 15884,
+   "max": 16444,
+   "ci95": [
+    16078,
+    16252
+   ],
+   "diffVsHandC": -846,
+   "diffVsHandCci95": [
+    -1118,
+    -70
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-1000",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 1000,
+   "metric": "rendererPrivateDirtyKiB",
+   "n": 20,
+   "missing": 0,
+   "median": 17016,
+   "p95": 17268,
+   "min": 15880,
+   "max": 17480,
+   "ci95": [
+    16268,
+    17222
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-5000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 5000,
+   "metric": "rendererPrivateDirtyKiB",
+   "n": 20,
+   "missing": 0,
+   "median": 17608,
+   "p95": 17920,
+   "min": 17464,
+   "max": 18208,
+   "ci95": [
+    17580,
+    17628
+   ],
+   "diffVsHandC": 248,
+   "diffVsHandCci95": [
+    -604,
+    510
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-5000",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 5000,
+   "metric": "rendererPrivateDirtyKiB",
+   "n": 20,
+   "missing": 0,
+   "median": 17360,
+   "p95": 20500,
+   "min": 16960,
+   "max": 20524,
+   "ci95": [
+    17100,
+    18212
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-10000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 10000,
+   "metric": "rendererPrivateDirtyKiB",
+   "n": 20,
+   "missing": 0,
+   "median": 19846,
+   "p95": 20152,
+   "min": 19716,
+   "max": 20176,
+   "ci95": [
+    19800,
+    19894
+   ],
+   "diffVsHandC": 1058,
+   "diffVsHandCci95": [
+    1000,
+    1126
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-10000",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 10000,
+   "metric": "rendererPrivateDirtyKiB",
+   "n": 20,
+   "missing": 0,
+   "median": 18788,
+   "p95": 19196,
+   "min": 18636,
+   "max": 19548,
+   "ci95": [
+    18752,
+    18828
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "blank",
+   "impl": "blank",
+   "strategy": null,
+   "label": null,
+   "size": null,
+   "metric": "rendererPssAggregateKiB",
+   "n": 20,
+   "missing": 0,
+   "median": 59058,
+   "p95": 59754,
+   "min": 58148,
+   "max": 59957,
+   "ci95": [
+    58849.5,
+    59367.5
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-0",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 0,
+   "metric": "rendererPssAggregateKiB",
+   "n": 20,
+   "missing": 0,
+   "median": 67601.5,
+   "p95": 68042,
+   "min": 66406,
+   "max": 68278,
+   "ci95": [
+    67204,
+    67774.5
+   ],
+   "diffVsHandC": -397,
+   "diffVsHandCci95": [
+    -908,
+    98
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-0",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 0,
+   "metric": "rendererPssAggregateKiB",
+   "n": 20,
+   "missing": 0,
+   "median": 67998.5,
+   "p95": 68679,
+   "min": 66713,
+   "max": 68744,
+   "ci95": [
+    67609.5,
+    68249
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-200",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 200,
+   "metric": "rendererPssAggregateKiB",
+   "n": 20,
+   "missing": 0,
+   "median": 73283,
+   "p95": 74272,
+   "min": 72251,
+   "max": 76378,
+   "ci95": [
+    72698.5,
+    73513
+   ],
+   "diffVsHandC": -889,
+   "diffVsHandCci95": [
+    -1869.5,
+    -469.5
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-200",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 200,
+   "metric": "rendererPssAggregateKiB",
+   "n": 20,
+   "missing": 0,
+   "median": 74172,
+   "p95": 76141,
+   "min": 72747,
+   "max": 76529,
+   "ci95": [
+    73877,
+    74810
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-1000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 1000,
+   "metric": "rendererPssAggregateKiB",
+   "n": 20,
+   "missing": 0,
+   "median": 74654.5,
+   "p95": 75480,
+   "min": 73624,
+   "max": 75530,
+   "ci95": [
+    74471.5,
+    75111
+   ],
+   "diffVsHandC": -1024.5,
+   "diffVsHandCci95": [
+    -1551,
+    82.5
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-1000",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 1000,
+   "metric": "rendererPssAggregateKiB",
+   "n": 20,
+   "missing": 0,
+   "median": 75679,
+   "p95": 76903,
+   "min": 73852,
+   "max": 76919,
+   "ci95": [
+    74681.5,
+    76205
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-5000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 5000,
+   "metric": "rendererPssAggregateKiB",
+   "n": 20,
+   "missing": 0,
+   "median": 76352.5,
+   "p95": 77069,
+   "min": 75334,
+   "max": 77752,
+   "ci95": [
+    75724,
+    76580
+   ],
+   "diffVsHandC": -348.5,
+   "diffVsHandCci95": [
+    -1292.5,
+    809
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-5000",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 5000,
+   "metric": "rendererPssAggregateKiB",
+   "n": 20,
+   "missing": 0,
+   "median": 76701,
+   "p95": 78434,
+   "min": 74378,
+   "max": 78540,
+   "ci95": [
+    75580.5,
+    77591.5
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-10000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 10000,
+   "metric": "rendererPssAggregateKiB",
+   "n": 20,
+   "missing": 0,
+   "median": 78511.5,
+   "p95": 79259,
+   "min": 77751,
+   "max": 79381,
+   "ci95": [
+    78291.5,
+    78936.5
+   ],
+   "diffVsHandC": 1270,
+   "diffVsHandCci95": [
+    949,
+    1773
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-10000",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 10000,
+   "metric": "rendererPssAggregateKiB",
+   "n": 20,
+   "missing": 0,
+   "median": 77241.5,
+   "p95": 77775,
+   "min": 76291,
+   "max": 77794,
+   "ci95": [
+    77036,
+    77400.5
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "blank",
+   "impl": "blank",
+   "strategy": null,
+   "label": null,
+   "size": null,
+   "metric": "rendererPssKiB",
+   "n": 20,
+   "missing": 0,
+   "median": 59058,
+   "p95": 59754,
+   "min": 58148,
+   "max": 59957,
+   "ci95": [
+    58849.5,
+    59367.5
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-0",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 0,
+   "metric": "rendererPssKiB",
+   "n": 20,
+   "missing": 0,
+   "median": 67601.5,
+   "p95": 68042,
+   "min": 66406,
+   "max": 68278,
+   "ci95": [
+    67204,
+    67774.5
+   ],
+   "diffVsHandC": -397,
+   "diffVsHandCci95": [
+    -876,
+    97
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-0",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 0,
+   "metric": "rendererPssKiB",
+   "n": 20,
+   "missing": 0,
+   "median": 67998.5,
+   "p95": 68679,
+   "min": 66713,
+   "max": 68744,
+   "ci95": [
+    67609.5,
+    68249
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-200",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 200,
+   "metric": "rendererPssKiB",
+   "n": 20,
+   "missing": 0,
+   "median": 73283,
+   "p95": 74272,
+   "min": 72251,
+   "max": 76378,
+   "ci95": [
+    72698.5,
+    73513
+   ],
+   "diffVsHandC": -889,
+   "diffVsHandCci95": [
+    -1913,
+    -487.5
+   ],
+   "incrementalOverShellKiB": 5681.5
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-200",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 200,
+   "metric": "rendererPssKiB",
+   "n": 20,
+   "missing": 0,
+   "median": 74172,
+   "p95": 76141,
+   "min": 72747,
+   "max": 76529,
+   "ci95": [
+    73875,
+    74808.5
+   ],
+   "incrementalOverShellKiB": 6173.5
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-1000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 1000,
+   "metric": "rendererPssKiB",
+   "n": 20,
+   "missing": 0,
+   "median": 74654.5,
+   "p95": 75480,
+   "min": 73624,
+   "max": 75530,
+   "ci95": [
+    74471.5,
+    75026.5
+   ],
+   "diffVsHandC": -1024.5,
+   "diffVsHandCci95": [
+    -1589,
+    82.5
+   ],
+   "incrementalOverShellKiB": 7053
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-1000",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 1000,
+   "metric": "rendererPssKiB",
+   "n": 20,
+   "missing": 0,
+   "median": 75679,
+   "p95": 76903,
+   "min": 73852,
+   "max": 76919,
+   "ci95": [
+    74791,
+    76205
+   ],
+   "incrementalOverShellKiB": 7680.5
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-5000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 5000,
+   "metric": "rendererPssKiB",
+   "n": 20,
+   "missing": 0,
+   "median": 76352.5,
+   "p95": 77069,
+   "min": 75334,
+   "max": 77752,
+   "ci95": [
+    75728.5,
+    76580
+   ],
+   "diffVsHandC": -348.5,
+   "diffVsHandCci95": [
+    -1365.5,
+    792
+   ],
+   "incrementalOverShellKiB": 8751
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-5000",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 5000,
+   "metric": "rendererPssKiB",
+   "n": 20,
+   "missing": 0,
+   "median": 76701,
+   "p95": 78434,
+   "min": 74378,
+   "max": 78540,
+   "ci95": [
+    75580.5,
+    77591.5
+   ],
+   "incrementalOverShellKiB": 8702.5
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-10000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 10000,
+   "metric": "rendererPssKiB",
+   "n": 20,
+   "missing": 0,
+   "median": 78511.5,
+   "p95": 79259,
+   "min": 77751,
+   "max": 79381,
+   "ci95": [
+    78257,
+    78936.5
+   ],
+   "diffVsHandC": 1270,
+   "diffVsHandCci95": [
+    980.5,
+    1788
+   ],
+   "incrementalOverShellKiB": 10910
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-10000",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 10000,
+   "metric": "rendererPssKiB",
+   "n": 20,
+   "missing": 0,
+   "median": 77241.5,
+   "p95": 77775,
+   "min": 76291,
+   "max": 77794,
+   "ci95": [
+    77047,
+    77400.5
+   ],
+   "incrementalOverShellKiB": 9243
+  },
+  {
+   "profile": "desktop",
+   "variant": "blank",
+   "impl": "blank",
+   "strategy": null,
+   "label": null,
+   "size": null,
+   "metric": "scriptMs",
+   "n": 20,
+   "missing": 0,
+   "median": 7.1715,
+   "p95": 9.695,
+   "min": 5.077,
+   "max": 10.331999999999999,
+   "ci95": [
+    6.484999999999999,
+    8.1995
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-0",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 0,
+   "metric": "scriptMs",
+   "n": 20,
+   "missing": 0,
+   "median": 1.7329999999999999,
+   "p95": 3.306,
+   "min": 1.416,
+   "max": 3.787,
+   "ci95": [
+    1.6560000000000001,
+    2.0175
+   ],
+   "diffVsHandC": 0.05799999999999983,
+   "diffVsHandCci95": [
+    -0.15500000000000003,
+    0.35150000000000015
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-0",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 0,
+   "metric": "scriptMs",
+   "n": 20,
+   "missing": 0,
+   "median": 1.675,
+   "p95": 2.534,
+   "min": 1.306,
+   "max": 3.052,
+   "ci95": [
+    1.5750000000000002,
+    1.845
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-200",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 200,
+   "metric": "scriptMs",
+   "n": 20,
+   "missing": 0,
+   "median": 2.365,
+   "p95": 2.933,
+   "min": 1.716,
+   "max": 3.378,
+   "ci95": [
+    2.0255,
+    2.61
+   ],
+   "diffVsHandC": 0.17999999999999972,
+   "diffVsHandCci95": [
+    -0.24149999999999983,
+    0.5189999999999997
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-200",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 200,
+   "metric": "scriptMs",
+   "n": 20,
+   "missing": 0,
+   "median": 2.1850000000000005,
+   "p95": 3.888,
+   "min": 1.51,
+   "max": 5.825,
+   "ci95": [
+    1.9420000000000002,
+    2.4135
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-1000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 1000,
+   "metric": "scriptMs",
+   "n": 20,
+   "missing": 0,
+   "median": 2.935,
+   "p95": 5.101,
+   "min": 2.326,
+   "max": 6.016,
+   "ci95": [
+    2.5865,
+    3.273
+   ],
+   "diffVsHandC": 0.14650000000000007,
+   "diffVsHandCci95": [
+    -0.24700000000000077,
+    0.5180000000000002
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-1000",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 1000,
+   "metric": "scriptMs",
+   "n": 20,
+   "missing": 0,
+   "median": 2.7885,
+   "p95": 3.645,
+   "min": 1.845,
+   "max": 5.5440000000000005,
+   "ci95": [
+    2.6695,
+    3.0335
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-5000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 5000,
+   "metric": "scriptMs",
+   "n": 20,
+   "missing": 0,
+   "median": 4.641,
+   "p95": 6.131,
+   "min": 3.489,
+   "max": 8.356,
+   "ci95": [
+    4.054,
+    5.353
+   ],
+   "diffVsHandC": 1.2584999999999997,
+   "diffVsHandCci95": [
+    0.6499999999999999,
+    2.0130000000000003
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-5000",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 5000,
+   "metric": "scriptMs",
+   "n": 20,
+   "missing": 0,
+   "median": 3.3825000000000003,
+   "p95": 3.801,
+   "min": 2.7279999999999998,
+   "max": 4.1739999999999995,
+   "ci95": [
+    3.1495,
+    3.5460000000000003
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-10000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 10000,
+   "metric": "scriptMs",
+   "n": 20,
+   "missing": 0,
+   "median": 7.157,
+   "p95": 8.442,
+   "min": 6.268,
+   "max": 8.467,
+   "ci95": [
+    6.8675,
+    7.466
+   ],
+   "diffVsHandC": 0.8435000000000006,
+   "diffVsHandCci95": [
+    0.30299999999999905,
+    1.2670000000000003
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-10000",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 10000,
+   "metric": "scriptMs",
+   "n": 20,
+   "missing": 0,
+   "median": 6.3134999999999994,
+   "p95": 7.683,
+   "min": 5.479,
+   "max": 7.8919999999999995,
+   "ci95": [
+    6.1015,
+    6.812
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "blank",
+   "impl": "blank",
+   "strategy": null,
+   "label": null,
+   "size": null,
+   "metric": "scrollJumpCorrect",
+   "n": 0,
+   "missing": 20,
+   "median": null,
+   "p95": null,
+   "min": null,
+   "max": null,
+   "ci95": null
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-0",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 0,
+   "metric": "scrollJumpCorrect",
+   "n": 0,
+   "missing": 20,
+   "median": null,
+   "p95": null,
+   "min": null,
+   "max": null,
+   "ci95": null
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-0",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 0,
+   "metric": "scrollJumpCorrect",
+   "n": 0,
+   "missing": 20,
+   "median": null,
+   "p95": null,
+   "min": null,
+   "max": null,
+   "ci95": null
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-200",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 200,
+   "metric": "scrollJumpCorrect",
+   "n": 20,
+   "missing": 0,
+   "median": 1,
+   "p95": 1,
+   "min": 1,
+   "max": 1,
+   "ci95": [
+    1,
+    1
+   ],
+   "diffVsHandC": 0,
+   "diffVsHandCci95": [
+    0,
+    0
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-200",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 200,
+   "metric": "scrollJumpCorrect",
+   "n": 20,
+   "missing": 0,
+   "median": 1,
+   "p95": 1,
+   "min": 1,
+   "max": 1,
+   "ci95": [
+    1,
+    1
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-1000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 1000,
+   "metric": "scrollJumpCorrect",
+   "n": 20,
+   "missing": 0,
+   "median": 1,
+   "p95": 1,
+   "min": 1,
+   "max": 1,
+   "ci95": [
+    1,
+    1
+   ],
+   "diffVsHandC": 0,
+   "diffVsHandCci95": [
+    0,
+    0
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-1000",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 1000,
+   "metric": "scrollJumpCorrect",
+   "n": 20,
+   "missing": 0,
+   "median": 1,
+   "p95": 1,
+   "min": 1,
+   "max": 1,
+   "ci95": [
+    1,
+    1
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-5000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 5000,
+   "metric": "scrollJumpCorrect",
+   "n": 20,
+   "missing": 0,
+   "median": 1,
+   "p95": 1,
+   "min": 1,
+   "max": 1,
+   "ci95": [
+    1,
+    1
+   ],
+   "diffVsHandC": 0,
+   "diffVsHandCci95": [
+    0,
+    0
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-5000",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 5000,
+   "metric": "scrollJumpCorrect",
+   "n": 20,
+   "missing": 0,
+   "median": 1,
+   "p95": 1,
+   "min": 1,
+   "max": 1,
+   "ci95": [
+    1,
+    1
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-10000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 10000,
+   "metric": "scrollJumpCorrect",
+   "n": 20,
+   "missing": 0,
+   "median": 1,
+   "p95": 1,
+   "min": 1,
+   "max": 1,
+   "ci95": [
+    1,
+    1
+   ],
+   "diffVsHandC": 0,
+   "diffVsHandCci95": [
+    0,
+    0
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-10000",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 10000,
+   "metric": "scrollJumpCorrect",
+   "n": 20,
+   "missing": 0,
+   "median": 1,
+   "p95": 1,
+   "min": 1,
+   "max": 1,
+   "ci95": [
+    1,
+    1
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "blank",
+   "impl": "blank",
+   "strategy": null,
+   "label": null,
+   "size": null,
+   "metric": "scrollJumpLayoutMs",
+   "n": 0,
+   "missing": 20,
+   "median": null,
+   "p95": null,
+   "min": null,
+   "max": null,
+   "ci95": null
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-0",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 0,
+   "metric": "scrollJumpLayoutMs",
+   "n": 0,
+   "missing": 20,
+   "median": null,
+   "p95": null,
+   "min": null,
+   "max": null,
+   "ci95": null
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-0",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 0,
+   "metric": "scrollJumpLayoutMs",
+   "n": 0,
+   "missing": 20,
+   "median": null,
+   "p95": null,
+   "min": null,
+   "max": null,
+   "ci95": null
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-200",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 200,
+   "metric": "scrollJumpLayoutMs",
+   "n": 20,
+   "missing": 0,
+   "median": 0.9594999999999996,
+   "p95": 1.3639999999999997,
+   "min": 0.8079999999999997,
+   "max": 1.5109999999999997,
+   "ci95": [
+    0.9285000000000001,
+    1.0269999999999995
+   ],
+   "diffVsHandC": 0.0009999999999994458,
+   "diffVsHandCci95": [
+    -0.07850000000000046,
+    0.08549999999999991
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-200",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 200,
+   "metric": "scrollJumpLayoutMs",
+   "n": 20,
+   "missing": 0,
+   "median": 0.9585000000000001,
+   "p95": 1.3720000000000003,
+   "min": 0.8860000000000005,
+   "max": 1.4930000000000003,
+   "ci95": [
+    0.9175,
+    1.0365000000000002
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-1000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 1000,
+   "metric": "scrollJumpLayoutMs",
+   "n": 20,
+   "missing": 0,
+   "median": 0.9700000000000002,
+   "p95": 1.344000000000001,
+   "min": 0.8840000000000002,
+   "max": 1.6660000000000004,
+   "ci95": [
+    0.9375000000000002,
+    1.014
+   ],
+   "diffVsHandC": -0.02850000000000008,
+   "diffVsHandCci95": [
+    -0.23499999999999965,
+    0.04999999999999971
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-1000",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 1000,
+   "metric": "scrollJumpLayoutMs",
+   "n": 20,
+   "missing": 0,
+   "median": 0.9985000000000003,
+   "p95": 1.5079999999999998,
+   "min": 0.8529999999999995,
+   "max": 1.7879999999999996,
+   "ci95": [
+    0.9310000000000003,
+    1.193
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-5000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 5000,
+   "metric": "scrollJumpLayoutMs",
+   "n": 20,
+   "missing": 0,
+   "median": 0.9834999999999992,
+   "p95": 1.6189999999999998,
+   "min": 0.849,
+   "max": 1.7920000000000007,
+   "ci95": [
+    0.9600000000000006,
+    1.2215000000000003
+   ],
+   "diffVsHandC": 0.02899999999999947,
+   "diffVsHandCci95": [
+    -0.0135000000000004,
+    0.28349999999999975
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-5000",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 5000,
+   "metric": "scrollJumpLayoutMs",
+   "n": 20,
+   "missing": 0,
+   "median": 0.9544999999999997,
+   "p95": 1.4559999999999997,
+   "min": 0.8049999999999997,
+   "max": 1.5390000000000004,
+   "ci95": [
+    0.9125000000000001,
+    0.9875000000000003
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-10000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 10000,
+   "metric": "scrollJumpLayoutMs",
+   "n": 20,
+   "missing": 0,
+   "median": 0.9525,
+   "p95": 1.6480000000000001,
+   "min": 0.8299999999999992,
+   "max": 1.657,
+   "ci95": [
+    0.9064999999999996,
+    1.1095000000000002
+   ],
+   "diffVsHandC": -0.06049999999999989,
+   "diffVsHandCci95": [
+    -0.23150000000000026,
+    0.12149999999999994
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-10000",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 10000,
+   "metric": "scrollJumpLayoutMs",
+   "n": 20,
+   "missing": 0,
+   "median": 1.013,
+   "p95": 2.877,
+   "min": 0.8950000000000004,
+   "max": 3.3719999999999994,
+   "ci95": [
+    0.9744999999999997,
+    1.1779999999999995
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "blank",
+   "impl": "blank",
+   "strategy": null,
+   "label": null,
+   "size": null,
+   "metric": "scrollJumpMs",
+   "n": 0,
+   "missing": 20,
+   "median": null,
+   "p95": null,
+   "min": null,
+   "max": null,
+   "ci95": null
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-0",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 0,
+   "metric": "scrollJumpMs",
+   "n": 0,
+   "missing": 20,
+   "median": null,
+   "p95": null,
+   "min": null,
+   "max": null,
+   "ci95": null
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-0",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 0,
+   "metric": "scrollJumpMs",
+   "n": 0,
+   "missing": 20,
+   "median": null,
+   "p95": null,
+   "min": null,
+   "max": null,
+   "ci95": null
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-200",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 200,
+   "metric": "scrollJumpMs",
+   "n": 20,
+   "missing": 0,
+   "median": 30.449999999254942,
+   "p95": 31.09999999962747,
+   "min": 27.200000001117587,
+   "max": 31.200000001117587,
+   "ci95": [
+    30.09999999962747,
+    30.749999999068677
+   ],
+   "diffVsHandC": 0.19999999925494194,
+   "diffVsHandCci95": [
+    -0.30000000074505806,
+    0.6999999992549419
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-200",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 200,
+   "metric": "scrollJumpMs",
+   "n": 20,
+   "missing": 0,
+   "median": 30.25,
+   "p95": 31.299999998882413,
+   "min": 28,
+   "max": 31.399999998509884,
+   "ci95": [
+    29.84999999962747,
+    30.700000000186265
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-1000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 1000,
+   "metric": "scrollJumpMs",
+   "n": 20,
+   "missing": 0,
+   "median": 30.350000000558794,
+   "p95": 31,
+   "min": 27.199999999254942,
+   "max": 31.199999999254942,
+   "ci95": [
+    29.949999999254942,
+    30.600000000558794
+   ],
+   "diffVsHandC": 0.3500000014901161,
+   "diffVsHandCci95": [
+    -0.3499999986961484,
+    1.050000000745058
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-1000",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 1000,
+   "metric": "scrollJumpMs",
+   "n": 20,
+   "missing": 0,
+   "median": 29.999999999068677,
+   "p95": 31.09999999962747,
+   "min": 26.600000001490116,
+   "max": 31.300000000745058,
+   "ci95": [
+    29.5,
+    30.549999999813735
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-5000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 5000,
+   "metric": "scrollJumpMs",
+   "n": 20,
+   "missing": 0,
+   "median": 30.09999999962747,
+   "p95": 30.800000000745058,
+   "min": 25.799999998882413,
+   "max": 31.09999999962747,
+   "ci95": [
+    29.899999999441206,
+    30.40000000037253
+   ],
+   "diffVsHandC": -0.14999999944120646,
+   "diffVsHandCci95": [
+    -0.650000000372529,
+    0.40000000037252903
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-5000",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 5000,
+   "metric": "scrollJumpMs",
+   "n": 20,
+   "missing": 0,
+   "median": 30.249999999068677,
+   "p95": 31,
+   "min": 28.40000000037253,
+   "max": 31.09999999962747,
+   "ci95": [
+    29.84999999962747,
+    30.700000001117587
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-10000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 10000,
+   "metric": "scrollJumpMs",
+   "n": 20,
+   "missing": 0,
+   "median": 30.399999999441206,
+   "p95": 31,
+   "min": 28.700000001117587,
+   "max": 31.09999999962747,
+   "ci95": [
+    30.200000000186265,
+    30.549999999813735
+   ],
+   "diffVsHandC": 0.04999999888241291,
+   "diffVsHandCci95": [
+    -0.5,
+    0.5000000009313226
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-10000",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 10000,
+   "metric": "scrollJumpMs",
+   "n": 20,
+   "missing": 0,
+   "median": 30.350000000558794,
+   "p95": 30.90000000037253,
+   "min": 27.59999999962747,
+   "max": 31,
+   "ci95": [
+    29.90000000037253,
+    30.799999998882413
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "blank",
+   "impl": "blank",
+   "strategy": null,
+   "label": null,
+   "size": null,
+   "metric": "scrollJumpScriptMs",
+   "n": 0,
+   "missing": 20,
+   "median": null,
+   "p95": null,
+   "min": null,
+   "max": null,
+   "ci95": null
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-0",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 0,
+   "metric": "scrollJumpScriptMs",
+   "n": 0,
+   "missing": 20,
+   "median": null,
+   "p95": null,
+   "min": null,
+   "max": null,
+   "ci95": null
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-0",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 0,
+   "metric": "scrollJumpScriptMs",
+   "n": 0,
+   "missing": 20,
+   "median": null,
+   "p95": null,
+   "min": null,
+   "max": null,
+   "ci95": null
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-200",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 200,
+   "metric": "scrollJumpScriptMs",
+   "n": 20,
+   "missing": 0,
+   "median": 1.065,
+   "p95": 1.562,
+   "min": 0.869,
+   "max": 1.6809999999999998,
+   "ci95": [
+    0.9480000000000001,
+    1.1649999999999998
+   ],
+   "diffVsHandC": 0.01949999999999985,
+   "diffVsHandCci95": [
+    -0.10299999999999987,
+    0.15599999999999947
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-200",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 200,
+   "metric": "scrollJumpScriptMs",
+   "n": 20,
+   "missing": 0,
+   "median": 1.0455,
+   "p95": 1.6150000000000002,
+   "min": 0.82,
+   "max": 1.7209999999999999,
+   "ci95": [
+    0.9660000000000002,
+    1.1105
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-1000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 1000,
+   "metric": "scrollJumpScriptMs",
+   "n": 20,
+   "missing": 0,
+   "median": 0.975,
+   "p95": 2.532,
+   "min": 0.8050000000000002,
+   "max": 3.7999999999999994,
+   "ci95": [
+    0.9225000000000001,
+    1.1669999999999996
+   ],
+   "diffVsHandC": -0.09300000000000008,
+   "diffVsHandCci95": [
+    -0.1909999999999994,
+    0.10599999999999987
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-1000",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 1000,
+   "metric": "scrollJumpScriptMs",
+   "n": 20,
+   "missing": 0,
+   "median": 1.068,
+   "p95": 1.6130000000000002,
+   "min": 0.8440000000000001,
+   "max": 1.8299999999999996,
+   "ci95": [
+    0.9750000000000001,
+    1.1544999999999996
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-5000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 5000,
+   "metric": "scrollJumpScriptMs",
+   "n": 20,
+   "missing": 0,
+   "median": 1.1075000000000008,
+   "p95": 1.6359999999999995,
+   "min": 0.8269999999999996,
+   "max": 1.856,
+   "ci95": [
+    0.97,
+    1.2185000000000001
+   ],
+   "diffVsHandC": 0.10300000000000065,
+   "diffVsHandCci95": [
+    -0.06800000000000006,
+    0.2450000000000001
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-5000",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 5000,
+   "metric": "scrollJumpScriptMs",
+   "n": 20,
+   "missing": 0,
+   "median": 1.0045000000000002,
+   "p95": 1.2530000000000001,
+   "min": 0.8500000000000001,
+   "max": 1.2609999999999995,
+   "ci95": [
+    0.9140000000000001,
+    1.0935000000000001
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-10000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 10000,
+   "metric": "scrollJumpScriptMs",
+   "n": 20,
+   "missing": 0,
+   "median": 0.954,
+   "p95": 1.5600000000000007,
+   "min": 0.823,
+   "max": 1.7479999999999996,
+   "ci95": [
+    0.9015,
+    1.1794999999999995
+   ],
+   "diffVsHandC": -0.09749999999999992,
+   "diffVsHandCci95": [
+    -0.2599999999999999,
+    0.12799999999999967
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-10000",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 10000,
+   "metric": "scrollJumpScriptMs",
+   "n": 20,
+   "missing": 0,
+   "median": 1.0514999999999999,
+   "p95": 1.4569999999999992,
+   "min": 0.8939999999999998,
+   "max": 1.641,
+   "ci95": [
+    0.9874999999999997,
+    1.2640000000000005
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "blank",
+   "impl": "blank",
+   "strategy": null,
+   "label": null,
+   "size": null,
+   "metric": "scrollJumpTaskMs",
+   "n": 0,
+   "missing": 20,
+   "median": null,
+   "p95": null,
+   "min": null,
+   "max": null,
+   "ci95": null
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-0",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 0,
+   "metric": "scrollJumpTaskMs",
+   "n": 0,
+   "missing": 20,
+   "median": null,
+   "p95": null,
+   "min": null,
+   "max": null,
+   "ci95": null
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-0",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 0,
+   "metric": "scrollJumpTaskMs",
+   "n": 0,
+   "missing": 20,
+   "median": null,
+   "p95": null,
+   "min": null,
+   "max": null,
+   "ci95": null
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-200",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 200,
+   "metric": "scrollJumpTaskMs",
+   "n": 20,
+   "missing": 0,
+   "median": 4.199000000000002,
+   "p95": 5.456000000000002,
+   "min": 3.615,
+   "max": 6.4799999999999995,
+   "ci95": [
+    3.917500000000001,
+    4.6815000000000015
+   ],
+   "diffVsHandC": -0.03500000000000014,
+   "diffVsHandCci95": [
+    -0.5539999999999994,
+    0.4864999999999968
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-200",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 200,
+   "metric": "scrollJumpTaskMs",
+   "n": 20,
+   "missing": 0,
+   "median": 4.234000000000002,
+   "p95": 5.7510000000000066,
+   "min": 3.501999999999998,
+   "max": 5.9019999999999975,
+   "ci95": [
+    4.0390000000000015,
+    4.673500000000001
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-1000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 1000,
+   "metric": "scrollJumpTaskMs",
+   "n": 20,
+   "missing": 0,
+   "median": 4.219500000000001,
+   "p95": 7.079000000000002,
+   "min": 3.715999999999997,
+   "max": 7.183000000000002,
+   "ci95": [
+    4.035500000000001,
+    4.667499999999995
+   ],
+   "diffVsHandC": -0.12999999999999812,
+   "diffVsHandCci95": [
+    -0.6755000000000031,
+    0.338499999999998
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-1000",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 1000,
+   "metric": "scrollJumpTaskMs",
+   "n": 20,
+   "missing": 0,
+   "median": 4.349499999999999,
+   "p95": 5.748999999999997,
+   "min": 3.6720000000000015,
+   "max": 6.139000000000006,
+   "ci95": [
+    4.116999999999999,
+    4.8185
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-5000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 5000,
+   "metric": "scrollJumpTaskMs",
+   "n": 20,
+   "missing": 0,
+   "median": 4.277999999999997,
+   "p95": 6.86500000000001,
+   "min": 3.4749999999999988,
+   "max": 7.043999999999995,
+   "ci95": [
+    4.168999999999999,
+    5.021000000000001
+   ],
+   "diffVsHandC": 0.18049999999999677,
+   "diffVsHandCci95": [
+    -0.15799999999999859,
+    0.8835000000000024
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-5000",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 5000,
+   "metric": "scrollJumpTaskMs",
+   "n": 20,
+   "missing": 0,
+   "median": 4.0975,
+   "p95": 4.960999999999993,
+   "min": 3.6799999999999957,
+   "max": 5.744000000000006,
+   "ci95": [
+    3.7969999999999984,
+    4.385
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-10000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 10000,
+   "metric": "scrollJumpTaskMs",
+   "n": 20,
+   "missing": 0,
+   "median": 4.050000000000005,
+   "p95": 5.844000000000002,
+   "min": 3.491000000000001,
+   "max": 6.3679999999999986,
+   "ci95": [
+    3.839500000000003,
+    4.663500000000008
+   ],
+   "diffVsHandC": -0.4549999999999974,
+   "diffVsHandCci95": [
+    -1.257999999999988,
+    0.27750000000000696
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-10000",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 10000,
+   "metric": "scrollJumpTaskMs",
+   "n": 20,
+   "missing": 0,
+   "median": 4.505000000000003,
+   "p95": 6.16499999999999,
+   "min": 3.735000000000002,
+   "max": 7.0619999999999985,
+   "ci95": [
+    4.118999999999998,
+    5.291499999999997
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "blank",
+   "impl": "blank",
+   "strategy": null,
+   "label": null,
+   "size": null,
+   "metric": "searchCorrect",
+   "n": 0,
+   "missing": 20,
+   "median": null,
+   "p95": null,
+   "min": null,
+   "max": null,
+   "ci95": null
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-0",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 0,
+   "metric": "searchCorrect",
+   "n": 0,
+   "missing": 20,
+   "median": null,
+   "p95": null,
+   "min": null,
+   "max": null,
+   "ci95": null
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-0",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 0,
+   "metric": "searchCorrect",
+   "n": 0,
+   "missing": 20,
+   "median": null,
+   "p95": null,
+   "min": null,
+   "max": null,
+   "ci95": null
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-200",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 200,
+   "metric": "searchCorrect",
+   "n": 20,
+   "missing": 0,
+   "median": 1,
+   "p95": 1,
+   "min": 1,
+   "max": 1,
+   "ci95": [
+    1,
+    1
+   ],
+   "diffVsHandC": 0,
+   "diffVsHandCci95": [
+    0,
+    0
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-200",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 200,
+   "metric": "searchCorrect",
+   "n": 20,
+   "missing": 0,
+   "median": 1,
+   "p95": 1,
+   "min": 1,
+   "max": 1,
+   "ci95": [
+    1,
+    1
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-1000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 1000,
+   "metric": "searchCorrect",
+   "n": 20,
+   "missing": 0,
+   "median": 1,
+   "p95": 1,
+   "min": 1,
+   "max": 1,
+   "ci95": [
+    1,
+    1
+   ],
+   "diffVsHandC": 0,
+   "diffVsHandCci95": [
+    0,
+    0
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-1000",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 1000,
+   "metric": "searchCorrect",
+   "n": 20,
+   "missing": 0,
+   "median": 1,
+   "p95": 1,
+   "min": 1,
+   "max": 1,
+   "ci95": [
+    1,
+    1
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-5000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 5000,
+   "metric": "searchCorrect",
+   "n": 20,
+   "missing": 0,
+   "median": 1,
+   "p95": 1,
+   "min": 1,
+   "max": 1,
+   "ci95": [
+    1,
+    1
+   ],
+   "diffVsHandC": 0,
+   "diffVsHandCci95": [
+    0,
+    0
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-5000",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 5000,
+   "metric": "searchCorrect",
+   "n": 20,
+   "missing": 0,
+   "median": 1,
+   "p95": 1,
+   "min": 1,
+   "max": 1,
+   "ci95": [
+    1,
+    1
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-10000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 10000,
+   "metric": "searchCorrect",
+   "n": 20,
+   "missing": 0,
+   "median": 1,
+   "p95": 1,
+   "min": 1,
+   "max": 1,
+   "ci95": [
+    1,
+    1
+   ],
+   "diffVsHandC": 0,
+   "diffVsHandCci95": [
+    0,
+    0
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-10000",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 10000,
+   "metric": "searchCorrect",
+   "n": 20,
+   "missing": 0,
+   "median": 1,
+   "p95": 1,
+   "min": 1,
+   "max": 1,
+   "ci95": [
+    1,
+    1
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "blank",
+   "impl": "blank",
+   "strategy": null,
+   "label": null,
+   "size": null,
+   "metric": "searchLayoutMs",
+   "n": 0,
+   "missing": 20,
+   "median": null,
+   "p95": null,
+   "min": null,
+   "max": null,
+   "ci95": null
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-0",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 0,
+   "metric": "searchLayoutMs",
+   "n": 0,
+   "missing": 20,
+   "median": null,
+   "p95": null,
+   "min": null,
+   "max": null,
+   "ci95": null
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-0",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 0,
+   "metric": "searchLayoutMs",
+   "n": 0,
+   "missing": 20,
+   "median": null,
+   "p95": null,
+   "min": null,
+   "max": null,
+   "ci95": null
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-200",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 200,
+   "metric": "searchLayoutMs",
+   "n": 20,
+   "missing": 0,
+   "median": 1.0554999999999999,
+   "p95": 1.366,
+   "min": 0.7940000000000005,
+   "max": 1.8010000000000006,
+   "ci95": [
+    0.9475000000000005,
+    1.1400000000000001
+   ],
+   "diffVsHandC": 0.008499999999999952,
+   "diffVsHandCci95": [
+    -0.11950000000000038,
+    0.16199999999999903
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-200",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 200,
+   "metric": "searchLayoutMs",
+   "n": 20,
+   "missing": 0,
+   "median": 1.047,
+   "p95": 1.3439999999999996,
+   "min": 0.7950000000000002,
+   "max": 1.359,
+   "ci95": [
+    0.9350000000000003,
+    1.1324999999999998
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-1000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 1000,
+   "metric": "searchLayoutMs",
+   "n": 20,
+   "missing": 0,
+   "median": 1.0135,
+   "p95": 1.53,
+   "min": 0.8300000000000004,
+   "max": 2.1750000000000003,
+   "ci95": [
+    0.988,
+    1.1789999999999994
+   ],
+   "diffVsHandC": -0.08349999999999991,
+   "diffVsHandCci95": [
+    -0.2820000000000018,
+    0.10700000000000087
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-1000",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 1000,
+   "metric": "searchLayoutMs",
+   "n": 20,
+   "missing": 0,
+   "median": 1.097,
+   "p95": 1.6900000000000002,
+   "min": 0.8679999999999999,
+   "max": 1.7020000000000004,
+   "ci95": [
+    0.9934999999999996,
+    1.2915000000000005
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-5000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 5000,
+   "metric": "searchLayoutMs",
+   "n": 20,
+   "missing": 0,
+   "median": 1.1829999999999998,
+   "p95": 2.0140000000000002,
+   "min": 0.9140000000000004,
+   "max": 2.03,
+   "ci95": [
+    1.1395000000000004,
+    1.256
+   ],
+   "diffVsHandC": 0.06000000000000005,
+   "diffVsHandCci95": [
+    -0.3270000000000002,
+    0.15200000000000036
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-5000",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 5000,
+   "metric": "searchLayoutMs",
+   "n": 20,
+   "missing": 0,
+   "median": 1.1229999999999998,
+   "p95": 1.9059999999999997,
+   "min": 0.9650000000000005,
+   "max": 1.9499999999999995,
+   "ci95": [
+    1.0670000000000002,
+    1.5090000000000001
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-10000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 10000,
+   "metric": "searchLayoutMs",
+   "n": 20,
+   "missing": 0,
+   "median": 1.2375000000000007,
+   "p95": 1.589999999999999,
+   "min": 0.9950000000000002,
+   "max": 1.7199999999999998,
+   "ci95": [
+    1.1560000000000001,
+    1.3475
+   ],
+   "diffVsHandC": 0.014000000000001123,
+   "diffVsHandCci95": [
+    -0.10850000000000026,
+    0.12749999999999995
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-10000",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 10000,
+   "metric": "searchLayoutMs",
+   "n": 20,
+   "missing": 0,
+   "median": 1.2234999999999996,
+   "p95": 1.5170000000000006,
+   "min": 0.9680000000000001,
+   "max": 1.5419999999999996,
+   "ci95": [
+    1.1869999999999998,
+    1.31
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "blank",
+   "impl": "blank",
+   "strategy": null,
+   "label": null,
+   "size": null,
+   "metric": "searchMs",
+   "n": 0,
+   "missing": 20,
+   "median": null,
+   "p95": null,
+   "min": null,
+   "max": null,
+   "ci95": null
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-0",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 0,
+   "metric": "searchMs",
+   "n": 0,
+   "missing": 20,
+   "median": null,
+   "p95": null,
+   "min": null,
+   "max": null,
+   "ci95": null
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-0",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 0,
+   "metric": "searchMs",
+   "n": 0,
+   "missing": 20,
+   "median": null,
+   "p95": null,
+   "min": null,
+   "max": null,
+   "ci95": null
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-200",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 200,
+   "metric": "searchMs",
+   "n": 20,
+   "missing": 0,
+   "median": 27.799999999813735,
+   "p95": 29.199999999254942,
+   "min": 23.699999999254942,
+   "max": 29.199999999254942,
+   "ci95": [
+    26.950000000186265,
+    28.600000000558794
+   ],
+   "diffVsHandC": -0.4999999990686774,
+   "diffVsHandCci95": [
+    -1.3500000005587935,
+    0.5
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-200",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 200,
+   "metric": "searchMs",
+   "n": 20,
+   "missing": 0,
+   "median": 28.299999998882413,
+   "p95": 29.40000000037253,
+   "min": 24.40000000037253,
+   "max": 29.800000000745058,
+   "ci95": [
+    27.90000000037253,
+    28.5
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-1000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 1000,
+   "metric": "searchMs",
+   "n": 20,
+   "missing": 0,
+   "median": 28.25,
+   "p95": 29.40000000037253,
+   "min": 24.799999998882413,
+   "max": 29.90000000037253,
+   "ci95": [
+    27.200000001117587,
+    28.75
+   ],
+   "diffVsHandC": 1.1000000005587935,
+   "diffVsHandCci95": [
+    -0.5000000009313226,
+    3.150000000372529
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-1000",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 1000,
+   "metric": "searchMs",
+   "n": 20,
+   "missing": 0,
+   "median": 27.149999999441206,
+   "p95": 29.299999998882413,
+   "min": 22.700000001117587,
+   "max": 29.300000000745058,
+   "ci95": [
+    25.15000000037253,
+    28.40000000037253
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-5000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 5000,
+   "metric": "searchMs",
+   "n": 20,
+   "missing": 0,
+   "median": 27.699999999254942,
+   "p95": 28.90000000037253,
+   "min": 25.40000000037253,
+   "max": 29.300000000745058,
+   "ci95": [
+    26.84999999962747,
+    28.250000000931323
+   ],
+   "diffVsHandC": -0.5500000007450581,
+   "diffVsHandCci95": [
+    -1.5000000009313226,
+    0.40000000037252903
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-5000",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 5000,
+   "metric": "searchMs",
+   "n": 20,
+   "missing": 0,
+   "median": 28.25,
+   "p95": 29,
+   "min": 19.40000000037253,
+   "max": 29.09999999962747,
+   "ci95": [
+    27.549999999813735,
+    28.749999999068677
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-10000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 10000,
+   "metric": "searchMs",
+   "n": 20,
+   "missing": 0,
+   "median": 27.800000000745058,
+   "p95": 29,
+   "min": 26.5,
+   "max": 29.300000000745058,
+   "ci95": [
+    27.34999999962747,
+    28.40000000037253
+   ],
+   "diffVsHandC": 0.4500000001862645,
+   "diffVsHandCci95": [
+    -0.14999999944120646,
+    1.3999999994412065
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-10000",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 10000,
+   "metric": "searchMs",
+   "n": 20,
+   "missing": 0,
+   "median": 27.350000000558794,
+   "p95": 28.799999998882413,
+   "min": 23.90000000037253,
+   "max": 29.09999999962747,
+   "ci95": [
+    26.65000000037253,
+    27.799999999813735
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "blank",
+   "impl": "blank",
+   "strategy": null,
+   "label": null,
+   "size": null,
+   "metric": "searchScriptMs",
+   "n": 0,
+   "missing": 20,
+   "median": null,
+   "p95": null,
+   "min": null,
+   "max": null,
+   "ci95": null
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-0",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 0,
+   "metric": "searchScriptMs",
+   "n": 0,
+   "missing": 20,
+   "median": null,
+   "p95": null,
+   "min": null,
+   "max": null,
+   "ci95": null
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-0",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 0,
+   "metric": "searchScriptMs",
+   "n": 0,
+   "missing": 20,
+   "median": null,
+   "p95": null,
+   "min": null,
+   "max": null,
+   "ci95": null
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-200",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 200,
+   "metric": "searchScriptMs",
+   "n": 20,
+   "missing": 0,
+   "median": 0.9275,
+   "p95": 1.1779999999999997,
+   "min": 0.6590000000000003,
+   "max": 1.3690000000000004,
+   "ci95": [
+    0.8225,
+    1.0414999999999999
+   ],
+   "diffVsHandC": 0.06499999999999972,
+   "diffVsHandCci95": [
+    -0.08549999999999991,
+    0.21350000000000013
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-200",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 200,
+   "metric": "searchScriptMs",
+   "n": 20,
+   "missing": 0,
+   "median": 0.8625000000000003,
+   "p95": 1.0400000000000005,
+   "min": 0.6659999999999999,
+   "max": 1.1290000000000002,
+   "ci95": [
+    0.7890000000000001,
+    0.9635000000000002
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-1000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 1000,
+   "metric": "searchScriptMs",
+   "n": 20,
+   "missing": 0,
+   "median": 1.3250000000000002,
+   "p95": 1.7560000000000002,
+   "min": 1.143,
+   "max": 1.8340000000000005,
+   "ci95": [
+    1.2280000000000002,
+    1.5510000000000002
+   ],
+   "diffVsHandC": 0.006500000000000394,
+   "diffVsHandCci95": [
+    -0.12449999999999917,
+    0.2839999999999998
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-1000",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 1000,
+   "metric": "searchScriptMs",
+   "n": 20,
+   "missing": 0,
+   "median": 1.3184999999999998,
+   "p95": 1.855,
+   "min": 1.0090000000000003,
+   "max": 1.9049999999999996,
+   "ci95": [
+    1.1520000000000001,
+    1.3795000000000002
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-5000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 5000,
+   "metric": "searchScriptMs",
+   "n": 20,
+   "missing": 0,
+   "median": 2.8104999999999993,
+   "p95": 4.066,
+   "min": 2.254999999999999,
+   "max": 4.77,
+   "ci95": [
+    2.7295,
+    3.247
+   ],
+   "diffVsHandC": 0.08949999999999925,
+   "diffVsHandCci95": [
+    -0.07350000000000012,
+    0.4584999999999999
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-5000",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 5000,
+   "metric": "searchScriptMs",
+   "n": 20,
+   "missing": 0,
+   "median": 2.721,
+   "p95": 3.8659999999999997,
+   "min": 2.484,
+   "max": 3.9589999999999996,
+   "ci95": [
+    2.593,
+    2.8705000000000007
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-10000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 10000,
+   "metric": "searchScriptMs",
+   "n": 20,
+   "missing": 0,
+   "median": 4.759,
+   "p95": 5.506,
+   "min": 4.245,
+   "max": 7.167,
+   "ci95": [
+    4.473500000000001,
+    5.062
+   ],
+   "diffVsHandC": 0.009000000000000341,
+   "diffVsHandCci95": [
+    -0.5354999999999981,
+    0.351
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-10000",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 10000,
+   "metric": "searchScriptMs",
+   "n": 20,
+   "missing": 0,
+   "median": 4.75,
+   "p95": 6.045999999999999,
+   "min": 4.258,
+   "max": 7.025,
+   "ci95": [
+    4.634,
+    5.2204999999999995
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "blank",
+   "impl": "blank",
+   "strategy": null,
+   "label": null,
+   "size": null,
+   "metric": "searchTaskMs",
+   "n": 0,
+   "missing": 20,
+   "median": null,
+   "p95": null,
+   "min": null,
+   "max": null,
+   "ci95": null
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-0",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 0,
+   "metric": "searchTaskMs",
+   "n": 0,
+   "missing": 20,
+   "median": null,
+   "p95": null,
+   "min": null,
+   "max": null,
+   "ci95": null
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-0",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 0,
+   "metric": "searchTaskMs",
+   "n": 0,
+   "missing": 20,
+   "median": null,
+   "p95": null,
+   "min": null,
+   "max": null,
+   "ci95": null
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-200",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 200,
+   "metric": "searchTaskMs",
+   "n": 20,
+   "missing": 0,
+   "median": 4.173500000000004,
+   "p95": 4.687999999999998,
+   "min": 2.8769999999999976,
+   "max": 4.9050000000000065,
+   "ci95": [
+    3.547500000000002,
+    4.490999999999998
+   ],
+   "diffVsHandC": 0.517000000000011,
+   "diffVsHandCci95": [
+    -0.29049999999999576,
+    0.8979999999999961
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-200",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 200,
+   "metric": "searchTaskMs",
+   "n": 20,
+   "missing": 0,
+   "median": 3.656499999999993,
+   "p95": 4.629000000000008,
+   "min": 2.926999999999999,
+   "max": 4.883000000000005,
+   "ci95": [
+    3.422999999999999,
+    3.9810000000000016
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-1000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 1000,
+   "metric": "searchTaskMs",
+   "n": 20,
+   "missing": 0,
+   "median": 4.161499999999995,
+   "p95": 5.705000000000002,
+   "min": 3.356999999999999,
+   "max": 6.309000000000002,
+   "ci95": [
+    4.026500000000002,
+    4.786499999999996
+   ],
+   "diffVsHandC": -0.1660000000000066,
+   "diffVsHandCci95": [
+    -0.6660000000000004,
+    0.5160000000000036
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-1000",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 1000,
+   "metric": "searchTaskMs",
+   "n": 20,
+   "missing": 0,
+   "median": 4.3275000000000015,
+   "p95": 6.074000000000003,
+   "min": 3.4170000000000034,
+   "max": 6.254999999999996,
+   "ci95": [
+    3.9674999999999985,
+    4.817500000000003
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-5000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 5000,
+   "metric": "searchTaskMs",
+   "n": 20,
+   "missing": 0,
+   "median": 6.028500000000006,
+   "p95": 8.285999999999987,
+   "min": 4.747000000000002,
+   "max": 9.743000000000002,
+   "ci95": [
+    5.530499999999994,
+    6.290499999999998
+   ],
+   "diffVsHandC": 0.5095000000000001,
+   "diffVsHandCci95": [
+    -0.6135000000000019,
+    0.8780000000000037
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-5000",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 5000,
+   "metric": "searchTaskMs",
+   "n": 20,
+   "missing": 0,
+   "median": 5.519000000000006,
+   "p95": 7.621000000000003,
+   "min": 4.860000000000003,
+   "max": 7.684000000000004,
+   "ci95": [
+    5.315999999999998,
+    6.61550000000001
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-10000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 10000,
+   "metric": "searchTaskMs",
+   "n": 20,
+   "missing": 0,
+   "median": 7.735499999999999,
+   "p95": 9.552000000000005,
+   "min": 6.959000000000007,
+   "max": 10.660000000000004,
+   "ci95": [
+    7.4849999999999985,
+    8.239499999999996
+   ],
+   "diffVsHandC": -0.22350000000000225,
+   "diffVsHandCci95": [
+    -1.0570000000000013,
+    0.46550000000000136
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-10000",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 10000,
+   "metric": "searchTaskMs",
+   "n": 20,
+   "missing": 0,
+   "median": 7.959000000000001,
+   "p95": 10.086999999999998,
+   "min": 6.663000000000002,
+   "max": 10.744000000000003,
+   "ci95": [
+    7.6010000000000035,
+    8.73
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "blank",
+   "impl": "blank",
+   "strategy": null,
+   "label": null,
+   "size": null,
+   "metric": "styleMs",
+   "n": 20,
+   "missing": 0,
+   "median": 0.2015,
+   "p95": 0.254,
+   "min": 0.13899999999999998,
+   "max": 0.27399999999999997,
+   "ci95": [
+    0.166,
+    0.2095
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-0",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 0,
+   "metric": "styleMs",
+   "n": 20,
+   "missing": 0,
+   "median": 2.2195,
+   "p95": 2.7030000000000003,
+   "min": 1.601,
+   "max": 3,
+   "ci95": [
+    2.097,
+    2.408
+   ],
+   "diffVsHandC": -0.34399999999999986,
+   "diffVsHandCci95": [
+    -0.5274999999999999,
+    0.14100000000000001
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-0",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 0,
+   "metric": "styleMs",
+   "n": 20,
+   "missing": 0,
+   "median": 2.5635,
+   "p95": 4.319,
+   "min": 1.639,
+   "max": 4.447,
+   "ci95": [
+    2.1065000000000005,
+    2.6675
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-200",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 200,
+   "metric": "styleMs",
+   "n": 20,
+   "missing": 0,
+   "median": 2.2735000000000003,
+   "p95": 5.667,
+   "min": 1.739,
+   "max": 8.309000000000001,
+   "ci95": [
+    2.12,
+    2.3715
+   ],
+   "diffVsHandC": -0.6809999999999992,
+   "diffVsHandCci95": [
+    -1.1869999999999998,
+    -0.04650000000000043
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-200",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 200,
+   "metric": "styleMs",
+   "n": 20,
+   "missing": 0,
+   "median": 2.9544999999999995,
+   "p95": 7.9590000000000005,
+   "min": 1.8370000000000002,
+   "max": 8.472,
+   "ci95": [
+    2.367,
+    3.407
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-1000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 1000,
+   "metric": "styleMs",
+   "n": 20,
+   "missing": 0,
+   "median": 2.2275,
+   "p95": 3.735,
+   "min": 1.9369999999999998,
+   "max": 7.561,
+   "ci95": [
+    2.075,
+    2.4635
+   ],
+   "diffVsHandC": -0.5449999999999999,
+   "diffVsHandCci95": [
+    -1.3365,
+    -0.07399999999999984
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-1000",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 1000,
+   "metric": "styleMs",
+   "n": 20,
+   "missing": 0,
+   "median": 2.7725,
+   "p95": 4.518000000000001,
+   "min": 1.938,
+   "max": 6.885,
+   "ci95": [
+    2.381,
+    3.5575
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-5000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 5000,
+   "metric": "styleMs",
+   "n": 20,
+   "missing": 0,
+   "median": 2.4185,
+   "p95": 3.2590000000000003,
+   "min": 1.8760000000000001,
+   "max": 4.25,
+   "ci95": [
+    2.298,
+    2.5285
+   ],
+   "diffVsHandC": 0.19349999999999978,
+   "diffVsHandCci95": [
+    -0.15749999999999975,
+    0.3550000000000004
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-5000",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 5000,
+   "metric": "styleMs",
+   "n": 20,
+   "missing": 0,
+   "median": 2.225,
+   "p95": 3.112,
+   "min": 1.838,
+   "max": 3.2399999999999998,
+   "ci95": [
+    2.1029999999999998,
+    2.504
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-10000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 10000,
+   "metric": "styleMs",
+   "n": 20,
+   "missing": 0,
+   "median": 2.3205,
+   "p95": 2.83,
+   "min": 1.856,
+   "max": 4.009,
+   "ci95": [
+    2.1295,
+    2.4715
+   ],
+   "diffVsHandC": -0.12049999999999983,
+   "diffVsHandCci95": [
+    -0.395,
+    0.13300000000000045
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-10000",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 10000,
+   "metric": "styleMs",
+   "n": 20,
+   "missing": 0,
+   "median": 2.441,
+   "p95": 2.9,
+   "min": 1.839,
+   "max": 3.1449999999999996,
+   "ci95": [
+    2.247,
+    2.615
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "blank",
+   "impl": "blank",
+   "strategy": null,
+   "label": null,
+   "size": null,
+   "metric": "taskMs",
+   "n": 20,
+   "missing": 0,
+   "median": 47.8805,
+   "p95": 58.87,
+   "min": 35.05,
+   "max": 59.388000000000005,
+   "ci95": [
+    45.801,
+    52.683
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-0",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 0,
+   "metric": "taskMs",
+   "n": 20,
+   "missing": 0,
+   "median": 29.0685,
+   "p95": 34.789,
+   "min": 25.265,
+   "max": 39.438,
+   "ci95": [
+    28.049500000000002,
+    32.009
+   ],
+   "diffVsHandC": -1.4014999999999986,
+   "diffVsHandCci95": [
+    -3.6885000000000012,
+    2.5500000000000043
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-0",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 0,
+   "metric": "taskMs",
+   "n": 20,
+   "missing": 0,
+   "median": 30.47,
+   "p95": 34.836,
+   "min": 25.865,
+   "max": 35.92,
+   "ci95": [
+    28.2885,
+    32.4135
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-200",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 200,
+   "metric": "taskMs",
+   "n": 20,
+   "missing": 0,
+   "median": 33.537,
+   "p95": 41.082,
+   "min": 29.090999999999998,
+   "max": 41.766999999999996,
+   "ci95": [
+    31.356,
+    36.782
+   ],
+   "diffVsHandC": -3.728500000000004,
+   "diffVsHandCci95": [
+    -6.636499999999998,
+    1.1909999999999954
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-200",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 200,
+   "metric": "taskMs",
+   "n": 20,
+   "missing": 0,
+   "median": 37.2655,
+   "p95": 43.381,
+   "min": 29.403,
+   "max": 43.801,
+   "ci95": [
+    34.331,
+    39.5355
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-1000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 1000,
+   "metric": "taskMs",
+   "n": 20,
+   "missing": 0,
+   "median": 33.516999999999996,
+   "p95": 41.734,
+   "min": 29.312,
+   "max": 44.274,
+   "ci95": [
+    32.4025,
+    35.516
+   ],
+   "diffVsHandC": -3.7660000000000053,
+   "diffVsHandCci95": [
+    -5.899000000000001,
+    -1.3140000000000072
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-1000",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 1000,
+   "metric": "taskMs",
+   "n": 20,
+   "missing": 0,
+   "median": 37.283,
+   "p95": 43.437000000000005,
+   "min": 28.781000000000002,
+   "max": 49.82,
+   "ci95": [
+    35.4055,
+    39.102999999999994
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-5000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 5000,
+   "metric": "taskMs",
+   "n": 20,
+   "missing": 0,
+   "median": 44.852999999999994,
+   "p95": 57.012,
+   "min": 34.997,
+   "max": 59.156,
+   "ci95": [
+    40.824,
+    47.2435
+   ],
+   "diffVsHandC": 6.965499999999992,
+   "diffVsHandCci95": [
+    2.1965000000000003,
+    10.385999999999996
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-5000",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 5000,
+   "metric": "taskMs",
+   "n": 20,
+   "missing": 0,
+   "median": 37.8875,
+   "p95": 42.374,
+   "min": 32.964,
+   "max": 47.572,
+   "ci95": [
+    35.1585,
+    39.9895
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-10000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 10000,
+   "metric": "taskMs",
+   "n": 20,
+   "missing": 0,
+   "median": 47.678,
+   "p95": 58.655,
+   "min": 39.715,
+   "max": 63.734,
+   "ci95": [
+    47.044999999999995,
+    50.2835
+   ],
+   "diffVsHandC": -0.10450000000000159,
+   "diffVsHandCci95": [
+    -4.654499999999999,
+    2.863999999999997
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-10000",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 10000,
+   "metric": "taskMs",
+   "n": 20,
+   "missing": 0,
+   "median": 47.7825,
+   "p95": 57.62,
+   "min": 40.685,
+   "max": 60.418,
+   "ci95": [
+    46.28,
+    52.312
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "blank",
+   "impl": "blank",
+   "strategy": null,
+   "label": null,
+   "size": null,
+   "metric": "transferBytes",
+   "n": 20,
+   "missing": 0,
+   "median": 690,
+   "p95": 690,
+   "min": 690,
+   "max": 690,
+   "ci95": [
+    690,
+    690
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-0",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 0,
+   "metric": "transferBytes",
+   "n": 20,
+   "missing": 0,
+   "median": 4861,
+   "p95": 4861,
+   "min": 4861,
+   "max": 4861,
+   "ci95": [
+    4861,
+    4861
+   ],
+   "diffVsHandC": -400,
+   "diffVsHandCci95": [
+    -400,
+    -400
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-0",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 0,
+   "metric": "transferBytes",
+   "n": 20,
+   "missing": 0,
+   "median": 5261,
+   "p95": 5261,
+   "min": 5261,
+   "max": 5261,
+   "ci95": [
+    5261,
+    5261
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-200",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 200,
+   "metric": "transferBytes",
+   "n": 20,
+   "missing": 0,
+   "median": 7608,
+   "p95": 7608,
+   "min": 7608,
+   "max": 7608,
+   "ci95": [
+    7608,
+    7608
+   ],
+   "diffVsHandC": -400,
+   "diffVsHandCci95": [
+    -400,
+    -400
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-200",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 200,
+   "metric": "transferBytes",
+   "n": 20,
+   "missing": 0,
+   "median": 8008,
+   "p95": 8008,
+   "min": 8008,
+   "max": 8008,
+   "ci95": [
+    8008,
+    8008
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-1000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 1000,
+   "metric": "transferBytes",
+   "n": 20,
+   "missing": 0,
+   "median": 16440,
+   "p95": 16440,
+   "min": 16440,
+   "max": 16440,
+   "ci95": [
+    16440,
+    16440
+   ],
+   "diffVsHandC": -400,
+   "diffVsHandCci95": [
+    -400,
+    -400
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-1000",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 1000,
+   "metric": "transferBytes",
+   "n": 20,
+   "missing": 0,
+   "median": 16840,
+   "p95": 16840,
+   "min": 16840,
+   "max": 16840,
+   "ci95": [
+    16840,
+    16840
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-5000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 5000,
+   "metric": "transferBytes",
+   "n": 20,
+   "missing": 0,
+   "median": 59406,
+   "p95": 59406,
+   "min": 59406,
+   "max": 59406,
+   "ci95": [
+    59406,
+    59406
+   ],
+   "diffVsHandC": -400,
+   "diffVsHandCci95": [
+    -400,
+    -400
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-5000",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 5000,
+   "metric": "transferBytes",
+   "n": 20,
+   "missing": 0,
+   "median": 59806,
+   "p95": 59806,
+   "min": 59806,
+   "max": 59806,
+   "ci95": [
+    59806,
+    59806
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-10000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 10000,
+   "metric": "transferBytes",
+   "n": 20,
+   "missing": 0,
+   "median": 112754,
+   "p95": 112754,
+   "min": 112754,
+   "max": 112754,
+   "ci95": [
+    112754,
+    112754
+   ],
+   "diffVsHandC": -400,
+   "diffVsHandCci95": [
+    -400,
+    -400
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-10000",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 10000,
+   "metric": "transferBytes",
+   "n": 20,
+   "missing": 0,
+   "median": 113154,
+   "p95": 113154,
+   "min": 113154,
+   "max": 113154,
+   "ci95": [
+    113154,
+    113154
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "blank",
+   "impl": "blank",
+   "strategy": null,
+   "label": null,
+   "size": null,
+   "metric": "wallMs",
+   "n": 20,
+   "missing": 0,
+   "median": 3549,
+   "p95": 3573,
+   "min": 3533,
+   "max": 3582,
+   "ci95": [
+    3546,
+    3558.5
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-0",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 0,
+   "metric": "wallMs",
+   "n": 20,
+   "missing": 0,
+   "median": 577.5,
+   "p95": 613,
+   "min": 555,
+   "max": 617,
+   "ci95": [
+    570.5,
+    587.5
+   ],
+   "diffVsHandC": 5,
+   "diffVsHandCci95": [
+    -11,
+    17.5
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-0",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 0,
+   "metric": "wallMs",
+   "n": 20,
+   "missing": 0,
+   "median": 572.5,
+   "p95": 600,
+   "min": 548,
+   "max": 603,
+   "ci95": [
+    566.5,
+    586
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-200",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 200,
+   "metric": "wallMs",
+   "n": 20,
+   "missing": 0,
+   "median": 700,
+   "p95": 722,
+   "min": 674,
+   "max": 726,
+   "ci95": [
+    697.5,
+    713.5
+   ],
+   "diffVsHandC": -6,
+   "diffVsHandCci95": [
+    -11.5,
+    9
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-200",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 200,
+   "metric": "wallMs",
+   "n": 20,
+   "missing": 0,
+   "median": 706,
+   "p95": 722,
+   "min": 683,
+   "max": 741,
+   "ci95": [
+    699.5,
+    711
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-1000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 1000,
+   "metric": "wallMs",
+   "n": 20,
+   "missing": 0,
+   "median": 706,
+   "p95": 724,
+   "min": 675,
+   "max": 744,
+   "ci95": [
+    699,
+    709.5
+   ],
+   "diffVsHandC": -3,
+   "diffVsHandCci95": [
+    -18,
+    4
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-1000",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 1000,
+   "metric": "wallMs",
+   "n": 20,
+   "missing": 0,
+   "median": 709,
+   "p95": 744,
+   "min": 690,
+   "max": 762,
+   "ci95": [
+    703,
+    723
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-5000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 5000,
+   "metric": "wallMs",
+   "n": 20,
+   "missing": 0,
+   "median": 711,
+   "p95": 739,
+   "min": 694,
+   "max": 744,
+   "ci95": [
+    704.5,
+    721.5
+   ],
+   "diffVsHandC": 6.5,
+   "diffVsHandCci95": [
+    -4.5,
+    21
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-5000",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 5000,
+   "metric": "wallMs",
+   "n": 20,
+   "missing": 0,
+   "median": 704.5,
+   "p95": 743,
+   "min": 686,
+   "max": 762,
+   "ci95": [
+    697.5,
+    715.5
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "gen-windowed-10000",
+   "impl": "generated",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 10000,
+   "metric": "wallMs",
+   "n": 20,
+   "missing": 0,
+   "median": 721.5,
+   "p95": 750,
+   "min": 707,
+   "max": 782,
+   "ci95": [
+    714.5,
+    742
+   ],
+   "diffVsHandC": -9,
+   "diffVsHandCci95": [
+    -29,
+    13
+   ]
+  },
+  {
+   "profile": "desktop",
+   "variant": "hand-windowed-10000",
+   "impl": "handwritten",
+   "strategy": "windowed",
+   "label": "C",
+   "size": 10000,
+   "metric": "wallMs",
+   "n": 20,
+   "missing": 0,
+   "median": 730.5,
+   "p95": 764,
+   "min": 704,
+   "max": 766,
+   "ci95": [
+    720,
+    748
+   ]
+  }
+ ]
+}

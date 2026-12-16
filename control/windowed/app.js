@@ -11,12 +11,13 @@
   data.remove();
   const qty = new Uint8Array(rows.length);
   let hits = rows.map((_, i) => i), items = 0, sum = 0;
-  let stride = 0, lo = 0, frame = 0, degraded = false;
+  let stride = 0, lo = 0, frame = 0, degraded = false, pinned = null;
   const run = [...ul.children]; // contiguous cards for positions lo .. lo + run.length - 1
   run.forEach(li => { li.$src = Number(li.getAttribute("aria-posinset")) - 1; });
   const fold = s => s.trim().toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
   const gs = n => "Gs. " + String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ".");
   const spare = [];
+  ul.style.position = "relative"; // pinned card is positioned against the list
 
   function make(kind) {
     const li = document.createElement("li");
@@ -68,24 +69,46 @@
       a = Math.min(n, Math.max(0, Math.floor(top / stride) - OVER));
       b = Math.min(n, Math.max(a, Math.ceil((top + height) / stride) + OVER));
     }
-    const keep = focusedIndex() >= 0 ? lo + focusedIndex() : -1; // never recycle the focused card
-    // trim the front and back of the run
-    while (run.length && lo < a && lo !== keep) { spare.push(run.shift()); spare.at(-1).remove(); lo++; }
-    while (run.length && lo + run.length > b && lo + run.length - 1 !== keep) { spare.push(run.pop()); spare.at(-1).remove(); }
+    // Never recycle the focused card. If it falls outside [a, b) it leaves
+    // the contiguous run and is pinned out of flow at its own offset, so
+    // the run never has to span the gap (fix for the M3 session defect).
+    const fi = focusedIndex(), keep = fi >= 0 ? lo + fi : -1;
+    if (pinned && pinned.li !== document.activeElement?.closest?.("#rows > li")) unpin();
+    if (keep >= 0 && (keep < a || keep >= b)) pin(run[fi], keep);
+    const drop = li => { if (!pinned || li !== pinned.li) { li.remove(); spare.push(li); } };
+    while (run.length && lo < a) { drop(run.shift()); lo++; }
+    while (run.length && lo + run.length > b) drop(run.pop());
     if (!run.length) lo = a;
-    // a jump past the run (and no focused card): rebuild from scratch
-    if (run.length && (lo > b || lo + run.length < a) && keep < 0) {
-      for (const li of run.splice(0)) { li.remove(); spare.push(li); }
+    // a jump past the run: rebuild from scratch
+    if (run.length && (lo > b || lo + run.length < a)) {
+      for (const li of run.splice(0)) drop(li);
       lo = a;
     }
     // extend the front and back
-    while (lo > a) { lo--; const li = card(lo); ul.insertBefore(li, ul.firstChild); run.unshift(li); }
-    while (lo + run.length < b) { const li = card(lo + run.length); ul.append(li); run.push(li); }
+    // Insert by logical position; the formerly pinned node is never moved
+    // (moving a focused node would drop focus).
+    let kept = null;
+    const take = pos => { if (pinned && pinned.pos === pos) { kept = pinned.li; kept.style.cssText = ""; pinned = null; return kept; } return card(pos); };
+    const place = (li, pos) => {
+      if (li === kept) return;
+      let ref = null;
+      for (const c of ul.children) if (Number(c.getAttribute("aria-posinset")) - 1 > pos) { ref = c; break; }
+      ul.insertBefore(li, ref);
+    };
+    while (lo > a) { lo--; const li = take(lo); place(li, lo); run.unshift(li); }
+    while (lo + run.length < b) { const pos = lo + run.length, li = take(pos); place(li, pos); run.push(li); }
     ul.style.paddingTop = lo * stride + "px";
     ul.style.paddingBottom = Math.max(0, n - lo - run.length) * stride + "px";
     if (!degraded && run.some(li => Math.abs(li.getBoundingClientRect().height - stride) > 0.5)) {
       degraded = true; document.documentElement.dataset.windowFallback = "card-height"; render();
     }
+  }
+  function pin(li, pos) {
+    pinned = { li, pos };
+    li.style.cssText = `position:absolute;left:0;right:0;top:${pos * stride}px`;
+  }
+  function unpin() {
+    const { li } = pinned; pinned = null; li.style.cssText = ""; li.remove(); spare.push(li);
   }
   const later = () => { if (!frame) frame = requestAnimationFrame(render); };
   const sync = () => { if (frame) cancelAnimationFrame(frame); render(); };
@@ -98,6 +121,7 @@
     }
     empty.hidden = hits.length !== 0;
     status.textContent = hits.length + " resultados";
+    if (pinned) unpin();
     for (const li of run.splice(0)) { li.remove(); spare.push(li); }
     lo = 0; box.scrollTop = 0; sync();
   }
@@ -118,9 +142,9 @@
   ul.addEventListener("focusin", sync);
   box.addEventListener("keydown", e => {
     if (e.key !== "Tab") return;
-    const i = focusedIndex();
-    if (i < 0) return;
-    const pos = lo + i, a = Math.floor(box.scrollTop / stride) - OVER, b = Math.ceil((box.scrollTop + box.clientHeight) / stride) + OVER;
+    const i = focusedIndex(), onPin = pinned && pinned.li.contains(document.activeElement);
+    if (i < 0 && !onPin) return;
+    const pos = onPin ? pinned.pos : lo + i, a = Math.floor(box.scrollTop / stride) - OVER, b = Math.ceil((box.scrollTop + box.clientHeight) / stride) + OVER;
     if (pos < a || pos >= b) { box.scrollTop = Math.max(0, pos * stride - box.clientHeight / 2); sync(); }
   });
   const watch = new ResizeObserver(() => { stride = 0; later(); });

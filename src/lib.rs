@@ -53,7 +53,9 @@ pub fn check(app_path: &Path, profile: Option<&Path>) -> Result<(), Failure> {
 pub fn ir_json(app_path: &Path, profile: Option<&Path>) -> Result<String, Failure> {
     match source::load_any(app_path)? {
         Loaded::V1(s) => Ok(lower::lower(validate::validate(s)?).to_pretty_json()),
-        Loaded::V2(s) => v2::compile_v2(s, load_profile(profile)?.as_ref()).map(|(ir, _, _)| ir.to_pretty_json()),
+        Loaded::V2(s) => {
+            v2::compile_v2(s, load_profile(profile)?.as_ref()).map(|(ir, _, _)| ir.to_pretty_json())
+        }
     }
 }
 
@@ -70,7 +72,9 @@ pub fn explain_json(app_path: &Path, profile: Option<&Path>) -> Result<String, F
             "explain requires version 2",
         )
         .into()),
-        Loaded::V2(s) => v2::compile_v2(s, load_profile(profile)?.as_ref()).map(|(_, _, ex)| ex.to_pretty_json()),
+        Loaded::V2(s) => {
+            v2::compile_v2(s, load_profile(profile)?.as_ref()).map(|(_, _, ex)| ex.to_pretty_json())
+        }
     }
 }
 

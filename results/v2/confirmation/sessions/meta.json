@@ -1,0 +1,196 @@
+{
+  "runs": [
+    {
+      "date": "2026-12-16T16:00:40.131Z",
+      "argv": [
+        "results/v2/confirmation/sessions",
+        "--variants",
+        "gen-full,gen-deferred,gen-windowed,hand-windowed",
+        "--sizes",
+        "200,1000,5000,10000",
+        "--sessions",
+        "5",
+        "--cycles",
+        "100",
+        "--seed",
+        "4301"
+      ],
+      "seed": 4301,
+      "cycles": 100,
+      "sessions": 5,
+      "profile": "desktop",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "cells": [
+        {
+          "key": "gen-full-200",
+          "expect": {
+            "search": 67,
+            "category": 4,
+            "lastId": "p199",
+            "lastIndex": 199,
+            "firstId": "p0"
+          }
+        },
+        {
+          "key": "gen-full-1000",
+          "expect": {
+            "search": 334,
+            "category": 17,
+            "lastId": "p999",
+            "lastIndex": 999,
+            "firstId": "p0"
+          }
+        },
+        {
+          "key": "gen-full-5000",
+          "expect": {
+            "search": 1667,
+            "category": 84,
+            "lastId": "p4999",
+            "lastIndex": 4999,
+            "firstId": "p0"
+          }
+        },
+        {
+          "key": "gen-full-10000",
+          "expect": {
+            "search": 3334,
+            "category": 167,
+            "lastId": "p9998",
+            "lastIndex": 9998,
+            "firstId": "p0"
+          }
+        },
+        {
+          "key": "gen-deferred-200",
+          "expect": {
+            "search": 67,
+            "category": 4,
+            "lastId": "p199",
+            "lastIndex": 199,
+            "firstId": "p0"
+          }
+        },
+        {
+          "key": "gen-deferred-1000",
+          "expect": {
+            "search": 334,
+            "category": 17,
+            "lastId": "p999",
+            "lastIndex": 999,
+            "firstId": "p0"
+          }
+        },
+        {
+          "key": "gen-deferred-5000",
+          "expect": {
+            "search": 1667,
+            "category": 84,
+            "lastId": "p4999",
+            "lastIndex": 4999,
+            "firstId": "p0"
+          }
+        },
+        {
+          "key": "gen-deferred-10000",
+          "expect": {
+            "search": 3334,
+            "category": 167,
+            "lastId": "p9998",
+            "lastIndex": 9998,
+            "firstId": "p0"
+          }
+        },
+        {
+          "key": "gen-windowed-200",
+          "expect": {
+            "search": 67,
+            "category": 4,
+            "lastId": "p199",
+            "lastIndex": 199,
+            "firstId": "p0"
+          }
+        },
+        {
+          "key": "gen-windowed-1000",
+          "expect": {
+            "search": 334,
+            "category": 17,
+            "lastId": "p999",
+            "lastIndex": 999,
+            "firstId": "p0"
+          }
+        },
+        {
+          "key": "gen-windowed-5000",
+          "expect": {
+            "search": 1667,
+            "category": 84,
+            "lastId": "p4999",
+            "lastIndex": 4999,
+            "firstId": "p0"
+          }
+        },
+        {
+          "key": "gen-windowed-10000",
+          "expect": {
+            "search": 3334,
+            "category": 167,
+            "lastId": "p9998",
+            "lastIndex": 9998,
+            "firstId": "p0"
+          }
+        },
+        {
+          "key": "hand-windowed-200",
+          "expect": {
+            "search": 67,
+            "category": 4,
+            "lastId": "p199",
+            "lastIndex": 199,
+            "firstId": "p0"
+          }
+        },
+        {
+          "key": "hand-windowed-1000",
+          "expect": {
+            "search": 334,
+            "category": 17,
+            "lastId": "p999",
+            "lastIndex": 999,
+            "firstId": "p0"
+          }
+        },
+        {
+          "key": "hand-windowed-5000",
+          "expect": {
+            "search": 1667,
+            "category": 84,
+            "lastId": "p4999",
+            "lastIndex": 4999,
+            "firstId": "p0"
+          }
+        },
+        {
+          "key": "hand-windowed-10000",
+          "expect": {
+            "search": 3334,
+            "category": 167,
+            "lastId": "p9998",
+            "lastIndex": 9998,
+            "firstId": "p0"
+          }
+        }
+      ]
+    }
+  ]
+}

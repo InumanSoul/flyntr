@@ -1,0 +1,157 @@
+{
+ "method": {
+  "seed": 61,
+  "draws": 4000,
+  "resampling": "whole blocks (cold) / whole sessions (interaction)",
+  "savings": "1 - median(incX)/median(incA)"
+ },
+ "profiles": {
+  "desktop": {
+   "blocks": 10,
+   "sizes": {
+    "holdout-2000": {
+     "gen-windowed-holdout-2000": {
+      "incPssKiB": {
+       "A": 50623,
+       "X": 7246.5
+      },
+      "pssSavings": {
+       "point": 0.8568536040930013,
+       "ci95": [
+        0.8392806798501752,
+        0.8687205785924701
+       ]
+      },
+      "populatedPssDeltaKiB": {
+       "point": -42876.5,
+       "ci95": [
+        -43283.5,
+        -42412.5
+       ]
+      },
+      "fewerElements": {
+       "point": 0.9907494646680942,
+       "ci95": [
+        0.9907494646680942,
+        0.9907494646680942
+       ]
+      },
+      "fasterReady": {
+       "point": 0.7561912894890189,
+       "ci95": [
+        0.726868327396857,
+        0.7908383751131307
+       ]
+      },
+      "readyMs": {
+       "A": 117.09999999962747,
+       "X": 28.550000000745058
+      },
+      "functionalFailures": 0,
+      "pageErrors": 0
+     },
+     "compilerVsHandwritten": {
+      "readyMs": {
+       "point": null,
+       "ci95": null
+      },
+      "rendererPssKiB": {
+       "point": null,
+       "ci95": null
+      },
+      "scrollJumpTaskMs": {
+       "point": null,
+       "ci95": null
+      },
+      "searchTaskMs": {
+       "point": null,
+       "ci95": null
+      },
+      "clearTaskMs": {
+       "point": null,
+       "ci95": null
+      },
+      "heapUsedPostGcBytes": {
+       "point": null,
+       "ci95": null
+      }
+     }
+    },
+    "holdout-2000-long": {
+     "gen-windowed-holdout-2000-long": {
+      "incPssKiB": {
+       "A": 52612.5,
+       "X": 7780
+      },
+      "pssSavings": {
+       "point": 0.8521263958184842,
+       "ci95": [
+        0.8414629542236904,
+        0.862843627106408
+       ]
+      },
+      "populatedPssDeltaKiB": {
+       "point": -44477.5,
+       "ci95": [
+        -44938.5,
+        -43986
+       ]
+      },
+      "fewerElements": {
+       "point": 0.9907494646680942,
+       "ci95": [
+        0.9907494646680942,
+        0.9907494646680942
+       ]
+      },
+      "fasterReady": {
+       "point": 0.7737730061356156,
+       "ci95": [
+        0.731459797044419,
+        0.7885174418586943
+       ]
+      },
+      "readyMs": {
+       "A": 130.40000000037253,
+       "X": 29.5
+      },
+      "functionalFailures": 0,
+      "pageErrors": 0
+     },
+     "compilerVsHandwritten": {
+      "readyMs": {
+       "point": null,
+       "ci95": null
+      },
+      "rendererPssKiB": {
+       "point": null,
+       "ci95": null
+      },
+      "scrollJumpTaskMs": {
+       "point": null,
+       "ci95": null
+      },
+      "searchTaskMs": {
+       "point": null,
+       "ci95": null
+      },
+      "clearTaskMs": {
+       "point": null,
+       "ci95": null
+      },
+      "heapUsedPostGcBytes": {
+       "point": null,
+       "ci95": null
+      }
+     }
+    }
+   },
+   "windowingGate": {
+    "perSize": {},
+    "adjacentPairs": [],
+    "rule": "lower CI bound of PSS savings >= 40%, elements >= 80% fewer, lower CI bound of faster-ready >= 25%"
+   },
+   "deferredGateColdOnly": {}
+  }
+ }
+}

@@ -53,7 +53,7 @@ for (const v of VARS) {
   for (const size of SIZES) {
     const key = `${impl}-${strategy}-${size}`;
     dirs[key] = variant(impl === "gen" ? "generated" : "handwritten", strategy, size, { tag: `bench-${key}`, reuse: true });
-    cells.push({ key, impl: impl === "gen" ? "generated" : "handwritten", strategy, size: Number(size.replace(/\D.*$/, "")), sizeName: size, ready: Number(size) === 0 ? "#list" : "#rows > li:not([hidden])" });
+    cells.push({ key, impl: impl === "gen" ? "generated" : "handwritten", strategy, size: Number((size.match(/\d+/) || ["0"])[0]), sizeName: size, ready: size === "0" ? "#list" : "#rows > li:not([hidden])" });
   }
 }
 for (const e of all("extra")) {
@@ -202,7 +202,7 @@ async function sample(srv, cell, rep, order) {
     ...Object.fromEntries(["scrollJump", "search", "clear"].flatMap(k => ["Ms", "TaskMs", "ScriptMs", "LayoutMs", "Correct"].map(s => [k + s, it[k + s] ?? null]))),
     pageErrors: errors.length, wallMs: Date.now() - t0,
   };
-  const base = { profile: PROFILE, block: BLOCK, rep, order, variant: cell.key, impl: cell.impl, strategy: cell.strategy, label: STRAT[cell.strategy] ?? null, size: cell.size ?? null, fallback: doc.fallback };
+  const base = { profile: PROFILE, block: BLOCK, rep, order, variant: cell.key, impl: cell.impl, strategy: cell.strategy, label: STRAT[cell.strategy] ?? null, size: cell.size ?? null, sizeName: cell.sizeName ?? null, fallback: doc.fallback };
   for (const [metric, value] of Object.entries(row)) appendFileSync(SAMPLES, JSON.stringify({ ...base, metric, value: value ?? null }) + "\n");
   return row;
 }

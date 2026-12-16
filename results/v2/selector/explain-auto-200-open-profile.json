@@ -1,0 +1,65 @@
+{
+ "case": "auto-200-open",
+ "profile": "profile",
+ "selected": "full",
+ "selection": {
+  "mode": "auto",
+  "profile": {
+   "name": "desktop-chromium158-1280x900-headless-vm",
+   "sha256": "cead6d42b3065c444ced4412bc6658e7c7528abac2ef9886cbc871bef69b77dd",
+   "layoutRevision": "v2-list-80px-overscan4-ci-calc",
+   "environment": {
+    "browser": "Chrome for Testing 158, headless, Playwright 1.63",
+    "viewport": "1280x900 CSS px, DPR 1",
+    "device": "4-core Linux VM, no GPU, no throttling"
+   }
+  },
+  "products": 200,
+  "band": null,
+  "selected": "full",
+  "reason": "200 products is outside every validated band: default full",
+  "candidates": [
+   {
+    "strategy": "full",
+    "status": "selected",
+    "reasons": []
+   },
+   {
+    "strategy": "deferred",
+    "status": "feasible",
+    "reasons": []
+   },
+   {
+    "strategy": "windowed",
+    "status": "feasible",
+    "reasons": []
+   },
+   {
+    "strategy": "packed",
+    "status": "rejected",
+    "reasons": [
+     "retired in M3: not at least 10% lower incremental renderer PSS than windowed at 10,000"
+    ]
+   }
+  ]
+ },
+ "budgets": [
+  {
+   "name": "maxJsGzipBytes",
+   "limit": null,
+   "value": 833,
+   "kind": "measured",
+   "status": "unchecked",
+   "method": "gzip level 9, miniz_oxide (flate2 rust backend), mtime 0, OS 255; app.js only (no inline scripts)"
+  },
+  {
+   "name": "maxMountedElements",
+   "limit": null,
+   "value": 1201,
+   "kind": "measured",
+   "status": "unchecked",
+   "method": "start tags in emitted HTML + implied head/body; windowed adds the card bound"
+  }
+ ],
+ "mountedBound": null
+}
