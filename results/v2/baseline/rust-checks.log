@@ -1,0 +1,63 @@
+++ cargo fmt --check
+++ cargo clippy --all-targets --locked -- -D warnings
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.51s
+++ cargo test --locked
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.05s
+     Running unittests src/lib.rs (target/debug/deps/pedilac-b5984ec38a3c5056)
+
+running 5 tests
+test diagnostics::tests::display_escapes_control_characters ... ok
+test emit::tests::escapes_text_and_attributes ... ok
+test emit::tests::emission_rejects_writes_outside_effects ... ok
+test emit::tests::js_listeners_follow_ir_events ... ok
+test lower::tests::formats_guaranies ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/main.rs (target/debug/deps/pedilac-8247f7ce97ada605)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/cli.rs (target/debug/deps/cli-c03fd2c6d8ce6f4f)
+
+running 27 tests
+test collects_multiple_semantic_errors ... ok
+test build_outputs_reflect_input_values_not_fixture ... ok
+test check_accepts_fixture_and_writes_nothing ... ok
+test id_of_max_length_is_accepted ... ok
+test empty_menu_builds_with_visible_empty_state ... ok
+test build_is_deterministic_across_fresh_directories ... ok
+test ir_matches_golden_fixture ... ok
+test malicious_names_are_escaped_and_never_reach_js ... ok
+test menu_resolves_beside_spec_independent_of_cwd ... ok
+test missing_menu_is_io_error ... ok
+test reference_example_diagnostic_format ... ok
+test failed_validation_leaves_previous_output_untouched ... ok
+test refuses_symlinked_menu ... ok
+test refuses_to_overwrite_inputs ... ok
+test rejects_duplicate_ids ... ok
+test rejects_duplicate_json_keys ... ok
+test rejects_alternate_file_paths ... ok
+test rejects_bad_prices ... ok
+test rejects_bad_ids_and_text ... ok
+test rejects_invalid_limits ... ok
+test rejects_incorrect_types ... ok
+test rejects_unsupported_version ... ok
+test reports_syntax_errors_with_line_and_column ... ok
+test rejects_unknown_keys_everywhere ... ok
+test usage_errors_exit_2 ... ok
+test rejects_wrong_constants ... ok
+test rejects_too_many_records ... ok
+
+test result: ok. 27 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.27s
+
+   Doc-tests pedilac
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+++ cargo build --release --locked
+    Finished `release` profile [optimized] target(s) in 0.02s

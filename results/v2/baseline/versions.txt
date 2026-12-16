@@ -1,0 +1,8 @@
+# M0 baseline 2026-12-16T14:21:30Z
+commit: a26a1e860da6fff3c5dcbdee374a34781b436d5e
+dirty files: 1
+cargo 1.97.0 (c980f4866 2026-06-30)
+rustc 1.97.0 (2d8144b78 2026-07-07)
+v22.23.5
+Google Chrome for Testing 158.0.8127.88 
+playwright 1.63.0
