@@ -1,0 +1,74 @@
+{
+  "holdout-500": {
+    "products": 500,
+    "sha256": "ab8ba6c22b3fae34c4b941d4ac3615a8216ad561949b38b17ee1cc66509694e7",
+    "bytes": 69503,
+    "unavailable": 46,
+    "free": 0,
+    "nameLength": {
+      "min": 12,
+      "median": 32,
+      "max": 86
+    }
+  },
+  "holdout-2000": {
+    "products": 2000,
+    "sha256": "dc62c960dd0e729a00e22f67e7ae66d7a333d9f4563e418d0eaba9f8f67ea731",
+    "bytes": 279588,
+    "unavailable": 182,
+    "free": 0,
+    "nameLength": {
+      "min": 12,
+      "median": 33,
+      "max": 88
+    }
+  },
+  "mixed-1000": {
+    "products": 1000,
+    "sha256": "1e72114f13c1640b4786bf0ba2eb6b1e473438d37ad68bf1eb6b36ff92ae2340",
+    "bytes": 155179,
+    "unavailable": 91,
+    "free": 0,
+    "nameLength": {
+      "min": 6,
+      "median": 50,
+      "max": 98
+    }
+  },
+  "mixed-2000": {
+    "products": 2000,
+    "sha256": "76db2931f1f297b3d49241f42a0fe8df3166150ca45cdd675a13ecceb56990b1",
+    "bytes": 312076,
+    "unavailable": 182,
+    "free": 0,
+    "nameLength": {
+      "min": 7,
+      "median": 51,
+      "max": 99
+    }
+  },
+  "edge-48": {
+    "products": 48,
+    "sha256": "62949f3e7f2a718b99939b57d136753f22af5fd8c9f36c923ca35057e2819301",
+    "bytes": 7919,
+    "unavailable": 10,
+    "free": 7,
+    "nameLength": {
+      "min": 6,
+      "median": 50,
+      "max": 78
+    }
+  },
+  "one": {
+    "products": 1,
+    "sha256": "5e7fdc67463417b89a6feb0cdfac4cc2aac0cc0721efc4b08744f9f8970a6eed",
+    "bytes": 1196,
+    "unavailable": 0,
+    "free": 0,
+    "nameLength": {
+      "min": 16,
+      "median": 16,
+      "max": 16
+    }
+  }
+}

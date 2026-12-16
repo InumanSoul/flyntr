@@ -1,0 +1,125 @@
+{
+ "note": "P2 layout confirmation: A0 (old) vs per-root candidates frozen from screening + parity. holdout-500 = new seed 31, hash frozen in fixtures/v3/checksums.json",
+ "arms": [
+  {
+   "arm": "A0-0",
+   "fixture": "0",
+   "renderer": "full",
+   "features": "all",
+   "card": "grid",
+   "scrollRoot": "inner",
+   "section": true,
+   "containment": "none"
+  },
+  {
+   "arm": "A0-200",
+   "fixture": "200",
+   "renderer": "full",
+   "features": "all",
+   "card": "grid",
+   "scrollRoot": "inner",
+   "section": true,
+   "containment": "none"
+  },
+  {
+   "arm": "A0-1000",
+   "fixture": "1000",
+   "renderer": "full",
+   "features": "all",
+   "card": "grid",
+   "scrollRoot": "inner",
+   "section": true,
+   "containment": "none"
+  },
+  {
+   "arm": "A0-holdout-500",
+   "fixture": "holdout-500",
+   "renderer": "full",
+   "features": "all",
+   "card": "grid",
+   "scrollRoot": "inner",
+   "section": true,
+   "containment": "none"
+  },
+  {
+   "arm": "Lgd-0",
+   "fixture": "0",
+   "renderer": "full",
+   "features": "all",
+   "card": "grid",
+   "scrollRoot": "document",
+   "section": true,
+   "containment": "none"
+  },
+  {
+   "arm": "Lgd-200",
+   "fixture": "200",
+   "renderer": "full",
+   "features": "all",
+   "card": "grid",
+   "scrollRoot": "document",
+   "section": true,
+   "containment": "none"
+  },
+  {
+   "arm": "Lgd-1000",
+   "fixture": "1000",
+   "renderer": "full",
+   "features": "all",
+   "card": "grid",
+   "scrollRoot": "document",
+   "section": true,
+   "containment": "none"
+  },
+  {
+   "arm": "Lgd-holdout-500",
+   "fixture": "holdout-500",
+   "renderer": "full",
+   "features": "all",
+   "card": "grid",
+   "scrollRoot": "document",
+   "section": true,
+   "containment": "none"
+  },
+  {
+   "arm": "Lfd-0",
+   "fixture": "0",
+   "renderer": "full",
+   "features": "all",
+   "card": "flex",
+   "scrollRoot": "document",
+   "section": true,
+   "containment": "none"
+  },
+  {
+   "arm": "Lfd-200",
+   "fixture": "200",
+   "renderer": "full",
+   "features": "all",
+   "card": "flex",
+   "scrollRoot": "document",
+   "section": true,
+   "containment": "none"
+  },
+  {
+   "arm": "Lfd-1000",
+   "fixture": "1000",
+   "renderer": "full",
+   "features": "all",
+   "card": "flex",
+   "scrollRoot": "document",
+   "section": true,
+   "containment": "none"
+  },
+  {
+   "arm": "Lfd-holdout-500",
+   "fixture": "holdout-500",
+   "renderer": "full",
+   "features": "all",
+   "card": "flex",
+   "scrollRoot": "document",
+   "section": true,
+   "containment": "none"
+  }
+ ]
+}

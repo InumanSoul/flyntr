@@ -1,0 +1,93 @@
+{
+ "categories": [
+  {
+   "id": "c0",
+   "label": "Categoría 0"
+  },
+  {
+   "id": "c1",
+   "label": "Categoría 1"
+  },
+  {
+   "id": "c2",
+   "label": "Categoría 2"
+  },
+  {
+   "id": "c3",
+   "label": "Categoría 3"
+  },
+  {
+   "id": "c4",
+   "label": "Categoría 4"
+  },
+  {
+   "id": "c5",
+   "label": "Categoría 5"
+  },
+  {
+   "id": "c6",
+   "label": "Categoría 6"
+  },
+  {
+   "id": "c7",
+   "label": "Categoría 7"
+  },
+  {
+   "id": "c8",
+   "label": "Categoría 8"
+  },
+  {
+   "id": "c9",
+   "label": "Categoría 9"
+  },
+  {
+   "id": "c10",
+   "label": "Categoría 10"
+  },
+  {
+   "id": "c11",
+   "label": "Categoría 11"
+  },
+  {
+   "id": "c12",
+   "label": "Categoría 12"
+  },
+  {
+   "id": "c13",
+   "label": "Categoría 13"
+  },
+  {
+   "id": "c14",
+   "label": "Categoría 14"
+  },
+  {
+   "id": "c15",
+   "label": "Categoría 15"
+  },
+  {
+   "id": "c16",
+   "label": "Categoría 16"
+  },
+  {
+   "id": "c17",
+   "label": "Categoría 17"
+  },
+  {
+   "id": "c18",
+   "label": "Categoría 18"
+  },
+  {
+   "id": "c19",
+   "label": "Categoría 19"
+  }
+ ],
+ "products": [
+  {
+   "id": "p0",
+   "name": "Sopa paraguaya 0",
+   "category": "c0",
+   "price": 8000,
+   "available": true
+  }
+ ]
+}

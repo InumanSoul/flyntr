@@ -1,0 +1,5 @@
+100% 320px top    common=0 comparable=undefined drift=undefined lines=0 refDef=0 candDef=0 px= ok
+100% 390px top    common=0 comparable=undefined drift=undefined lines=0 refDef=0 candDef=0 px= ok
+100% 768px top    common=0 comparable=undefined drift=undefined lines=0 refDef=0 candDef=0 px= ok
+100% 1280px top    common=0 comparable=undefined drift=undefined lines=0 refDef=0 candDef=0 px= ok
+parity A0 vs grid-doc: PASS (4/4 cells)

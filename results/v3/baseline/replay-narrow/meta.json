@@ -1,0 +1,133 @@
+{
+  "runs": [
+    {
+      "date": "2026-12-16T19:12:52.531Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "mobile-emulated",
+      "block": 0,
+      "viewport": "390x844 dpr3 mobile emulation, CPU 4x throttle (NOT a real device)",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "reps": 1,
+      "seed": 7002,
+      "cells": [
+        "blank",
+        "gen-full-0",
+        "gen-full-holdout-2000-long",
+        "gen-windowed-0",
+        "gen-windowed-holdout-2000-long"
+      ],
+      "argv": [
+        "--out",
+        "results/v3/baseline/replay-narrow",
+        "--profile",
+        "mobile-emulated",
+        "--reps",
+        "1",
+        "--block",
+        "0",
+        "--seed",
+        "7002",
+        "--sizes",
+        "0,holdout-2000-long",
+        "--variants",
+        "gen-full,gen-windowed"
+      ]
+    },
+    {
+      "date": "2026-12-16T19:13:16.808Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "mobile-emulated",
+      "block": 1,
+      "viewport": "390x844 dpr3 mobile emulation, CPU 4x throttle (NOT a real device)",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "reps": 1,
+      "seed": 7002,
+      "cells": [
+        "blank",
+        "gen-full-0",
+        "gen-full-holdout-2000-long",
+        "gen-windowed-0",
+        "gen-windowed-holdout-2000-long"
+      ],
+      "argv": [
+        "--out",
+        "results/v3/baseline/replay-narrow",
+        "--profile",
+        "mobile-emulated",
+        "--reps",
+        "1",
+        "--block",
+        "1",
+        "--seed",
+        "7002",
+        "--sizes",
+        "0,holdout-2000-long",
+        "--variants",
+        "gen-full,gen-windowed"
+      ]
+    },
+    {
+      "date": "2026-12-16T19:13:40.501Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "mobile-emulated",
+      "block": 2,
+      "viewport": "390x844 dpr3 mobile emulation, CPU 4x throttle (NOT a real device)",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "reps": 1,
+      "seed": 7002,
+      "cells": [
+        "blank",
+        "gen-full-0",
+        "gen-full-holdout-2000-long",
+        "gen-windowed-0",
+        "gen-windowed-holdout-2000-long"
+      ],
+      "argv": [
+        "--out",
+        "results/v3/baseline/replay-narrow",
+        "--profile",
+        "mobile-emulated",
+        "--reps",
+        "1",
+        "--block",
+        "2",
+        "--seed",
+        "7002",
+        "--sizes",
+        "0,holdout-2000-long",
+        "--variants",
+        "gen-full,gen-windowed"
+      ]
+    }
+  ]
+}

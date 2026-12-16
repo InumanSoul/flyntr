@@ -5,6 +5,7 @@
 
 use std::fmt::Write as _;
 
+use super::emit::{Presentation, ScrollRoot};
 use super::plan::{Element, Fragment, IrV2};
 use crate::diagnostics::Diagnostic;
 use crate::lower::strings;
@@ -60,6 +61,17 @@ GROUP_ACCESSUNIT_ACCESSSOLD_ACCESS";
 // A linear template: splitting it would scatter one runtime across helpers.
 #[allow(clippy::too_many_lines, clippy::many_single_char_names)]
 pub fn emit_window_js(ir: &IrV2) -> Result<String, Diagnostic> {
+    emit_window_js_with(ir, Presentation::V2)
+}
+
+/// The fixed-stride runtime for any presentation (C1 in Phase 3). With
+/// `Presentation::V2` the output is byte-identical to Phase 2.
+///
+/// # Errors
+/// See [`emit_window_js`].
+#[allow(clippy::too_many_lines, clippy::many_single_char_names)]
+pub fn emit_window_js_with(ir: &IrV2, pr: Presentation) -> Result<String, Diagnostic> {
+    let doc = pr.root == ScrollRoot::Document;
     let s = strings(ir.document.lang);
     let f = fields(ir);
     let has = |x| ir.fragments.contains(&x);
@@ -91,7 +103,11 @@ pub fn emit_window_js(ir: &IrV2) -> Result<String, Diagnostic> {
     let _ = writeln!(js, "const RESULTS = {};", js_str(" resultados"));
     js.push_str("const $ = id => document.getElementById(id);\n");
     let mut decl = vec![
-        "list = $(\"list\")",
+        if pr.section {
+            "list = $(\"list\")"
+        } else {
+            "list = $(\"rows\")"
+        },
         "ul = $(\"rows\")",
         "live = $(\"count\")",
     ];
@@ -255,7 +271,11 @@ const clamp = (v, lo, hi) => v < lo ? lo : v > hi ? hi : v;\n",
     if sold {
         js.push_str("  if (shape === 1) { const e = document.createElement(\"em\"); e.textContent = SOLD; kids.push(e); }\n");
     }
-    js.push_str("  li.replaceChildren(...kids);\n  li._shape = shape;\n}\n");
+    js.push_str("  li.replaceChildren(...kids);\n  li._shape = shape;\n");
+    if pr.shape_class() {
+        js.push_str("  li.className = CLS[shape];\n");
+    }
+    js.push_str("}\n");
     if cart {
         js.push_str(
             "function paintQty(li, i) {\n\
@@ -289,8 +309,126 @@ const clamp = (v, lo, hi) => v < lo ? lo : v > hi ? hi : v;\n",
     }
     js.push_str("}\n");
 
+    if doc {
+        js.push_str("const ulTop = () => ul.getBoundingClientRect().top + scrollY;\n");
+    }
+    if pr.shape_class() {
+        js.push_str("const CLS = [\"\", \"x\", \"b\"];\n");
+    }
+    let update_head = if doc {
+        "function update() {\n  pending = 0;\n  if (!S) S = measure();\n  const H = innerHeight, y = scrollY - ulTop();"
+    } else {
+        "function update() {\n  pending = 0;\n  if (!S) S = measure();\n  const H = list.clientHeight, y = list.scrollTop;"
+    };
+    js.push_str(&RUNTIME_CORE.replace("UPDATE_HEAD", update_head));
+
+    // Adopt baked cold-window cards.
     js.push_str(
-        r##"function measure() {
+        "for (const li of [...ul.children]) {\n\
+  const pos = Number(li.getAttribute(\"aria-posinset\")) - 1;\n\
+  li._i = pos; li._pos = pos;\n\
+  li._shape = li.querySelector(\"button\") ? 2 : li.querySelector(\"em\") ? 1 : 0;\n\
+  mounted.set(pos, li);\n\
+}\n",
+    );
+    if filtering {
+        let mut p = String::from("function filter() {\n");
+        if search {
+            p.push_str("  const query = norm(q.value);\n");
+        }
+        if cats {
+            p.push_str("  const g = group.value;\n");
+        }
+        p.push_str("  let m = 0;\n  for (let i = 0; i < N; i++) {\n    if (");
+        let mut preds = Vec::new();
+        if cats {
+            preds.push("(!g || groupOf(i) === g)");
+        }
+        if search {
+            preds.push("(!query || norm(title(i)).includes(query))");
+        }
+        p.push_str(&preds.join(" && "));
+        p.push_str(
+            ") matches[m++] = i;\n  }\n\
+  M = m;\n\
+  empty.hidden = M !== 0;\n\
+  live.textContent = M + RESULTS;\n\
+  for (const li of mounted.values()) { li.remove(); pool.push(li); }\n\
+  mounted.clear();\n\
+  RESET\n\
+  now();\n\
+}\n",
+        );
+        let reset = if doc {
+            "if (scrollY > ulTop()) scrollTo(0, ulTop());"
+        } else {
+            "list.scrollTop = 0;"
+        };
+        js.push_str(&p.replace("RESET", reset));
+    }
+    if cart {
+        js.push_str(
+            r#"function adjust(event) {
+  const button = event.target.closest("button[data-step]");
+  if (!button || button.disabled) return;
+  const li = button.parentElement, i = li._i;
+  if (i === undefined) return;
+  const u = unit(i);
+  if (u < 0) return;
+  const step = Number(button.dataset.step), next = qty[i] + step;
+  if (next < 0 || next > LIMIT) return;
+  qty[i] = next;
+  count += step;
+  total += step * u;
+  paintQty(li, i);
+  summary.textContent = CART + count + " · " + money(total);
+}
+"#,
+        );
+    }
+    if search {
+        js.push_str("q.addEventListener(\"input\", filter);\n");
+    }
+    if cats {
+        js.push_str("group.addEventListener(\"change\", filter);\n");
+    }
+    if cart {
+        js.push_str("ul.addEventListener(\"click\", adjust);\n");
+    }
+    if doc {
+        js.push_str("addEventListener(\"scroll\", schedule, { passive: true });\naddEventListener(\"resize\", schedule);\n");
+    } else {
+        js.push_str("list.addEventListener(\"scroll\", schedule, { passive: true });\n");
+    }
+    let jump = if doc {
+        "  scrollTo(0, ulTop() + Math.max(0, li._pos * S - innerHeight / 2));\n"
+    } else {
+        "  list.scrollTop = Math.max(0, li._pos * S - list.clientHeight / 2);\n"
+    };
+    js.push_str("ul.addEventListener(\"focusin\", now);\nlist.addEventListener(\"keydown\", event => {\n  if (event.key !== \"Tab\") return;\n  const li = pinned();\n  if (!li || (li._pos >= first && li._pos < end)) return;\n");
+    js.push_str(jump);
+    js.push_str("  now();\n});\n");
+    js.push_str(
+        r#"const ro = new ResizeObserver(() => { S = 0; schedule(); });
+ro.observe(list);
+addEventListener("pagehide", () => { if (pending) cancelAnimationFrame(pending); ro.disconnect(); });
+"#,
+    );
+    if filtering {
+        // Re-apply browser-restored filter values (back/forward), like A.
+        let cond = match (search, cats) {
+            (true, true) => "q.value || group.value",
+            (true, false) => "q.value",
+            _ => "group.value",
+        };
+        let _ = writeln!(js, "if ({cond}) filter(); else now();");
+    } else {
+        js.push_str("now();\n");
+    }
+    Ok(js)
+}
+
+const RUNTIME_CORE: &str = r##"function measure() {
   for (const li of mounted.values()) return li.getBoundingClientRect().height || STRIDE0;
   return S || STRIDE0;
 }
@@ -298,10 +436,7 @@ function pinned() {
   const a = document.activeElement;
   return a && a !== ul && ul.contains(a) ? a.closest("#rows > li") : null;
 }
-function update() {
-  pending = 0;
-  if (!S) S = measure();
-  const H = list.clientHeight, y = list.scrollTop;
+UPDATE_HEAD
   let f = 0, e = M;
   if (!fallback) {
     f = clamp(Math.floor(y / S) - OVERSCAN, 0, M);
@@ -339,101 +474,4 @@ function update() {
 }
 function schedule() { if (!pending) pending = requestAnimationFrame(update); }
 function now() { if (pending) cancelAnimationFrame(pending); update(); }
-"##,
-    );
-    // Adopt baked cold-window cards.
-    js.push_str(
-        "for (const li of [...ul.children]) {\n\
-  const pos = Number(li.getAttribute(\"aria-posinset\")) - 1;\n\
-  li._i = pos; li._pos = pos;\n\
-  li._shape = li.querySelector(\"button\") ? 2 : li.querySelector(\"em\") ? 1 : 0;\n\
-  mounted.set(pos, li);\n\
-}\n",
-    );
-    if filtering {
-        let mut p = String::from("function filter() {\n");
-        if search {
-            p.push_str("  const query = norm(q.value);\n");
-        }
-        if cats {
-            p.push_str("  const g = group.value;\n");
-        }
-        p.push_str("  let m = 0;\n  for (let i = 0; i < N; i++) {\n    if (");
-        let mut preds = Vec::new();
-        if cats {
-            preds.push("(!g || groupOf(i) === g)");
-        }
-        if search {
-            preds.push("(!query || norm(title(i)).includes(query))");
-        }
-        p.push_str(&preds.join(" && "));
-        p.push_str(
-            ") matches[m++] = i;\n  }\n\
-  M = m;\n\
-  empty.hidden = M !== 0;\n\
-  live.textContent = M + RESULTS;\n\
-  for (const li of mounted.values()) { li.remove(); pool.push(li); }\n\
-  mounted.clear();\n\
-  list.scrollTop = 0;\n\
-  now();\n\
-}\n",
-        );
-        js.push_str(&p);
-    }
-    if cart {
-        js.push_str(
-            r#"function adjust(event) {
-  const button = event.target.closest("button[data-step]");
-  if (!button || button.disabled) return;
-  const li = button.parentElement, i = li._i;
-  if (i === undefined) return;
-  const u = unit(i);
-  if (u < 0) return;
-  const step = Number(button.dataset.step), next = qty[i] + step;
-  if (next < 0 || next > LIMIT) return;
-  qty[i] = next;
-  count += step;
-  total += step * u;
-  paintQty(li, i);
-  summary.textContent = CART + count + " · " + money(total);
-}
-"#,
-        );
-    }
-    if search {
-        js.push_str("q.addEventListener(\"input\", filter);\n");
-    }
-    if cats {
-        js.push_str("group.addEventListener(\"change\", filter);\n");
-    }
-    if cart {
-        js.push_str("ul.addEventListener(\"click\", adjust);\n");
-    }
-    js.push_str(
-        r#"list.addEventListener("scroll", schedule, { passive: true });
-ul.addEventListener("focusin", now);
-list.addEventListener("keydown", event => {
-  if (event.key !== "Tab") return;
-  const li = pinned();
-  if (!li || (li._pos >= first && li._pos < end)) return;
-  list.scrollTop = Math.max(0, li._pos * S - list.clientHeight / 2);
-  now();
-});
-const ro = new ResizeObserver(() => { S = 0; schedule(); });
-ro.observe(list);
-addEventListener("pagehide", () => { if (pending) cancelAnimationFrame(pending); ro.disconnect(); });
-"#,
-    );
-    if filtering {
-        // Re-apply browser-restored filter values (back/forward), like A.
-        let cond = match (search, cats) {
-            (true, true) => "q.value || group.value",
-            (true, false) => "q.value",
-            _ => "group.value",
-        };
-        let _ = writeln!(js, "if ({cond}) filter(); else now();");
-    } else {
-        js.push_str("now();\n");
-    }
-    Ok(js)
-}
+"##;

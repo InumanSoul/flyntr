@@ -1,0 +1,69 @@
+{
+ "note": "Reduced workload, 390x844 emulated. Exact port 591 px = 70vh of 844.",
+ "presentation": {
+  "card": "grid",
+  "scrollRoot": "inner",
+  "section": true,
+  "containment": "none"
+ },
+ "arms": [
+  {
+   "arm": "EVn-0",
+   "fixture": "0",
+   "renderer": "exact",
+   "features": "list-search",
+   "exactMode": "virtualized",
+   "scrollRoot": "inner",
+   "portPx": 591
+  },
+  {
+   "arm": "A1rn-0",
+   "fixture": "0",
+   "renderer": "full",
+   "features": "list-search",
+   "card": "grid",
+   "scrollRoot": "inner",
+   "section": true,
+   "containment": "none"
+  },
+  {
+   "arm": "Vrn-0",
+   "fixture": "0",
+   "renderer": "measured",
+   "features": "list-search",
+   "card": "grid",
+   "scrollRoot": "inner",
+   "section": true,
+   "containment": "none"
+  },
+  {
+   "arm": "EVn-long2000",
+   "fixture": "holdout-2000-long",
+   "renderer": "exact",
+   "features": "list-search",
+   "exactMode": "virtualized",
+   "scrollRoot": "inner",
+   "portPx": 591
+  },
+  {
+   "arm": "A1rn-long2000",
+   "fixture": "holdout-2000-long",
+   "renderer": "full",
+   "features": "list-search",
+   "card": "grid",
+   "scrollRoot": "inner",
+   "section": true,
+   "containment": "none"
+  },
+  {
+   "arm": "Vrn-long2000",
+   "fixture": "holdout-2000-long",
+   "renderer": "measured",
+   "features": "list-search",
+   "card": "grid",
+   "scrollRoot": "inner",
+   "section": true,
+   "containment": "none"
+  }
+ ]
+}

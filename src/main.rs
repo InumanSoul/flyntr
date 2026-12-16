@@ -6,7 +6,7 @@ use std::process::ExitCode;
 
 use pedilac::diagnostics::{Code, Diagnostic, Failure};
 
-const USAGE: &str = "usage: pedilac check <app.json> [--profile <profile.json>]\n       pedilac ir <app.json> [--profile <profile.json>]\n       pedilac explain <app.json> [--profile <profile.json>]\n       pedilac build <app.json> --out <dir> [--profile <profile.json>]";
+const USAGE: &str = "usage: pedilac check <app.json> [--profile <profile.json>]\n       pedilac ir <app.json> [--profile <profile.json>]\n       pedilac explain <app.json> [--profile <profile.json>]\n       pedilac build <app.json> --out <dir> [--profile <profile.json>]\n       pedilac experiment <spec.json> --out <dir>   (benchmark-only, outside the v2 contract)";
 
 fn usage(msg: &str) -> Failure {
     Diagnostic::new(Code::Usage, "pedilac", "", format!("{msg}\n{USAGE}")).into()
@@ -42,6 +42,16 @@ fn run(all: &[String]) -> Result<(), Failure> {
             pedilac::build(&PathBuf::from(app), &PathBuf::from(out), profile)
         }
         [cmd, ..] if cmd == "build" => Err(usage("build requires --out <dir>")),
+        [cmd, spec, flag, out] if cmd == "experiment" && flag == "--out" && profile.is_none() => {
+            let record = pedilac::experiment::build(&PathBuf::from(spec), &PathBuf::from(out))?;
+            std::io::stdout()
+                .lock()
+                .write_all(record.as_bytes())
+                .map_err(|e| Diagnostic::new(Code::Io, "<stdout>", "", e.to_string()).into())
+        }
+        [cmd, ..] if cmd == "experiment" => Err(usage(
+            "experiment takes <spec.json> --out <dir> and no --profile",
+        )),
         [cmd, ..] => Err(usage(&format!("unknown or malformed command {cmd:?}"))),
         [] => Err(usage("missing command")),
     }

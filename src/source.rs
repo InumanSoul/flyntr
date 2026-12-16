@@ -237,7 +237,7 @@ pub struct Sources {
 }
 
 /// Display name for diagnostics: the file name only, never an absolute path.
-fn display_name(path: &Path) -> String {
+pub fn display_name(path: &Path) -> String {
     path.file_name().map_or_else(
         || "<input>".to_owned(),
         |n| n.to_string_lossy().into_owned(),

@@ -1,0 +1,41 @@
+{
+ "note": "Repeat of the Phase 2 5,000-row handwritten (H) vs compiled C comparison, same harness as every P4 cell.",
+ "presentation": {
+  "card": "grid",
+  "scrollRoot": "inner",
+  "section": true,
+  "containment": "none"
+ },
+ "arms": [
+  {
+   "arm": "H-0",
+   "fixture": "0",
+   "renderer": "hand-fixed"
+  },
+  {
+   "arm": "C0-0",
+   "fixture": "0",
+   "renderer": "fixed",
+   "features": "all",
+   "card": "grid",
+   "scrollRoot": "inner",
+   "section": true,
+   "containment": "none"
+  },
+  {
+   "arm": "H-5000",
+   "fixture": "5000",
+   "renderer": "hand-fixed"
+  },
+  {
+   "arm": "C0-5000",
+   "fixture": "5000",
+   "renderer": "fixed",
+   "features": "all",
+   "card": "grid",
+   "scrollRoot": "inner",
+   "section": true,
+   "containment": "none"
+  }
+ ]
+}

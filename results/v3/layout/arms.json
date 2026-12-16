@@ -1,0 +1,555 @@
+{
+ "note": "P1 layout screening arms; L-<card>-<root>[-ns no section][-cc contain:content]-<fixture>",
+ "arms": [
+  {
+   "arm": "L-grid-in-0",
+   "fixture": "0",
+   "renderer": "full",
+   "features": "all",
+   "card": "grid",
+   "scrollRoot": "inner",
+   "section": true,
+   "containment": "none"
+  },
+  {
+   "arm": "L-grid-in-20",
+   "fixture": "20",
+   "renderer": "full",
+   "features": "all",
+   "card": "grid",
+   "scrollRoot": "inner",
+   "section": true,
+   "containment": "none"
+  },
+  {
+   "arm": "L-grid-in-200",
+   "fixture": "200",
+   "renderer": "full",
+   "features": "all",
+   "card": "grid",
+   "scrollRoot": "inner",
+   "section": true,
+   "containment": "none"
+  },
+  {
+   "arm": "L-grid-in-1000",
+   "fixture": "1000",
+   "renderer": "full",
+   "features": "all",
+   "card": "grid",
+   "scrollRoot": "inner",
+   "section": true,
+   "containment": "none"
+  },
+  {
+   "arm": "L-grid-in-5000",
+   "fixture": "5000",
+   "renderer": "full",
+   "features": "all",
+   "card": "grid",
+   "scrollRoot": "inner",
+   "section": true,
+   "containment": "none"
+  },
+  {
+   "arm": "L-flex-in-0",
+   "fixture": "0",
+   "renderer": "full",
+   "features": "all",
+   "card": "flex",
+   "scrollRoot": "inner",
+   "section": true,
+   "containment": "none"
+  },
+  {
+   "arm": "L-flex-in-20",
+   "fixture": "20",
+   "renderer": "full",
+   "features": "all",
+   "card": "flex",
+   "scrollRoot": "inner",
+   "section": true,
+   "containment": "none"
+  },
+  {
+   "arm": "L-flex-in-200",
+   "fixture": "200",
+   "renderer": "full",
+   "features": "all",
+   "card": "flex",
+   "scrollRoot": "inner",
+   "section": true,
+   "containment": "none"
+  },
+  {
+   "arm": "L-flex-in-1000",
+   "fixture": "1000",
+   "renderer": "full",
+   "features": "all",
+   "card": "flex",
+   "scrollRoot": "inner",
+   "section": true,
+   "containment": "none"
+  },
+  {
+   "arm": "L-flex-in-5000",
+   "fixture": "5000",
+   "renderer": "full",
+   "features": "all",
+   "card": "flex",
+   "scrollRoot": "inner",
+   "section": true,
+   "containment": "none"
+  },
+  {
+   "arm": "L-block-in-0",
+   "fixture": "0",
+   "renderer": "full",
+   "features": "all",
+   "card": "block",
+   "scrollRoot": "inner",
+   "section": true,
+   "containment": "none"
+  },
+  {
+   "arm": "L-block-in-20",
+   "fixture": "20",
+   "renderer": "full",
+   "features": "all",
+   "card": "block",
+   "scrollRoot": "inner",
+   "section": true,
+   "containment": "none"
+  },
+  {
+   "arm": "L-block-in-200",
+   "fixture": "200",
+   "renderer": "full",
+   "features": "all",
+   "card": "block",
+   "scrollRoot": "inner",
+   "section": true,
+   "containment": "none"
+  },
+  {
+   "arm": "L-block-in-1000",
+   "fixture": "1000",
+   "renderer": "full",
+   "features": "all",
+   "card": "block",
+   "scrollRoot": "inner",
+   "section": true,
+   "containment": "none"
+  },
+  {
+   "arm": "L-block-in-5000",
+   "fixture": "5000",
+   "renderer": "full",
+   "features": "all",
+   "card": "block",
+   "scrollRoot": "inner",
+   "section": true,
+   "containment": "none"
+  },
+  {
+   "arm": "L-grid-doc-0",
+   "fixture": "0",
+   "renderer": "full",
+   "features": "all",
+   "card": "grid",
+   "scrollRoot": "document",
+   "section": true,
+   "containment": "none"
+  },
+  {
+   "arm": "L-grid-doc-20",
+   "fixture": "20",
+   "renderer": "full",
+   "features": "all",
+   "card": "grid",
+   "scrollRoot": "document",
+   "section": true,
+   "containment": "none"
+  },
+  {
+   "arm": "L-grid-doc-200",
+   "fixture": "200",
+   "renderer": "full",
+   "features": "all",
+   "card": "grid",
+   "scrollRoot": "document",
+   "section": true,
+   "containment": "none"
+  },
+  {
+   "arm": "L-grid-doc-1000",
+   "fixture": "1000",
+   "renderer": "full",
+   "features": "all",
+   "card": "grid",
+   "scrollRoot": "document",
+   "section": true,
+   "containment": "none"
+  },
+  {
+   "arm": "L-grid-doc-5000",
+   "fixture": "5000",
+   "renderer": "full",
+   "features": "all",
+   "card": "grid",
+   "scrollRoot": "document",
+   "section": true,
+   "containment": "none"
+  },
+  {
+   "arm": "L-flex-doc-0",
+   "fixture": "0",
+   "renderer": "full",
+   "features": "all",
+   "card": "flex",
+   "scrollRoot": "document",
+   "section": true,
+   "containment": "none"
+  },
+  {
+   "arm": "L-flex-doc-20",
+   "fixture": "20",
+   "renderer": "full",
+   "features": "all",
+   "card": "flex",
+   "scrollRoot": "document",
+   "section": true,
+   "containment": "none"
+  },
+  {
+   "arm": "L-flex-doc-200",
+   "fixture": "200",
+   "renderer": "full",
+   "features": "all",
+   "card": "flex",
+   "scrollRoot": "document",
+   "section": true,
+   "containment": "none"
+  },
+  {
+   "arm": "L-flex-doc-1000",
+   "fixture": "1000",
+   "renderer": "full",
+   "features": "all",
+   "card": "flex",
+   "scrollRoot": "document",
+   "section": true,
+   "containment": "none"
+  },
+  {
+   "arm": "L-flex-doc-5000",
+   "fixture": "5000",
+   "renderer": "full",
+   "features": "all",
+   "card": "flex",
+   "scrollRoot": "document",
+   "section": true,
+   "containment": "none"
+  },
+  {
+   "arm": "L-block-doc-0",
+   "fixture": "0",
+   "renderer": "full",
+   "features": "all",
+   "card": "block",
+   "scrollRoot": "document",
+   "section": true,
+   "containment": "none"
+  },
+  {
+   "arm": "L-block-doc-20",
+   "fixture": "20",
+   "renderer": "full",
+   "features": "all",
+   "card": "block",
+   "scrollRoot": "document",
+   "section": true,
+   "containment": "none"
+  },
+  {
+   "arm": "L-block-doc-200",
+   "fixture": "200",
+   "renderer": "full",
+   "features": "all",
+   "card": "block",
+   "scrollRoot": "document",
+   "section": true,
+   "containment": "none"
+  },
+  {
+   "arm": "L-block-doc-1000",
+   "fixture": "1000",
+   "renderer": "full",
+   "features": "all",
+   "card": "block",
+   "scrollRoot": "document",
+   "section": true,
+   "containment": "none"
+  },
+  {
+   "arm": "L-block-doc-5000",
+   "fixture": "5000",
+   "renderer": "full",
+   "features": "all",
+   "card": "block",
+   "scrollRoot": "document",
+   "section": true,
+   "containment": "none"
+  },
+  {
+   "arm": "L-flex-in-ns-0",
+   "fixture": "0",
+   "renderer": "full",
+   "features": "all",
+   "card": "flex",
+   "scrollRoot": "inner",
+   "section": false,
+   "containment": "none"
+  },
+  {
+   "arm": "L-flex-in-ns-20",
+   "fixture": "20",
+   "renderer": "full",
+   "features": "all",
+   "card": "flex",
+   "scrollRoot": "inner",
+   "section": false,
+   "containment": "none"
+  },
+  {
+   "arm": "L-flex-in-ns-200",
+   "fixture": "200",
+   "renderer": "full",
+   "features": "all",
+   "card": "flex",
+   "scrollRoot": "inner",
+   "section": false,
+   "containment": "none"
+  },
+  {
+   "arm": "L-flex-in-ns-1000",
+   "fixture": "1000",
+   "renderer": "full",
+   "features": "all",
+   "card": "flex",
+   "scrollRoot": "inner",
+   "section": false,
+   "containment": "none"
+  },
+  {
+   "arm": "L-flex-in-ns-5000",
+   "fixture": "5000",
+   "renderer": "full",
+   "features": "all",
+   "card": "flex",
+   "scrollRoot": "inner",
+   "section": false,
+   "containment": "none"
+  },
+  {
+   "arm": "L-flex-doc-ns-0",
+   "fixture": "0",
+   "renderer": "full",
+   "features": "all",
+   "card": "flex",
+   "scrollRoot": "document",
+   "section": false,
+   "containment": "none"
+  },
+  {
+   "arm": "L-flex-doc-ns-20",
+   "fixture": "20",
+   "renderer": "full",
+   "features": "all",
+   "card": "flex",
+   "scrollRoot": "document",
+   "section": false,
+   "containment": "none"
+  },
+  {
+   "arm": "L-flex-doc-ns-200",
+   "fixture": "200",
+   "renderer": "full",
+   "features": "all",
+   "card": "flex",
+   "scrollRoot": "document",
+   "section": false,
+   "containment": "none"
+  },
+  {
+   "arm": "L-flex-doc-ns-1000",
+   "fixture": "1000",
+   "renderer": "full",
+   "features": "all",
+   "card": "flex",
+   "scrollRoot": "document",
+   "section": false,
+   "containment": "none"
+  },
+  {
+   "arm": "L-flex-doc-ns-5000",
+   "fixture": "5000",
+   "renderer": "full",
+   "features": "all",
+   "card": "flex",
+   "scrollRoot": "document",
+   "section": false,
+   "containment": "none"
+  },
+  {
+   "arm": "L-grid-doc-cc-0",
+   "fixture": "0",
+   "renderer": "full",
+   "features": "all",
+   "card": "grid",
+   "scrollRoot": "document",
+   "section": true,
+   "containment": "content"
+  },
+  {
+   "arm": "L-grid-doc-cc-20",
+   "fixture": "20",
+   "renderer": "full",
+   "features": "all",
+   "card": "grid",
+   "scrollRoot": "document",
+   "section": true,
+   "containment": "content"
+  },
+  {
+   "arm": "L-grid-doc-cc-200",
+   "fixture": "200",
+   "renderer": "full",
+   "features": "all",
+   "card": "grid",
+   "scrollRoot": "document",
+   "section": true,
+   "containment": "content"
+  },
+  {
+   "arm": "L-grid-doc-cc-1000",
+   "fixture": "1000",
+   "renderer": "full",
+   "features": "all",
+   "card": "grid",
+   "scrollRoot": "document",
+   "section": true,
+   "containment": "content"
+  },
+  {
+   "arm": "L-grid-doc-cc-5000",
+   "fixture": "5000",
+   "renderer": "full",
+   "features": "all",
+   "card": "grid",
+   "scrollRoot": "document",
+   "section": true,
+   "containment": "content"
+  },
+  {
+   "arm": "L-flex-doc-cc-0",
+   "fixture": "0",
+   "renderer": "full",
+   "features": "all",
+   "card": "flex",
+   "scrollRoot": "document",
+   "section": true,
+   "containment": "content"
+  },
+  {
+   "arm": "L-flex-doc-cc-20",
+   "fixture": "20",
+   "renderer": "full",
+   "features": "all",
+   "card": "flex",
+   "scrollRoot": "document",
+   "section": true,
+   "containment": "content"
+  },
+  {
+   "arm": "L-flex-doc-cc-200",
+   "fixture": "200",
+   "renderer": "full",
+   "features": "all",
+   "card": "flex",
+   "scrollRoot": "document",
+   "section": true,
+   "containment": "content"
+  },
+  {
+   "arm": "L-flex-doc-cc-1000",
+   "fixture": "1000",
+   "renderer": "full",
+   "features": "all",
+   "card": "flex",
+   "scrollRoot": "document",
+   "section": true,
+   "containment": "content"
+  },
+  {
+   "arm": "L-flex-doc-cc-5000",
+   "fixture": "5000",
+   "renderer": "full",
+   "features": "all",
+   "card": "flex",
+   "scrollRoot": "document",
+   "section": true,
+   "containment": "content"
+  },
+  {
+   "arm": "L-grid-in-long2000",
+   "fixture": "holdout-2000-long",
+   "renderer": "full",
+   "features": "all",
+   "card": "grid",
+   "scrollRoot": "inner",
+   "section": true,
+   "containment": "none"
+  },
+  {
+   "arm": "L-flex-in-long2000",
+   "fixture": "holdout-2000-long",
+   "renderer": "full",
+   "features": "all",
+   "card": "flex",
+   "scrollRoot": "inner",
+   "section": true,
+   "containment": "none"
+  },
+  {
+   "arm": "L-grid-doc-long2000",
+   "fixture": "holdout-2000-long",
+   "renderer": "full",
+   "features": "all",
+   "card": "grid",
+   "scrollRoot": "document",
+   "section": true,
+   "containment": "none"
+  },
+  {
+   "arm": "L-flex-doc-long2000",
+   "fixture": "holdout-2000-long",
+   "renderer": "full",
+   "features": "all",
+   "card": "flex",
+   "scrollRoot": "document",
+   "section": true,
+   "containment": "none"
+  },
+  {
+   "arm": "L-block-doc-long2000",
+   "fixture": "holdout-2000-long",
+   "renderer": "full",
+   "features": "all",
+   "card": "block",
+   "scrollRoot": "document",
+   "section": true,
+   "containment": "none"
+  }
+ ]
+}

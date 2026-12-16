@@ -9,6 +9,10 @@
 //   playwright      page.click / page.fill (Playwright actionability + injected script)
 //   cdp             raw CDP Input.dispatchMouseEvent / Input.insertText / key events
 //   inpage          one evaluate() loop: el.click(), value + input event
+//   cdp-text        CDP text input into the search field only
+//   cdp-click       CDP clicks on + and - only
+//   cdp-free        CDP text input into an injected field with no listeners
+//   assign          search field value writes with no event
 // Checkpoints after 0, 10, 100, 1000 cycles, then after 30 s quiescent.
 // Each checkpoint: 3x HeapProfiler.collectGarbage, then JS heap,
 // DOM counters, and renderer PSS (only when exactly one renderer exists).
@@ -34,8 +38,11 @@ const dirs = { blank: join(ROOT, "tmp/blank") };
 mkdirSync(dirs.blank, { recursive: true });
 writeFileSync(join(dirs.blank, "index.html"), "<!doctype html><html lang=\"es-PY\"><meta charset=\"utf-8\"><title>blank</title>\n");
 const V = { A: ["generated", "full"], C: ["generated", "windowed"], hC: ["handwritten", "windowed"] };
-const vars = opt("variants", "A,C").split(",");
+const vars = opt("variants", "A,C").split(",").filter(Boolean);
 for (const v of vars) dirs[v] = variant(V[v][0], V[v][1], "200", { tag: `mem-${v}-200`, reuse: true });
+// Phase 3: extra prebuilt dist directories, --dir NAME=path (repeatable).
+argv.forEach((a, i) => { if (a === "--dir") { const e = argv[i + 1], k = e.slice(0, e.indexOf("=")); dirs[k] = e.slice(e.indexOf("=") + 1); vars.push(k); } });
+const DRIVERS = opt("drivers", "idle,playwright,cdp,inpage").split(",");
 
 async function pss(browser) {
   const cdp = await browser.newBrowserCDPSession();
@@ -86,6 +93,24 @@ const drivers = {
       }
     }
   },
+  // Phase 3 split of the CDP cycle, to attribute A's residual growth.
+  async "cdp-text"(page, n, cdp, pos) {
+    await cdp.send("Input.dispatchMouseEvent", { type: "mousePressed", ...pos.q, button: "left", clickCount: 1 });
+    await cdp.send("Input.dispatchMouseEvent", { type: "mouseReleased", ...pos.q, button: "left", clickCount: 1 });
+    for (let i = 0; i < n; i++) {
+      await cdp.send("Input.insertText", { text: "Sopa" });
+      for (let k = 0; k < 4; k++) {
+        await cdp.send("Input.dispatchKeyEvent", { type: "keyDown", key: "Backspace", code: "Backspace", windowsVirtualKeyCode: 8 });
+        await cdp.send("Input.dispatchKeyEvent", { type: "keyUp", key: "Backspace", code: "Backspace", windowsVirtualKeyCode: 8 });
+      }
+    }
+  },
+  async "cdp-click"(page, n, cdp, pos) {
+    for (let i = 0; i < n; i++) for (const p of [pos.plus, pos.minus]) {
+      await cdp.send("Input.dispatchMouseEvent", { type: "mousePressed", ...p, button: "left", clickCount: 1 });
+      await cdp.send("Input.dispatchMouseEvent", { type: "mouseReleased", ...p, button: "left", clickCount: 1 });
+    }
+  },
   async inpage(page, n) {
     await page.evaluate(async ({ n, PLUS, MINUS }) => {
       const q = document.getElementById("q");
@@ -100,13 +125,37 @@ const drivers = {
     }, { n, PLUS, MINUS });
   },
   async idle(page, n) { await page.waitForTimeout(n * 25); },
+  // Phase 3 retention split: the same CDP text input into a field the app
+  // never listens to (an injected <input>), and a value write with no event.
+  async "cdp-free"(page, n, cdp) {
+    const at = await page.evaluate(() => {
+      let f = document.getElementById("__free");
+      if (!f) { f = document.createElement("input"); f.id = "__free"; f.setAttribute("aria-hidden", "true"); f.style.cssText = "position:fixed;left:0;bottom:0;width:80px"; document.body.append(f); }
+      const r = f.getBoundingClientRect(); return { x: r.left + r.width / 2, y: r.top + r.height / 2 };
+    });
+    await cdp.send("Input.dispatchMouseEvent", { type: "mousePressed", ...at, button: "left", clickCount: 1 });
+    await cdp.send("Input.dispatchMouseEvent", { type: "mouseReleased", ...at, button: "left", clickCount: 1 });
+    for (let i = 0; i < n; i++) {
+      await cdp.send("Input.insertText", { text: "Sopa" });
+      for (let k = 0; k < 4; k++) {
+        await cdp.send("Input.dispatchKeyEvent", { type: "keyDown", key: "Backspace", code: "Backspace", windowsVirtualKeyCode: 8 });
+        await cdp.send("Input.dispatchKeyEvent", { type: "keyUp", key: "Backspace", code: "Backspace", windowsVirtualKeyCode: 8 });
+      }
+    }
+  },
+  async assign(page, n) {
+    await page.evaluate(async n => {
+      const q = document.getElementById("q");
+      for (let i = 0; i < n; i++) { q.value = "Sopa"; q.value = ""; if (i % 10 === 9) await new Promise(r => requestAnimationFrame(r)); }
+    }, n);
+  },
 };
 
 const srv = await serve(dirs);
 const plan = [];
 for (let s = 0; s < SESSIONS; s++) {
   plan.push({ v: "blank", driver: "idle-blank", s });
-  for (const v of vars) for (const d of ["idle", "playwright", "cdp", "inpage"]) plan.push({ v, driver: d, s });
+  for (const v of vars) for (const d of DRIVERS) plan.push({ v, driver: d, s });
 }
 const meta = { date: new Date().toISOString(), checkpoints: CHECK, quietMs: QUIET, sessions: SESSIONS, args: ARGS, cycle: "+ first card, - first card, search 'Sopa', clear", plan };
 for (const { v, driver, s } of plan) {

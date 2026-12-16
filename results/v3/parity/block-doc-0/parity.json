@@ -1,0 +1,626 @@
+{
+  "ref": "A0",
+  "cand": "block-doc",
+  "widths": [
+    320,
+    390,
+    768,
+    1280
+  ],
+  "scales": [
+    100
+  ],
+  "states": [
+    "top"
+  ],
+  "query": "Sopa",
+  "chrome": "158.0.8127.88",
+  "cells": [
+    {
+      "width": 320,
+      "scale": 100,
+      "state": "top",
+      "applicable": true,
+      "n": 0,
+      "commonCards": 0,
+      "refVisible": 0,
+      "candVisible": 0,
+      "cardWidthRef": null,
+      "cardWidthCand": null,
+      "maxEdgeDriftPx": null,
+      "worst": null,
+      "maxHeightDriftPx": null,
+      "lineChanges": 0,
+      "refDefects": [],
+      "candOnlyDefects": [],
+      "bothDefective": [],
+      "hOverflowRef": false,
+      "hOverflowCand": false,
+      "toolbarTopRef": 145.671875,
+      "toolbarTopCand": 145.671875,
+      "scrollerRef": "list",
+      "scrollerCand": "document",
+      "visibleCardsRef": 0,
+      "visibleCardsCand": 0,
+      "pixelDiffs": [],
+      "emptyRef": {
+        "left": 16,
+        "top": 299.625,
+        "width": 288,
+        "height": 20
+      },
+      "emptyCand": {
+        "left": 16,
+        "top": 299.625,
+        "width": 288,
+        "height": 20
+      },
+      "pass": true
+    },
+    {
+      "width": 390,
+      "scale": 100,
+      "state": "top",
+      "applicable": true,
+      "n": 0,
+      "commonCards": 0,
+      "refVisible": 0,
+      "candVisible": 0,
+      "cardWidthRef": null,
+      "cardWidthCand": null,
+      "maxEdgeDriftPx": null,
+      "worst": null,
+      "maxHeightDriftPx": null,
+      "lineChanges": 0,
+      "refDefects": [],
+      "candOnlyDefects": [],
+      "bothDefective": [],
+      "hOverflowRef": false,
+      "hOverflowCand": false,
+      "toolbarTopRef": 125.671875,
+      "toolbarTopCand": 125.671875,
+      "scrollerRef": "list",
+      "scrollerCand": "document",
+      "visibleCardsRef": 0,
+      "visibleCardsCand": 0,
+      "pixelDiffs": [],
+      "emptyRef": {
+        "left": 19.5,
+        "top": 279.625,
+        "width": 351,
+        "height": 20
+      },
+      "emptyCand": {
+        "left": 19.5,
+        "top": 279.625,
+        "width": 351,
+        "height": 20
+      },
+      "pass": true
+    },
+    {
+      "width": 768,
+      "scale": 100,
+      "state": "top",
+      "applicable": true,
+      "n": 0,
+      "commonCards": 0,
+      "refVisible": 0,
+      "candVisible": 0,
+      "cardWidthRef": null,
+      "cardWidthCand": null,
+      "maxEdgeDriftPx": null,
+      "worst": null,
+      "maxHeightDriftPx": null,
+      "lineChanges": 0,
+      "refDefects": [],
+      "candOnlyDefects": [],
+      "bothDefective": [],
+      "hOverflowRef": false,
+      "hOverflowCand": false,
+      "toolbarTopRef": 104.625,
+      "toolbarTopCand": 104.625,
+      "scrollerRef": "list",
+      "scrollerCand": "document",
+      "visibleCardsRef": 0,
+      "visibleCardsCand": 0,
+      "pixelDiffs": [],
+      "emptyRef": {
+        "left": 38.390625,
+        "top": 205.203125,
+        "width": 691.21875,
+        "height": 20
+      },
+      "emptyCand": {
+        "left": 38.390625,
+        "top": 205.203125,
+        "width": 691.21875,
+        "height": 20
+      },
+      "pass": true
+    },
+    {
+      "width": 1280,
+      "scale": 100,
+      "state": "top",
+      "applicable": true,
+      "n": 0,
+      "commonCards": 0,
+      "refVisible": 0,
+      "candVisible": 0,
+      "cardWidthRef": null,
+      "cardWidthCand": null,
+      "maxEdgeDriftPx": null,
+      "worst": null,
+      "maxHeightDriftPx": null,
+      "lineChanges": 0,
+      "refDefects": [],
+      "candOnlyDefects": [],
+      "bothDefective": [],
+      "hOverflowRef": false,
+      "hOverflowCand": false,
+      "toolbarTopRef": 130.234375,
+      "toolbarTopCand": 130.234375,
+      "scrollerRef": "list",
+      "scrollerCand": "document",
+      "visibleCardsRef": 0,
+      "visibleCardsCand": 0,
+      "pixelDiffs": [],
+      "emptyRef": {
+        "left": 160,
+        "top": 230.8125,
+        "width": 960,
+        "height": 20
+      },
+      "emptyCand": {
+        "left": 160,
+        "top": 230.8125,
+        "width": 960,
+        "height": 20
+      },
+      "pass": true
+    }
+  ],
+  "noise": [],
+  "keyboard": [
+    {
+      "width": 320,
+      "ref": {
+        "tab6": {
+          "focus": "SECTION#list",
+          "card": null,
+          "first": null,
+          "last": null
+        },
+        "shiftTab2": {
+          "focus": "INPUT#q",
+          "card": null,
+          "first": null,
+          "last": null
+        },
+        "pageDown": {
+          "focus": "SECTION#list",
+          "card": null,
+          "first": null,
+          "last": null
+        },
+        "end": {
+          "focus": "SECTION#list",
+          "card": null,
+          "first": null,
+          "last": null
+        },
+        "pageUp": {
+          "focus": "SECTION#list",
+          "card": null,
+          "first": null,
+          "last": null
+        },
+        "home": {
+          "focus": "SECTION#list",
+          "card": null,
+          "first": null,
+          "last": null
+        }
+      },
+      "cand": {
+        "tab6": {
+          "focus": "SECTION#list",
+          "card": null,
+          "first": null,
+          "last": null
+        },
+        "shiftTab2": {
+          "focus": "INPUT#q",
+          "card": null,
+          "first": null,
+          "last": null
+        },
+        "pageDown": {
+          "focus": "SECTION#list",
+          "card": null,
+          "first": null,
+          "last": null
+        },
+        "end": {
+          "focus": "SECTION#list",
+          "card": null,
+          "first": null,
+          "last": null
+        },
+        "pageUp": {
+          "focus": "SECTION#list",
+          "card": null,
+          "first": null,
+          "last": null
+        },
+        "home": {
+          "focus": "SECTION#list",
+          "card": null,
+          "first": null,
+          "last": null
+        }
+      },
+      "same": {
+        "tab6": true,
+        "shiftTab2": true,
+        "pageDown": true,
+        "end": true,
+        "pageUp": true,
+        "home": true
+      },
+      "focusSame": {
+        "tab6": true,
+        "shiftTab2": true,
+        "pageDown": true,
+        "end": true,
+        "pageUp": true,
+        "home": true
+      }
+    },
+    {
+      "width": 390,
+      "ref": {
+        "tab6": {
+          "focus": "SECTION#list",
+          "card": null,
+          "first": null,
+          "last": null
+        },
+        "shiftTab2": {
+          "focus": "INPUT#q",
+          "card": null,
+          "first": null,
+          "last": null
+        },
+        "pageDown": {
+          "focus": "SECTION#list",
+          "card": null,
+          "first": null,
+          "last": null
+        },
+        "end": {
+          "focus": "SECTION#list",
+          "card": null,
+          "first": null,
+          "last": null
+        },
+        "pageUp": {
+          "focus": "SECTION#list",
+          "card": null,
+          "first": null,
+          "last": null
+        },
+        "home": {
+          "focus": "SECTION#list",
+          "card": null,
+          "first": null,
+          "last": null
+        }
+      },
+      "cand": {
+        "tab6": {
+          "focus": "SECTION#list",
+          "card": null,
+          "first": null,
+          "last": null
+        },
+        "shiftTab2": {
+          "focus": "INPUT#q",
+          "card": null,
+          "first": null,
+          "last": null
+        },
+        "pageDown": {
+          "focus": "SECTION#list",
+          "card": null,
+          "first": null,
+          "last": null
+        },
+        "end": {
+          "focus": "SECTION#list",
+          "card": null,
+          "first": null,
+          "last": null
+        },
+        "pageUp": {
+          "focus": "SECTION#list",
+          "card": null,
+          "first": null,
+          "last": null
+        },
+        "home": {
+          "focus": "SECTION#list",
+          "card": null,
+          "first": null,
+          "last": null
+        }
+      },
+      "same": {
+        "tab6": true,
+        "shiftTab2": true,
+        "pageDown": true,
+        "end": true,
+        "pageUp": true,
+        "home": true
+      },
+      "focusSame": {
+        "tab6": true,
+        "shiftTab2": true,
+        "pageDown": true,
+        "end": true,
+        "pageUp": true,
+        "home": true
+      }
+    },
+    {
+      "width": 768,
+      "ref": {
+        "tab6": {
+          "focus": "SECTION#list",
+          "card": null,
+          "first": null,
+          "last": null
+        },
+        "shiftTab2": {
+          "focus": "INPUT#q",
+          "card": null,
+          "first": null,
+          "last": null
+        },
+        "pageDown": {
+          "focus": "SECTION#list",
+          "card": null,
+          "first": null,
+          "last": null
+        },
+        "end": {
+          "focus": "SECTION#list",
+          "card": null,
+          "first": null,
+          "last": null
+        },
+        "pageUp": {
+          "focus": "SECTION#list",
+          "card": null,
+          "first": null,
+          "last": null
+        },
+        "home": {
+          "focus": "SECTION#list",
+          "card": null,
+          "first": null,
+          "last": null
+        }
+      },
+      "cand": {
+        "tab6": {
+          "focus": "SECTION#list",
+          "card": null,
+          "first": null,
+          "last": null
+        },
+        "shiftTab2": {
+          "focus": "INPUT#q",
+          "card": null,
+          "first": null,
+          "last": null
+        },
+        "pageDown": {
+          "focus": "SECTION#list",
+          "card": null,
+          "first": null,
+          "last": null
+        },
+        "end": {
+          "focus": "SECTION#list",
+          "card": null,
+          "first": null,
+          "last": null
+        },
+        "pageUp": {
+          "focus": "SECTION#list",
+          "card": null,
+          "first": null,
+          "last": null
+        },
+        "home": {
+          "focus": "SECTION#list",
+          "card": null,
+          "first": null,
+          "last": null
+        }
+      },
+      "same": {
+        "tab6": true,
+        "shiftTab2": true,
+        "pageDown": true,
+        "end": true,
+        "pageUp": true,
+        "home": true
+      },
+      "focusSame": {
+        "tab6": true,
+        "shiftTab2": true,
+        "pageDown": true,
+        "end": true,
+        "pageUp": true,
+        "home": true
+      }
+    },
+    {
+      "width": 1280,
+      "ref": {
+        "tab6": {
+          "focus": "SECTION#list",
+          "card": null,
+          "first": null,
+          "last": null
+        },
+        "shiftTab2": {
+          "focus": "INPUT#q",
+          "card": null,
+          "first": null,
+          "last": null
+        },
+        "pageDown": {
+          "focus": "SECTION#list",
+          "card": null,
+          "first": null,
+          "last": null
+        },
+        "end": {
+          "focus": "SECTION#list",
+          "card": null,
+          "first": null,
+          "last": null
+        },
+        "pageUp": {
+          "focus": "SECTION#list",
+          "card": null,
+          "first": null,
+          "last": null
+        },
+        "home": {
+          "focus": "SECTION#list",
+          "card": null,
+          "first": null,
+          "last": null
+        }
+      },
+      "cand": {
+        "tab6": {
+          "focus": "SECTION#list",
+          "card": null,
+          "first": null,
+          "last": null
+        },
+        "shiftTab2": {
+          "focus": "INPUT#q",
+          "card": null,
+          "first": null,
+          "last": null
+        },
+        "pageDown": {
+          "focus": "SECTION#list",
+          "card": null,
+          "first": null,
+          "last": null
+        },
+        "end": {
+          "focus": "SECTION#list",
+          "card": null,
+          "first": null,
+          "last": null
+        },
+        "pageUp": {
+          "focus": "SECTION#list",
+          "card": null,
+          "first": null,
+          "last": null
+        },
+        "home": {
+          "focus": "SECTION#list",
+          "card": null,
+          "first": null,
+          "last": null
+        }
+      },
+      "same": {
+        "tab6": true,
+        "shiftTab2": true,
+        "pageDown": true,
+        "end": true,
+        "pageUp": true,
+        "home": true
+      },
+      "focusSame": {
+        "tab6": true,
+        "shiftTab2": true,
+        "pageDown": true,
+        "end": true,
+        "pageUp": true,
+        "home": true
+      }
+    }
+  ],
+  "ax": [
+    {
+      "width": 320,
+      "ref": {
+        "axListItemsProxy": 0,
+        "middleInDom": false,
+        "find": false
+      },
+      "cand": {
+        "axListItemsProxy": 0,
+        "middleInDom": false,
+        "find": false
+      },
+      "note": "proxies: CDP full AX tree listitem count; window.find on the middle product name"
+    },
+    {
+      "width": 390,
+      "ref": {
+        "axListItemsProxy": 0,
+        "middleInDom": false,
+        "find": false
+      },
+      "cand": {
+        "axListItemsProxy": 0,
+        "middleInDom": false,
+        "find": false
+      },
+      "note": "proxies: CDP full AX tree listitem count; window.find on the middle product name"
+    },
+    {
+      "width": 768,
+      "ref": {
+        "axListItemsProxy": 0,
+        "middleInDom": false,
+        "find": false
+      },
+      "cand": {
+        "axListItemsProxy": 0,
+        "middleInDom": false,
+        "find": false
+      },
+      "note": "proxies: CDP full AX tree listitem count; window.find on the middle product name"
+    },
+    {
+      "width": 1280,
+      "ref": {
+        "axListItemsProxy": 0,
+        "middleInDom": false,
+        "find": false
+      },
+      "cand": {
+        "axListItemsProxy": 0,
+        "middleInDom": false,
+        "find": false
+      },
+      "note": "proxies: CDP full AX tree listitem count; window.find on the middle product name"
+    }
+  ],
+  "pass": true
+}

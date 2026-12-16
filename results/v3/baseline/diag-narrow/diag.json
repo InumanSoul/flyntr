@@ -1,0 +1,81 @@
+[
+  {
+    "name": "A0-long",
+    "profile": "mobile-emulated",
+    "viewportProfile": "390x844 dpr3 mobile emulation, CPU 4x (NOT a real device)",
+    "screenshot": "results/v3/baseline/diag-narrow/A0-long.png",
+    "trace": "results/v3/baseline/diag-narrow/A0-long.trace.json",
+    "viewport": {
+      "innerWidth": 390,
+      "innerHeight": 844,
+      "dpr": 3,
+      "listClientHeight": 591,
+      "listClientWidth": 349,
+      "docScrollHeight": 892
+    },
+    "productCount": 2000,
+    "mountedRows": 2000,
+    "firstRowHeightPx": 97,
+    "configuredStridePx": null,
+    "longest": {
+      "heightPx": 137,
+      "title": "Lomito árabe completo con papas fritas, huevo y ensalada de la casa 12",
+      "posinset": null
+    },
+    "heightHistogram": {
+      "97.00": 182,
+      "117.00": 1215,
+      "137.00": 603
+    },
+    "fallback": null,
+    "fallbackAtMs": null,
+    "warnings": [],
+    "domPeakElements": 11675,
+    "domPeakAtMs": 878.6000000000349,
+    "elementsNow": 11675,
+    "dclMs": 806.6000000000349,
+    "loadMs": 871.2000000000116
+  },
+  {
+    "name": "C0-long",
+    "profile": "mobile-emulated",
+    "viewportProfile": "390x844 dpr3 mobile emulation, CPU 4x (NOT a real device)",
+    "screenshot": "results/v3/baseline/diag-narrow/C0-long.png",
+    "trace": "results/v3/baseline/diag-narrow/C0-long.trace.json",
+    "viewport": {
+      "innerWidth": 390,
+      "innerHeight": 844,
+      "dpr": 3,
+      "listClientHeight": 591,
+      "listClientWidth": 349,
+      "docScrollHeight": 892
+    },
+    "productCount": 2000,
+    "mountedRows": 2000,
+    "firstRowHeightPx": 97,
+    "configuredStridePx": 80,
+    "longest": {
+      "heightPx": 137,
+      "title": "Lomito árabe completo con papas fritas, huevo y ensalada de la casa 12",
+      "posinset": "13"
+    },
+    "heightHistogram": {
+      "97.00": 182,
+      "117.00": 1215,
+      "137.00": 603
+    },
+    "fallback": "card-height",
+    "fallbackAtMs": 578.5,
+    "warnings": [
+      [
+        75.29999999998836,
+        "pedila: card height differs from stride; mounting all rows"
+      ]
+    ],
+    "domPeakElements": 11676,
+    "domPeakAtMs": 578.5,
+    "elementsNow": 11676,
+    "dclMs": 156.70000000001164,
+    "loadMs": 688.2999999999884
+  }
+]

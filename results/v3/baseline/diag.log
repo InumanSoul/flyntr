@@ -1,0 +1,4 @@
+A0-long: products=2000 mounted=2000 peak=11675 fallback=null@undefined longest=137
+C0-long: products=2000 mounted=2000 peak=11676 fallback=card-height@579 longest=137
+A0-1000: products=1000 mounted=1000 peak=5857 fallback=null@undefined longest=80
+C0-1000: products=1000 mounted=12 peak=121 fallback=null@undefined longest=80

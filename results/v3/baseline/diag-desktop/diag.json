@@ -1,0 +1,72 @@
+[
+  {
+    "name": "A0-1000",
+    "profile": "desktop",
+    "viewportProfile": "1280x900",
+    "screenshot": "results/v3/baseline/diag-desktop/A0-1000.png",
+    "trace": "results/v3/baseline/diag-desktop/A0-1000.trace.json",
+    "viewport": {
+      "innerWidth": 1280,
+      "innerHeight": 900,
+      "dpr": 1,
+      "listClientHeight": 630,
+      "listClientWidth": 958,
+      "docScrollHeight": 927
+    },
+    "productCount": 1000,
+    "mountedRows": 1000,
+    "firstRowHeightPx": 80,
+    "configuredStridePx": null,
+    "longest": {
+      "heightPx": 80,
+      "title": "Lomito árabe 0",
+      "posinset": null
+    },
+    "heightHistogram": {
+      "80.00": 1000
+    },
+    "fallback": null,
+    "fallbackAtMs": null,
+    "warnings": [],
+    "domPeakElements": 5857,
+    "domPeakAtMs": 74.79999999998836,
+    "elementsNow": 5857,
+    "dclMs": 30.5,
+    "loadMs": 73.79999999998836
+  },
+  {
+    "name": "C0-1000",
+    "profile": "desktop",
+    "viewportProfile": "1280x900",
+    "screenshot": "results/v3/baseline/diag-desktop/C0-1000.png",
+    "trace": "results/v3/baseline/diag-desktop/C0-1000.trace.json",
+    "viewport": {
+      "innerWidth": 1280,
+      "innerHeight": 900,
+      "dpr": 1,
+      "listClientHeight": 630,
+      "listClientWidth": 958,
+      "docScrollHeight": 927
+    },
+    "productCount": 1000,
+    "mountedRows": 12,
+    "firstRowHeightPx": 80,
+    "configuredStridePx": 80,
+    "longest": {
+      "heightPx": 80,
+      "title": "Lomito árabe 0",
+      "posinset": "1"
+    },
+    "heightHistogram": {
+      "80.00": 12
+    },
+    "fallback": null,
+    "fallbackAtMs": null,
+    "warnings": [],
+    "domPeakElements": 121,
+    "domPeakAtMs": 13.900000000023283,
+    "elementsNow": 108,
+    "dclMs": 24.29999999998836,
+    "loadMs": 25.20000000001164
+  }
+]

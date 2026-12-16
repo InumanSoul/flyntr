@@ -1,0 +1,109 @@
+✖ document: empty and one-row lists (500.937467ms)
+✔ document: narrow long names mount a bounded window with no fallback (3034.790967ms)
+✔ document: jump to last, then top; the end is reachable and stable (665.336831ms)
+✔ document: upward scrolling over unmeasured rows keeps the anchor (<= 2 px) (2372.088914ms)
+✔ document: focus survives far scrolling; Tab and Shift+Tab continue from the pin (618.789994ms)
+✔ document: recycle X -> Y -> X rebinds every field and keeps quantities (426.562806ms)
+✖ document: font change, delayed content, orientation and zoom re-measure (410.115872ms)
+✔ document: a real delayed image grows a card without moving the anchor (1270.259921ms)
+✔ document: rapid scroll + filter + zero matches (602.321574ms)
+✔ document: missing ResizeObserver falls back to full before init, flagged (204.057636ms)
+✔ document: invalid heights and stale callbacks are rejected; a flood degrades to pages (307.634699ms)
+✖ document: 100 mount/unmount cycles stay bounded (DOM nodes, pool, live rows) (5419.145163ms)
+✖ inner: empty and one-row lists (363.287637ms)
+✔ inner: narrow long names mount a bounded window with no fallback (2956.804447ms)
+✔ inner: jump to last, then top; the end is reachable and stable (667.630959ms)
+✔ inner: upward scrolling over unmeasured rows keeps the anchor (<= 2 px) (2402.312394ms)
+✔ inner: focus survives far scrolling; Tab and Shift+Tab continue from the pin (654.75342ms)
+✔ inner: recycle X -> Y -> X rebinds every field and keeps quantities (429.371521ms)
+✔ inner: font change, delayed content, orientation and zoom re-measure (895.558205ms)
+✔ inner: a real delayed image grows a card without moving the anchor (1302.952008ms)
+✔ inner: rapid scroll + filter + zero matches (613.268295ms)
+✔ inner: missing ResizeObserver falls back to full before init, flagged (216.836792ms)
+✔ inner: invalid heights and stale callbacks are rejected; a flood degrades to pages (327.7945ms)
+✖ inner: 100 mount/unmount cycles stay bounded (DOM nodes, pool, live rows) (5417.966321ms)
+ℹ tests 24
+ℹ suites 0
+ℹ pass 19
+ℹ fail 5
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 33056.446237
+
+✖ failing tests:
+
+test at browser/v3/measured.test.mjs:85:3
+✖ document: empty and one-row lists (500.937467ms)
+  AssertionError [ERR_ASSERTION]: one: blank region in the viewport
+      at healthy (file:///home/user/pedila/browser/v3/measured.test.mjs:78:10)
+      at async TestContext.<anonymous> (file:///home/user/pedila/browser/v3/measured.test.mjs:91:15)
+      at async Test.run (node:internal/test_runner/test:1054:7)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:296:3) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at browser/v3/measured.test.mjs:187:3
+✖ document: font change, delayed content, orientation and zoom re-measure (410.115872ms)
+  AssertionError [ERR_ASSERTION]: same anchor row after a font change
+  
+  '798' !== '799'
+  
+      at TestContext.<anonymous> (file:///home/user/pedila/browser/v3/measured.test.mjs:197:12)
+      at async Test.run (node:internal/test_runner/test:1054:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:744:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: '798',
+    expected: '799',
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at browser/v3/measured.test.mjs:282:3
+✖ document: 100 mount/unmount cycles stay bounded (DOM nodes, pool, live rows) (5419.145163ms)
+  AssertionError [ERR_ASSERTION]: DOM nodes 483 -> 633
+      at TestContext.<anonymous> (file:///home/user/pedila/browser/v3/measured.test.mjs:292:12)
+      at async Test.run (node:internal/test_runner/test:1054:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:744:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at browser/v3/measured.test.mjs:85:3
+✖ inner: empty and one-row lists (363.287637ms)
+  AssertionError [ERR_ASSERTION]: one: blank region in the viewport
+      at healthy (file:///home/user/pedila/browser/v3/measured.test.mjs:78:10)
+      at async TestContext.<anonymous> (file:///home/user/pedila/browser/v3/measured.test.mjs:91:15)
+      at async Test.run (node:internal/test_runner/test:1054:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:744:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at browser/v3/measured.test.mjs:282:3
+✖ inner: 100 mount/unmount cycles stay bounded (DOM nodes, pool, live rows) (5417.966321ms)
+  AssertionError [ERR_ASSERTION]: DOM nodes 392 -> 496
+      at TestContext.<anonymous> (file:///home/user/pedila/browser/v3/measured.test.mjs:292:12)
+      at async Test.run (node:internal/test_runner/test:1054:7)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:744:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }

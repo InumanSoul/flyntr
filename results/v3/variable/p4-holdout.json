@@ -1,0 +1,51 @@
+{
+ "note": "P4 holdouts, desktop. holdout-500 seed 31, holdout-2000 seed 32; hashes frozen in fixtures/v3/checksums.json.",
+ "presentation": {
+  "card": "grid",
+  "scrollRoot": "inner",
+  "section": true,
+  "containment": "none"
+ },
+ "arms": [
+  {
+   "arm": "A1-holdout-500",
+   "fixture": "holdout-500",
+   "renderer": "full",
+   "features": "all",
+   "card": "grid",
+   "scrollRoot": "inner",
+   "section": true,
+   "containment": "none"
+  },
+  {
+   "arm": "V-holdout-500",
+   "fixture": "holdout-500",
+   "renderer": "measured",
+   "features": "all",
+   "card": "grid",
+   "scrollRoot": "inner",
+   "section": true,
+   "containment": "none"
+  },
+  {
+   "arm": "A1-holdout-2000",
+   "fixture": "holdout-2000",
+   "renderer": "full",
+   "features": "all",
+   "card": "grid",
+   "scrollRoot": "inner",
+   "section": true,
+   "containment": "none"
+  },
+  {
+   "arm": "V-holdout-2000",
+   "fixture": "holdout-2000",
+   "renderer": "measured",
+   "features": "all",
+   "card": "grid",
+   "scrollRoot": "inner",
+   "section": true,
+   "containment": "none"
+  }
+ ]
+}

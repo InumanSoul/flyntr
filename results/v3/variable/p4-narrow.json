@@ -1,0 +1,131 @@
+{
+ "note": "P4 narrow, 390x844 DPR3 4x CPU emulated (not a device). long2000 = fixtures/scale/holdout-2000-long, the Phase 2 failure; holdout-2000 = new seed 32; mixed-2000 = 1-5 line cards.",
+ "presentation": {
+  "card": "grid",
+  "scrollRoot": "inner",
+  "section": true,
+  "containment": "none"
+ },
+ "arms": [
+  {
+   "arm": "A1-0",
+   "fixture": "0",
+   "renderer": "full",
+   "features": "all",
+   "card": "grid",
+   "scrollRoot": "inner",
+   "section": true,
+   "containment": "none"
+  },
+  {
+   "arm": "V-0",
+   "fixture": "0",
+   "renderer": "measured",
+   "features": "all",
+   "card": "grid",
+   "scrollRoot": "inner",
+   "section": true,
+   "containment": "none"
+  },
+  {
+   "arm": "C0-0",
+   "fixture": "0",
+   "renderer": "fixed",
+   "features": "all",
+   "card": "grid",
+   "scrollRoot": "inner",
+   "section": true,
+   "containment": "none"
+  },
+  {
+   "arm": "A1-long2000",
+   "fixture": "holdout-2000-long",
+   "renderer": "full",
+   "features": "all",
+   "card": "grid",
+   "scrollRoot": "inner",
+   "section": true,
+   "containment": "none"
+  },
+  {
+   "arm": "V-long2000",
+   "fixture": "holdout-2000-long",
+   "renderer": "measured",
+   "features": "all",
+   "card": "grid",
+   "scrollRoot": "inner",
+   "section": true,
+   "containment": "none"
+  },
+  {
+   "arm": "C0-long2000",
+   "fixture": "holdout-2000-long",
+   "renderer": "fixed",
+   "features": "all",
+   "card": "grid",
+   "scrollRoot": "inner",
+   "section": true,
+   "containment": "none"
+  },
+  {
+   "arm": "A1-holdout-2000",
+   "fixture": "holdout-2000",
+   "renderer": "full",
+   "features": "all",
+   "card": "grid",
+   "scrollRoot": "inner",
+   "section": true,
+   "containment": "none"
+  },
+  {
+   "arm": "V-holdout-2000",
+   "fixture": "holdout-2000",
+   "renderer": "measured",
+   "features": "all",
+   "card": "grid",
+   "scrollRoot": "inner",
+   "section": true,
+   "containment": "none"
+  },
+  {
+   "arm": "C0-holdout-2000",
+   "fixture": "holdout-2000",
+   "renderer": "fixed",
+   "features": "all",
+   "card": "grid",
+   "scrollRoot": "inner",
+   "section": true,
+   "containment": "none"
+  },
+  {
+   "arm": "A1-mixed-2000",
+   "fixture": "mixed-2000",
+   "renderer": "full",
+   "features": "all",
+   "card": "grid",
+   "scrollRoot": "inner",
+   "section": true,
+   "containment": "none"
+  },
+  {
+   "arm": "V-mixed-2000",
+   "fixture": "mixed-2000",
+   "renderer": "measured",
+   "features": "all",
+   "card": "grid",
+   "scrollRoot": "inner",
+   "section": true,
+   "containment": "none"
+  },
+  {
+   "arm": "C0-mixed-2000",
+   "fixture": "mixed-2000",
+   "renderer": "fixed",
+   "features": "all",
+   "card": "grid",
+   "scrollRoot": "inner",
+   "section": true,
+   "containment": "none"
+  }
+ ]
+}

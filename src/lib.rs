@@ -6,6 +6,7 @@
 
 pub mod diagnostics;
 pub mod emit;
+pub mod experiment;
 pub mod ir;
 pub mod lower;
 pub mod source;

@@ -38,6 +38,72 @@ impl ArtifactsV2 {
     }
 }
 
+// -------------------------------------------------------- presentation
+
+/// Card layout algorithm (Phase 3 experiment axis). v2 builds use `Grid`.
+#[derive(Debug, Clone, Copy, PartialEq, Eq)]
+pub enum Card {
+    Grid,
+    Flex,
+    Block,
+}
+
+/// Which box scrolls the list. v2 builds use `Inner` (the 70vh region).
+#[derive(Debug, Clone, Copy, PartialEq, Eq)]
+pub enum ScrollRoot {
+    Inner,
+    Document,
+}
+
+/// Optional CSS containment on cards.
+#[derive(Debug, Clone, Copy, PartialEq, Eq)]
+pub enum Containment {
+    None,
+    Content,
+}
+
+/// Presentation knobs for the experimental surface. `Presentation::V2` is
+/// exactly what `pedilac build` emits; every other value is reachable only
+/// through `pedilac experiment`.
+#[derive(Debug, Clone, Copy, PartialEq, Eq)]
+pub struct Presentation {
+    pub card: Card,
+    pub root: ScrollRoot,
+    /// Keep the `section#list` wrapper around the list.
+    pub section: bool,
+    pub containment: Containment,
+    /// The measured-height renderer is in use (pin slot, no native anchoring).
+    pub measured: bool,
+}
+
+impl Presentation {
+    pub const V2: Presentation = Presentation {
+        card: Card::Grid,
+        root: ScrollRoot::Inner,
+        section: true,
+        containment: Containment::None,
+        measured: false,
+    };
+
+    /// Id of the element that carries the list box styles (and scrolls, for
+    /// the inner root).
+    pub fn list_id(self) -> &'static str {
+        if self.section { "list" } else { "rows" }
+    }
+
+    /// Cards carry a shape class (`b` buttons, `x` sold-out label) so the
+    /// non-grid layouts can reserve the control column without `:has()`.
+    pub fn shape_class(self) -> bool {
+        self.card != Card::Grid
+    }
+}
+
+/// Width of the sold-out label ("Agotado", italic) in `em`, measured in the
+/// benchmark environment (Chrome 158, `system-ui` resolved to Inter). Grid
+/// sizes this column from content; flex and block cards cannot, so they
+/// depend on this font metric. Recorded as a limitation, not a contract.
+pub const SOLD_LABEL_EM: &str = "4.0489em";
+
 // ----------------------------------------------------------------- CSS
 
 const CSS_BASE: &str = "[hidden]{display:none!important}\n\
@@ -64,7 +130,81 @@ const CSS_DEFERRED: &str =
 const CSS_WINDOW: &str = ".sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}\n";
 
 pub fn emit_css(ir: &IrV2) -> String {
+    emit_css_with(ir, Presentation::V2)
+}
+
+const CSS_HEAD: &str = "[hidden]{display:none!important}\n\
+body{font:1rem system-ui;color:#291641;background:#faf8ff;margin:5vw}\n\
+main{max-width:60rem;margin:auto}\n";
+const CSS_BOX: &str = "border:1px solid #e8def4;border-radius:1rem;background:white}\n";
+const CSS_CARD_BOX: &str =
+    "li{box-sizing:border-box;min-height:5rem;padding:.5rem 1rem;border-bottom:1px solid #e8def4;";
+const CSS_TEXT: &str = "h2{font-size:1rem;margin:0}\nli p{margin:0}\n";
+/// Non-grid cards: controls are absolutely placed in the reserved column,
+/// vertically centred like the grid's `align-items:center` over two rows.
+const CSS_ABS_LABEL: &str =
+    "li em{position:absolute;right:1rem;top:50%;transform:translateY(-50%)}\n";
+const CSS_ABS_CART: &str = "button{font:inherit;padding:.4rem;border:1px solid #8568a3;border-radius:.6rem;min-width:44px;min-height:44px;background:#5926af;color:white}\n\
+button:disabled{background:#eee;color:#59545f}\n\
+li.b{padding-right:calc(3.25rem + 88px + 1.5em)}\n\
+li button,li span{position:absolute;top:50%;transform:translateY(-50%)}\n\
+li [data-step=\"1\"]{right:1rem}\n\
+li span{right:calc(1.75rem + 44px);min-width:1.5em;text-align:center}\n\
+li [data-step=\"-1\"]{right:calc(2.5rem + 44px + 1.5em)}\n";
+
+/// CSS for any presentation. `Presentation::V2` reproduces [`CSS_BASE`]
+/// and the v2 groups byte for byte (asserted in tests).
+pub fn emit_css_with(ir: &IrV2, p: Presentation) -> String {
+    if p == Presentation::V2 {
+        return emit_css_v2(ir);
+    }
+    let mut c = String::from(CSS_HEAD);
+    let _ = write!(c, "#{}{{", p.list_id());
+    match p.root {
+        ScrollRoot::Inner => c.push_str("height:70vh;overflow:auto;"),
+        ScrollRoot::Document => c.push_str("overflow:clip;"),
+    }
+    c.push_str(CSS_BOX);
+    c.push_str("ul{list-style:none;margin:0;padding:0}\n");
+    c.push_str(CSS_CARD_BOX);
+    match p.card {
+        Card::Grid => c.push_str("display:grid;grid-template-columns:1fr auto auto auto;align-items:center;column-gap:.75rem}\nh2,li p{grid-column:1}\nli em{grid-column:2/5;grid-row:1/3}\n"),
+        Card::Flex => c.push_str("padding-right:3.25rem;display:flex;flex-direction:column;justify-content:space-around;position:relative}\n"),
+        Card::Block => c.push_str("padding-right:3.25rem;display:block;position:relative}\n"),
+    }
+    c.push_str(CSS_TEXT);
+    if p.card != Card::Grid {
+        let _ = writeln!(c, "li.x{{padding-right:calc(1.75rem + {SOLD_LABEL_EM})}}");
+        c.push_str(CSS_ABS_LABEL);
+    }
+    if p.containment == Containment::Content {
+        c.push_str("li{contain:content}\n");
+    }
+    if p.measured {
+        // Our anchor restore replaces native scroll anchoring inside the
+        // list (rows are never native anchors, so there is no double
+        // compensation). On the document root the page keeps native
+        // anchoring for content above the list, whose shifts our row model
+        // cannot see. The pinned focus slot is positioned against the list.
+        match p.root {
+            ScrollRoot::Inner => {
+                let _ = writeln!(c, "#{}{{overflow-anchor:none}}", p.list_id());
+            }
+            ScrollRoot::Document => c.push_str("#rows{overflow-anchor:none}\n"),
+        }
+        c.push_str("#rows{position:relative}\n");
+    }
+    push_groups(&mut c, ir, p);
+    c
+}
+
+fn emit_css_v2(ir: &IrV2) -> String {
     let mut c = String::from(CSS_BASE);
+    push_groups(&mut c, ir, Presentation::V2);
+    c
+}
+
+fn push_groups(c: &mut String, ir: &IrV2, p: Presentation) {
     let search = ir.styles.contains(&StyleGroup::Search);
     let cats = ir.styles.contains(&StyleGroup::Categories);
     if search || cats {
@@ -77,15 +217,18 @@ pub fn emit_css(ir: &IrV2) -> String {
         c.push_str(CSS_FIELD);
     }
     if ir.styles.contains(&StyleGroup::Cart) {
-        c.push_str(CSS_CART);
+        c.push_str(if p.card == Card::Grid {
+            CSS_CART
+        } else {
+            CSS_ABS_CART
+        });
     }
     if ir.styles.contains(&StyleGroup::Deferred) {
         c.push_str(CSS_DEFERRED);
     }
-    if ir.styles.contains(&StyleGroup::Window) {
+    if ir.styles.contains(&StyleGroup::Window) || p.measured {
         c.push_str(CSS_WINDOW);
     }
-    c
 }
 
 // ---------------------------------------------------------------- HTML
@@ -99,6 +242,13 @@ pub fn inert_json(v: &serde_json::Value) -> String {
 }
 
 pub fn emit_html(ir: &IrV2) -> String {
+    emit_html_with(ir, Presentation::V2)
+}
+
+/// HTML for any presentation; `windowed` bakes the cold window and the
+/// inert payload (C and the measured renderer).
+pub fn emit_html_with(ir: &IrV2, pres: Presentation) -> String {
+    let windowed = ir.strategy.is_windowed();
     let s = strings(ir.document.lang);
     let k = &ir.kept;
     let mut h = String::with_capacity(1024 + ir.rows.len() * 300);
@@ -150,10 +300,21 @@ pub fn emit_html(ir: &IrV2) -> String {
     if k.element(Element::ResultCount) {
         h.push_str("<p id=\"count\" class=\"sr\" role=\"status\"></p>\n");
     }
-    h.push_str("<section id=\"list\" aria-label=\"");
-    escape_attr(s.products, &mut h);
-    h.push_str("\" tabindex=\"0\"><ul id=\"rows\"");
-    if ir.strategy.is_windowed() {
+    if pres.section {
+        h.push_str("<section id=\"list\" aria-label=\"");
+        escape_attr(s.products, &mut h);
+        h.push_str("\" tabindex=\"0\"><ul id=\"rows\"");
+    } else {
+        h.push_str("<ul id=\"rows\" aria-label=\"");
+        escape_attr(s.products, &mut h);
+        h.push_str("\" tabindex=\"0\"");
+    }
+    let close = if pres.section {
+        "</ul></section>"
+    } else {
+        "</ul>"
+    };
+    if windowed {
         let rest = ir.rows.len() - cold_count(ir);
         let stride = ir.geometry.map_or(super::WINDOW_STRIDE_PX, |g| g.stride_px);
         let _ = write!(
@@ -163,24 +324,26 @@ pub fn emit_html(ir: &IrV2) -> String {
         );
     }
     h.push_str(">\n");
-    if ir.strategy.is_windowed() {
+    if windowed {
         // Bake the cold window (positions 0..K) so the first viewport needs no
         // script; the runtime adopts these nodes and binds the rest from the
         // inert payload.
         let n = ir.rows.len();
         let k = cold_count(ir);
         for (pos, r) in ir.rows.iter().take(k).enumerate() {
-            row_html(&mut h, ir, r, Some((pos, n)));
+            row_html(&mut h, ir, r, Some((pos, n)), pres);
         }
-        h.push_str("</ul></section>\n<script type=\"application/json\" id=\"data\">");
+        h.push_str(close);
+        h.push_str("\n<script type=\"application/json\" id=\"data\">");
         h.push_str(&inert_json(&super::explain::payload(ir)));
         h.push_str("</script></main></html>\n");
         return h;
     }
     for r in &ir.rows {
-        row_html(&mut h, ir, r, None);
+        row_html(&mut h, ir, r, None, pres);
     }
-    h.push_str("</ul></section></main></html>\n");
+    h.push_str(close);
+    h.push_str("</main></html>\n");
     h
 }
 
@@ -196,7 +359,13 @@ pub fn cold_count(ir: &IrV2) -> usize {
     ir.rows.len().min(visible + usize::from(g.overscan))
 }
 
-fn row_html(h: &mut String, ir: &IrV2, r: &super::plan::RowV2, pos: Option<(usize, usize)>) {
+fn row_html(
+    h: &mut String,
+    ir: &IrV2,
+    r: &super::plan::RowV2,
+    pos: Option<(usize, usize)>,
+    pres: Presentation,
+) {
     let s = strings(ir.document.lang);
     let k = &ir.kept;
     h.push_str("<li");
@@ -215,6 +384,13 @@ fn row_html(h: &mut String, ir: &IrV2, r: &super::plan::RowV2, pos: Option<(usiz
         h.push('"');
     }
     let unit = r.unit.flatten().filter(|_| k.element(Element::RowPurchase));
+    if pres.shape_class() {
+        if unit.is_some() {
+            h.push_str(" class=\"b\"");
+        } else if r.sold_out && k.element(Element::SoldOutLabel) {
+            h.push_str(" class=\"x\"");
+        }
+    }
     if let (Some(u), None) = (unit, pos) {
         let _ = write!(h, " data-unit=\"{u}\"");
     }

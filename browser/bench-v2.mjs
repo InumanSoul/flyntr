@@ -52,7 +52,7 @@ for (const v of VARS) {
   const [impl, strategy] = v.split("-");
   for (const size of SIZES) {
     const key = `${impl}-${strategy}-${size}`;
-    dirs[key] = variant(impl === "gen" ? "generated" : "handwritten", strategy, size, { tag: `bench-${key}`, reuse: true });
+    dirs[key] = variant(impl === "gen" ? "generated" : "handwritten", strategy, size, { tag: `${process.env.TAG_PREFIX || "bench"}-${key}`, reuse: true });
     cells.push({ key, impl: impl === "gen" ? "generated" : "handwritten", strategy, size: Number((size.match(/\d+/) || ["0"])[0]), sizeName: size, ready: size === "0" ? "#list" : "#rows > li:not([hidden])" });
   }
 }

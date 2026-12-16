@@ -1,0 +1,2673 @@
+{
+  "ref": "A0",
+  "cand": "grid-doc-cc",
+  "widths": [
+    320,
+    390,
+    768,
+    1280
+  ],
+  "scales": [
+    100,
+    200
+  ],
+  "states": [
+    "top",
+    "middle",
+    "end",
+    "cart",
+    "filter"
+  ],
+  "query": "Jugo",
+  "chrome": "158.0.8127.88",
+  "cells": [
+    {
+      "width": 320,
+      "scale": 100,
+      "state": "top",
+      "applicable": true,
+      "n": 48,
+      "commonCards": 5,
+      "refVisible": 6,
+      "candVisible": 5,
+      "cardWidthRef": 286,
+      "cardWidthCand": 286,
+      "maxEdgeDriftPx": 0,
+      "worst": null,
+      "maxHeightDriftPx": 0,
+      "lineChanges": 0,
+      "refDefects": [
+        1
+      ],
+      "candOnlyDefects": [],
+      "bothDefective": [
+        1
+      ],
+      "hOverflowRef": false,
+      "hOverflowCand": false,
+      "toolbarTopRef": 145.671875,
+      "toolbarTopCand": 145.671875,
+      "scrollerRef": "list",
+      "scrollerCand": "document",
+      "visibleCardsRef": 6,
+      "visibleCardsCand": 5,
+      "pixelDiffs": [
+        {
+          "card": 0,
+          "diffPixels": 141,
+          "sizeDiffers": false
+        },
+        {
+          "card": 1,
+          "diffPixels": 1733,
+          "sizeDiffers": false
+        },
+        {
+          "card": 2,
+          "diffPixels": 834,
+          "sizeDiffers": false
+        },
+        {
+          "card": 3,
+          "diffPixels": 16,
+          "sizeDiffers": false
+        }
+      ],
+      "emptyRef": null,
+      "emptyCand": null,
+      "comparableCards": 4,
+      "pass": true
+    },
+    {
+      "width": 320,
+      "scale": 100,
+      "state": "middle",
+      "applicable": true,
+      "n": 48,
+      "commonCards": 6,
+      "refVisible": 6,
+      "candVisible": 9,
+      "cardWidthRef": 286,
+      "cardWidthCand": 286,
+      "maxEdgeDriftPx": 0,
+      "worst": null,
+      "maxHeightDriftPx": 0,
+      "lineChanges": 0,
+      "refDefects": [
+        25
+      ],
+      "candOnlyDefects": [],
+      "bothDefective": [
+        25
+      ],
+      "hOverflowRef": false,
+      "hOverflowCand": false,
+      "toolbarTopRef": 145.671875,
+      "toolbarTopCand": -2802.328125,
+      "scrollerRef": "list",
+      "scrollerCand": "document",
+      "visibleCardsRef": 6,
+      "visibleCardsCand": 9,
+      "pixelDiffs": [
+        {
+          "card": 24,
+          "diffPixels": 401,
+          "sizeDiffers": false
+        },
+        {
+          "card": 25,
+          "diffPixels": 1891,
+          "sizeDiffers": false
+        },
+        {
+          "card": 26,
+          "diffPixels": 1062,
+          "sizeDiffers": false
+        },
+        {
+          "card": 27,
+          "diffPixels": 0,
+          "sizeDiffers": false
+        }
+      ],
+      "emptyRef": null,
+      "emptyCand": null,
+      "comparableCards": 5,
+      "pass": true
+    },
+    {
+      "width": 320,
+      "scale": 100,
+      "state": "end",
+      "applicable": true,
+      "n": 48,
+      "commonCards": 6,
+      "refVisible": 6,
+      "candVisible": 9,
+      "cardWidthRef": 286,
+      "cardWidthCand": 286,
+      "maxEdgeDriftPx": 0,
+      "worst": null,
+      "maxHeightDriftPx": 0,
+      "lineChanges": 0,
+      "refDefects": [
+        43
+      ],
+      "candOnlyDefects": [],
+      "bothDefective": [
+        43
+      ],
+      "hOverflowRef": false,
+      "hOverflowCand": false,
+      "toolbarTopRef": 145.671875,
+      "toolbarTopCand": -4542.328125,
+      "scrollerRef": "list",
+      "scrollerCand": "document",
+      "visibleCardsRef": 6,
+      "visibleCardsCand": 9,
+      "pixelDiffs": [
+        {
+          "card": 42,
+          "diffPixels": 160,
+          "sizeDiffers": false
+        },
+        {
+          "card": 43,
+          "diffPixels": 1861,
+          "sizeDiffers": false
+        },
+        {
+          "card": 44,
+          "diffPixels": 990,
+          "sizeDiffers": false
+        },
+        {
+          "card": 45,
+          "diffPixels": 16,
+          "sizeDiffers": false
+        }
+      ],
+      "emptyRef": null,
+      "emptyCand": null,
+      "comparableCards": 5,
+      "pass": true
+    },
+    {
+      "width": 320,
+      "scale": 100,
+      "state": "cart",
+      "applicable": true,
+      "n": 48,
+      "commonCards": 6,
+      "refVisible": 6,
+      "candVisible": 9,
+      "cardWidthRef": 286,
+      "cardWidthCand": 286,
+      "maxEdgeDriftPx": 0,
+      "worst": null,
+      "maxHeightDriftPx": 0,
+      "lineChanges": 0,
+      "refDefects": [
+        43
+      ],
+      "candOnlyDefects": [],
+      "bothDefective": [
+        43
+      ],
+      "hOverflowRef": false,
+      "hOverflowCand": false,
+      "toolbarTopRef": 145.671875,
+      "toolbarTopCand": -4542.328125,
+      "scrollerRef": "list",
+      "scrollerCand": "document",
+      "visibleCardsRef": 6,
+      "visibleCardsCand": 9,
+      "pixelDiffs": [
+        {
+          "card": 42,
+          "diffPixels": 160,
+          "sizeDiffers": false
+        },
+        {
+          "card": 43,
+          "diffPixels": 1861,
+          "sizeDiffers": false
+        },
+        {
+          "card": 44,
+          "diffPixels": 990,
+          "sizeDiffers": false
+        },
+        {
+          "card": 45,
+          "diffPixels": 16,
+          "sizeDiffers": false
+        }
+      ],
+      "emptyRef": null,
+      "emptyCand": null,
+      "comparableCards": 5,
+      "pass": true
+    },
+    {
+      "width": 320,
+      "scale": 100,
+      "state": "filter",
+      "applicable": true,
+      "n": 48,
+      "commonCards": 8,
+      "refVisible": 8,
+      "candVisible": 8,
+      "cardWidthRef": 286,
+      "cardWidthCand": 286,
+      "maxEdgeDriftPx": 0,
+      "worst": null,
+      "maxHeightDriftPx": 0,
+      "lineChanges": 0,
+      "refDefects": [],
+      "candOnlyDefects": [],
+      "bothDefective": [],
+      "hOverflowRef": false,
+      "hOverflowCand": false,
+      "toolbarTopRef": 145.671875,
+      "toolbarTopCand": 31.671875,
+      "scrollerRef": "list",
+      "scrollerCand": "document",
+      "visibleCardsRef": 8,
+      "visibleCardsCand": 8,
+      "pixelDiffs": [
+        {
+          "card": 2,
+          "diffPixels": 894,
+          "sizeDiffers": false
+        },
+        {
+          "card": 8,
+          "diffPixels": 988,
+          "sizeDiffers": false
+        },
+        {
+          "card": 14,
+          "diffPixels": 960,
+          "sizeDiffers": false
+        },
+        {
+          "card": 20,
+          "diffPixels": 1056,
+          "sizeDiffers": false
+        }
+      ],
+      "emptyRef": null,
+      "emptyCand": null,
+      "comparableCards": 8,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "scale": 100,
+      "state": "top",
+      "applicable": true,
+      "n": 48,
+      "commonCards": 7,
+      "refVisible": 7,
+      "candVisible": 7,
+      "cardWidthRef": 349,
+      "cardWidthCand": 349,
+      "maxEdgeDriftPx": 0,
+      "worst": null,
+      "maxHeightDriftPx": 0,
+      "lineChanges": 0,
+      "refDefects": [
+        1
+      ],
+      "candOnlyDefects": [],
+      "bothDefective": [
+        1
+      ],
+      "hOverflowRef": false,
+      "hOverflowCand": false,
+      "toolbarTopRef": 125.671875,
+      "toolbarTopCand": 125.671875,
+      "scrollerRef": "list",
+      "scrollerCand": "document",
+      "visibleCardsRef": 7,
+      "visibleCardsCand": 7,
+      "pixelDiffs": [
+        {
+          "card": 0,
+          "diffPixels": 3214,
+          "sizeDiffers": false
+        },
+        {
+          "card": 1,
+          "diffPixels": 3122,
+          "sizeDiffers": false
+        },
+        {
+          "card": 2,
+          "diffPixels": 1412,
+          "sizeDiffers": false
+        },
+        {
+          "card": 3,
+          "diffPixels": 3813,
+          "sizeDiffers": false
+        }
+      ],
+      "emptyRef": null,
+      "emptyCand": null,
+      "comparableCards": 6,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "scale": 100,
+      "state": "middle",
+      "applicable": true,
+      "n": 48,
+      "commonCards": 7,
+      "refVisible": 7,
+      "candVisible": 10,
+      "cardWidthRef": 349,
+      "cardWidthCand": 349,
+      "maxEdgeDriftPx": 0,
+      "worst": null,
+      "maxHeightDriftPx": 0,
+      "lineChanges": 0,
+      "refDefects": [
+        25
+      ],
+      "candOnlyDefects": [],
+      "bothDefective": [
+        25
+      ],
+      "hOverflowRef": false,
+      "hOverflowCand": false,
+      "toolbarTopRef": 125.671875,
+      "toolbarTopCand": -2325.328125,
+      "scrollerRef": "list",
+      "scrollerCand": "document",
+      "visibleCardsRef": 7,
+      "visibleCardsCand": 10,
+      "pixelDiffs": [
+        {
+          "card": 24,
+          "diffPixels": 3345,
+          "sizeDiffers": false
+        },
+        {
+          "card": 25,
+          "diffPixels": 3325,
+          "sizeDiffers": false
+        },
+        {
+          "card": 26,
+          "diffPixels": 1687,
+          "sizeDiffers": false
+        },
+        {
+          "card": 27,
+          "diffPixels": 4451,
+          "sizeDiffers": false
+        }
+      ],
+      "emptyRef": null,
+      "emptyCand": null,
+      "comparableCards": 6,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "scale": 100,
+      "state": "end",
+      "applicable": true,
+      "n": 48,
+      "commonCards": 7,
+      "refVisible": 7,
+      "candVisible": 10,
+      "cardWidthRef": 349,
+      "cardWidthCand": 349,
+      "maxEdgeDriftPx": 0,
+      "worst": null,
+      "maxHeightDriftPx": 0,
+      "lineChanges": 0,
+      "refDefects": [
+        43
+      ],
+      "candOnlyDefects": [],
+      "bothDefective": [
+        43
+      ],
+      "hOverflowRef": false,
+      "hOverflowCand": false,
+      "toolbarTopRef": 125.671875,
+      "toolbarTopCand": -3671.328125,
+      "scrollerRef": "list",
+      "scrollerCand": "document",
+      "visibleCardsRef": 7,
+      "visibleCardsCand": 10,
+      "pixelDiffs": [
+        {
+          "card": 41,
+          "diffPixels": 2933,
+          "sizeDiffers": false
+        },
+        {
+          "card": 42,
+          "diffPixels": 4089,
+          "sizeDiffers": false
+        },
+        {
+          "card": 43,
+          "diffPixels": 3286,
+          "sizeDiffers": false
+        },
+        {
+          "card": 44,
+          "diffPixels": 1604,
+          "sizeDiffers": false
+        }
+      ],
+      "emptyRef": null,
+      "emptyCand": null,
+      "comparableCards": 6,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "scale": 100,
+      "state": "cart",
+      "applicable": true,
+      "n": 48,
+      "commonCards": 7,
+      "refVisible": 7,
+      "candVisible": 10,
+      "cardWidthRef": 349,
+      "cardWidthCand": 349,
+      "maxEdgeDriftPx": 0,
+      "worst": null,
+      "maxHeightDriftPx": 0,
+      "lineChanges": 0,
+      "refDefects": [
+        43
+      ],
+      "candOnlyDefects": [],
+      "bothDefective": [
+        43
+      ],
+      "hOverflowRef": false,
+      "hOverflowCand": false,
+      "toolbarTopRef": 125.671875,
+      "toolbarTopCand": -3671.328125,
+      "scrollerRef": "list",
+      "scrollerCand": "document",
+      "visibleCardsRef": 7,
+      "visibleCardsCand": 10,
+      "pixelDiffs": [
+        {
+          "card": 41,
+          "diffPixels": 4674,
+          "sizeDiffers": false
+        },
+        {
+          "card": 42,
+          "diffPixels": 4089,
+          "sizeDiffers": false
+        },
+        {
+          "card": 43,
+          "diffPixels": 3286,
+          "sizeDiffers": false
+        },
+        {
+          "card": 44,
+          "diffPixels": 1604,
+          "sizeDiffers": false
+        }
+      ],
+      "emptyRef": null,
+      "emptyCand": null,
+      "comparableCards": 6,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "scale": 100,
+      "state": "filter",
+      "applicable": true,
+      "n": 48,
+      "commonCards": 8,
+      "refVisible": 8,
+      "candVisible": 8,
+      "cardWidthRef": 349,
+      "cardWidthCand": 349,
+      "maxEdgeDriftPx": 0,
+      "worst": null,
+      "maxHeightDriftPx": 0,
+      "lineChanges": 0,
+      "refDefects": [],
+      "candOnlyDefects": [],
+      "bothDefective": [],
+      "hOverflowRef": false,
+      "hOverflowCand": false,
+      "toolbarTopRef": 125.671875,
+      "toolbarTopCand": 28.671875,
+      "scrollerRef": "list",
+      "scrollerCand": "document",
+      "visibleCardsRef": 8,
+      "visibleCardsCand": 8,
+      "pixelDiffs": [
+        {
+          "card": 2,
+          "diffPixels": 1474,
+          "sizeDiffers": false
+        },
+        {
+          "card": 8,
+          "diffPixels": 1572,
+          "sizeDiffers": false
+        },
+        {
+          "card": 14,
+          "diffPixels": 1869,
+          "sizeDiffers": false
+        },
+        {
+          "card": 20,
+          "diffPixels": 1679,
+          "sizeDiffers": false
+        }
+      ],
+      "emptyRef": null,
+      "emptyCand": null,
+      "comparableCards": 8,
+      "pass": true
+    },
+    {
+      "width": 768,
+      "scale": 100,
+      "state": "top",
+      "applicable": true,
+      "n": 48,
+      "commonCards": 8,
+      "refVisible": 8,
+      "candVisible": 8,
+      "cardWidthRef": 689.21875,
+      "cardWidthCand": 689.21875,
+      "maxEdgeDriftPx": 0,
+      "worst": null,
+      "maxHeightDriftPx": 0,
+      "lineChanges": 0,
+      "refDefects": [],
+      "candOnlyDefects": [],
+      "bothDefective": [],
+      "hOverflowRef": false,
+      "hOverflowCand": false,
+      "toolbarTopRef": 104.625,
+      "toolbarTopCand": 104.625,
+      "scrollerRef": "list",
+      "scrollerCand": "document",
+      "visibleCardsRef": 8,
+      "visibleCardsCand": 8,
+      "pixelDiffs": [
+        {
+          "card": 0,
+          "diffPixels": 3458,
+          "sizeDiffers": false
+        },
+        {
+          "card": 1,
+          "diffPixels": 4005,
+          "sizeDiffers": false
+        },
+        {
+          "card": 2,
+          "diffPixels": 1190,
+          "sizeDiffers": false
+        },
+        {
+          "card": 3,
+          "diffPixels": 4068,
+          "sizeDiffers": false
+        }
+      ],
+      "emptyRef": null,
+      "emptyCand": null,
+      "comparableCards": 8,
+      "pass": true
+    },
+    {
+      "width": 768,
+      "scale": 100,
+      "state": "middle",
+      "applicable": true,
+      "n": 48,
+      "commonCards": 8,
+      "refVisible": 8,
+      "candVisible": 11,
+      "cardWidthRef": 689.21875,
+      "cardWidthCand": 689.21875,
+      "maxEdgeDriftPx": 0,
+      "worst": null,
+      "maxHeightDriftPx": 0,
+      "lineChanges": 0,
+      "refDefects": [],
+      "candOnlyDefects": [],
+      "bothDefective": [],
+      "hOverflowRef": false,
+      "hOverflowCand": false,
+      "toolbarTopRef": 104.625,
+      "toolbarTopCand": -2021.375,
+      "scrollerRef": "list",
+      "scrollerCand": "document",
+      "visibleCardsRef": 8,
+      "visibleCardsCand": 11,
+      "pixelDiffs": [
+        {
+          "card": 24,
+          "diffPixels": 3320,
+          "sizeDiffers": false
+        },
+        {
+          "card": 25,
+          "diffPixels": 4133,
+          "sizeDiffers": false
+        },
+        {
+          "card": 26,
+          "diffPixels": 1484,
+          "sizeDiffers": false
+        },
+        {
+          "card": 27,
+          "diffPixels": 4174,
+          "sizeDiffers": false
+        }
+      ],
+      "emptyRef": null,
+      "emptyCand": null,
+      "comparableCards": 8,
+      "pass": true
+    },
+    {
+      "width": 768,
+      "scale": 100,
+      "state": "end",
+      "applicable": true,
+      "n": 48,
+      "commonCards": 8,
+      "refVisible": 8,
+      "candVisible": 11,
+      "cardWidthRef": 689.21875,
+      "cardWidthCand": 689.21875,
+      "maxEdgeDriftPx": 0,
+      "worst": null,
+      "maxHeightDriftPx": 0,
+      "lineChanges": 0,
+      "refDefects": [],
+      "candOnlyDefects": [],
+      "bothDefective": [],
+      "hOverflowRef": false,
+      "hOverflowCand": false,
+      "toolbarTopRef": 104.625,
+      "toolbarTopCand": -3137.375,
+      "scrollerRef": "list",
+      "scrollerCand": "document",
+      "visibleCardsRef": 8,
+      "visibleCardsCand": 11,
+      "pixelDiffs": [
+        {
+          "card": 40,
+          "diffPixels": 1571,
+          "sizeDiffers": false
+        },
+        {
+          "card": 41,
+          "diffPixels": 3110,
+          "sizeDiffers": false
+        },
+        {
+          "card": 42,
+          "diffPixels": 3280,
+          "sizeDiffers": false
+        },
+        {
+          "card": 43,
+          "diffPixels": 4115,
+          "sizeDiffers": false
+        }
+      ],
+      "emptyRef": null,
+      "emptyCand": null,
+      "comparableCards": 8,
+      "pass": true
+    },
+    {
+      "width": 768,
+      "scale": 100,
+      "state": "cart",
+      "applicable": true,
+      "n": 48,
+      "commonCards": 8,
+      "refVisible": 8,
+      "candVisible": 11,
+      "cardWidthRef": 689.21875,
+      "cardWidthCand": 689.21875,
+      "maxEdgeDriftPx": 0,
+      "worst": null,
+      "maxHeightDriftPx": 0,
+      "lineChanges": 0,
+      "refDefects": [],
+      "candOnlyDefects": [],
+      "bothDefective": [],
+      "hOverflowRef": false,
+      "hOverflowCand": false,
+      "toolbarTopRef": 104.625,
+      "toolbarTopCand": -3137.375,
+      "scrollerRef": "list",
+      "scrollerCand": "document",
+      "visibleCardsRef": 8,
+      "visibleCardsCand": 11,
+      "pixelDiffs": [
+        {
+          "card": 40,
+          "diffPixels": 3195,
+          "sizeDiffers": false
+        },
+        {
+          "card": 41,
+          "diffPixels": 3110,
+          "sizeDiffers": false
+        },
+        {
+          "card": 42,
+          "diffPixels": 3280,
+          "sizeDiffers": false
+        },
+        {
+          "card": 43,
+          "diffPixels": 4115,
+          "sizeDiffers": false
+        }
+      ],
+      "emptyRef": null,
+      "emptyCand": null,
+      "comparableCards": 8,
+      "pass": true
+    },
+    {
+      "width": 768,
+      "scale": 100,
+      "state": "filter",
+      "applicable": true,
+      "n": 48,
+      "commonCards": 8,
+      "refVisible": 8,
+      "candVisible": 8,
+      "cardWidthRef": 689.21875,
+      "cardWidthCand": 689.21875,
+      "maxEdgeDriftPx": 0,
+      "worst": null,
+      "maxHeightDriftPx": 0,
+      "lineChanges": 0,
+      "refDefects": [],
+      "candOnlyDefects": [],
+      "bothDefective": [],
+      "hOverflowRef": false,
+      "hOverflowCand": false,
+      "toolbarTopRef": 104.625,
+      "toolbarTopCand": 62.625,
+      "scrollerRef": "list",
+      "scrollerCand": "document",
+      "visibleCardsRef": 8,
+      "visibleCardsCand": 8,
+      "pixelDiffs": [
+        {
+          "card": 2,
+          "diffPixels": 1246,
+          "sizeDiffers": false
+        },
+        {
+          "card": 8,
+          "diffPixels": 1411,
+          "sizeDiffers": false
+        },
+        {
+          "card": 14,
+          "diffPixels": 1662,
+          "sizeDiffers": false
+        },
+        {
+          "card": 20,
+          "diffPixels": 1485,
+          "sizeDiffers": false
+        }
+      ],
+      "emptyRef": null,
+      "emptyCand": null,
+      "comparableCards": 8,
+      "pass": true
+    },
+    {
+      "width": 1280,
+      "scale": 100,
+      "state": "top",
+      "applicable": true,
+      "n": 48,
+      "commonCards": 8,
+      "refVisible": 8,
+      "candVisible": 8,
+      "cardWidthRef": 958,
+      "cardWidthCand": 958,
+      "maxEdgeDriftPx": 0,
+      "worst": null,
+      "maxHeightDriftPx": 0,
+      "lineChanges": 0,
+      "refDefects": [],
+      "candOnlyDefects": [],
+      "bothDefective": [],
+      "hOverflowRef": false,
+      "hOverflowCand": false,
+      "toolbarTopRef": 130.234375,
+      "toolbarTopCand": 130.234375,
+      "scrollerRef": "list",
+      "scrollerCand": "document",
+      "visibleCardsRef": 8,
+      "visibleCardsCand": 8,
+      "pixelDiffs": [
+        {
+          "card": 0,
+          "diffPixels": 691,
+          "sizeDiffers": false
+        },
+        {
+          "card": 1,
+          "diffPixels": 631,
+          "sizeDiffers": false
+        },
+        {
+          "card": 2,
+          "diffPixels": 498,
+          "sizeDiffers": false
+        },
+        {
+          "card": 3,
+          "diffPixels": 631,
+          "sizeDiffers": false
+        }
+      ],
+      "emptyRef": null,
+      "emptyCand": null,
+      "comparableCards": 8,
+      "pass": true
+    },
+    {
+      "width": 1280,
+      "scale": 100,
+      "state": "middle",
+      "applicable": true,
+      "n": 48,
+      "commonCards": 8,
+      "refVisible": 8,
+      "candVisible": 11,
+      "cardWidthRef": 958,
+      "cardWidthCand": 958,
+      "maxEdgeDriftPx": 0,
+      "worst": null,
+      "maxHeightDriftPx": 0,
+      "lineChanges": 0,
+      "refDefects": [],
+      "candOnlyDefects": [],
+      "bothDefective": [],
+      "hOverflowRef": false,
+      "hOverflowCand": false,
+      "toolbarTopRef": 130.234375,
+      "toolbarTopCand": -2021.765625,
+      "scrollerRef": "list",
+      "scrollerCand": "document",
+      "visibleCardsRef": 8,
+      "visibleCardsCand": 11,
+      "pixelDiffs": [
+        {
+          "card": 24,
+          "diffPixels": 1701,
+          "sizeDiffers": false
+        },
+        {
+          "card": 25,
+          "diffPixels": 631,
+          "sizeDiffers": false
+        },
+        {
+          "card": 26,
+          "diffPixels": 631,
+          "sizeDiffers": false
+        },
+        {
+          "card": 27,
+          "diffPixels": 498,
+          "sizeDiffers": false
+        }
+      ],
+      "emptyRef": null,
+      "emptyCand": null,
+      "comparableCards": 8,
+      "pass": true
+    },
+    {
+      "width": 1280,
+      "scale": 100,
+      "state": "end",
+      "applicable": true,
+      "n": 48,
+      "commonCards": 8,
+      "refVisible": 8,
+      "candVisible": 10,
+      "cardWidthRef": 958,
+      "cardWidthCand": 958,
+      "maxEdgeDriftPx": 0,
+      "worst": null,
+      "maxHeightDriftPx": 0,
+      "lineChanges": 0,
+      "refDefects": [],
+      "candOnlyDefects": [],
+      "bothDefective": [],
+      "hOverflowRef": false,
+      "hOverflowCand": false,
+      "toolbarTopRef": 130.234375,
+      "toolbarTopCand": -3162.765625,
+      "scrollerRef": "list",
+      "scrollerCand": "document",
+      "visibleCardsRef": 8,
+      "visibleCardsCand": 10,
+      "pixelDiffs": [
+        {
+          "card": 40,
+          "diffPixels": 791,
+          "sizeDiffers": false
+        },
+        {
+          "card": 41,
+          "diffPixels": 631,
+          "sizeDiffers": false
+        },
+        {
+          "card": 42,
+          "diffPixels": 498,
+          "sizeDiffers": false
+        },
+        {
+          "card": 43,
+          "diffPixels": 631,
+          "sizeDiffers": false
+        }
+      ],
+      "emptyRef": null,
+      "emptyCand": null,
+      "comparableCards": 8,
+      "pass": true
+    },
+    {
+      "width": 1280,
+      "scale": 100,
+      "state": "cart",
+      "applicable": true,
+      "n": 48,
+      "commonCards": 8,
+      "refVisible": 8,
+      "candVisible": 10,
+      "cardWidthRef": 958,
+      "cardWidthCand": 958,
+      "maxEdgeDriftPx": 0,
+      "worst": null,
+      "maxHeightDriftPx": 0,
+      "lineChanges": 0,
+      "refDefects": [],
+      "candOnlyDefects": [],
+      "bothDefective": [],
+      "hOverflowRef": false,
+      "hOverflowCand": false,
+      "toolbarTopRef": 130.234375,
+      "toolbarTopCand": -3162.765625,
+      "scrollerRef": "list",
+      "scrollerCand": "document",
+      "visibleCardsRef": 8,
+      "visibleCardsCand": 10,
+      "pixelDiffs": [
+        {
+          "card": 40,
+          "diffPixels": 2395,
+          "sizeDiffers": false
+        },
+        {
+          "card": 41,
+          "diffPixels": 631,
+          "sizeDiffers": false
+        },
+        {
+          "card": 42,
+          "diffPixels": 498,
+          "sizeDiffers": false
+        },
+        {
+          "card": 43,
+          "diffPixels": 631,
+          "sizeDiffers": false
+        }
+      ],
+      "emptyRef": null,
+      "emptyCand": null,
+      "comparableCards": 8,
+      "pass": true
+    },
+    {
+      "width": 1280,
+      "scale": 100,
+      "state": "filter",
+      "applicable": true,
+      "n": 48,
+      "commonCards": 8,
+      "refVisible": 8,
+      "candVisible": 8,
+      "cardWidthRef": 958,
+      "cardWidthCand": 958,
+      "maxEdgeDriftPx": 0,
+      "worst": null,
+      "maxHeightDriftPx": 0,
+      "lineChanges": 0,
+      "refDefects": [],
+      "candOnlyDefects": [],
+      "bothDefective": [],
+      "hOverflowRef": false,
+      "hOverflowCand": false,
+      "toolbarTopRef": 130.234375,
+      "toolbarTopCand": 37.234375,
+      "scrollerRef": "list",
+      "scrollerCand": "document",
+      "visibleCardsRef": 8,
+      "visibleCardsCand": 8,
+      "pixelDiffs": [
+        {
+          "card": 2,
+          "diffPixels": 558,
+          "sizeDiffers": false
+        },
+        {
+          "card": 8,
+          "diffPixels": 631,
+          "sizeDiffers": false
+        },
+        {
+          "card": 14,
+          "diffPixels": 631,
+          "sizeDiffers": false
+        },
+        {
+          "card": 20,
+          "diffPixels": 631,
+          "sizeDiffers": false
+        }
+      ],
+      "emptyRef": null,
+      "emptyCand": null,
+      "comparableCards": 8,
+      "pass": true
+    },
+    {
+      "width": 320,
+      "scale": 200,
+      "state": "top",
+      "applicable": true,
+      "n": 48,
+      "commonCards": 1,
+      "refVisible": 3,
+      "candVisible": 1,
+      "cardWidthRef": 286,
+      "cardWidthCand": 286,
+      "maxEdgeDriftPx": 0,
+      "worst": null,
+      "maxHeightDriftPx": 0,
+      "lineChanges": 0,
+      "refDefects": [
+        0
+      ],
+      "candOnlyDefects": [],
+      "bothDefective": [
+        0
+      ],
+      "hOverflowRef": true,
+      "hOverflowCand": true,
+      "toolbarTopRef": 160.34375,
+      "toolbarTopCand": 442.34375,
+      "scrollerRef": "list",
+      "scrollerCand": "document",
+      "visibleCardsRef": 3,
+      "visibleCardsCand": 1,
+      "pixelDiffs": [
+        {
+          "card": 0,
+          "diffPixels": 350,
+          "sizeDiffers": false
+        }
+      ],
+      "emptyRef": null,
+      "emptyCand": null,
+      "comparableCards": 0,
+      "pass": true
+    },
+    {
+      "width": 320,
+      "scale": 200,
+      "state": "middle",
+      "applicable": true,
+      "n": 48,
+      "commonCards": 3,
+      "refVisible": 3,
+      "candVisible": 4,
+      "cardWidthRef": 286,
+      "cardWidthCand": 286,
+      "maxEdgeDriftPx": 0,
+      "worst": null,
+      "maxHeightDriftPx": 0,
+      "lineChanges": 0,
+      "refDefects": [
+        24,
+        25,
+        26
+      ],
+      "candOnlyDefects": [],
+      "bothDefective": [
+        24,
+        25,
+        26
+      ],
+      "hOverflowRef": true,
+      "hOverflowCand": true,
+      "toolbarTopRef": 160.34375,
+      "toolbarTopCand": -6367.65625,
+      "scrollerRef": "list",
+      "scrollerCand": "document",
+      "visibleCardsRef": 3,
+      "visibleCardsCand": 4,
+      "pixelDiffs": [
+        {
+          "card": 24,
+          "diffPixels": 937,
+          "sizeDiffers": false
+        },
+        {
+          "card": 25,
+          "diffPixels": 0,
+          "sizeDiffers": false
+        },
+        {
+          "card": 26,
+          "diffPixels": 936,
+          "sizeDiffers": false
+        }
+      ],
+      "emptyRef": null,
+      "emptyCand": null,
+      "comparableCards": 0,
+      "pass": true
+    },
+    {
+      "width": 320,
+      "scale": 200,
+      "state": "end",
+      "applicable": true,
+      "n": 48,
+      "commonCards": 3,
+      "refVisible": 3,
+      "candVisible": 4,
+      "cardWidthRef": 286,
+      "cardWidthCand": 286,
+      "maxEdgeDriftPx": 0,
+      "worst": null,
+      "maxHeightDriftPx": 0,
+      "lineChanges": 0,
+      "refDefects": [
+        45,
+        46,
+        47
+      ],
+      "candOnlyDefects": [],
+      "bothDefective": [
+        45,
+        46,
+        47
+      ],
+      "hOverflowRef": true,
+      "hOverflowCand": true,
+      "toolbarTopRef": -102.65625,
+      "toolbarTopCand": -11608.65625,
+      "scrollerRef": "list",
+      "scrollerCand": "document",
+      "visibleCardsRef": 3,
+      "visibleCardsCand": 4,
+      "pixelDiffs": [
+        {
+          "card": 45,
+          "diffPixels": 643,
+          "sizeDiffers": false
+        },
+        {
+          "card": 46,
+          "diffPixels": 161,
+          "sizeDiffers": false
+        },
+        {
+          "card": 47,
+          "diffPixels": 105,
+          "sizeDiffers": false
+        }
+      ],
+      "emptyRef": null,
+      "emptyCand": null,
+      "comparableCards": 0,
+      "pass": true
+    },
+    {
+      "width": 320,
+      "scale": 200,
+      "state": "cart",
+      "applicable": true,
+      "n": 48,
+      "commonCards": 3,
+      "refVisible": 3,
+      "candVisible": 4,
+      "cardWidthRef": 286,
+      "cardWidthCand": 286,
+      "maxEdgeDriftPx": 0,
+      "worst": null,
+      "maxHeightDriftPx": 0,
+      "lineChanges": 0,
+      "refDefects": [
+        45,
+        46,
+        47
+      ],
+      "candOnlyDefects": [],
+      "bothDefective": [
+        45,
+        46,
+        47
+      ],
+      "hOverflowRef": true,
+      "hOverflowCand": true,
+      "toolbarTopRef": -102.65625,
+      "toolbarTopCand": -11647.65625,
+      "scrollerRef": "list",
+      "scrollerCand": "document",
+      "visibleCardsRef": 3,
+      "visibleCardsCand": 4,
+      "pixelDiffs": [
+        {
+          "card": 45,
+          "diffPixels": 3072,
+          "sizeDiffers": false
+        },
+        {
+          "card": 46,
+          "diffPixels": 161,
+          "sizeDiffers": false
+        },
+        {
+          "card": 47,
+          "diffPixels": 105,
+          "sizeDiffers": false
+        }
+      ],
+      "emptyRef": null,
+      "emptyCand": null,
+      "comparableCards": 0,
+      "pass": true
+    },
+    {
+      "width": 320,
+      "scale": 200,
+      "state": "filter",
+      "applicable": true,
+      "n": 48,
+      "commonCards": 4,
+      "refVisible": 4,
+      "candVisible": 5,
+      "cardWidthRef": 286,
+      "cardWidthCand": 286,
+      "maxEdgeDriftPx": 0,
+      "worst": null,
+      "maxHeightDriftPx": 0,
+      "lineChanges": 0,
+      "refDefects": [
+        26,
+        32,
+        38,
+        44
+      ],
+      "candOnlyDefects": [],
+      "bothDefective": [
+        26,
+        32,
+        38,
+        44
+      ],
+      "hOverflowRef": true,
+      "hOverflowCand": true,
+      "toolbarTopRef": -102.65625,
+      "toolbarTopCand": -1004.65625,
+      "scrollerRef": "list",
+      "scrollerCand": "document",
+      "visibleCardsRef": 4,
+      "visibleCardsCand": 5,
+      "pixelDiffs": [
+        {
+          "card": 26,
+          "diffPixels": 637,
+          "sizeDiffers": false
+        },
+        {
+          "card": 32,
+          "diffPixels": 0,
+          "sizeDiffers": false
+        },
+        {
+          "card": 38,
+          "diffPixels": 219,
+          "sizeDiffers": false
+        },
+        {
+          "card": 44,
+          "diffPixels": 2938,
+          "sizeDiffers": false
+        }
+      ],
+      "emptyRef": null,
+      "emptyCand": null,
+      "comparableCards": 0,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "scale": 200,
+      "state": "top",
+      "applicable": true,
+      "n": 48,
+      "commonCards": 1,
+      "refVisible": 3,
+      "candVisible": 1,
+      "cardWidthRef": 349,
+      "cardWidthCand": 349,
+      "maxEdgeDriftPx": 0,
+      "worst": null,
+      "maxHeightDriftPx": 0,
+      "lineChanges": 0,
+      "refDefects": [
+        0
+      ],
+      "candOnlyDefects": [],
+      "bothDefective": [
+        0
+      ],
+      "hOverflowRef": true,
+      "hOverflowCand": true,
+      "toolbarTopRef": 160.34375,
+      "toolbarTopCand": 365.34375,
+      "scrollerRef": "list",
+      "scrollerCand": "document",
+      "visibleCardsRef": 3,
+      "visibleCardsCand": 1,
+      "pixelDiffs": [
+        {
+          "card": 0,
+          "diffPixels": 6779,
+          "sizeDiffers": false
+        }
+      ],
+      "emptyRef": null,
+      "emptyCand": null,
+      "comparableCards": 0,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "scale": 200,
+      "state": "middle",
+      "applicable": true,
+      "n": 48,
+      "commonCards": 3,
+      "refVisible": 3,
+      "candVisible": 4,
+      "cardWidthRef": 349,
+      "cardWidthCand": 349,
+      "maxEdgeDriftPx": 0,
+      "worst": null,
+      "maxHeightDriftPx": 0,
+      "lineChanges": 0,
+      "refDefects": [
+        24,
+        25
+      ],
+      "candOnlyDefects": [],
+      "bothDefective": [
+        24,
+        25
+      ],
+      "hOverflowRef": true,
+      "hOverflowCand": true,
+      "toolbarTopRef": 160.34375,
+      "toolbarTopCand": -6309.65625,
+      "scrollerRef": "list",
+      "scrollerCand": "document",
+      "visibleCardsRef": 3,
+      "visibleCardsCand": 4,
+      "pixelDiffs": [
+        {
+          "card": 24,
+          "diffPixels": 7068,
+          "sizeDiffers": false
+        },
+        {
+          "card": 25,
+          "diffPixels": 3366,
+          "sizeDiffers": false
+        },
+        {
+          "card": 26,
+          "diffPixels": 3292,
+          "sizeDiffers": false
+        }
+      ],
+      "emptyRef": null,
+      "emptyCand": null,
+      "comparableCards": 1,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "scale": 200,
+      "state": "end",
+      "applicable": true,
+      "n": 48,
+      "commonCards": 3,
+      "refVisible": 3,
+      "candVisible": 4,
+      "cardWidthRef": 349,
+      "cardWidthCand": 349,
+      "maxEdgeDriftPx": 0,
+      "worst": null,
+      "maxHeightDriftPx": 0,
+      "lineChanges": 0,
+      "refDefects": [
+        45,
+        47
+      ],
+      "candOnlyDefects": [],
+      "bothDefective": [
+        45,
+        47
+      ],
+      "hOverflowRef": true,
+      "hOverflowCand": true,
+      "toolbarTopRef": -106.65625,
+      "toolbarTopCand": -11554.65625,
+      "scrollerRef": "list",
+      "scrollerCand": "document",
+      "visibleCardsRef": 3,
+      "visibleCardsCand": 4,
+      "pixelDiffs": [
+        {
+          "card": 45,
+          "diffPixels": 8530,
+          "sizeDiffers": false
+        },
+        {
+          "card": 46,
+          "diffPixels": 2410,
+          "sizeDiffers": false
+        },
+        {
+          "card": 47,
+          "diffPixels": 5656,
+          "sizeDiffers": false
+        }
+      ],
+      "emptyRef": null,
+      "emptyCand": null,
+      "comparableCards": 1,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "scale": 200,
+      "state": "cart",
+      "applicable": true,
+      "n": 48,
+      "commonCards": 3,
+      "refVisible": 3,
+      "candVisible": 4,
+      "cardWidthRef": 349,
+      "cardWidthCand": 349,
+      "maxEdgeDriftPx": 0,
+      "worst": null,
+      "maxHeightDriftPx": 0,
+      "lineChanges": 0,
+      "refDefects": [
+        45,
+        47
+      ],
+      "candOnlyDefects": [],
+      "bothDefective": [
+        45,
+        47
+      ],
+      "hOverflowRef": true,
+      "hOverflowCand": true,
+      "toolbarTopRef": -106.65625,
+      "toolbarTopCand": -11554.65625,
+      "scrollerRef": "list",
+      "scrollerCand": "document",
+      "visibleCardsRef": 3,
+      "visibleCardsCand": 4,
+      "pixelDiffs": [
+        {
+          "card": 45,
+          "diffPixels": 11033,
+          "sizeDiffers": false
+        },
+        {
+          "card": 46,
+          "diffPixels": 2410,
+          "sizeDiffers": false
+        },
+        {
+          "card": 47,
+          "diffPixels": 5656,
+          "sizeDiffers": false
+        }
+      ],
+      "emptyRef": null,
+      "emptyCand": null,
+      "comparableCards": 1,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "scale": 200,
+      "state": "filter",
+      "applicable": true,
+      "n": 48,
+      "commonCards": 4,
+      "refVisible": 4,
+      "candVisible": 5,
+      "cardWidthRef": 349,
+      "cardWidthCand": 349,
+      "maxEdgeDriftPx": 0,
+      "worst": null,
+      "maxHeightDriftPx": 0,
+      "lineChanges": 0,
+      "refDefects": [
+        32
+      ],
+      "candOnlyDefects": [],
+      "bothDefective": [
+        32
+      ],
+      "hOverflowRef": true,
+      "hOverflowCand": true,
+      "toolbarTopRef": -106.65625,
+      "toolbarTopCand": -940.65625,
+      "scrollerRef": "list",
+      "scrollerCand": "document",
+      "visibleCardsRef": 4,
+      "visibleCardsCand": 5,
+      "pixelDiffs": [
+        {
+          "card": 26,
+          "diffPixels": 2978,
+          "sizeDiffers": false
+        },
+        {
+          "card": 32,
+          "diffPixels": 3400,
+          "sizeDiffers": false
+        },
+        {
+          "card": 38,
+          "diffPixels": 1836,
+          "sizeDiffers": false
+        },
+        {
+          "card": 44,
+          "diffPixels": 5323,
+          "sizeDiffers": false
+        }
+      ],
+      "emptyRef": null,
+      "emptyCand": null,
+      "comparableCards": 3,
+      "pass": true
+    },
+    {
+      "width": 768,
+      "scale": 200,
+      "state": "top",
+      "applicable": true,
+      "n": 48,
+      "commonCards": 2,
+      "refVisible": 4,
+      "candVisible": 2,
+      "cardWidthRef": 689.21875,
+      "cardWidthCand": 689.21875,
+      "maxEdgeDriftPx": 0,
+      "worst": null,
+      "maxHeightDriftPx": 0,
+      "lineChanges": 0,
+      "refDefects": [
+        1
+      ],
+      "candOnlyDefects": [],
+      "bothDefective": [
+        1
+      ],
+      "hOverflowRef": false,
+      "hOverflowCand": false,
+      "toolbarTopRef": 249.34375,
+      "toolbarTopCand": 249.34375,
+      "scrollerRef": "list",
+      "scrollerCand": "document",
+      "visibleCardsRef": 4,
+      "visibleCardsCand": 2,
+      "pixelDiffs": [
+        {
+          "card": 0,
+          "diffPixels": 6795,
+          "sizeDiffers": false
+        },
+        {
+          "card": 1,
+          "diffPixels": 5129,
+          "sizeDiffers": false
+        }
+      ],
+      "emptyRef": null,
+      "emptyCand": null,
+      "comparableCards": 1,
+      "pass": true
+    },
+    {
+      "width": 768,
+      "scale": 200,
+      "state": "middle",
+      "applicable": true,
+      "n": 48,
+      "commonCards": 4,
+      "refVisible": 4,
+      "candVisible": 5,
+      "cardWidthRef": 689.21875,
+      "cardWidthCand": 689.21875,
+      "maxEdgeDriftPx": 0,
+      "worst": null,
+      "maxHeightDriftPx": 0,
+      "lineChanges": 0,
+      "refDefects": [
+        25
+      ],
+      "candOnlyDefects": [],
+      "bothDefective": [
+        25
+      ],
+      "hOverflowRef": false,
+      "hOverflowCand": false,
+      "toolbarTopRef": 195.34375,
+      "toolbarTopCand": -4498.65625,
+      "scrollerRef": "list",
+      "scrollerCand": "document",
+      "visibleCardsRef": 4,
+      "visibleCardsCand": 5,
+      "pixelDiffs": [
+        {
+          "card": 24,
+          "diffPixels": 6688,
+          "sizeDiffers": false
+        },
+        {
+          "card": 25,
+          "diffPixels": 6007,
+          "sizeDiffers": false
+        },
+        {
+          "card": 26,
+          "diffPixels": 3101,
+          "sizeDiffers": false
+        },
+        {
+          "card": 27,
+          "diffPixels": 9933,
+          "sizeDiffers": false
+        }
+      ],
+      "emptyRef": null,
+      "emptyCand": null,
+      "comparableCards": 3,
+      "pass": true
+    },
+    {
+      "width": 768,
+      "scale": 200,
+      "state": "end",
+      "applicable": true,
+      "n": 48,
+      "commonCards": 4,
+      "refVisible": 4,
+      "candVisible": 5,
+      "cardWidthRef": 689.21875,
+      "cardWidthCand": 689.21875,
+      "maxEdgeDriftPx": 0,
+      "worst": null,
+      "maxHeightDriftPx": 0,
+      "lineChanges": 0,
+      "refDefects": [],
+      "candOnlyDefects": [],
+      "bothDefective": [],
+      "hOverflowRef": false,
+      "hOverflowCand": false,
+      "toolbarTopRef": -86.65625,
+      "toolbarTopCand": -7893.65625,
+      "scrollerRef": "list",
+      "scrollerCand": "document",
+      "visibleCardsRef": 4,
+      "visibleCardsCand": 5,
+      "pixelDiffs": [
+        {
+          "card": 44,
+          "diffPixels": 3386,
+          "sizeDiffers": false
+        },
+        {
+          "card": 45,
+          "diffPixels": 8370,
+          "sizeDiffers": false
+        },
+        {
+          "card": 46,
+          "diffPixels": 3057,
+          "sizeDiffers": false
+        },
+        {
+          "card": 47,
+          "diffPixels": 5599,
+          "sizeDiffers": false
+        }
+      ],
+      "emptyRef": null,
+      "emptyCand": null,
+      "comparableCards": 4,
+      "pass": true
+    },
+    {
+      "width": 768,
+      "scale": 200,
+      "state": "cart",
+      "applicable": true,
+      "n": 48,
+      "commonCards": 4,
+      "refVisible": 4,
+      "candVisible": 5,
+      "cardWidthRef": 689.21875,
+      "cardWidthCand": 689.21875,
+      "maxEdgeDriftPx": 0,
+      "worst": null,
+      "maxHeightDriftPx": 0,
+      "lineChanges": 0,
+      "refDefects": [],
+      "candOnlyDefects": [],
+      "bothDefective": [],
+      "hOverflowRef": false,
+      "hOverflowCand": false,
+      "toolbarTopRef": -86.65625,
+      "toolbarTopCand": -7893.65625,
+      "scrollerRef": "list",
+      "scrollerCand": "document",
+      "visibleCardsRef": 4,
+      "visibleCardsCand": 5,
+      "pixelDiffs": [
+        {
+          "card": 44,
+          "diffPixels": 6107,
+          "sizeDiffers": false
+        },
+        {
+          "card": 45,
+          "diffPixels": 8370,
+          "sizeDiffers": false
+        },
+        {
+          "card": 46,
+          "diffPixels": 3057,
+          "sizeDiffers": false
+        },
+        {
+          "card": 47,
+          "diffPixels": 5599,
+          "sizeDiffers": false
+        }
+      ],
+      "emptyRef": null,
+      "emptyCand": null,
+      "comparableCards": 4,
+      "pass": true
+    },
+    {
+      "width": 768,
+      "scale": 200,
+      "state": "filter",
+      "applicable": true,
+      "n": 48,
+      "commonCards": 4,
+      "refVisible": 4,
+      "candVisible": 6,
+      "cardWidthRef": 689.21875,
+      "cardWidthCand": 689.21875,
+      "maxEdgeDriftPx": 0,
+      "worst": null,
+      "maxHeightDriftPx": 0,
+      "lineChanges": 0,
+      "refDefects": [],
+      "candOnlyDefects": [],
+      "bothDefective": [],
+      "hOverflowRef": false,
+      "hOverflowCand": false,
+      "toolbarTopRef": -86.65625,
+      "toolbarTopCand": -775.65625,
+      "scrollerRef": "list",
+      "scrollerCand": "document",
+      "visibleCardsRef": 4,
+      "visibleCardsCand": 6,
+      "pixelDiffs": [
+        {
+          "card": 26,
+          "diffPixels": 3577,
+          "sizeDiffers": false
+        },
+        {
+          "card": 32,
+          "diffPixels": 3612,
+          "sizeDiffers": false
+        },
+        {
+          "card": 38,
+          "diffPixels": 2542,
+          "sizeDiffers": false
+        },
+        {
+          "card": 44,
+          "diffPixels": 5740,
+          "sizeDiffers": false
+        }
+      ],
+      "emptyRef": null,
+      "emptyCand": null,
+      "comparableCards": 4,
+      "pass": true
+    },
+    {
+      "width": 1280,
+      "scale": 200,
+      "state": "top",
+      "applicable": true,
+      "n": 48,
+      "commonCards": 3,
+      "refVisible": 4,
+      "candVisible": 3,
+      "cardWidthRef": 1150,
+      "cardWidthCand": 1150,
+      "maxEdgeDriftPx": 0,
+      "worst": null,
+      "maxHeightDriftPx": 0,
+      "lineChanges": 0,
+      "refDefects": [
+        1
+      ],
+      "candOnlyDefects": [],
+      "bothDefective": [
+        1
+      ],
+      "hOverflowRef": false,
+      "hOverflowCand": false,
+      "toolbarTopRef": 194.46875,
+      "toolbarTopCand": 194.46875,
+      "scrollerRef": "list",
+      "scrollerCand": "document",
+      "visibleCardsRef": 4,
+      "visibleCardsCand": 3,
+      "pixelDiffs": [
+        {
+          "card": 0,
+          "diffPixels": 1736,
+          "sizeDiffers": false
+        },
+        {
+          "card": 1,
+          "diffPixels": 8052,
+          "sizeDiffers": false
+        },
+        {
+          "card": 2,
+          "diffPixels": 1220,
+          "sizeDiffers": false
+        }
+      ],
+      "emptyRef": null,
+      "emptyCand": null,
+      "comparableCards": 2,
+      "pass": true
+    },
+    {
+      "width": 1280,
+      "scale": 200,
+      "state": "middle",
+      "applicable": true,
+      "n": 48,
+      "commonCards": 4,
+      "refVisible": 4,
+      "candVisible": 6,
+      "cardWidthRef": 1150,
+      "cardWidthCand": 1150,
+      "maxEdgeDriftPx": 0,
+      "worst": null,
+      "maxHeightDriftPx": 0,
+      "lineChanges": 0,
+      "refDefects": [
+        25
+      ],
+      "candOnlyDefects": [],
+      "bothDefective": [
+        25
+      ],
+      "hOverflowRef": false,
+      "hOverflowCand": false,
+      "toolbarTopRef": 166.46875,
+      "toolbarTopCand": -4037.53125,
+      "scrollerRef": "list",
+      "scrollerCand": "document",
+      "visibleCardsRef": 4,
+      "visibleCardsCand": 6,
+      "pixelDiffs": [
+        {
+          "card": 24,
+          "diffPixels": 2531,
+          "sizeDiffers": false
+        },
+        {
+          "card": 25,
+          "diffPixels": 8554,
+          "sizeDiffers": false
+        },
+        {
+          "card": 26,
+          "diffPixels": 1608,
+          "sizeDiffers": false
+        },
+        {
+          "card": 27,
+          "diffPixels": 10019,
+          "sizeDiffers": false
+        }
+      ],
+      "emptyRef": null,
+      "emptyCand": null,
+      "comparableCards": 3,
+      "pass": true
+    },
+    {
+      "width": 1280,
+      "scale": 200,
+      "state": "end",
+      "applicable": true,
+      "n": 48,
+      "commonCards": 4,
+      "refVisible": 4,
+      "candVisible": 5,
+      "cardWidthRef": 1150,
+      "cardWidthCand": 1150,
+      "maxEdgeDriftPx": 0,
+      "worst": null,
+      "maxHeightDriftPx": 0,
+      "lineChanges": 0,
+      "refDefects": [],
+      "candOnlyDefects": [],
+      "bothDefective": [],
+      "hOverflowRef": false,
+      "hOverflowCand": false,
+      "toolbarTopRef": 56.46875,
+      "toolbarTopCand": -7098.53125,
+      "scrollerRef": "list",
+      "scrollerCand": "document",
+      "visibleCardsRef": 4,
+      "visibleCardsCand": 5,
+      "pixelDiffs": [
+        {
+          "card": 44,
+          "diffPixels": 2007,
+          "sizeDiffers": false
+        },
+        {
+          "card": 45,
+          "diffPixels": 8234,
+          "sizeDiffers": false
+        },
+        {
+          "card": 46,
+          "diffPixels": 1596,
+          "sizeDiffers": false
+        },
+        {
+          "card": 47,
+          "diffPixels": 2470,
+          "sizeDiffers": false
+        }
+      ],
+      "emptyRef": null,
+      "emptyCand": null,
+      "comparableCards": 4,
+      "pass": true
+    },
+    {
+      "width": 1280,
+      "scale": 200,
+      "state": "cart",
+      "applicable": true,
+      "n": 48,
+      "commonCards": 4,
+      "refVisible": 4,
+      "candVisible": 5,
+      "cardWidthRef": 1150,
+      "cardWidthCand": 1150,
+      "maxEdgeDriftPx": 0,
+      "worst": null,
+      "maxHeightDriftPx": 0,
+      "lineChanges": 0,
+      "refDefects": [],
+      "candOnlyDefects": [],
+      "bothDefective": [],
+      "hOverflowRef": false,
+      "hOverflowCand": false,
+      "toolbarTopRef": 56.46875,
+      "toolbarTopCand": -7098.53125,
+      "scrollerRef": "list",
+      "scrollerCand": "document",
+      "visibleCardsRef": 4,
+      "visibleCardsCand": 5,
+      "pixelDiffs": [
+        {
+          "card": 44,
+          "diffPixels": 4997,
+          "sizeDiffers": false
+        },
+        {
+          "card": 45,
+          "diffPixels": 8234,
+          "sizeDiffers": false
+        },
+        {
+          "card": 46,
+          "diffPixels": 1596,
+          "sizeDiffers": false
+        },
+        {
+          "card": 47,
+          "diffPixels": 2470,
+          "sizeDiffers": false
+        }
+      ],
+      "emptyRef": null,
+      "emptyCand": null,
+      "comparableCards": 4,
+      "pass": true
+    },
+    {
+      "width": 1280,
+      "scale": 200,
+      "state": "filter",
+      "applicable": true,
+      "n": 48,
+      "commonCards": 4,
+      "refVisible": 4,
+      "candVisible": 5,
+      "cardWidthRef": 1150,
+      "cardWidthCand": 1150,
+      "maxEdgeDriftPx": 0,
+      "worst": null,
+      "maxHeightDriftPx": 0,
+      "lineChanges": 0,
+      "refDefects": [],
+      "candOnlyDefects": [],
+      "bothDefective": [],
+      "hOverflowRef": false,
+      "hOverflowCand": false,
+      "toolbarTopRef": 56.46875,
+      "toolbarTopCand": -698.53125,
+      "scrollerRef": "list",
+      "scrollerCand": "document",
+      "visibleCardsRef": 4,
+      "visibleCardsCand": 5,
+      "pixelDiffs": [
+        {
+          "card": 26,
+          "diffPixels": 2146,
+          "sizeDiffers": false
+        },
+        {
+          "card": 32,
+          "diffPixels": 2160,
+          "sizeDiffers": false
+        },
+        {
+          "card": 38,
+          "diffPixels": 974,
+          "sizeDiffers": false
+        },
+        {
+          "card": 44,
+          "diffPixels": 5780,
+          "sizeDiffers": false
+        }
+      ],
+      "emptyRef": null,
+      "emptyCand": null,
+      "comparableCards": 4,
+      "pass": true
+    }
+  ],
+  "noise": [
+    {
+      "width": 320,
+      "scale": 100,
+      "card": 0,
+      "diffPixels": 0
+    },
+    {
+      "width": 390,
+      "scale": 100,
+      "card": 0,
+      "diffPixels": 0
+    },
+    {
+      "width": 768,
+      "scale": 100,
+      "card": 0,
+      "diffPixels": 0
+    },
+    {
+      "width": 1280,
+      "scale": 100,
+      "card": 0,
+      "diffPixels": 0
+    },
+    {
+      "width": 320,
+      "scale": 200,
+      "card": 0,
+      "diffPixels": 0
+    },
+    {
+      "width": 390,
+      "scale": 200,
+      "card": 0,
+      "diffPixels": 0
+    },
+    {
+      "width": 768,
+      "scale": 200,
+      "card": 0,
+      "diffPixels": 0
+    },
+    {
+      "width": 1280,
+      "scale": 200,
+      "card": 0,
+      "diffPixels": 0
+    }
+  ],
+  "keyboard": [
+    {
+      "width": 320,
+      "ref": {
+        "tab6": {
+          "focus": "BUTTON[1]",
+          "card": 4,
+          "first": 0,
+          "last": 5
+        },
+        "shiftTab2": {
+          "focus": "BUTTON[1]",
+          "card": 1,
+          "first": 0,
+          "last": 5
+        },
+        "pageDown": {
+          "focus": "SECTION#list",
+          "card": null,
+          "first": 3,
+          "last": 7
+        },
+        "end": {
+          "focus": "SECTION#list",
+          "card": null,
+          "first": 42,
+          "last": 47
+        },
+        "pageUp": {
+          "focus": "SECTION#list",
+          "card": null,
+          "first": 39,
+          "last": 44
+        },
+        "home": {
+          "focus": "SECTION#list",
+          "card": null,
+          "first": 0,
+          "last": 5
+        }
+      },
+      "cand": {
+        "tab6": {
+          "focus": "BUTTON[1]",
+          "card": 4,
+          "first": 0,
+          "last": 7
+        },
+        "shiftTab2": {
+          "focus": "BUTTON[1]",
+          "card": 1,
+          "first": 0,
+          "last": 7
+        },
+        "pageDown": {
+          "focus": "SECTION#list",
+          "card": null,
+          "first": 4,
+          "last": 11
+        },
+        "end": {
+          "focus": "SECTION#list",
+          "card": null,
+          "first": 39,
+          "last": 47
+        },
+        "pageUp": {
+          "focus": "SECTION#list",
+          "card": null,
+          "first": 35,
+          "last": 42
+        },
+        "home": {
+          "focus": "SECTION#list",
+          "card": null,
+          "first": 0,
+          "last": 4
+        }
+      },
+      "same": {
+        "tab6": false,
+        "shiftTab2": false,
+        "pageDown": false,
+        "end": false,
+        "pageUp": false,
+        "home": false
+      },
+      "focusSame": {
+        "tab6": true,
+        "shiftTab2": true,
+        "pageDown": true,
+        "end": true,
+        "pageUp": true,
+        "home": true
+      }
+    },
+    {
+      "width": 390,
+      "ref": {
+        "tab6": {
+          "focus": "BUTTON[1]",
+          "card": 4,
+          "first": 0,
+          "last": 6
+        },
+        "shiftTab2": {
+          "focus": "BUTTON[1]",
+          "card": 1,
+          "first": 0,
+          "last": 6
+        },
+        "pageDown": {
+          "focus": "SECTION#list",
+          "card": null,
+          "first": 4,
+          "last": 10
+        },
+        "end": {
+          "focus": "SECTION#list",
+          "card": null,
+          "first": 41,
+          "last": 47
+        },
+        "pageUp": {
+          "focus": "SECTION#list",
+          "card": null,
+          "first": 37,
+          "last": 43
+        },
+        "home": {
+          "focus": "SECTION#list",
+          "card": null,
+          "first": 0,
+          "last": 6
+        }
+      },
+      "cand": {
+        "tab6": {
+          "focus": "BUTTON[1]",
+          "card": 4,
+          "first": 0,
+          "last": 9
+        },
+        "shiftTab2": {
+          "focus": "BUTTON[1]",
+          "card": 1,
+          "first": 0,
+          "last": 9
+        },
+        "pageDown": {
+          "focus": "SECTION#list",
+          "card": null,
+          "first": 6,
+          "last": 15
+        },
+        "end": {
+          "focus": "SECTION#list",
+          "card": null,
+          "first": 38,
+          "last": 47
+        },
+        "pageUp": {
+          "focus": "SECTION#list",
+          "card": null,
+          "first": 32,
+          "last": 41
+        },
+        "home": {
+          "focus": "SECTION#list",
+          "card": null,
+          "first": 0,
+          "last": 6
+        }
+      },
+      "same": {
+        "tab6": false,
+        "shiftTab2": false,
+        "pageDown": false,
+        "end": false,
+        "pageUp": false,
+        "home": true
+      },
+      "focusSame": {
+        "tab6": true,
+        "shiftTab2": true,
+        "pageDown": true,
+        "end": true,
+        "pageUp": true,
+        "home": true
+      }
+    },
+    {
+      "width": 768,
+      "ref": {
+        "tab6": {
+          "focus": "BUTTON[1]",
+          "card": 4,
+          "first": 0,
+          "last": 7
+        },
+        "shiftTab2": {
+          "focus": "BUTTON[1]",
+          "card": 1,
+          "first": 0,
+          "last": 7
+        },
+        "pageDown": {
+          "focus": "SECTION#list",
+          "card": null,
+          "first": 4,
+          "last": 11
+        },
+        "end": {
+          "focus": "SECTION#list",
+          "card": null,
+          "first": 40,
+          "last": 47
+        },
+        "pageUp": {
+          "focus": "SECTION#list",
+          "card": null,
+          "first": 35,
+          "last": 43
+        },
+        "home": {
+          "focus": "SECTION#list",
+          "card": null,
+          "first": 0,
+          "last": 7
+        }
+      },
+      "cand": {
+        "tab6": {
+          "focus": "BUTTON[1]",
+          "card": 4,
+          "first": 0,
+          "last": 10
+        },
+        "shiftTab2": {
+          "focus": "BUTTON[1]",
+          "card": 1,
+          "first": 0,
+          "last": 10
+        },
+        "pageDown": {
+          "focus": "SECTION#list",
+          "card": null,
+          "first": 6,
+          "last": 17
+        },
+        "end": {
+          "focus": "SECTION#list",
+          "card": null,
+          "first": 37,
+          "last": 47
+        },
+        "pageUp": {
+          "focus": "SECTION#list",
+          "card": null,
+          "first": 31,
+          "last": 41
+        },
+        "home": {
+          "focus": "SECTION#list",
+          "card": null,
+          "first": 0,
+          "last": 7
+        }
+      },
+      "same": {
+        "tab6": false,
+        "shiftTab2": false,
+        "pageDown": false,
+        "end": false,
+        "pageUp": false,
+        "home": true
+      },
+      "focusSame": {
+        "tab6": true,
+        "shiftTab2": true,
+        "pageDown": true,
+        "end": true,
+        "pageUp": true,
+        "home": true
+      }
+    },
+    {
+      "width": 1280,
+      "ref": {
+        "tab6": {
+          "focus": "BUTTON[1]",
+          "card": 4,
+          "first": 0,
+          "last": 7
+        },
+        "shiftTab2": {
+          "focus": "BUTTON[1]",
+          "card": 1,
+          "first": 0,
+          "last": 7
+        },
+        "pageDown": {
+          "focus": "SECTION#list",
+          "card": null,
+          "first": 4,
+          "last": 11
+        },
+        "end": {
+          "focus": "SECTION#list",
+          "card": null,
+          "first": 40,
+          "last": 47
+        },
+        "pageUp": {
+          "focus": "SECTION#list",
+          "card": null,
+          "first": 35,
+          "last": 43
+        },
+        "home": {
+          "focus": "SECTION#list",
+          "card": null,
+          "first": 0,
+          "last": 7
+        }
+      },
+      "cand": {
+        "tab6": {
+          "focus": "BUTTON[1]",
+          "card": 4,
+          "first": 0,
+          "last": 10
+        },
+        "shiftTab2": {
+          "focus": "BUTTON[1]",
+          "card": 1,
+          "first": 0,
+          "last": 10
+        },
+        "pageDown": {
+          "focus": "SECTION#list",
+          "card": null,
+          "first": 6,
+          "last": 17
+        },
+        "end": {
+          "focus": "SECTION#list",
+          "card": null,
+          "first": 38,
+          "last": 47
+        },
+        "pageUp": {
+          "focus": "SECTION#list",
+          "card": null,
+          "first": 31,
+          "last": 42
+        },
+        "home": {
+          "focus": "SECTION#list",
+          "card": null,
+          "first": 0,
+          "last": 7
+        }
+      },
+      "same": {
+        "tab6": false,
+        "shiftTab2": false,
+        "pageDown": false,
+        "end": false,
+        "pageUp": false,
+        "home": true
+      },
+      "focusSame": {
+        "tab6": true,
+        "shiftTab2": true,
+        "pageDown": true,
+        "end": true,
+        "pageUp": true,
+        "home": true
+      }
+    }
+  ],
+  "ax": [
+    {
+      "width": 320,
+      "ref": {
+        "axListItemsProxy": 48,
+        "middleInDom": true,
+        "find": true
+      },
+      "cand": {
+        "axListItemsProxy": 48,
+        "middleInDom": true,
+        "find": true
+      },
+      "note": "proxies: CDP full AX tree listitem count; window.find on the middle product name"
+    },
+    {
+      "width": 390,
+      "ref": {
+        "axListItemsProxy": 48,
+        "middleInDom": true,
+        "find": true
+      },
+      "cand": {
+        "axListItemsProxy": 48,
+        "middleInDom": true,
+        "find": true
+      },
+      "note": "proxies: CDP full AX tree listitem count; window.find on the middle product name"
+    },
+    {
+      "width": 768,
+      "ref": {
+        "axListItemsProxy": 48,
+        "middleInDom": true,
+        "find": true
+      },
+      "cand": {
+        "axListItemsProxy": 48,
+        "middleInDom": true,
+        "find": true
+      },
+      "note": "proxies: CDP full AX tree listitem count; window.find on the middle product name"
+    },
+    {
+      "width": 1280,
+      "ref": {
+        "axListItemsProxy": 48,
+        "middleInDom": true,
+        "find": true
+      },
+      "cand": {
+        "axListItemsProxy": 48,
+        "middleInDom": true,
+        "find": true
+      },
+      "note": "proxies: CDP full AX tree listitem count; window.find on the middle product name"
+    }
+  ],
+  "pass": true
+}

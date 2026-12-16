@@ -1,0 +1,6 @@
+?? docs/briefs/Pedila-Phase-3.0-and-3.1.md
+?? results/v3/
+60aa3f731c7f82e48244b27f7a1c667061ebb6a7
+rustc 1.97.0 (2d8144b78 2026-07-07)
+v22.23.5
+Google Chrome for Testing 158.0.8127.88 

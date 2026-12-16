@@ -1,0 +1,422 @@
+{
+ "categories": [
+  {
+   "id": "c0",
+   "label": "Categoría 0"
+  },
+  {
+   "id": "c1",
+   "label": "Categoría 1"
+  },
+  {
+   "id": "c2",
+   "label": "Categoría 2"
+  },
+  {
+   "id": "c3",
+   "label": "Categoría 3"
+  },
+  {
+   "id": "c4",
+   "label": "Categoría 4"
+  },
+  {
+   "id": "c5",
+   "label": "Categoría 5"
+  },
+  {
+   "id": "c6",
+   "label": "Categoría 6"
+  },
+  {
+   "id": "c7",
+   "label": "Categoría 7"
+  },
+  {
+   "id": "c8",
+   "label": "Categoría 8"
+  },
+  {
+   "id": "c9",
+   "label": "Categoría 9"
+  },
+  {
+   "id": "c10",
+   "label": "Categoría 10"
+  },
+  {
+   "id": "c11",
+   "label": "Categoría 11"
+  },
+  {
+   "id": "c12",
+   "label": "Categoría 12"
+  },
+  {
+   "id": "c13",
+   "label": "Categoría 13"
+  },
+  {
+   "id": "c14",
+   "label": "Categoría 14"
+  },
+  {
+   "id": "c15",
+   "label": "Categoría 15"
+  },
+  {
+   "id": "c16",
+   "label": "Categoría 16"
+  },
+  {
+   "id": "c17",
+   "label": "Categoría 17"
+  },
+  {
+   "id": "c18",
+   "label": "Categoría 18"
+  },
+  {
+   "id": "c19",
+   "label": "Categoría 19"
+  }
+ ],
+ "products": [
+  {
+   "id": "p0",
+   "name": "Ñandutí de mandioca con ñoquis à la crème brûlée 0",
+   "category": "c0",
+   "price": 8000,
+   "available": true
+  },
+  {
+   "id": "p1",
+   "name": "Superhamburguesaconquesoyjamónextragrandesinespacios 1",
+   "category": "c1",
+   "price": 8100,
+   "available": true
+  },
+  {
+   "id": "p2",
+   "name": "Jugo 2",
+   "category": "c2",
+   "price": 8200,
+   "available": false
+  },
+  {
+   "id": "p3",
+   "name": "Pacú a la parrilla con mandioca, ensalada y chimichurri de la casa del chef 3",
+   "category": "c3",
+   "price": 0,
+   "available": true
+  },
+  {
+   "id": "p4",
+   "name": "Café 4",
+   "category": "c4",
+   "price": 8400,
+   "available": true
+  },
+  {
+   "id": "p5",
+   "name": "Éxito ácido «comillas» & <etiquetas> 5",
+   "category": "c5",
+   "price": 99999905,
+   "available": true
+  },
+  {
+   "id": "p6",
+   "name": "Ñandutí de mandioca con ñoquis à la crème brûlée 6",
+   "category": "c6",
+   "price": 8600,
+   "available": true
+  },
+  {
+   "id": "p7",
+   "name": "Superhamburguesaconquesoyjamónextragrandesinespacios 7",
+   "category": "c7",
+   "price": 8700,
+   "available": false
+  },
+  {
+   "id": "p8",
+   "name": "Jugo 8",
+   "category": "c8",
+   "price": 8800,
+   "available": true
+  },
+  {
+   "id": "p9",
+   "name": "Pacú a la parrilla con mandioca, ensalada y chimichurri de la casa del chef 9",
+   "category": "c9",
+   "price": 8900,
+   "available": true
+  },
+  {
+   "id": "p10",
+   "name": "Café 10",
+   "category": "c10",
+   "price": 0,
+   "available": true
+  },
+  {
+   "id": "p11",
+   "name": "Éxito ácido «comillas» & <etiquetas> 11",
+   "category": "c11",
+   "price": 9100,
+   "available": true
+  },
+  {
+   "id": "p12",
+   "name": "Ñandutí de mandioca con ñoquis à la crème brûlée 12",
+   "category": "c12",
+   "price": 9200,
+   "available": false
+  },
+  {
+   "id": "p13",
+   "name": "Superhamburguesaconquesoyjamónextragrandesinespacios 13",
+   "category": "c13",
+   "price": 9300,
+   "available": true
+  },
+  {
+   "id": "p14",
+   "name": "Jugo 14",
+   "category": "c14",
+   "price": 99999914,
+   "available": true
+  },
+  {
+   "id": "p15",
+   "name": "Pacú a la parrilla con mandioca, ensalada y chimichurri de la casa del chef 15",
+   "category": "c15",
+   "price": 9500,
+   "available": true
+  },
+  {
+   "id": "p16",
+   "name": "Café 16",
+   "category": "c16",
+   "price": 9600,
+   "available": true
+  },
+  {
+   "id": "p17",
+   "name": "Éxito ácido «comillas» & <etiquetas> 17",
+   "category": "c17",
+   "price": 0,
+   "available": false
+  },
+  {
+   "id": "p18",
+   "name": "Ñandutí de mandioca con ñoquis à la crème brûlée 18",
+   "category": "c18",
+   "price": 9800,
+   "available": true
+  },
+  {
+   "id": "p19",
+   "name": "Superhamburguesaconquesoyjamónextragrandesinespacios 19",
+   "category": "c19",
+   "price": 9900,
+   "available": true
+  },
+  {
+   "id": "p20",
+   "name": "Jugo 20",
+   "category": "c0",
+   "price": 10000,
+   "available": true
+  },
+  {
+   "id": "p21",
+   "name": "Pacú a la parrilla con mandioca, ensalada y chimichurri de la casa del chef 21",
+   "category": "c1",
+   "price": 10100,
+   "available": true
+  },
+  {
+   "id": "p22",
+   "name": "Café 22",
+   "category": "c2",
+   "price": 10200,
+   "available": false
+  },
+  {
+   "id": "p23",
+   "name": "Éxito ácido «comillas» & <etiquetas> 23",
+   "category": "c3",
+   "price": 99999923,
+   "available": true
+  },
+  {
+   "id": "p24",
+   "name": "Ñandutí de mandioca con ñoquis à la crème brûlée 24",
+   "category": "c4",
+   "price": 0,
+   "available": true
+  },
+  {
+   "id": "p25",
+   "name": "Superhamburguesaconquesoyjamónextragrandesinespacios 25",
+   "category": "c5",
+   "price": 10500,
+   "available": true
+  },
+  {
+   "id": "p26",
+   "name": "Jugo 26",
+   "category": "c6",
+   "price": 10600,
+   "available": true
+  },
+  {
+   "id": "p27",
+   "name": "Pacú a la parrilla con mandioca, ensalada y chimichurri de la casa del chef 27",
+   "category": "c7",
+   "price": 10700,
+   "available": false
+  },
+  {
+   "id": "p28",
+   "name": "Café 28",
+   "category": "c8",
+   "price": 10800,
+   "available": true
+  },
+  {
+   "id": "p29",
+   "name": "Éxito ácido «comillas» & <etiquetas> 29",
+   "category": "c9",
+   "price": 10900,
+   "available": true
+  },
+  {
+   "id": "p30",
+   "name": "Ñandutí de mandioca con ñoquis à la crème brûlée 30",
+   "category": "c10",
+   "price": 11000,
+   "available": true
+  },
+  {
+   "id": "p31",
+   "name": "Superhamburguesaconquesoyjamónextragrandesinespacios 31",
+   "category": "c11",
+   "price": 0,
+   "available": true
+  },
+  {
+   "id": "p32",
+   "name": "Jugo 32",
+   "category": "c12",
+   "price": 99999932,
+   "available": false
+  },
+  {
+   "id": "p33",
+   "name": "Pacú a la parrilla con mandioca, ensalada y chimichurri de la casa del chef 33",
+   "category": "c13",
+   "price": 11300,
+   "available": true
+  },
+  {
+   "id": "p34",
+   "name": "Café 34",
+   "category": "c14",
+   "price": 11400,
+   "available": true
+  },
+  {
+   "id": "p35",
+   "name": "Éxito ácido «comillas» & <etiquetas> 35",
+   "category": "c15",
+   "price": 11500,
+   "available": true
+  },
+  {
+   "id": "p36",
+   "name": "Ñandutí de mandioca con ñoquis à la crème brûlée 36",
+   "category": "c16",
+   "price": 11600,
+   "available": true
+  },
+  {
+   "id": "p37",
+   "name": "Superhamburguesaconquesoyjamónextragrandesinespacios 37",
+   "category": "c17",
+   "price": 11700,
+   "available": false
+  },
+  {
+   "id": "p38",
+   "name": "Jugo 38",
+   "category": "c18",
+   "price": 0,
+   "available": true
+  },
+  {
+   "id": "p39",
+   "name": "Pacú a la parrilla con mandioca, ensalada y chimichurri de la casa del chef 39",
+   "category": "c19",
+   "price": 11900,
+   "available": true
+  },
+  {
+   "id": "p40",
+   "name": "Café 40",
+   "category": "c0",
+   "price": 12000,
+   "available": true
+  },
+  {
+   "id": "p41",
+   "name": "Éxito ácido «comillas» & <etiquetas> 41",
+   "category": "c1",
+   "price": 99999941,
+   "available": true
+  },
+  {
+   "id": "p42",
+   "name": "Ñandutí de mandioca con ñoquis à la crème brûlée 42",
+   "category": "c2",
+   "price": 12200,
+   "available": false
+  },
+  {
+   "id": "p43",
+   "name": "Superhamburguesaconquesoyjamónextragrandesinespacios 43",
+   "category": "c3",
+   "price": 12300,
+   "available": true
+  },
+  {
+   "id": "p44",
+   "name": "Jugo 44",
+   "category": "c4",
+   "price": 12400,
+   "available": true
+  },
+  {
+   "id": "p45",
+   "name": "Pacú a la parrilla con mandioca, ensalada y chimichurri de la casa del chef 45",
+   "category": "c5",
+   "price": 0,
+   "available": true
+  },
+  {
+   "id": "p46",
+   "name": "Café 46",
+   "category": "c6",
+   "price": 12600,
+   "available": true
+  },
+  {
+   "id": "p47",
+   "name": "Éxito ácido «comillas» & <etiquetas> 47",
+   "category": "c7",
+   "price": 12700,
+   "available": false
+  }
+ ]
+}

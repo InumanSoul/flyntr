@@ -27,6 +27,8 @@ pub enum Code {
     Io,
     /// Bad command-line usage.
     Usage,
+    /// `pedilac experiment`: malformed or incompatible experiment spec.
+    Experiment,
 }
 
 impl Code {
@@ -43,6 +45,7 @@ impl Code {
             Code::Profile => "E_PROFILE",
             Code::Io => "E_IO",
             Code::Usage => "E_USAGE",
+            Code::Experiment => "E_EXPERIMENT",
         }
     }
 

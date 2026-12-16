@@ -1,0 +1,175 @@
+{
+ "method": {
+  "draws": 10000,
+  "seed": 3301,
+  "ci": "95% percentile bootstrap over blocks/sessions",
+  "rule": "pass if the interval is on the passing side of the threshold, fail if wholly on the other side, else inconclusive"
+ },
+ "summary": {
+  "layout-memory": {
+   "inconclusive": 2,
+   "fail": 4
+  },
+  "V": {
+   "unavailable": 1
+  },
+  "narrow": {
+   "unavailable": 1
+  },
+  "sessions": {
+   "unavailable": 2
+  },
+  "exact": {
+   "unavailable": 1
+  },
+  "hand": {
+   "unavailable": 1
+  }
+ },
+ "rows": [
+  {
+   "gate": "layout-memory",
+   "cell": "Lgd-200 vs A0-200",
+   "profile": "desktop",
+   "blocks": 11,
+   "metric": "incremental pssLateKiB (25 s)",
+   "candIncKiB": 11027,
+   "refIncKiB": 12194,
+   "totalDiffKiB": -2427,
+   "shellDiffKiB": -1247,
+   "threshold": 0.2,
+   "saving": 0.0957028046580285,
+   "ci95": [
+    -0.0005252560623303371,
+    0.33173138536460334
+   ],
+   "status": "inconclusive"
+  },
+  {
+   "gate": "layout-memory",
+   "cell": "Lgd-1000 vs A0-1000",
+   "profile": "desktop",
+   "blocks": 11,
+   "metric": "incremental pssLateKiB (25 s)",
+   "candIncKiB": 37812,
+   "refIncKiB": 38724,
+   "totalDiffKiB": -1915,
+   "shellDiffKiB": -1247,
+   "threshold": 0.2,
+   "saving": 0.023551286024171003,
+   "ci95": [
+    -0.0011890299066870114,
+    0.0613461295618134
+   ],
+   "status": "fail"
+  },
+  {
+   "gate": "layout-memory",
+   "cell": "Lgd-holdout-500 vs A0-holdout-500",
+   "profile": "desktop",
+   "blocks": 11,
+   "metric": "incremental pssLateKiB (25 s)",
+   "candIncKiB": 24154,
+   "refIncKiB": 25044,
+   "totalDiffKiB": -2242,
+   "shellDiffKiB": -1247,
+   "threshold": 0.2,
+   "saving": 0.035537454080817765,
+   "ci95": [
+    0.006199021207177857,
+    0.07035640058502035
+   ],
+   "status": "fail"
+  },
+  {
+   "gate": "layout-memory",
+   "cell": "Lfd-200 vs A0-200",
+   "profile": "desktop",
+   "blocks": 11,
+   "metric": "incremental pssLateKiB (25 s)",
+   "candIncKiB": 10733,
+   "refIncKiB": 12194,
+   "totalDiffKiB": -2356,
+   "shellDiffKiB": -706,
+   "threshold": 0.2,
+   "saving": 0.11981302279809747,
+   "ci95": [
+    0.03165948465394419,
+    0.3043060361399462
+   ],
+   "status": "inconclusive"
+  },
+  {
+   "gate": "layout-memory",
+   "cell": "Lfd-1000 vs A0-1000",
+   "profile": "desktop",
+   "blocks": 11,
+   "metric": "incremental pssLateKiB (25 s)",
+   "candIncKiB": 37173,
+   "refIncKiB": 38724,
+   "totalDiffKiB": -2927,
+   "shellDiffKiB": -706,
+   "threshold": 0.2,
+   "saving": 0.04005268050821198,
+   "ci95": [
+    0.012311092834378479,
+    0.06921455741749771
+   ],
+   "status": "fail"
+  },
+  {
+   "gate": "layout-memory",
+   "cell": "Lfd-holdout-500 vs A0-holdout-500",
+   "profile": "desktop",
+   "blocks": 11,
+   "metric": "incremental pssLateKiB (25 s)",
+   "candIncKiB": 23989,
+   "refIncKiB": 25044,
+   "totalDiffKiB": -2601,
+   "shellDiffKiB": -706,
+   "threshold": 0.2,
+   "saving": 0.042125858489059254,
+   "ci95": [
+    0.02165579119086458,
+    0.08863183698483224
+   ],
+   "status": "fail"
+  },
+  {
+   "gate": "V",
+   "cell": "desktop",
+   "status": "unavailable",
+   "reason": "results/v3/variable/confirm-desktop missing"
+  },
+  {
+   "gate": "narrow",
+   "cell": "mobile-emulated",
+   "status": "unavailable",
+   "reason": "results/v3/variable/confirm-narrow missing"
+  },
+  {
+   "gate": "sessions",
+   "cell": "variable/sessions-desktop",
+   "status": "unavailable",
+   "reason": "missing"
+  },
+  {
+   "gate": "sessions",
+   "cell": "variable/sessions-narrow",
+   "status": "unavailable",
+   "reason": "missing"
+  },
+  {
+   "gate": "exact",
+   "cell": "desktop",
+   "status": "unavailable",
+   "reason": "results/v3/exact/confirm-exact-desktop missing"
+  },
+  {
+   "gate": "hand",
+   "cell": "5000",
+   "status": "unavailable",
+   "reason": "results/v3/baseline/confirm-hand missing"
+  }
+ ]
+}

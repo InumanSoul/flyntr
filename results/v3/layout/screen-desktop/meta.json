@@ -1,0 +1,2751 @@
+{
+  "runs": [
+    {
+      "date": "2026-12-16T19:36:20.555Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "desktop",
+      "block": 0,
+      "seed": 8101,
+      "viewport": "1280x900",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "early": 2500,
+      "late": 25000,
+      "query": "Sopa",
+      "cells": [
+        "blank",
+        "L-grid-in-0",
+        "L-grid-in-20",
+        "L-grid-in-200",
+        "L-grid-in-1000",
+        "L-grid-in-5000",
+        "L-flex-in-0",
+        "L-flex-in-20",
+        "L-flex-in-200",
+        "L-flex-in-1000",
+        "L-flex-in-5000",
+        "L-block-in-0",
+        "L-block-in-20",
+        "L-block-in-200",
+        "L-block-in-1000",
+        "L-block-in-5000",
+        "L-grid-doc-0",
+        "L-grid-doc-20",
+        "L-grid-doc-200",
+        "L-grid-doc-1000",
+        "L-grid-doc-5000",
+        "L-flex-doc-0",
+        "L-flex-doc-20",
+        "L-flex-doc-200",
+        "L-flex-doc-1000",
+        "L-flex-doc-5000",
+        "L-block-doc-0",
+        "L-block-doc-20",
+        "L-block-doc-200",
+        "L-block-doc-1000",
+        "L-block-doc-5000",
+        "L-flex-in-ns-0",
+        "L-flex-in-ns-20",
+        "L-flex-in-ns-200",
+        "L-flex-in-ns-1000",
+        "L-flex-in-ns-5000",
+        "L-flex-doc-ns-0",
+        "L-flex-doc-ns-20",
+        "L-flex-doc-ns-200",
+        "L-flex-doc-ns-1000",
+        "L-flex-doc-ns-5000",
+        "L-grid-doc-cc-0",
+        "L-grid-doc-cc-20",
+        "L-grid-doc-cc-200",
+        "L-grid-doc-cc-1000",
+        "L-grid-doc-cc-5000",
+        "L-flex-doc-cc-0",
+        "L-flex-doc-cc-20",
+        "L-flex-doc-cc-200",
+        "L-flex-doc-cc-1000",
+        "L-flex-doc-cc-5000",
+        "L-grid-in-long2000",
+        "L-flex-in-long2000",
+        "L-grid-doc-long2000",
+        "L-flex-doc-long2000",
+        "L-block-doc-long2000"
+      ],
+      "argv": [
+        "--out",
+        "results/v3/layout/screen-desktop",
+        "--arms",
+        "results/v3/layout/arms.json",
+        "--block",
+        "0",
+        "--seed",
+        "8101"
+      ]
+    },
+    {
+      "date": "2026-12-16T20:00:22.716Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "desktop",
+      "block": 1,
+      "seed": 8101,
+      "viewport": "1280x900",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "early": 2500,
+      "late": 25000,
+      "query": "Sopa",
+      "cells": [
+        "blank",
+        "L-grid-in-0",
+        "L-grid-in-20",
+        "L-grid-in-200",
+        "L-grid-in-1000",
+        "L-grid-in-5000",
+        "L-flex-in-0",
+        "L-flex-in-20",
+        "L-flex-in-200",
+        "L-flex-in-1000",
+        "L-flex-in-5000",
+        "L-block-in-0",
+        "L-block-in-20",
+        "L-block-in-200",
+        "L-block-in-1000",
+        "L-block-in-5000",
+        "L-grid-doc-0",
+        "L-grid-doc-20",
+        "L-grid-doc-200",
+        "L-grid-doc-1000",
+        "L-grid-doc-5000",
+        "L-flex-doc-0",
+        "L-flex-doc-20",
+        "L-flex-doc-200",
+        "L-flex-doc-1000",
+        "L-flex-doc-5000",
+        "L-block-doc-0",
+        "L-block-doc-20",
+        "L-block-doc-200",
+        "L-block-doc-1000",
+        "L-block-doc-5000",
+        "L-flex-in-ns-0",
+        "L-flex-in-ns-20",
+        "L-flex-in-ns-200",
+        "L-flex-in-ns-1000",
+        "L-flex-in-ns-5000",
+        "L-flex-doc-ns-0",
+        "L-flex-doc-ns-20",
+        "L-flex-doc-ns-200",
+        "L-flex-doc-ns-1000",
+        "L-flex-doc-ns-5000",
+        "L-grid-doc-cc-0",
+        "L-grid-doc-cc-20",
+        "L-grid-doc-cc-200",
+        "L-grid-doc-cc-1000",
+        "L-grid-doc-cc-5000",
+        "L-flex-doc-cc-0",
+        "L-flex-doc-cc-20",
+        "L-flex-doc-cc-200",
+        "L-flex-doc-cc-1000",
+        "L-flex-doc-cc-5000",
+        "L-grid-in-long2000",
+        "L-flex-in-long2000",
+        "L-grid-doc-long2000",
+        "L-flex-doc-long2000",
+        "L-block-doc-long2000"
+      ],
+      "argv": [
+        "--out",
+        "results/v3/layout/screen-desktop",
+        "--arms",
+        "results/v3/layout/arms.json",
+        "--block",
+        "1",
+        "--seed",
+        "8101"
+      ]
+    },
+    {
+      "date": "2026-12-16T20:24:24.730Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "desktop",
+      "block": 2,
+      "seed": 8101,
+      "viewport": "1280x900",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "early": 2500,
+      "late": 25000,
+      "query": "Sopa",
+      "cells": [
+        "blank",
+        "L-grid-in-0",
+        "L-grid-in-20",
+        "L-grid-in-200",
+        "L-grid-in-1000",
+        "L-grid-in-5000",
+        "L-flex-in-0",
+        "L-flex-in-20",
+        "L-flex-in-200",
+        "L-flex-in-1000",
+        "L-flex-in-5000",
+        "L-block-in-0",
+        "L-block-in-20",
+        "L-block-in-200",
+        "L-block-in-1000",
+        "L-block-in-5000",
+        "L-grid-doc-0",
+        "L-grid-doc-20",
+        "L-grid-doc-200",
+        "L-grid-doc-1000",
+        "L-grid-doc-5000",
+        "L-flex-doc-0",
+        "L-flex-doc-20",
+        "L-flex-doc-200",
+        "L-flex-doc-1000",
+        "L-flex-doc-5000",
+        "L-block-doc-0",
+        "L-block-doc-20",
+        "L-block-doc-200",
+        "L-block-doc-1000",
+        "L-block-doc-5000",
+        "L-flex-in-ns-0",
+        "L-flex-in-ns-20",
+        "L-flex-in-ns-200",
+        "L-flex-in-ns-1000",
+        "L-flex-in-ns-5000",
+        "L-flex-doc-ns-0",
+        "L-flex-doc-ns-20",
+        "L-flex-doc-ns-200",
+        "L-flex-doc-ns-1000",
+        "L-flex-doc-ns-5000",
+        "L-grid-doc-cc-0",
+        "L-grid-doc-cc-20",
+        "L-grid-doc-cc-200",
+        "L-grid-doc-cc-1000",
+        "L-grid-doc-cc-5000",
+        "L-flex-doc-cc-0",
+        "L-flex-doc-cc-20",
+        "L-flex-doc-cc-200",
+        "L-flex-doc-cc-1000",
+        "L-flex-doc-cc-5000",
+        "L-grid-in-long2000",
+        "L-flex-in-long2000",
+        "L-grid-doc-long2000",
+        "L-flex-doc-long2000",
+        "L-block-doc-long2000"
+      ],
+      "argv": [
+        "--out",
+        "results/v3/layout/screen-desktop",
+        "--arms",
+        "results/v3/layout/arms.json",
+        "--block",
+        "2",
+        "--seed",
+        "8101"
+      ]
+    }
+  ],
+  "records": {
+    "L-grid-in-0": {
+      "arm": {
+        "arm": "L-grid-in-0",
+        "fixture": "0",
+        "renderer": "full",
+        "features": "all",
+        "card": "grid",
+        "scrollRoot": "inner",
+        "section": true,
+        "containment": "none"
+      },
+      "experimentRevision": "v3-exp-1",
+      "spec": {
+        "experimentVersion": 1,
+        "app": "app.json",
+        "card": "grid",
+        "scrollRoot": "inner",
+        "section": true,
+        "containment": "none",
+        "renderer": "full",
+        "debugHooks": false
+      },
+      "strategy": "full",
+      "rows": 0,
+      "files": [
+        {
+          "name": "index.html",
+          "bytes": 1447,
+          "gzipBytes": 514,
+          "sha256": "248c8f15e8690cd520a9d301941640046d8671d660e6a90d0683daebefc047b3"
+        },
+        {
+          "name": "app.css",
+          "bytes": 1031,
+          "gzipBytes": 508,
+          "sha256": "db04d82b27c150d5f242cd9439748b388705123714d1f67c0e8d6a24b662071e"
+        },
+        {
+          "name": "app.js",
+          "bytes": 1676,
+          "gzipBytes": 830,
+          "sha256": "6d86b9bfa70b9e2e80fe2d10681491af448362459209e9ecd2550e492c03f487"
+        }
+      ]
+    },
+    "L-grid-in-20": {
+      "arm": {
+        "arm": "L-grid-in-20",
+        "fixture": "20",
+        "renderer": "full",
+        "features": "all",
+        "card": "grid",
+        "scrollRoot": "inner",
+        "section": true,
+        "containment": "none"
+      },
+      "experimentRevision": "v3-exp-1",
+      "spec": {
+        "experimentVersion": 1,
+        "app": "app.json",
+        "card": "grid",
+        "scrollRoot": "inner",
+        "section": true,
+        "containment": "none",
+        "renderer": "full",
+        "debugHooks": false
+      },
+      "strategy": "full",
+      "rows": 20,
+      "files": [
+        {
+          "name": "index.html",
+          "bytes": 6136,
+          "gzipBytes": 1051,
+          "sha256": "566594b2f7c593937c8f677c0304b8dd3f64ad012692c538c2df79d735638ce8"
+        },
+        {
+          "name": "app.css",
+          "bytes": 1031,
+          "gzipBytes": 508,
+          "sha256": "db04d82b27c150d5f242cd9439748b388705123714d1f67c0e8d6a24b662071e"
+        },
+        {
+          "name": "app.js",
+          "bytes": 1677,
+          "gzipBytes": 833,
+          "sha256": "f55ebdd35be97b0566a35f7b01e0c1884f8ad872e697453823c1a6e68773c290"
+        }
+      ]
+    },
+    "L-grid-in-200": {
+      "arm": {
+        "arm": "L-grid-in-200",
+        "fixture": "200",
+        "renderer": "full",
+        "features": "all",
+        "card": "grid",
+        "scrollRoot": "inner",
+        "section": true,
+        "containment": "none"
+      },
+      "experimentRevision": "v3-exp-1",
+      "spec": {
+        "experimentVersion": 1,
+        "app": "app.json",
+        "card": "grid",
+        "scrollRoot": "inner",
+        "section": true,
+        "containment": "none",
+        "renderer": "full",
+        "debugHooks": false
+      },
+      "strategy": "full",
+      "rows": 200,
+      "files": [
+        {
+          "name": "index.html",
+          "bytes": 49345,
+          "gzipBytes": 3981,
+          "sha256": "0d73947176823600b0d65df0b4796dc4d51049c06e2479e1dae3362f40aa063d"
+        },
+        {
+          "name": "app.css",
+          "bytes": 1031,
+          "gzipBytes": 508,
+          "sha256": "db04d82b27c150d5f242cd9439748b388705123714d1f67c0e8d6a24b662071e"
+        },
+        {
+          "name": "app.js",
+          "bytes": 1678,
+          "gzipBytes": 833,
+          "sha256": "aab5536135b4b87ea6cda6c5d578bc9db9b2e0ad5ae06a39dc64d184b8c397b4"
+        }
+      ]
+    },
+    "L-grid-in-1000": {
+      "arm": {
+        "arm": "L-grid-in-1000",
+        "fixture": "1000",
+        "renderer": "full",
+        "features": "all",
+        "card": "grid",
+        "scrollRoot": "inner",
+        "section": true,
+        "containment": "none"
+      },
+      "experimentRevision": "v3-exp-1",
+      "spec": {
+        "experimentVersion": 1,
+        "app": "app.json",
+        "card": "grid",
+        "scrollRoot": "inner",
+        "section": true,
+        "containment": "none",
+        "renderer": "full",
+        "debugHooks": false
+      },
+      "strategy": "full",
+      "rows": 1000,
+      "files": [
+        {
+          "name": "index.html",
+          "bytes": 243139,
+          "gzipBytes": 16243,
+          "sha256": "94f962aa5670acad09310dc0b66ba5e27df8878b6a7bb4a6806d893dab6c7202"
+        },
+        {
+          "name": "app.css",
+          "bytes": 1031,
+          "gzipBytes": 508,
+          "sha256": "db04d82b27c150d5f242cd9439748b388705123714d1f67c0e8d6a24b662071e"
+        },
+        {
+          "name": "app.js",
+          "bytes": 1679,
+          "gzipBytes": 834,
+          "sha256": "9b6ee07a87468615d63e0586fe9c8837d432f666c461ce73629b2a866bca0f27"
+        }
+      ]
+    },
+    "L-grid-in-5000": {
+      "arm": {
+        "arm": "L-grid-in-5000",
+        "fixture": "5000",
+        "renderer": "full",
+        "features": "all",
+        "card": "grid",
+        "scrollRoot": "inner",
+        "section": true,
+        "containment": "none"
+      },
+      "experimentRevision": "v3-exp-1",
+      "spec": {
+        "experimentVersion": 1,
+        "app": "app.json",
+        "card": "grid",
+        "scrollRoot": "inner",
+        "section": true,
+        "containment": "none",
+        "renderer": "full",
+        "debugHooks": false
+      },
+      "strategy": "full",
+      "rows": 5000,
+      "files": [
+        {
+          "name": "index.html",
+          "bytes": 1229558,
+          "gzipBytes": 76742,
+          "sha256": "d98341c739d3006dec5eded732e261cf033278d32bcb1ae400ea589e8d4bc911"
+        },
+        {
+          "name": "app.css",
+          "bytes": 1031,
+          "gzipBytes": 508,
+          "sha256": "db04d82b27c150d5f242cd9439748b388705123714d1f67c0e8d6a24b662071e"
+        },
+        {
+          "name": "app.js",
+          "bytes": 1679,
+          "gzipBytes": 834,
+          "sha256": "0e8dd3bffb8babbcfc355165c072c4274da5419796b327a550bf3ccacb4cce55"
+        }
+      ]
+    },
+    "L-flex-in-0": {
+      "arm": {
+        "arm": "L-flex-in-0",
+        "fixture": "0",
+        "renderer": "full",
+        "features": "all",
+        "card": "flex",
+        "scrollRoot": "inner",
+        "section": true,
+        "containment": "none"
+      },
+      "experimentRevision": "v3-exp-1",
+      "spec": {
+        "experimentVersion": 1,
+        "app": "app.json",
+        "card": "flex",
+        "scrollRoot": "inner",
+        "section": true,
+        "containment": "none",
+        "renderer": "full",
+        "debugHooks": false
+      },
+      "strategy": "full",
+      "rows": 0,
+      "files": [
+        {
+          "name": "index.html",
+          "bytes": 1447,
+          "gzipBytes": 514,
+          "sha256": "248c8f15e8690cd520a9d301941640046d8671d660e6a90d0683daebefc047b3"
+        },
+        {
+          "name": "app.css",
+          "bytes": 1220,
+          "gzipBytes": 586,
+          "sha256": "cb2dd7cdd41a72a3b59e6b9191306693e62fd8d9511df76c8862c88f48e058f7"
+        },
+        {
+          "name": "app.js",
+          "bytes": 1676,
+          "gzipBytes": 830,
+          "sha256": "6d86b9bfa70b9e2e80fe2d10681491af448362459209e9ecd2550e492c03f487"
+        }
+      ]
+    },
+    "L-flex-in-20": {
+      "arm": {
+        "arm": "L-flex-in-20",
+        "fixture": "20",
+        "renderer": "full",
+        "features": "all",
+        "card": "flex",
+        "scrollRoot": "inner",
+        "section": true,
+        "containment": "none"
+      },
+      "experimentRevision": "v3-exp-1",
+      "spec": {
+        "experimentVersion": 1,
+        "app": "app.json",
+        "card": "flex",
+        "scrollRoot": "inner",
+        "section": true,
+        "containment": "none",
+        "renderer": "full",
+        "debugHooks": false
+      },
+      "strategy": "full",
+      "rows": 20,
+      "files": [
+        {
+          "name": "index.html",
+          "bytes": 6336,
+          "gzipBytes": 1074,
+          "sha256": "bb9b342d6455b24ce2db4214e67a43cd0e5851cc0dd1773cd36b75ecbdaab512"
+        },
+        {
+          "name": "app.css",
+          "bytes": 1220,
+          "gzipBytes": 586,
+          "sha256": "cb2dd7cdd41a72a3b59e6b9191306693e62fd8d9511df76c8862c88f48e058f7"
+        },
+        {
+          "name": "app.js",
+          "bytes": 1677,
+          "gzipBytes": 833,
+          "sha256": "f55ebdd35be97b0566a35f7b01e0c1884f8ad872e697453823c1a6e68773c290"
+        }
+      ]
+    },
+    "L-flex-in-200": {
+      "arm": {
+        "arm": "L-flex-in-200",
+        "fixture": "200",
+        "renderer": "full",
+        "features": "all",
+        "card": "flex",
+        "scrollRoot": "inner",
+        "section": true,
+        "containment": "none"
+      },
+      "experimentRevision": "v3-exp-1",
+      "spec": {
+        "experimentVersion": 1,
+        "app": "app.json",
+        "card": "flex",
+        "scrollRoot": "inner",
+        "section": true,
+        "containment": "none",
+        "renderer": "full",
+        "debugHooks": false
+      },
+      "strategy": "full",
+      "rows": 200,
+      "files": [
+        {
+          "name": "index.html",
+          "bytes": 51345,
+          "gzipBytes": 4025,
+          "sha256": "ae0a88745cfd148c187c70b5b35ef7bc4349ee2e551cd5016b614d280005538b"
+        },
+        {
+          "name": "app.css",
+          "bytes": 1220,
+          "gzipBytes": 586,
+          "sha256": "cb2dd7cdd41a72a3b59e6b9191306693e62fd8d9511df76c8862c88f48e058f7"
+        },
+        {
+          "name": "app.js",
+          "bytes": 1678,
+          "gzipBytes": 833,
+          "sha256": "aab5536135b4b87ea6cda6c5d578bc9db9b2e0ad5ae06a39dc64d184b8c397b4"
+        }
+      ]
+    },
+    "L-flex-in-1000": {
+      "arm": {
+        "arm": "L-flex-in-1000",
+        "fixture": "1000",
+        "renderer": "full",
+        "features": "all",
+        "card": "flex",
+        "scrollRoot": "inner",
+        "section": true,
+        "containment": "none"
+      },
+      "experimentRevision": "v3-exp-1",
+      "spec": {
+        "experimentVersion": 1,
+        "app": "app.json",
+        "card": "flex",
+        "scrollRoot": "inner",
+        "section": true,
+        "containment": "none",
+        "renderer": "full",
+        "debugHooks": false
+      },
+      "strategy": "full",
+      "rows": 1000,
+      "files": [
+        {
+          "name": "index.html",
+          "bytes": 253139,
+          "gzipBytes": 16264,
+          "sha256": "3c2006a3b7fe557de5094176b2ccb99f3d7172ecece07d81f7bb7892b70e4ce8"
+        },
+        {
+          "name": "app.css",
+          "bytes": 1220,
+          "gzipBytes": 586,
+          "sha256": "cb2dd7cdd41a72a3b59e6b9191306693e62fd8d9511df76c8862c88f48e058f7"
+        },
+        {
+          "name": "app.js",
+          "bytes": 1679,
+          "gzipBytes": 834,
+          "sha256": "9b6ee07a87468615d63e0586fe9c8837d432f666c461ce73629b2a866bca0f27"
+        }
+      ]
+    },
+    "L-flex-in-5000": {
+      "arm": {
+        "arm": "L-flex-in-5000",
+        "fixture": "5000",
+        "renderer": "full",
+        "features": "all",
+        "card": "flex",
+        "scrollRoot": "inner",
+        "section": true,
+        "containment": "none"
+      },
+      "experimentRevision": "v3-exp-1",
+      "spec": {
+        "experimentVersion": 1,
+        "app": "app.json",
+        "card": "flex",
+        "scrollRoot": "inner",
+        "section": true,
+        "containment": "none",
+        "renderer": "full",
+        "debugHooks": false
+      },
+      "strategy": "full",
+      "rows": 5000,
+      "files": [
+        {
+          "name": "index.html",
+          "bytes": 1279558,
+          "gzipBytes": 76486,
+          "sha256": "a3c3ddfad4f66e16204e1bcf14358fe20826b23701267ef8cc5700caeab8cbe2"
+        },
+        {
+          "name": "app.css",
+          "bytes": 1220,
+          "gzipBytes": 586,
+          "sha256": "cb2dd7cdd41a72a3b59e6b9191306693e62fd8d9511df76c8862c88f48e058f7"
+        },
+        {
+          "name": "app.js",
+          "bytes": 1679,
+          "gzipBytes": 834,
+          "sha256": "0e8dd3bffb8babbcfc355165c072c4274da5419796b327a550bf3ccacb4cce55"
+        }
+      ]
+    },
+    "L-block-in-0": {
+      "arm": {
+        "arm": "L-block-in-0",
+        "fixture": "0",
+        "renderer": "full",
+        "features": "all",
+        "card": "block",
+        "scrollRoot": "inner",
+        "section": true,
+        "containment": "none"
+      },
+      "experimentRevision": "v3-exp-1",
+      "spec": {
+        "experimentVersion": 1,
+        "app": "app.json",
+        "card": "block",
+        "scrollRoot": "inner",
+        "section": true,
+        "containment": "none",
+        "renderer": "full",
+        "debugHooks": false
+      },
+      "strategy": "full",
+      "rows": 0,
+      "files": [
+        {
+          "name": "index.html",
+          "bytes": 1447,
+          "gzipBytes": 514,
+          "sha256": "248c8f15e8690cd520a9d301941640046d8671d660e6a90d0683daebefc047b3"
+        },
+        {
+          "name": "app.css",
+          "bytes": 1170,
+          "gzipBytes": 552,
+          "sha256": "7d990943ed8e86bf86707a157e5b7a1990190b8f988e8d4aa852f6bae5fd57e9"
+        },
+        {
+          "name": "app.js",
+          "bytes": 1676,
+          "gzipBytes": 830,
+          "sha256": "6d86b9bfa70b9e2e80fe2d10681491af448362459209e9ecd2550e492c03f487"
+        }
+      ]
+    },
+    "L-block-in-20": {
+      "arm": {
+        "arm": "L-block-in-20",
+        "fixture": "20",
+        "renderer": "full",
+        "features": "all",
+        "card": "block",
+        "scrollRoot": "inner",
+        "section": true,
+        "containment": "none"
+      },
+      "experimentRevision": "v3-exp-1",
+      "spec": {
+        "experimentVersion": 1,
+        "app": "app.json",
+        "card": "block",
+        "scrollRoot": "inner",
+        "section": true,
+        "containment": "none",
+        "renderer": "full",
+        "debugHooks": false
+      },
+      "strategy": "full",
+      "rows": 20,
+      "files": [
+        {
+          "name": "index.html",
+          "bytes": 6336,
+          "gzipBytes": 1074,
+          "sha256": "bb9b342d6455b24ce2db4214e67a43cd0e5851cc0dd1773cd36b75ecbdaab512"
+        },
+        {
+          "name": "app.css",
+          "bytes": 1170,
+          "gzipBytes": 552,
+          "sha256": "7d990943ed8e86bf86707a157e5b7a1990190b8f988e8d4aa852f6bae5fd57e9"
+        },
+        {
+          "name": "app.js",
+          "bytes": 1677,
+          "gzipBytes": 833,
+          "sha256": "f55ebdd35be97b0566a35f7b01e0c1884f8ad872e697453823c1a6e68773c290"
+        }
+      ]
+    },
+    "L-block-in-200": {
+      "arm": {
+        "arm": "L-block-in-200",
+        "fixture": "200",
+        "renderer": "full",
+        "features": "all",
+        "card": "block",
+        "scrollRoot": "inner",
+        "section": true,
+        "containment": "none"
+      },
+      "experimentRevision": "v3-exp-1",
+      "spec": {
+        "experimentVersion": 1,
+        "app": "app.json",
+        "card": "block",
+        "scrollRoot": "inner",
+        "section": true,
+        "containment": "none",
+        "renderer": "full",
+        "debugHooks": false
+      },
+      "strategy": "full",
+      "rows": 200,
+      "files": [
+        {
+          "name": "index.html",
+          "bytes": 51345,
+          "gzipBytes": 4025,
+          "sha256": "ae0a88745cfd148c187c70b5b35ef7bc4349ee2e551cd5016b614d280005538b"
+        },
+        {
+          "name": "app.css",
+          "bytes": 1170,
+          "gzipBytes": 552,
+          "sha256": "7d990943ed8e86bf86707a157e5b7a1990190b8f988e8d4aa852f6bae5fd57e9"
+        },
+        {
+          "name": "app.js",
+          "bytes": 1678,
+          "gzipBytes": 833,
+          "sha256": "aab5536135b4b87ea6cda6c5d578bc9db9b2e0ad5ae06a39dc64d184b8c397b4"
+        }
+      ]
+    },
+    "L-block-in-1000": {
+      "arm": {
+        "arm": "L-block-in-1000",
+        "fixture": "1000",
+        "renderer": "full",
+        "features": "all",
+        "card": "block",
+        "scrollRoot": "inner",
+        "section": true,
+        "containment": "none"
+      },
+      "experimentRevision": "v3-exp-1",
+      "spec": {
+        "experimentVersion": 1,
+        "app": "app.json",
+        "card": "block",
+        "scrollRoot": "inner",
+        "section": true,
+        "containment": "none",
+        "renderer": "full",
+        "debugHooks": false
+      },
+      "strategy": "full",
+      "rows": 1000,
+      "files": [
+        {
+          "name": "index.html",
+          "bytes": 253139,
+          "gzipBytes": 16264,
+          "sha256": "3c2006a3b7fe557de5094176b2ccb99f3d7172ecece07d81f7bb7892b70e4ce8"
+        },
+        {
+          "name": "app.css",
+          "bytes": 1170,
+          "gzipBytes": 552,
+          "sha256": "7d990943ed8e86bf86707a157e5b7a1990190b8f988e8d4aa852f6bae5fd57e9"
+        },
+        {
+          "name": "app.js",
+          "bytes": 1679,
+          "gzipBytes": 834,
+          "sha256": "9b6ee07a87468615d63e0586fe9c8837d432f666c461ce73629b2a866bca0f27"
+        }
+      ]
+    },
+    "L-block-in-5000": {
+      "arm": {
+        "arm": "L-block-in-5000",
+        "fixture": "5000",
+        "renderer": "full",
+        "features": "all",
+        "card": "block",
+        "scrollRoot": "inner",
+        "section": true,
+        "containment": "none"
+      },
+      "experimentRevision": "v3-exp-1",
+      "spec": {
+        "experimentVersion": 1,
+        "app": "app.json",
+        "card": "block",
+        "scrollRoot": "inner",
+        "section": true,
+        "containment": "none",
+        "renderer": "full",
+        "debugHooks": false
+      },
+      "strategy": "full",
+      "rows": 5000,
+      "files": [
+        {
+          "name": "index.html",
+          "bytes": 1279558,
+          "gzipBytes": 76486,
+          "sha256": "a3c3ddfad4f66e16204e1bcf14358fe20826b23701267ef8cc5700caeab8cbe2"
+        },
+        {
+          "name": "app.css",
+          "bytes": 1170,
+          "gzipBytes": 552,
+          "sha256": "7d990943ed8e86bf86707a157e5b7a1990190b8f988e8d4aa852f6bae5fd57e9"
+        },
+        {
+          "name": "app.js",
+          "bytes": 1679,
+          "gzipBytes": 834,
+          "sha256": "0e8dd3bffb8babbcfc355165c072c4274da5419796b327a550bf3ccacb4cce55"
+        }
+      ]
+    },
+    "L-grid-doc-0": {
+      "arm": {
+        "arm": "L-grid-doc-0",
+        "fixture": "0",
+        "renderer": "full",
+        "features": "all",
+        "card": "grid",
+        "scrollRoot": "document",
+        "section": true,
+        "containment": "none"
+      },
+      "experimentRevision": "v3-exp-1",
+      "spec": {
+        "experimentVersion": 1,
+        "app": "app.json",
+        "card": "grid",
+        "scrollRoot": "document",
+        "section": true,
+        "containment": "none",
+        "renderer": "full",
+        "debugHooks": false
+      },
+      "strategy": "full",
+      "rows": 0,
+      "files": [
+        {
+          "name": "index.html",
+          "bytes": 1447,
+          "gzipBytes": 514,
+          "sha256": "248c8f15e8690cd520a9d301941640046d8671d660e6a90d0683daebefc047b3"
+        },
+        {
+          "name": "app.css",
+          "bytes": 1019,
+          "gzipBytes": 502,
+          "sha256": "770e0e73406fad8b0f7e083eebf14d378d59ef2069290bfbd3c0c1a89ae2bd44"
+        },
+        {
+          "name": "app.js",
+          "bytes": 1676,
+          "gzipBytes": 830,
+          "sha256": "6d86b9bfa70b9e2e80fe2d10681491af448362459209e9ecd2550e492c03f487"
+        }
+      ]
+    },
+    "L-grid-doc-20": {
+      "arm": {
+        "arm": "L-grid-doc-20",
+        "fixture": "20",
+        "renderer": "full",
+        "features": "all",
+        "card": "grid",
+        "scrollRoot": "document",
+        "section": true,
+        "containment": "none"
+      },
+      "experimentRevision": "v3-exp-1",
+      "spec": {
+        "experimentVersion": 1,
+        "app": "app.json",
+        "card": "grid",
+        "scrollRoot": "document",
+        "section": true,
+        "containment": "none",
+        "renderer": "full",
+        "debugHooks": false
+      },
+      "strategy": "full",
+      "rows": 20,
+      "files": [
+        {
+          "name": "index.html",
+          "bytes": 6136,
+          "gzipBytes": 1051,
+          "sha256": "566594b2f7c593937c8f677c0304b8dd3f64ad012692c538c2df79d735638ce8"
+        },
+        {
+          "name": "app.css",
+          "bytes": 1019,
+          "gzipBytes": 502,
+          "sha256": "770e0e73406fad8b0f7e083eebf14d378d59ef2069290bfbd3c0c1a89ae2bd44"
+        },
+        {
+          "name": "app.js",
+          "bytes": 1677,
+          "gzipBytes": 833,
+          "sha256": "f55ebdd35be97b0566a35f7b01e0c1884f8ad872e697453823c1a6e68773c290"
+        }
+      ]
+    },
+    "L-grid-doc-200": {
+      "arm": {
+        "arm": "L-grid-doc-200",
+        "fixture": "200",
+        "renderer": "full",
+        "features": "all",
+        "card": "grid",
+        "scrollRoot": "document",
+        "section": true,
+        "containment": "none"
+      },
+      "experimentRevision": "v3-exp-1",
+      "spec": {
+        "experimentVersion": 1,
+        "app": "app.json",
+        "card": "grid",
+        "scrollRoot": "document",
+        "section": true,
+        "containment": "none",
+        "renderer": "full",
+        "debugHooks": false
+      },
+      "strategy": "full",
+      "rows": 200,
+      "files": [
+        {
+          "name": "index.html",
+          "bytes": 49345,
+          "gzipBytes": 3981,
+          "sha256": "0d73947176823600b0d65df0b4796dc4d51049c06e2479e1dae3362f40aa063d"
+        },
+        {
+          "name": "app.css",
+          "bytes": 1019,
+          "gzipBytes": 502,
+          "sha256": "770e0e73406fad8b0f7e083eebf14d378d59ef2069290bfbd3c0c1a89ae2bd44"
+        },
+        {
+          "name": "app.js",
+          "bytes": 1678,
+          "gzipBytes": 833,
+          "sha256": "aab5536135b4b87ea6cda6c5d578bc9db9b2e0ad5ae06a39dc64d184b8c397b4"
+        }
+      ]
+    },
+    "L-grid-doc-1000": {
+      "arm": {
+        "arm": "L-grid-doc-1000",
+        "fixture": "1000",
+        "renderer": "full",
+        "features": "all",
+        "card": "grid",
+        "scrollRoot": "document",
+        "section": true,
+        "containment": "none"
+      },
+      "experimentRevision": "v3-exp-1",
+      "spec": {
+        "experimentVersion": 1,
+        "app": "app.json",
+        "card": "grid",
+        "scrollRoot": "document",
+        "section": true,
+        "containment": "none",
+        "renderer": "full",
+        "debugHooks": false
+      },
+      "strategy": "full",
+      "rows": 1000,
+      "files": [
+        {
+          "name": "index.html",
+          "bytes": 243139,
+          "gzipBytes": 16243,
+          "sha256": "94f962aa5670acad09310dc0b66ba5e27df8878b6a7bb4a6806d893dab6c7202"
+        },
+        {
+          "name": "app.css",
+          "bytes": 1019,
+          "gzipBytes": 502,
+          "sha256": "770e0e73406fad8b0f7e083eebf14d378d59ef2069290bfbd3c0c1a89ae2bd44"
+        },
+        {
+          "name": "app.js",
+          "bytes": 1679,
+          "gzipBytes": 834,
+          "sha256": "9b6ee07a87468615d63e0586fe9c8837d432f666c461ce73629b2a866bca0f27"
+        }
+      ]
+    },
+    "L-grid-doc-5000": {
+      "arm": {
+        "arm": "L-grid-doc-5000",
+        "fixture": "5000",
+        "renderer": "full",
+        "features": "all",
+        "card": "grid",
+        "scrollRoot": "document",
+        "section": true,
+        "containment": "none"
+      },
+      "experimentRevision": "v3-exp-1",
+      "spec": {
+        "experimentVersion": 1,
+        "app": "app.json",
+        "card": "grid",
+        "scrollRoot": "document",
+        "section": true,
+        "containment": "none",
+        "renderer": "full",
+        "debugHooks": false
+      },
+      "strategy": "full",
+      "rows": 5000,
+      "files": [
+        {
+          "name": "index.html",
+          "bytes": 1229558,
+          "gzipBytes": 76742,
+          "sha256": "d98341c739d3006dec5eded732e261cf033278d32bcb1ae400ea589e8d4bc911"
+        },
+        {
+          "name": "app.css",
+          "bytes": 1019,
+          "gzipBytes": 502,
+          "sha256": "770e0e73406fad8b0f7e083eebf14d378d59ef2069290bfbd3c0c1a89ae2bd44"
+        },
+        {
+          "name": "app.js",
+          "bytes": 1679,
+          "gzipBytes": 834,
+          "sha256": "0e8dd3bffb8babbcfc355165c072c4274da5419796b327a550bf3ccacb4cce55"
+        }
+      ]
+    },
+    "L-flex-doc-0": {
+      "arm": {
+        "arm": "L-flex-doc-0",
+        "fixture": "0",
+        "renderer": "full",
+        "features": "all",
+        "card": "flex",
+        "scrollRoot": "document",
+        "section": true,
+        "containment": "none"
+      },
+      "experimentRevision": "v3-exp-1",
+      "spec": {
+        "experimentVersion": 1,
+        "app": "app.json",
+        "card": "flex",
+        "scrollRoot": "document",
+        "section": true,
+        "containment": "none",
+        "renderer": "full",
+        "debugHooks": false
+      },
+      "strategy": "full",
+      "rows": 0,
+      "files": [
+        {
+          "name": "index.html",
+          "bytes": 1447,
+          "gzipBytes": 514,
+          "sha256": "248c8f15e8690cd520a9d301941640046d8671d660e6a90d0683daebefc047b3"
+        },
+        {
+          "name": "app.css",
+          "bytes": 1208,
+          "gzipBytes": 580,
+          "sha256": "9717eca6e667e3395979b053cb60c785fc742293ebd1f65981a6003b50245d9c"
+        },
+        {
+          "name": "app.js",
+          "bytes": 1676,
+          "gzipBytes": 830,
+          "sha256": "6d86b9bfa70b9e2e80fe2d10681491af448362459209e9ecd2550e492c03f487"
+        }
+      ]
+    },
+    "L-flex-doc-20": {
+      "arm": {
+        "arm": "L-flex-doc-20",
+        "fixture": "20",
+        "renderer": "full",
+        "features": "all",
+        "card": "flex",
+        "scrollRoot": "document",
+        "section": true,
+        "containment": "none"
+      },
+      "experimentRevision": "v3-exp-1",
+      "spec": {
+        "experimentVersion": 1,
+        "app": "app.json",
+        "card": "flex",
+        "scrollRoot": "document",
+        "section": true,
+        "containment": "none",
+        "renderer": "full",
+        "debugHooks": false
+      },
+      "strategy": "full",
+      "rows": 20,
+      "files": [
+        {
+          "name": "index.html",
+          "bytes": 6336,
+          "gzipBytes": 1074,
+          "sha256": "bb9b342d6455b24ce2db4214e67a43cd0e5851cc0dd1773cd36b75ecbdaab512"
+        },
+        {
+          "name": "app.css",
+          "bytes": 1208,
+          "gzipBytes": 580,
+          "sha256": "9717eca6e667e3395979b053cb60c785fc742293ebd1f65981a6003b50245d9c"
+        },
+        {
+          "name": "app.js",
+          "bytes": 1677,
+          "gzipBytes": 833,
+          "sha256": "f55ebdd35be97b0566a35f7b01e0c1884f8ad872e697453823c1a6e68773c290"
+        }
+      ]
+    },
+    "L-flex-doc-200": {
+      "arm": {
+        "arm": "L-flex-doc-200",
+        "fixture": "200",
+        "renderer": "full",
+        "features": "all",
+        "card": "flex",
+        "scrollRoot": "document",
+        "section": true,
+        "containment": "none"
+      },
+      "experimentRevision": "v3-exp-1",
+      "spec": {
+        "experimentVersion": 1,
+        "app": "app.json",
+        "card": "flex",
+        "scrollRoot": "document",
+        "section": true,
+        "containment": "none",
+        "renderer": "full",
+        "debugHooks": false
+      },
+      "strategy": "full",
+      "rows": 200,
+      "files": [
+        {
+          "name": "index.html",
+          "bytes": 51345,
+          "gzipBytes": 4025,
+          "sha256": "ae0a88745cfd148c187c70b5b35ef7bc4349ee2e551cd5016b614d280005538b"
+        },
+        {
+          "name": "app.css",
+          "bytes": 1208,
+          "gzipBytes": 580,
+          "sha256": "9717eca6e667e3395979b053cb60c785fc742293ebd1f65981a6003b50245d9c"
+        },
+        {
+          "name": "app.js",
+          "bytes": 1678,
+          "gzipBytes": 833,
+          "sha256": "aab5536135b4b87ea6cda6c5d578bc9db9b2e0ad5ae06a39dc64d184b8c397b4"
+        }
+      ]
+    },
+    "L-flex-doc-1000": {
+      "arm": {
+        "arm": "L-flex-doc-1000",
+        "fixture": "1000",
+        "renderer": "full",
+        "features": "all",
+        "card": "flex",
+        "scrollRoot": "document",
+        "section": true,
+        "containment": "none"
+      },
+      "experimentRevision": "v3-exp-1",
+      "spec": {
+        "experimentVersion": 1,
+        "app": "app.json",
+        "card": "flex",
+        "scrollRoot": "document",
+        "section": true,
+        "containment": "none",
+        "renderer": "full",
+        "debugHooks": false
+      },
+      "strategy": "full",
+      "rows": 1000,
+      "files": [
+        {
+          "name": "index.html",
+          "bytes": 253139,
+          "gzipBytes": 16264,
+          "sha256": "3c2006a3b7fe557de5094176b2ccb99f3d7172ecece07d81f7bb7892b70e4ce8"
+        },
+        {
+          "name": "app.css",
+          "bytes": 1208,
+          "gzipBytes": 580,
+          "sha256": "9717eca6e667e3395979b053cb60c785fc742293ebd1f65981a6003b50245d9c"
+        },
+        {
+          "name": "app.js",
+          "bytes": 1679,
+          "gzipBytes": 834,
+          "sha256": "9b6ee07a87468615d63e0586fe9c8837d432f666c461ce73629b2a866bca0f27"
+        }
+      ]
+    },
+    "L-flex-doc-5000": {
+      "arm": {
+        "arm": "L-flex-doc-5000",
+        "fixture": "5000",
+        "renderer": "full",
+        "features": "all",
+        "card": "flex",
+        "scrollRoot": "document",
+        "section": true,
+        "containment": "none"
+      },
+      "experimentRevision": "v3-exp-1",
+      "spec": {
+        "experimentVersion": 1,
+        "app": "app.json",
+        "card": "flex",
+        "scrollRoot": "document",
+        "section": true,
+        "containment": "none",
+        "renderer": "full",
+        "debugHooks": false
+      },
+      "strategy": "full",
+      "rows": 5000,
+      "files": [
+        {
+          "name": "index.html",
+          "bytes": 1279558,
+          "gzipBytes": 76486,
+          "sha256": "a3c3ddfad4f66e16204e1bcf14358fe20826b23701267ef8cc5700caeab8cbe2"
+        },
+        {
+          "name": "app.css",
+          "bytes": 1208,
+          "gzipBytes": 580,
+          "sha256": "9717eca6e667e3395979b053cb60c785fc742293ebd1f65981a6003b50245d9c"
+        },
+        {
+          "name": "app.js",
+          "bytes": 1679,
+          "gzipBytes": 834,
+          "sha256": "0e8dd3bffb8babbcfc355165c072c4274da5419796b327a550bf3ccacb4cce55"
+        }
+      ]
+    },
+    "L-block-doc-0": {
+      "arm": {
+        "arm": "L-block-doc-0",
+        "fixture": "0",
+        "renderer": "full",
+        "features": "all",
+        "card": "block",
+        "scrollRoot": "document",
+        "section": true,
+        "containment": "none"
+      },
+      "experimentRevision": "v3-exp-1",
+      "spec": {
+        "experimentVersion": 1,
+        "app": "app.json",
+        "card": "block",
+        "scrollRoot": "document",
+        "section": true,
+        "containment": "none",
+        "renderer": "full",
+        "debugHooks": false
+      },
+      "strategy": "full",
+      "rows": 0,
+      "files": [
+        {
+          "name": "index.html",
+          "bytes": 1447,
+          "gzipBytes": 514,
+          "sha256": "248c8f15e8690cd520a9d301941640046d8671d660e6a90d0683daebefc047b3"
+        },
+        {
+          "name": "app.css",
+          "bytes": 1158,
+          "gzipBytes": 547,
+          "sha256": "d4ac41163a2f395de43c6b0a6f84e4791fdc74fea1a1ddbf5b68eed0b2c92911"
+        },
+        {
+          "name": "app.js",
+          "bytes": 1676,
+          "gzipBytes": 830,
+          "sha256": "6d86b9bfa70b9e2e80fe2d10681491af448362459209e9ecd2550e492c03f487"
+        }
+      ]
+    },
+    "L-block-doc-20": {
+      "arm": {
+        "arm": "L-block-doc-20",
+        "fixture": "20",
+        "renderer": "full",
+        "features": "all",
+        "card": "block",
+        "scrollRoot": "document",
+        "section": true,
+        "containment": "none"
+      },
+      "experimentRevision": "v3-exp-1",
+      "spec": {
+        "experimentVersion": 1,
+        "app": "app.json",
+        "card": "block",
+        "scrollRoot": "document",
+        "section": true,
+        "containment": "none",
+        "renderer": "full",
+        "debugHooks": false
+      },
+      "strategy": "full",
+      "rows": 20,
+      "files": [
+        {
+          "name": "index.html",
+          "bytes": 6336,
+          "gzipBytes": 1074,
+          "sha256": "bb9b342d6455b24ce2db4214e67a43cd0e5851cc0dd1773cd36b75ecbdaab512"
+        },
+        {
+          "name": "app.css",
+          "bytes": 1158,
+          "gzipBytes": 547,
+          "sha256": "d4ac41163a2f395de43c6b0a6f84e4791fdc74fea1a1ddbf5b68eed0b2c92911"
+        },
+        {
+          "name": "app.js",
+          "bytes": 1677,
+          "gzipBytes": 833,
+          "sha256": "f55ebdd35be97b0566a35f7b01e0c1884f8ad872e697453823c1a6e68773c290"
+        }
+      ]
+    },
+    "L-block-doc-200": {
+      "arm": {
+        "arm": "L-block-doc-200",
+        "fixture": "200",
+        "renderer": "full",
+        "features": "all",
+        "card": "block",
+        "scrollRoot": "document",
+        "section": true,
+        "containment": "none"
+      },
+      "experimentRevision": "v3-exp-1",
+      "spec": {
+        "experimentVersion": 1,
+        "app": "app.json",
+        "card": "block",
+        "scrollRoot": "document",
+        "section": true,
+        "containment": "none",
+        "renderer": "full",
+        "debugHooks": false
+      },
+      "strategy": "full",
+      "rows": 200,
+      "files": [
+        {
+          "name": "index.html",
+          "bytes": 51345,
+          "gzipBytes": 4025,
+          "sha256": "ae0a88745cfd148c187c70b5b35ef7bc4349ee2e551cd5016b614d280005538b"
+        },
+        {
+          "name": "app.css",
+          "bytes": 1158,
+          "gzipBytes": 547,
+          "sha256": "d4ac41163a2f395de43c6b0a6f84e4791fdc74fea1a1ddbf5b68eed0b2c92911"
+        },
+        {
+          "name": "app.js",
+          "bytes": 1678,
+          "gzipBytes": 833,
+          "sha256": "aab5536135b4b87ea6cda6c5d578bc9db9b2e0ad5ae06a39dc64d184b8c397b4"
+        }
+      ]
+    },
+    "L-block-doc-1000": {
+      "arm": {
+        "arm": "L-block-doc-1000",
+        "fixture": "1000",
+        "renderer": "full",
+        "features": "all",
+        "card": "block",
+        "scrollRoot": "document",
+        "section": true,
+        "containment": "none"
+      },
+      "experimentRevision": "v3-exp-1",
+      "spec": {
+        "experimentVersion": 1,
+        "app": "app.json",
+        "card": "block",
+        "scrollRoot": "document",
+        "section": true,
+        "containment": "none",
+        "renderer": "full",
+        "debugHooks": false
+      },
+      "strategy": "full",
+      "rows": 1000,
+      "files": [
+        {
+          "name": "index.html",
+          "bytes": 253139,
+          "gzipBytes": 16264,
+          "sha256": "3c2006a3b7fe557de5094176b2ccb99f3d7172ecece07d81f7bb7892b70e4ce8"
+        },
+        {
+          "name": "app.css",
+          "bytes": 1158,
+          "gzipBytes": 547,
+          "sha256": "d4ac41163a2f395de43c6b0a6f84e4791fdc74fea1a1ddbf5b68eed0b2c92911"
+        },
+        {
+          "name": "app.js",
+          "bytes": 1679,
+          "gzipBytes": 834,
+          "sha256": "9b6ee07a87468615d63e0586fe9c8837d432f666c461ce73629b2a866bca0f27"
+        }
+      ]
+    },
+    "L-block-doc-5000": {
+      "arm": {
+        "arm": "L-block-doc-5000",
+        "fixture": "5000",
+        "renderer": "full",
+        "features": "all",
+        "card": "block",
+        "scrollRoot": "document",
+        "section": true,
+        "containment": "none"
+      },
+      "experimentRevision": "v3-exp-1",
+      "spec": {
+        "experimentVersion": 1,
+        "app": "app.json",
+        "card": "block",
+        "scrollRoot": "document",
+        "section": true,
+        "containment": "none",
+        "renderer": "full",
+        "debugHooks": false
+      },
+      "strategy": "full",
+      "rows": 5000,
+      "files": [
+        {
+          "name": "index.html",
+          "bytes": 1279558,
+          "gzipBytes": 76486,
+          "sha256": "a3c3ddfad4f66e16204e1bcf14358fe20826b23701267ef8cc5700caeab8cbe2"
+        },
+        {
+          "name": "app.css",
+          "bytes": 1158,
+          "gzipBytes": 547,
+          "sha256": "d4ac41163a2f395de43c6b0a6f84e4791fdc74fea1a1ddbf5b68eed0b2c92911"
+        },
+        {
+          "name": "app.js",
+          "bytes": 1679,
+          "gzipBytes": 834,
+          "sha256": "0e8dd3bffb8babbcfc355165c072c4274da5419796b327a550bf3ccacb4cce55"
+        }
+      ]
+    },
+    "L-flex-in-ns-0": {
+      "arm": {
+        "arm": "L-flex-in-ns-0",
+        "fixture": "0",
+        "renderer": "full",
+        "features": "all",
+        "card": "flex",
+        "scrollRoot": "inner",
+        "section": false,
+        "containment": "none"
+      },
+      "experimentRevision": "v3-exp-1",
+      "spec": {
+        "experimentVersion": 1,
+        "app": "app.json",
+        "card": "flex",
+        "scrollRoot": "inner",
+        "section": false,
+        "containment": "none",
+        "renderer": "full",
+        "debugHooks": false
+      },
+      "strategy": "full",
+      "rows": 0,
+      "files": [
+        {
+          "name": "index.html",
+          "bytes": 1418,
+          "gzipBytes": 498,
+          "sha256": "4dd5d8983e04cd7f812c9f005addf97d80c082be9a2563e89b27782bbe8bf5d7"
+        },
+        {
+          "name": "app.css",
+          "bytes": 1220,
+          "gzipBytes": 587,
+          "sha256": "1fc62dd185aa7638ca7778a91d05d06b8dd963ded7926d54308cedda4c1f09a3"
+        },
+        {
+          "name": "app.js",
+          "bytes": 1676,
+          "gzipBytes": 830,
+          "sha256": "6d86b9bfa70b9e2e80fe2d10681491af448362459209e9ecd2550e492c03f487"
+        }
+      ]
+    },
+    "L-flex-in-ns-20": {
+      "arm": {
+        "arm": "L-flex-in-ns-20",
+        "fixture": "20",
+        "renderer": "full",
+        "features": "all",
+        "card": "flex",
+        "scrollRoot": "inner",
+        "section": false,
+        "containment": "none"
+      },
+      "experimentRevision": "v3-exp-1",
+      "spec": {
+        "experimentVersion": 1,
+        "app": "app.json",
+        "card": "flex",
+        "scrollRoot": "inner",
+        "section": false,
+        "containment": "none",
+        "renderer": "full",
+        "debugHooks": false
+      },
+      "strategy": "full",
+      "rows": 20,
+      "files": [
+        {
+          "name": "index.html",
+          "bytes": 6307,
+          "gzipBytes": 1057,
+          "sha256": "d0df18edfa46b0a51ccea61b6bf318b3d69d95f44354db9e6110300c49286ba8"
+        },
+        {
+          "name": "app.css",
+          "bytes": 1220,
+          "gzipBytes": 587,
+          "sha256": "1fc62dd185aa7638ca7778a91d05d06b8dd963ded7926d54308cedda4c1f09a3"
+        },
+        {
+          "name": "app.js",
+          "bytes": 1677,
+          "gzipBytes": 833,
+          "sha256": "f55ebdd35be97b0566a35f7b01e0c1884f8ad872e697453823c1a6e68773c290"
+        }
+      ]
+    },
+    "L-flex-in-ns-200": {
+      "arm": {
+        "arm": "L-flex-in-ns-200",
+        "fixture": "200",
+        "renderer": "full",
+        "features": "all",
+        "card": "flex",
+        "scrollRoot": "inner",
+        "section": false,
+        "containment": "none"
+      },
+      "experimentRevision": "v3-exp-1",
+      "spec": {
+        "experimentVersion": 1,
+        "app": "app.json",
+        "card": "flex",
+        "scrollRoot": "inner",
+        "section": false,
+        "containment": "none",
+        "renderer": "full",
+        "debugHooks": false
+      },
+      "strategy": "full",
+      "rows": 200,
+      "files": [
+        {
+          "name": "index.html",
+          "bytes": 51316,
+          "gzipBytes": 4006,
+          "sha256": "0c0ce401b03b155655ed01c07043eae90f5fd03c12ddba7dd26ee2747f8ec3b1"
+        },
+        {
+          "name": "app.css",
+          "bytes": 1220,
+          "gzipBytes": 587,
+          "sha256": "1fc62dd185aa7638ca7778a91d05d06b8dd963ded7926d54308cedda4c1f09a3"
+        },
+        {
+          "name": "app.js",
+          "bytes": 1678,
+          "gzipBytes": 833,
+          "sha256": "aab5536135b4b87ea6cda6c5d578bc9db9b2e0ad5ae06a39dc64d184b8c397b4"
+        }
+      ]
+    },
+    "L-flex-in-ns-1000": {
+      "arm": {
+        "arm": "L-flex-in-ns-1000",
+        "fixture": "1000",
+        "renderer": "full",
+        "features": "all",
+        "card": "flex",
+        "scrollRoot": "inner",
+        "section": false,
+        "containment": "none"
+      },
+      "experimentRevision": "v3-exp-1",
+      "spec": {
+        "experimentVersion": 1,
+        "app": "app.json",
+        "card": "flex",
+        "scrollRoot": "inner",
+        "section": false,
+        "containment": "none",
+        "renderer": "full",
+        "debugHooks": false
+      },
+      "strategy": "full",
+      "rows": 1000,
+      "files": [
+        {
+          "name": "index.html",
+          "bytes": 253110,
+          "gzipBytes": 16239,
+          "sha256": "e6347eeb1313903d86c90a6780db94c2e40dae208a3e908f071cae6121a79ffd"
+        },
+        {
+          "name": "app.css",
+          "bytes": 1220,
+          "gzipBytes": 587,
+          "sha256": "1fc62dd185aa7638ca7778a91d05d06b8dd963ded7926d54308cedda4c1f09a3"
+        },
+        {
+          "name": "app.js",
+          "bytes": 1679,
+          "gzipBytes": 834,
+          "sha256": "9b6ee07a87468615d63e0586fe9c8837d432f666c461ce73629b2a866bca0f27"
+        }
+      ]
+    },
+    "L-flex-in-ns-5000": {
+      "arm": {
+        "arm": "L-flex-in-ns-5000",
+        "fixture": "5000",
+        "renderer": "full",
+        "features": "all",
+        "card": "flex",
+        "scrollRoot": "inner",
+        "section": false,
+        "containment": "none"
+      },
+      "experimentRevision": "v3-exp-1",
+      "spec": {
+        "experimentVersion": 1,
+        "app": "app.json",
+        "card": "flex",
+        "scrollRoot": "inner",
+        "section": false,
+        "containment": "none",
+        "renderer": "full",
+        "debugHooks": false
+      },
+      "strategy": "full",
+      "rows": 5000,
+      "files": [
+        {
+          "name": "index.html",
+          "bytes": 1279529,
+          "gzipBytes": 76460,
+          "sha256": "ae32254b4cdf7875ca25c07fd0dfaf81647299a2248b00253c012c4c6f7c0a66"
+        },
+        {
+          "name": "app.css",
+          "bytes": 1220,
+          "gzipBytes": 587,
+          "sha256": "1fc62dd185aa7638ca7778a91d05d06b8dd963ded7926d54308cedda4c1f09a3"
+        },
+        {
+          "name": "app.js",
+          "bytes": 1679,
+          "gzipBytes": 834,
+          "sha256": "0e8dd3bffb8babbcfc355165c072c4274da5419796b327a550bf3ccacb4cce55"
+        }
+      ]
+    },
+    "L-flex-doc-ns-0": {
+      "arm": {
+        "arm": "L-flex-doc-ns-0",
+        "fixture": "0",
+        "renderer": "full",
+        "features": "all",
+        "card": "flex",
+        "scrollRoot": "document",
+        "section": false,
+        "containment": "none"
+      },
+      "experimentRevision": "v3-exp-1",
+      "spec": {
+        "experimentVersion": 1,
+        "app": "app.json",
+        "card": "flex",
+        "scrollRoot": "document",
+        "section": false,
+        "containment": "none",
+        "renderer": "full",
+        "debugHooks": false
+      },
+      "strategy": "full",
+      "rows": 0,
+      "files": [
+        {
+          "name": "index.html",
+          "bytes": 1418,
+          "gzipBytes": 498,
+          "sha256": "4dd5d8983e04cd7f812c9f005addf97d80c082be9a2563e89b27782bbe8bf5d7"
+        },
+        {
+          "name": "app.css",
+          "bytes": 1208,
+          "gzipBytes": 581,
+          "sha256": "11a7e66208ac1f1780d7af0e62b69afcb3f69dd80dcc249e389491b596e48455"
+        },
+        {
+          "name": "app.js",
+          "bytes": 1676,
+          "gzipBytes": 830,
+          "sha256": "6d86b9bfa70b9e2e80fe2d10681491af448362459209e9ecd2550e492c03f487"
+        }
+      ]
+    },
+    "L-flex-doc-ns-20": {
+      "arm": {
+        "arm": "L-flex-doc-ns-20",
+        "fixture": "20",
+        "renderer": "full",
+        "features": "all",
+        "card": "flex",
+        "scrollRoot": "document",
+        "section": false,
+        "containment": "none"
+      },
+      "experimentRevision": "v3-exp-1",
+      "spec": {
+        "experimentVersion": 1,
+        "app": "app.json",
+        "card": "flex",
+        "scrollRoot": "document",
+        "section": false,
+        "containment": "none",
+        "renderer": "full",
+        "debugHooks": false
+      },
+      "strategy": "full",
+      "rows": 20,
+      "files": [
+        {
+          "name": "index.html",
+          "bytes": 6307,
+          "gzipBytes": 1057,
+          "sha256": "d0df18edfa46b0a51ccea61b6bf318b3d69d95f44354db9e6110300c49286ba8"
+        },
+        {
+          "name": "app.css",
+          "bytes": 1208,
+          "gzipBytes": 581,
+          "sha256": "11a7e66208ac1f1780d7af0e62b69afcb3f69dd80dcc249e389491b596e48455"
+        },
+        {
+          "name": "app.js",
+          "bytes": 1677,
+          "gzipBytes": 833,
+          "sha256": "f55ebdd35be97b0566a35f7b01e0c1884f8ad872e697453823c1a6e68773c290"
+        }
+      ]
+    },
+    "L-flex-doc-ns-200": {
+      "arm": {
+        "arm": "L-flex-doc-ns-200",
+        "fixture": "200",
+        "renderer": "full",
+        "features": "all",
+        "card": "flex",
+        "scrollRoot": "document",
+        "section": false,
+        "containment": "none"
+      },
+      "experimentRevision": "v3-exp-1",
+      "spec": {
+        "experimentVersion": 1,
+        "app": "app.json",
+        "card": "flex",
+        "scrollRoot": "document",
+        "section": false,
+        "containment": "none",
+        "renderer": "full",
+        "debugHooks": false
+      },
+      "strategy": "full",
+      "rows": 200,
+      "files": [
+        {
+          "name": "index.html",
+          "bytes": 51316,
+          "gzipBytes": 4006,
+          "sha256": "0c0ce401b03b155655ed01c07043eae90f5fd03c12ddba7dd26ee2747f8ec3b1"
+        },
+        {
+          "name": "app.css",
+          "bytes": 1208,
+          "gzipBytes": 581,
+          "sha256": "11a7e66208ac1f1780d7af0e62b69afcb3f69dd80dcc249e389491b596e48455"
+        },
+        {
+          "name": "app.js",
+          "bytes": 1678,
+          "gzipBytes": 833,
+          "sha256": "aab5536135b4b87ea6cda6c5d578bc9db9b2e0ad5ae06a39dc64d184b8c397b4"
+        }
+      ]
+    },
+    "L-flex-doc-ns-1000": {
+      "arm": {
+        "arm": "L-flex-doc-ns-1000",
+        "fixture": "1000",
+        "renderer": "full",
+        "features": "all",
+        "card": "flex",
+        "scrollRoot": "document",
+        "section": false,
+        "containment": "none"
+      },
+      "experimentRevision": "v3-exp-1",
+      "spec": {
+        "experimentVersion": 1,
+        "app": "app.json",
+        "card": "flex",
+        "scrollRoot": "document",
+        "section": false,
+        "containment": "none",
+        "renderer": "full",
+        "debugHooks": false
+      },
+      "strategy": "full",
+      "rows": 1000,
+      "files": [
+        {
+          "name": "index.html",
+          "bytes": 253110,
+          "gzipBytes": 16239,
+          "sha256": "e6347eeb1313903d86c90a6780db94c2e40dae208a3e908f071cae6121a79ffd"
+        },
+        {
+          "name": "app.css",
+          "bytes": 1208,
+          "gzipBytes": 581,
+          "sha256": "11a7e66208ac1f1780d7af0e62b69afcb3f69dd80dcc249e389491b596e48455"
+        },
+        {
+          "name": "app.js",
+          "bytes": 1679,
+          "gzipBytes": 834,
+          "sha256": "9b6ee07a87468615d63e0586fe9c8837d432f666c461ce73629b2a866bca0f27"
+        }
+      ]
+    },
+    "L-flex-doc-ns-5000": {
+      "arm": {
+        "arm": "L-flex-doc-ns-5000",
+        "fixture": "5000",
+        "renderer": "full",
+        "features": "all",
+        "card": "flex",
+        "scrollRoot": "document",
+        "section": false,
+        "containment": "none"
+      },
+      "experimentRevision": "v3-exp-1",
+      "spec": {
+        "experimentVersion": 1,
+        "app": "app.json",
+        "card": "flex",
+        "scrollRoot": "document",
+        "section": false,
+        "containment": "none",
+        "renderer": "full",
+        "debugHooks": false
+      },
+      "strategy": "full",
+      "rows": 5000,
+      "files": [
+        {
+          "name": "index.html",
+          "bytes": 1279529,
+          "gzipBytes": 76460,
+          "sha256": "ae32254b4cdf7875ca25c07fd0dfaf81647299a2248b00253c012c4c6f7c0a66"
+        },
+        {
+          "name": "app.css",
+          "bytes": 1208,
+          "gzipBytes": 581,
+          "sha256": "11a7e66208ac1f1780d7af0e62b69afcb3f69dd80dcc249e389491b596e48455"
+        },
+        {
+          "name": "app.js",
+          "bytes": 1679,
+          "gzipBytes": 834,
+          "sha256": "0e8dd3bffb8babbcfc355165c072c4274da5419796b327a550bf3ccacb4cce55"
+        }
+      ]
+    },
+    "L-grid-doc-cc-0": {
+      "arm": {
+        "arm": "L-grid-doc-cc-0",
+        "fixture": "0",
+        "renderer": "full",
+        "features": "all",
+        "card": "grid",
+        "scrollRoot": "document",
+        "section": true,
+        "containment": "content"
+      },
+      "experimentRevision": "v3-exp-1",
+      "spec": {
+        "experimentVersion": 1,
+        "app": "app.json",
+        "card": "grid",
+        "scrollRoot": "document",
+        "section": true,
+        "containment": "content",
+        "renderer": "full",
+        "debugHooks": false
+      },
+      "strategy": "full",
+      "rows": 0,
+      "files": [
+        {
+          "name": "index.html",
+          "bytes": 1447,
+          "gzipBytes": 514,
+          "sha256": "248c8f15e8690cd520a9d301941640046d8671d660e6a90d0683daebefc047b3"
+        },
+        {
+          "name": "app.css",
+          "bytes": 1039,
+          "gzipBytes": 512,
+          "sha256": "0558db016976e1d645568c4e4c15397053e99e141ad1f0eae19a25b67702ae72"
+        },
+        {
+          "name": "app.js",
+          "bytes": 1676,
+          "gzipBytes": 830,
+          "sha256": "6d86b9bfa70b9e2e80fe2d10681491af448362459209e9ecd2550e492c03f487"
+        }
+      ]
+    },
+    "L-grid-doc-cc-20": {
+      "arm": {
+        "arm": "L-grid-doc-cc-20",
+        "fixture": "20",
+        "renderer": "full",
+        "features": "all",
+        "card": "grid",
+        "scrollRoot": "document",
+        "section": true,
+        "containment": "content"
+      },
+      "experimentRevision": "v3-exp-1",
+      "spec": {
+        "experimentVersion": 1,
+        "app": "app.json",
+        "card": "grid",
+        "scrollRoot": "document",
+        "section": true,
+        "containment": "content",
+        "renderer": "full",
+        "debugHooks": false
+      },
+      "strategy": "full",
+      "rows": 20,
+      "files": [
+        {
+          "name": "index.html",
+          "bytes": 6136,
+          "gzipBytes": 1051,
+          "sha256": "566594b2f7c593937c8f677c0304b8dd3f64ad012692c538c2df79d735638ce8"
+        },
+        {
+          "name": "app.css",
+          "bytes": 1039,
+          "gzipBytes": 512,
+          "sha256": "0558db016976e1d645568c4e4c15397053e99e141ad1f0eae19a25b67702ae72"
+        },
+        {
+          "name": "app.js",
+          "bytes": 1677,
+          "gzipBytes": 833,
+          "sha256": "f55ebdd35be97b0566a35f7b01e0c1884f8ad872e697453823c1a6e68773c290"
+        }
+      ]
+    },
+    "L-grid-doc-cc-200": {
+      "arm": {
+        "arm": "L-grid-doc-cc-200",
+        "fixture": "200",
+        "renderer": "full",
+        "features": "all",
+        "card": "grid",
+        "scrollRoot": "document",
+        "section": true,
+        "containment": "content"
+      },
+      "experimentRevision": "v3-exp-1",
+      "spec": {
+        "experimentVersion": 1,
+        "app": "app.json",
+        "card": "grid",
+        "scrollRoot": "document",
+        "section": true,
+        "containment": "content",
+        "renderer": "full",
+        "debugHooks": false
+      },
+      "strategy": "full",
+      "rows": 200,
+      "files": [
+        {
+          "name": "index.html",
+          "bytes": 49345,
+          "gzipBytes": 3981,
+          "sha256": "0d73947176823600b0d65df0b4796dc4d51049c06e2479e1dae3362f40aa063d"
+        },
+        {
+          "name": "app.css",
+          "bytes": 1039,
+          "gzipBytes": 512,
+          "sha256": "0558db016976e1d645568c4e4c15397053e99e141ad1f0eae19a25b67702ae72"
+        },
+        {
+          "name": "app.js",
+          "bytes": 1678,
+          "gzipBytes": 833,
+          "sha256": "aab5536135b4b87ea6cda6c5d578bc9db9b2e0ad5ae06a39dc64d184b8c397b4"
+        }
+      ]
+    },
+    "L-grid-doc-cc-1000": {
+      "arm": {
+        "arm": "L-grid-doc-cc-1000",
+        "fixture": "1000",
+        "renderer": "full",
+        "features": "all",
+        "card": "grid",
+        "scrollRoot": "document",
+        "section": true,
+        "containment": "content"
+      },
+      "experimentRevision": "v3-exp-1",
+      "spec": {
+        "experimentVersion": 1,
+        "app": "app.json",
+        "card": "grid",
+        "scrollRoot": "document",
+        "section": true,
+        "containment": "content",
+        "renderer": "full",
+        "debugHooks": false
+      },
+      "strategy": "full",
+      "rows": 1000,
+      "files": [
+        {
+          "name": "index.html",
+          "bytes": 243139,
+          "gzipBytes": 16243,
+          "sha256": "94f962aa5670acad09310dc0b66ba5e27df8878b6a7bb4a6806d893dab6c7202"
+        },
+        {
+          "name": "app.css",
+          "bytes": 1039,
+          "gzipBytes": 512,
+          "sha256": "0558db016976e1d645568c4e4c15397053e99e141ad1f0eae19a25b67702ae72"
+        },
+        {
+          "name": "app.js",
+          "bytes": 1679,
+          "gzipBytes": 834,
+          "sha256": "9b6ee07a87468615d63e0586fe9c8837d432f666c461ce73629b2a866bca0f27"
+        }
+      ]
+    },
+    "L-grid-doc-cc-5000": {
+      "arm": {
+        "arm": "L-grid-doc-cc-5000",
+        "fixture": "5000",
+        "renderer": "full",
+        "features": "all",
+        "card": "grid",
+        "scrollRoot": "document",
+        "section": true,
+        "containment": "content"
+      },
+      "experimentRevision": "v3-exp-1",
+      "spec": {
+        "experimentVersion": 1,
+        "app": "app.json",
+        "card": "grid",
+        "scrollRoot": "document",
+        "section": true,
+        "containment": "content",
+        "renderer": "full",
+        "debugHooks": false
+      },
+      "strategy": "full",
+      "rows": 5000,
+      "files": [
+        {
+          "name": "index.html",
+          "bytes": 1229558,
+          "gzipBytes": 76742,
+          "sha256": "d98341c739d3006dec5eded732e261cf033278d32bcb1ae400ea589e8d4bc911"
+        },
+        {
+          "name": "app.css",
+          "bytes": 1039,
+          "gzipBytes": 512,
+          "sha256": "0558db016976e1d645568c4e4c15397053e99e141ad1f0eae19a25b67702ae72"
+        },
+        {
+          "name": "app.js",
+          "bytes": 1679,
+          "gzipBytes": 834,
+          "sha256": "0e8dd3bffb8babbcfc355165c072c4274da5419796b327a550bf3ccacb4cce55"
+        }
+      ]
+    },
+    "L-flex-doc-cc-0": {
+      "arm": {
+        "arm": "L-flex-doc-cc-0",
+        "fixture": "0",
+        "renderer": "full",
+        "features": "all",
+        "card": "flex",
+        "scrollRoot": "document",
+        "section": true,
+        "containment": "content"
+      },
+      "experimentRevision": "v3-exp-1",
+      "spec": {
+        "experimentVersion": 1,
+        "app": "app.json",
+        "card": "flex",
+        "scrollRoot": "document",
+        "section": true,
+        "containment": "content",
+        "renderer": "full",
+        "debugHooks": false
+      },
+      "strategy": "full",
+      "rows": 0,
+      "files": [
+        {
+          "name": "index.html",
+          "bytes": 1447,
+          "gzipBytes": 514,
+          "sha256": "248c8f15e8690cd520a9d301941640046d8671d660e6a90d0683daebefc047b3"
+        },
+        {
+          "name": "app.css",
+          "bytes": 1228,
+          "gzipBytes": 589,
+          "sha256": "e77a2224a10c9f239ac31b7ae7a55ab7980e2d680422b7a7d377f2d2109aa3df"
+        },
+        {
+          "name": "app.js",
+          "bytes": 1676,
+          "gzipBytes": 830,
+          "sha256": "6d86b9bfa70b9e2e80fe2d10681491af448362459209e9ecd2550e492c03f487"
+        }
+      ]
+    },
+    "L-flex-doc-cc-20": {
+      "arm": {
+        "arm": "L-flex-doc-cc-20",
+        "fixture": "20",
+        "renderer": "full",
+        "features": "all",
+        "card": "flex",
+        "scrollRoot": "document",
+        "section": true,
+        "containment": "content"
+      },
+      "experimentRevision": "v3-exp-1",
+      "spec": {
+        "experimentVersion": 1,
+        "app": "app.json",
+        "card": "flex",
+        "scrollRoot": "document",
+        "section": true,
+        "containment": "content",
+        "renderer": "full",
+        "debugHooks": false
+      },
+      "strategy": "full",
+      "rows": 20,
+      "files": [
+        {
+          "name": "index.html",
+          "bytes": 6336,
+          "gzipBytes": 1074,
+          "sha256": "bb9b342d6455b24ce2db4214e67a43cd0e5851cc0dd1773cd36b75ecbdaab512"
+        },
+        {
+          "name": "app.css",
+          "bytes": 1228,
+          "gzipBytes": 589,
+          "sha256": "e77a2224a10c9f239ac31b7ae7a55ab7980e2d680422b7a7d377f2d2109aa3df"
+        },
+        {
+          "name": "app.js",
+          "bytes": 1677,
+          "gzipBytes": 833,
+          "sha256": "f55ebdd35be97b0566a35f7b01e0c1884f8ad872e697453823c1a6e68773c290"
+        }
+      ]
+    },
+    "L-flex-doc-cc-200": {
+      "arm": {
+        "arm": "L-flex-doc-cc-200",
+        "fixture": "200",
+        "renderer": "full",
+        "features": "all",
+        "card": "flex",
+        "scrollRoot": "document",
+        "section": true,
+        "containment": "content"
+      },
+      "experimentRevision": "v3-exp-1",
+      "spec": {
+        "experimentVersion": 1,
+        "app": "app.json",
+        "card": "flex",
+        "scrollRoot": "document",
+        "section": true,
+        "containment": "content",
+        "renderer": "full",
+        "debugHooks": false
+      },
+      "strategy": "full",
+      "rows": 200,
+      "files": [
+        {
+          "name": "index.html",
+          "bytes": 51345,
+          "gzipBytes": 4025,
+          "sha256": "ae0a88745cfd148c187c70b5b35ef7bc4349ee2e551cd5016b614d280005538b"
+        },
+        {
+          "name": "app.css",
+          "bytes": 1228,
+          "gzipBytes": 589,
+          "sha256": "e77a2224a10c9f239ac31b7ae7a55ab7980e2d680422b7a7d377f2d2109aa3df"
+        },
+        {
+          "name": "app.js",
+          "bytes": 1678,
+          "gzipBytes": 833,
+          "sha256": "aab5536135b4b87ea6cda6c5d578bc9db9b2e0ad5ae06a39dc64d184b8c397b4"
+        }
+      ]
+    },
+    "L-flex-doc-cc-1000": {
+      "arm": {
+        "arm": "L-flex-doc-cc-1000",
+        "fixture": "1000",
+        "renderer": "full",
+        "features": "all",
+        "card": "flex",
+        "scrollRoot": "document",
+        "section": true,
+        "containment": "content"
+      },
+      "experimentRevision": "v3-exp-1",
+      "spec": {
+        "experimentVersion": 1,
+        "app": "app.json",
+        "card": "flex",
+        "scrollRoot": "document",
+        "section": true,
+        "containment": "content",
+        "renderer": "full",
+        "debugHooks": false
+      },
+      "strategy": "full",
+      "rows": 1000,
+      "files": [
+        {
+          "name": "index.html",
+          "bytes": 253139,
+          "gzipBytes": 16264,
+          "sha256": "3c2006a3b7fe557de5094176b2ccb99f3d7172ecece07d81f7bb7892b70e4ce8"
+        },
+        {
+          "name": "app.css",
+          "bytes": 1228,
+          "gzipBytes": 589,
+          "sha256": "e77a2224a10c9f239ac31b7ae7a55ab7980e2d680422b7a7d377f2d2109aa3df"
+        },
+        {
+          "name": "app.js",
+          "bytes": 1679,
+          "gzipBytes": 834,
+          "sha256": "9b6ee07a87468615d63e0586fe9c8837d432f666c461ce73629b2a866bca0f27"
+        }
+      ]
+    },
+    "L-flex-doc-cc-5000": {
+      "arm": {
+        "arm": "L-flex-doc-cc-5000",
+        "fixture": "5000",
+        "renderer": "full",
+        "features": "all",
+        "card": "flex",
+        "scrollRoot": "document",
+        "section": true,
+        "containment": "content"
+      },
+      "experimentRevision": "v3-exp-1",
+      "spec": {
+        "experimentVersion": 1,
+        "app": "app.json",
+        "card": "flex",
+        "scrollRoot": "document",
+        "section": true,
+        "containment": "content",
+        "renderer": "full",
+        "debugHooks": false
+      },
+      "strategy": "full",
+      "rows": 5000,
+      "files": [
+        {
+          "name": "index.html",
+          "bytes": 1279558,
+          "gzipBytes": 76486,
+          "sha256": "a3c3ddfad4f66e16204e1bcf14358fe20826b23701267ef8cc5700caeab8cbe2"
+        },
+        {
+          "name": "app.css",
+          "bytes": 1228,
+          "gzipBytes": 589,
+          "sha256": "e77a2224a10c9f239ac31b7ae7a55ab7980e2d680422b7a7d377f2d2109aa3df"
+        },
+        {
+          "name": "app.js",
+          "bytes": 1679,
+          "gzipBytes": 834,
+          "sha256": "0e8dd3bffb8babbcfc355165c072c4274da5419796b327a550bf3ccacb4cce55"
+        }
+      ]
+    },
+    "L-grid-in-long2000": {
+      "arm": {
+        "arm": "L-grid-in-long2000",
+        "fixture": "holdout-2000-long",
+        "renderer": "full",
+        "features": "all",
+        "card": "grid",
+        "scrollRoot": "inner",
+        "section": true,
+        "containment": "none"
+      },
+      "experimentRevision": "v3-exp-1",
+      "spec": {
+        "experimentVersion": 1,
+        "app": "app.json",
+        "card": "grid",
+        "scrollRoot": "inner",
+        "section": true,
+        "containment": "none",
+        "renderer": "full",
+        "debugHooks": false
+      },
+      "strategy": "full",
+      "rows": 2000,
+      "files": [
+        {
+          "name": "index.html",
+          "bytes": 784694,
+          "gzipBytes": 32820,
+          "sha256": "a9615597eceb57d4007a0e168b78a3bf5139b7e87c352a51591c2bca0355552e"
+        },
+        {
+          "name": "app.css",
+          "bytes": 1031,
+          "gzipBytes": 508,
+          "sha256": "db04d82b27c150d5f242cd9439748b388705123714d1f67c0e8d6a24b662071e"
+        },
+        {
+          "name": "app.js",
+          "bytes": 1679,
+          "gzipBytes": 834,
+          "sha256": "f11020998f3f13d50846874e19deba2dde8fcbe5cb89445c966eb707015a2baf"
+        }
+      ]
+    },
+    "L-flex-in-long2000": {
+      "arm": {
+        "arm": "L-flex-in-long2000",
+        "fixture": "holdout-2000-long",
+        "renderer": "full",
+        "features": "all",
+        "card": "flex",
+        "scrollRoot": "inner",
+        "section": true,
+        "containment": "none"
+      },
+      "experimentRevision": "v3-exp-1",
+      "spec": {
+        "experimentVersion": 1,
+        "app": "app.json",
+        "card": "flex",
+        "scrollRoot": "inner",
+        "section": true,
+        "containment": "none",
+        "renderer": "full",
+        "debugHooks": false
+      },
+      "strategy": "full",
+      "rows": 2000,
+      "files": [
+        {
+          "name": "index.html",
+          "bytes": 804694,
+          "gzipBytes": 33233,
+          "sha256": "f5801a21656bb03a47cd6ed5091d64abbb18a8739eded7143f34e7e8cca37f9d"
+        },
+        {
+          "name": "app.css",
+          "bytes": 1220,
+          "gzipBytes": 586,
+          "sha256": "cb2dd7cdd41a72a3b59e6b9191306693e62fd8d9511df76c8862c88f48e058f7"
+        },
+        {
+          "name": "app.js",
+          "bytes": 1679,
+          "gzipBytes": 834,
+          "sha256": "f11020998f3f13d50846874e19deba2dde8fcbe5cb89445c966eb707015a2baf"
+        }
+      ]
+    },
+    "L-grid-doc-long2000": {
+      "arm": {
+        "arm": "L-grid-doc-long2000",
+        "fixture": "holdout-2000-long",
+        "renderer": "full",
+        "features": "all",
+        "card": "grid",
+        "scrollRoot": "document",
+        "section": true,
+        "containment": "none"
+      },
+      "experimentRevision": "v3-exp-1",
+      "spec": {
+        "experimentVersion": 1,
+        "app": "app.json",
+        "card": "grid",
+        "scrollRoot": "document",
+        "section": true,
+        "containment": "none",
+        "renderer": "full",
+        "debugHooks": false
+      },
+      "strategy": "full",
+      "rows": 2000,
+      "files": [
+        {
+          "name": "index.html",
+          "bytes": 784694,
+          "gzipBytes": 32820,
+          "sha256": "a9615597eceb57d4007a0e168b78a3bf5139b7e87c352a51591c2bca0355552e"
+        },
+        {
+          "name": "app.css",
+          "bytes": 1019,
+          "gzipBytes": 502,
+          "sha256": "770e0e73406fad8b0f7e083eebf14d378d59ef2069290bfbd3c0c1a89ae2bd44"
+        },
+        {
+          "name": "app.js",
+          "bytes": 1679,
+          "gzipBytes": 834,
+          "sha256": "f11020998f3f13d50846874e19deba2dde8fcbe5cb89445c966eb707015a2baf"
+        }
+      ]
+    },
+    "L-flex-doc-long2000": {
+      "arm": {
+        "arm": "L-flex-doc-long2000",
+        "fixture": "holdout-2000-long",
+        "renderer": "full",
+        "features": "all",
+        "card": "flex",
+        "scrollRoot": "document",
+        "section": true,
+        "containment": "none"
+      },
+      "experimentRevision": "v3-exp-1",
+      "spec": {
+        "experimentVersion": 1,
+        "app": "app.json",
+        "card": "flex",
+        "scrollRoot": "document",
+        "section": true,
+        "containment": "none",
+        "renderer": "full",
+        "debugHooks": false
+      },
+      "strategy": "full",
+      "rows": 2000,
+      "files": [
+        {
+          "name": "index.html",
+          "bytes": 804694,
+          "gzipBytes": 33233,
+          "sha256": "f5801a21656bb03a47cd6ed5091d64abbb18a8739eded7143f34e7e8cca37f9d"
+        },
+        {
+          "name": "app.css",
+          "bytes": 1208,
+          "gzipBytes": 580,
+          "sha256": "9717eca6e667e3395979b053cb60c785fc742293ebd1f65981a6003b50245d9c"
+        },
+        {
+          "name": "app.js",
+          "bytes": 1679,
+          "gzipBytes": 834,
+          "sha256": "f11020998f3f13d50846874e19deba2dde8fcbe5cb89445c966eb707015a2baf"
+        }
+      ]
+    },
+    "L-block-doc-long2000": {
+      "arm": {
+        "arm": "L-block-doc-long2000",
+        "fixture": "holdout-2000-long",
+        "renderer": "full",
+        "features": "all",
+        "card": "block",
+        "scrollRoot": "document",
+        "section": true,
+        "containment": "none"
+      },
+      "experimentRevision": "v3-exp-1",
+      "spec": {
+        "experimentVersion": 1,
+        "app": "app.json",
+        "card": "block",
+        "scrollRoot": "document",
+        "section": true,
+        "containment": "none",
+        "renderer": "full",
+        "debugHooks": false
+      },
+      "strategy": "full",
+      "rows": 2000,
+      "files": [
+        {
+          "name": "index.html",
+          "bytes": 804694,
+          "gzipBytes": 33233,
+          "sha256": "f5801a21656bb03a47cd6ed5091d64abbb18a8739eded7143f34e7e8cca37f9d"
+        },
+        {
+          "name": "app.css",
+          "bytes": 1158,
+          "gzipBytes": 547,
+          "sha256": "d4ac41163a2f395de43c6b0a6f84e4791fdc74fea1a1ddbf5b68eed0b2c92911"
+        },
+        {
+          "name": "app.js",
+          "bytes": 1679,
+          "gzipBytes": 834,
+          "sha256": "f11020998f3f13d50846874e19deba2dde8fcbe5cb89445c966eb707015a2baf"
+        }
+      ]
+    }
+  }
+}

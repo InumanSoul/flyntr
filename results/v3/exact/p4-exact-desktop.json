@@ -1,0 +1,125 @@
+{
+ "note": "Reduced workload, desktop. Exact caaaea2 with a fixed 630 px port (70vh of the 1280x900 viewport). Pedila arms use the same 70vh inner root.",
+ "presentation": {
+  "card": "grid",
+  "scrollRoot": "inner",
+  "section": true,
+  "containment": "none"
+ },
+ "arms": [
+  {
+   "arm": "E0-0",
+   "fixture": "0",
+   "renderer": "exact",
+   "features": "list-search",
+   "exactMode": "full",
+   "scrollRoot": "inner",
+   "portPx": 630
+  },
+  {
+   "arm": "EV-0",
+   "fixture": "0",
+   "renderer": "exact",
+   "features": "list-search",
+   "exactMode": "virtualized",
+   "scrollRoot": "inner",
+   "portPx": 630
+  },
+  {
+   "arm": "A1r-0",
+   "fixture": "0",
+   "renderer": "full",
+   "features": "list-search",
+   "card": "grid",
+   "scrollRoot": "inner",
+   "section": true,
+   "containment": "none"
+  },
+  {
+   "arm": "Vr-0",
+   "fixture": "0",
+   "renderer": "measured",
+   "features": "list-search",
+   "card": "grid",
+   "scrollRoot": "inner",
+   "section": true,
+   "containment": "none"
+  },
+  {
+   "arm": "E0-1000",
+   "fixture": "1000",
+   "renderer": "exact",
+   "features": "list-search",
+   "exactMode": "full",
+   "scrollRoot": "inner",
+   "portPx": 630
+  },
+  {
+   "arm": "EV-1000",
+   "fixture": "1000",
+   "renderer": "exact",
+   "features": "list-search",
+   "exactMode": "virtualized",
+   "scrollRoot": "inner",
+   "portPx": 630
+  },
+  {
+   "arm": "A1r-1000",
+   "fixture": "1000",
+   "renderer": "full",
+   "features": "list-search",
+   "card": "grid",
+   "scrollRoot": "inner",
+   "section": true,
+   "containment": "none"
+  },
+  {
+   "arm": "Vr-1000",
+   "fixture": "1000",
+   "renderer": "measured",
+   "features": "list-search",
+   "card": "grid",
+   "scrollRoot": "inner",
+   "section": true,
+   "containment": "none"
+  },
+  {
+   "arm": "E0-5000",
+   "fixture": "5000",
+   "renderer": "exact",
+   "features": "list-search",
+   "exactMode": "full",
+   "scrollRoot": "inner",
+   "portPx": 630
+  },
+  {
+   "arm": "EV-5000",
+   "fixture": "5000",
+   "renderer": "exact",
+   "features": "list-search",
+   "exactMode": "virtualized",
+   "scrollRoot": "inner",
+   "portPx": 630
+  },
+  {
+   "arm": "A1r-5000",
+   "fixture": "5000",
+   "renderer": "full",
+   "features": "list-search",
+   "card": "grid",
+   "scrollRoot": "inner",
+   "section": true,
+   "containment": "none"
+  },
+  {
+   "arm": "Vr-5000",
+   "fixture": "5000",
+   "renderer": "measured",
+   "features": "list-search",
+   "card": "grid",
+   "scrollRoot": "inner",
+   "section": true,
+   "containment": "none"
+  }
+ ]
+}
