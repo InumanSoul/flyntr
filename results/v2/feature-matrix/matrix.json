@@ -1,0 +1,2222 @@
+[
+  {
+    "products": 3,
+    "combo": 0,
+    "features": {
+      "search": false,
+      "categories": false,
+      "cart": false,
+      "availability": false
+    },
+    "slots": [],
+    "events": 0,
+    "listeners": 0,
+    "fragments": [],
+    "styles": [
+      "base"
+    ],
+    "outputs": [
+      "index.html",
+      "app.css"
+    ],
+    "elements": 20,
+    "jsGzipPinned": 0,
+    "totalGzipPinned": 668,
+    "removed": 35,
+    "files": {
+      "index.html": {
+        "compiler": {
+          "raw": 498,
+          "gzip9": 325
+        },
+        "expander": {
+          "raw": 498,
+          "gzip9": 325
+        },
+        "identical": true
+      },
+      "app.css": {
+        "compiler": {
+          "raw": 556,
+          "gzip9": 345
+        },
+        "expander": {
+          "raw": 556,
+          "gzip9": 345
+        },
+        "identical": true
+      },
+      "app.js": {
+        "compiler": null,
+        "expander": null,
+        "identical": true
+      }
+    },
+    "expanderByteIdentical": true
+  },
+  {
+    "products": 3,
+    "combo": 1,
+    "features": {
+      "search": true,
+      "categories": false,
+      "cart": false,
+      "availability": false
+    },
+    "slots": [
+      "query"
+    ],
+    "events": 1,
+    "listeners": 1,
+    "fragments": [
+      "normalize",
+      "filterByName"
+    ],
+    "styles": [
+      "base",
+      "search"
+    ],
+    "outputs": [
+      "index.html",
+      "app.css",
+      "app.js"
+    ],
+    "elements": 24,
+    "jsGzipPinned": 359,
+    "totalGzipPinned": 1152,
+    "removed": 26,
+    "files": {
+      "index.html": {
+        "compiler": {
+          "raw": 639,
+          "gzip9": 404
+        },
+        "expander": {
+          "raw": 639,
+          "gzip9": 404
+        },
+        "identical": true
+      },
+      "app.css": {
+        "compiler": {
+          "raw": 677,
+          "gzip9": 395
+        },
+        "expander": {
+          "raw": 677,
+          "gzip9": 395
+        },
+        "identical": true
+      },
+      "app.js": {
+        "compiler": {
+          "raw": 577,
+          "gzip9": 358
+        },
+        "expander": {
+          "raw": 577,
+          "gzip9": 358
+        },
+        "identical": true
+      }
+    },
+    "expanderByteIdentical": true
+  },
+  {
+    "products": 3,
+    "combo": 2,
+    "features": {
+      "search": false,
+      "categories": true,
+      "cart": false,
+      "availability": false
+    },
+    "slots": [
+      "group"
+    ],
+    "events": 1,
+    "listeners": 1,
+    "fragments": [
+      "filterByGroup"
+    ],
+    "styles": [
+      "base",
+      "categories"
+    ],
+    "outputs": [
+      "index.html",
+      "app.css",
+      "app.js"
+    ],
+    "elements": 27,
+    "jsGzipPinned": 276,
+    "totalGzipPinned": 1124,
+    "removed": 26,
+    "files": {
+      "index.html": {
+        "compiler": {
+          "raw": 804,
+          "gzip9": 455
+        },
+        "expander": {
+          "raw": 804,
+          "gzip9": 455
+        },
+        "identical": true
+      },
+      "app.css": {
+        "compiler": {
+          "raw": 678,
+          "gzip9": 395
+        },
+        "expander": {
+          "raw": 678,
+          "gzip9": 395
+        },
+        "identical": true
+      },
+      "app.js": {
+        "compiler": {
+          "raw": 457,
+          "gzip9": 275
+        },
+        "expander": {
+          "raw": 457,
+          "gzip9": 275
+        },
+        "identical": true
+      }
+    },
+    "expanderByteIdentical": true
+  },
+  {
+    "products": 3,
+    "combo": 3,
+    "features": {
+      "search": true,
+      "categories": true,
+      "cart": false,
+      "availability": false
+    },
+    "slots": [
+      "query",
+      "group"
+    ],
+    "events": 2,
+    "listeners": 2,
+    "fragments": [
+      "normalize",
+      "filterByName",
+      "filterByGroup"
+    ],
+    "styles": [
+      "base",
+      "search",
+      "categories"
+    ],
+    "outputs": [
+      "index.html",
+      "app.css",
+      "app.js"
+    ],
+    "elements": 29,
+    "jsGzipPinned": 410,
+    "totalGzipPinned": 1286,
+    "removed": 20,
+    "files": {
+      "index.html": {
+        "compiler": {
+          "raw": 855,
+          "gzip9": 477
+        },
+        "expander": {
+          "raw": 855,
+          "gzip9": 477
+        },
+        "identical": true
+      },
+      "app.css": {
+        "compiler": {
+          "raw": 684,
+          "gzip9": 399
+        },
+        "expander": {
+          "raw": 684,
+          "gzip9": 399
+        },
+        "identical": true
+      },
+      "app.js": {
+        "compiler": {
+          "raw": 705,
+          "gzip9": 409
+        },
+        "expander": {
+          "raw": 705,
+          "gzip9": 409
+        },
+        "identical": true
+      }
+    },
+    "expanderByteIdentical": true
+  },
+  {
+    "products": 3,
+    "combo": 4,
+    "features": {
+      "search": false,
+      "categories": false,
+      "cart": true,
+      "availability": false
+    },
+    "slots": [
+      "qty",
+      "count",
+      "total"
+    ],
+    "events": 1,
+    "listeners": 1,
+    "fragments": [
+      "adjust",
+      "formatMoney"
+    ],
+    "styles": [
+      "base",
+      "cart"
+    ],
+    "outputs": [
+      "index.html",
+      "app.css",
+      "app.js"
+    ],
+    "elements": 28,
+    "jsGzipPinned": 583,
+    "totalGzipPinned": 1530,
+    "removed": 24,
+    "files": {
+      "index.html": {
+        "compiler": {
+          "raw": 948,
+          "gzip9": 476
+        },
+        "expander": {
+          "raw": 948,
+          "gzip9": 476
+        },
+        "identical": true
+      },
+      "app.css": {
+        "compiler": {
+          "raw": 903,
+          "gzip9": 469
+        },
+        "expander": {
+          "raw": 903,
+          "gzip9": 469
+        },
+        "identical": true
+      },
+      "app.js": {
+        "compiler": {
+          "raw": 1082,
+          "gzip9": 580
+        },
+        "expander": {
+          "raw": 1082,
+          "gzip9": 580
+        },
+        "identical": true
+      }
+    },
+    "expanderByteIdentical": true
+  },
+  {
+    "products": 3,
+    "combo": 5,
+    "features": {
+      "search": true,
+      "categories": false,
+      "cart": true,
+      "availability": false
+    },
+    "slots": [
+      "query",
+      "qty",
+      "count",
+      "total"
+    ],
+    "events": 2,
+    "listeners": 2,
+    "fragments": [
+      "normalize",
+      "filterByName",
+      "adjust",
+      "formatMoney"
+    ],
+    "styles": [
+      "base",
+      "search",
+      "cart"
+    ],
+    "outputs": [
+      "index.html",
+      "app.css",
+      "app.js"
+    ],
+    "elements": 31,
+    "jsGzipPinned": 784,
+    "totalGzipPinned": 1811,
+    "removed": 17,
+    "files": {
+      "index.html": {
+        "compiler": {
+          "raw": 1053,
+          "gzip9": 522
+        },
+        "expander": {
+          "raw": 1053,
+          "gzip9": 522
+        },
+        "identical": true
+      },
+      "app.css": {
+        "compiler": {
+          "raw": 1024,
+          "gzip9": 503
+        },
+        "expander": {
+          "raw": 1024,
+          "gzip9": 503
+        },
+        "identical": true
+      },
+      "app.js": {
+        "compiler": {
+          "raw": 1548,
+          "gzip9": 782
+        },
+        "expander": {
+          "raw": 1548,
+          "gzip9": 782
+        },
+        "identical": true
+      }
+    },
+    "expanderByteIdentical": true
+  },
+  {
+    "products": 3,
+    "combo": 6,
+    "features": {
+      "search": false,
+      "categories": true,
+      "cart": true,
+      "availability": false
+    },
+    "slots": [
+      "group",
+      "qty",
+      "count",
+      "total"
+    ],
+    "events": 2,
+    "listeners": 2,
+    "fragments": [
+      "filterByGroup",
+      "adjust",
+      "formatMoney"
+    ],
+    "styles": [
+      "base",
+      "categories",
+      "cart"
+    ],
+    "outputs": [
+      "index.html",
+      "app.css",
+      "app.js"
+    ],
+    "elements": 34,
+    "jsGzipPinned": 718,
+    "totalGzipPinned": 1798,
+    "removed": 17,
+    "files": {
+      "index.html": {
+        "compiler": {
+          "raw": 1218,
+          "gzip9": 574
+        },
+        "expander": {
+          "raw": 1218,
+          "gzip9": 574
+        },
+        "identical": true
+      },
+      "app.css": {
+        "compiler": {
+          "raw": 1025,
+          "gzip9": 503
+        },
+        "expander": {
+          "raw": 1025,
+          "gzip9": 503
+        },
+        "identical": true
+      },
+      "app.js": {
+        "compiler": {
+          "raw": 1428,
+          "gzip9": 712
+        },
+        "expander": {
+          "raw": 1428,
+          "gzip9": 712
+        },
+        "identical": true
+      }
+    },
+    "expanderByteIdentical": true
+  },
+  {
+    "products": 3,
+    "combo": 7,
+    "features": {
+      "search": true,
+      "categories": true,
+      "cart": true,
+      "availability": false
+    },
+    "slots": [
+      "query",
+      "group",
+      "qty",
+      "count",
+      "total"
+    ],
+    "events": 3,
+    "listeners": 3,
+    "fragments": [
+      "normalize",
+      "filterByName",
+      "filterByGroup",
+      "adjust",
+      "formatMoney"
+    ],
+    "styles": [
+      "base",
+      "search",
+      "categories",
+      "cart"
+    ],
+    "outputs": [
+      "index.html",
+      "app.css",
+      "app.js"
+    ],
+    "elements": 36,
+    "jsGzipPinned": 831,
+    "totalGzipPinned": 1936,
+    "removed": 11,
+    "files": {
+      "index.html": {
+        "compiler": {
+          "raw": 1269,
+          "gzip9": 595
+        },
+        "expander": {
+          "raw": 1269,
+          "gzip9": 595
+        },
+        "identical": true
+      },
+      "app.css": {
+        "compiler": {
+          "raw": 1031,
+          "gzip9": 507
+        },
+        "expander": {
+          "raw": 1031,
+          "gzip9": 507
+        },
+        "identical": true
+      },
+      "app.js": {
+        "compiler": {
+          "raw": 1676,
+          "gzip9": 825
+        },
+        "expander": {
+          "raw": 1676,
+          "gzip9": 825
+        },
+        "identical": true
+      }
+    },
+    "expanderByteIdentical": true
+  },
+  {
+    "products": 3,
+    "combo": 8,
+    "features": {
+      "search": false,
+      "categories": false,
+      "cart": false,
+      "availability": true
+    },
+    "slots": [],
+    "events": 0,
+    "listeners": 0,
+    "fragments": [],
+    "styles": [
+      "base"
+    ],
+    "outputs": [
+      "index.html",
+      "app.css"
+    ],
+    "elements": 21,
+    "jsGzipPinned": 0,
+    "totalGzipPinned": 680,
+    "removed": 34,
+    "files": {
+      "index.html": {
+        "compiler": {
+          "raw": 514,
+          "gzip9": 338
+        },
+        "expander": {
+          "raw": 514,
+          "gzip9": 338
+        },
+        "identical": true
+      },
+      "app.css": {
+        "compiler": {
+          "raw": 556,
+          "gzip9": 345
+        },
+        "expander": {
+          "raw": 556,
+          "gzip9": 345
+        },
+        "identical": true
+      },
+      "app.js": {
+        "compiler": null,
+        "expander": null,
+        "identical": true
+      }
+    },
+    "expanderByteIdentical": true
+  },
+  {
+    "products": 3,
+    "combo": 9,
+    "features": {
+      "search": true,
+      "categories": false,
+      "cart": false,
+      "availability": true
+    },
+    "slots": [
+      "query"
+    ],
+    "events": 1,
+    "listeners": 1,
+    "fragments": [
+      "normalize",
+      "filterByName"
+    ],
+    "styles": [
+      "base",
+      "search"
+    ],
+    "outputs": [
+      "index.html",
+      "app.css",
+      "app.js"
+    ],
+    "elements": 25,
+    "jsGzipPinned": 359,
+    "totalGzipPinned": 1164,
+    "removed": 25,
+    "files": {
+      "index.html": {
+        "compiler": {
+          "raw": 655,
+          "gzip9": 413
+        },
+        "expander": {
+          "raw": 655,
+          "gzip9": 413
+        },
+        "identical": true
+      },
+      "app.css": {
+        "compiler": {
+          "raw": 677,
+          "gzip9": 395
+        },
+        "expander": {
+          "raw": 677,
+          "gzip9": 395
+        },
+        "identical": true
+      },
+      "app.js": {
+        "compiler": {
+          "raw": 577,
+          "gzip9": 358
+        },
+        "expander": {
+          "raw": 577,
+          "gzip9": 358
+        },
+        "identical": true
+      }
+    },
+    "expanderByteIdentical": true
+  },
+  {
+    "products": 3,
+    "combo": 10,
+    "features": {
+      "search": false,
+      "categories": true,
+      "cart": false,
+      "availability": true
+    },
+    "slots": [
+      "group"
+    ],
+    "events": 1,
+    "listeners": 1,
+    "fragments": [
+      "filterByGroup"
+    ],
+    "styles": [
+      "base",
+      "categories"
+    ],
+    "outputs": [
+      "index.html",
+      "app.css",
+      "app.js"
+    ],
+    "elements": 28,
+    "jsGzipPinned": 276,
+    "totalGzipPinned": 1137,
+    "removed": 25,
+    "files": {
+      "index.html": {
+        "compiler": {
+          "raw": 820,
+          "gzip9": 469
+        },
+        "expander": {
+          "raw": 820,
+          "gzip9": 469
+        },
+        "identical": true
+      },
+      "app.css": {
+        "compiler": {
+          "raw": 678,
+          "gzip9": 395
+        },
+        "expander": {
+          "raw": 678,
+          "gzip9": 395
+        },
+        "identical": true
+      },
+      "app.js": {
+        "compiler": {
+          "raw": 457,
+          "gzip9": 275
+        },
+        "expander": {
+          "raw": 457,
+          "gzip9": 275
+        },
+        "identical": true
+      }
+    },
+    "expanderByteIdentical": true
+  },
+  {
+    "products": 3,
+    "combo": 11,
+    "features": {
+      "search": true,
+      "categories": true,
+      "cart": false,
+      "availability": true
+    },
+    "slots": [
+      "query",
+      "group"
+    ],
+    "events": 2,
+    "listeners": 2,
+    "fragments": [
+      "normalize",
+      "filterByName",
+      "filterByGroup"
+    ],
+    "styles": [
+      "base",
+      "search",
+      "categories"
+    ],
+    "outputs": [
+      "index.html",
+      "app.css",
+      "app.js"
+    ],
+    "elements": 30,
+    "jsGzipPinned": 410,
+    "totalGzipPinned": 1299,
+    "removed": 19,
+    "files": {
+      "index.html": {
+        "compiler": {
+          "raw": 871,
+          "gzip9": 490
+        },
+        "expander": {
+          "raw": 871,
+          "gzip9": 490
+        },
+        "identical": true
+      },
+      "app.css": {
+        "compiler": {
+          "raw": 684,
+          "gzip9": 399
+        },
+        "expander": {
+          "raw": 684,
+          "gzip9": 399
+        },
+        "identical": true
+      },
+      "app.js": {
+        "compiler": {
+          "raw": 705,
+          "gzip9": 409
+        },
+        "expander": {
+          "raw": 705,
+          "gzip9": 409
+        },
+        "identical": true
+      }
+    },
+    "expanderByteIdentical": true
+  },
+  {
+    "products": 3,
+    "combo": 12,
+    "features": {
+      "search": false,
+      "categories": false,
+      "cart": true,
+      "availability": true
+    },
+    "slots": [
+      "qty",
+      "count",
+      "total"
+    ],
+    "events": 1,
+    "listeners": 1,
+    "fragments": [
+      "adjust",
+      "formatMoney"
+    ],
+    "styles": [
+      "base",
+      "cart"
+    ],
+    "outputs": [
+      "index.html",
+      "app.css",
+      "app.js"
+    ],
+    "elements": 29,
+    "jsGzipPinned": 583,
+    "totalGzipPinned": 1539,
+    "removed": 23,
+    "files": {
+      "index.html": {
+        "compiler": {
+          "raw": 964,
+          "gzip9": 485
+        },
+        "expander": {
+          "raw": 964,
+          "gzip9": 485
+        },
+        "identical": true
+      },
+      "app.css": {
+        "compiler": {
+          "raw": 903,
+          "gzip9": 469
+        },
+        "expander": {
+          "raw": 903,
+          "gzip9": 469
+        },
+        "identical": true
+      },
+      "app.js": {
+        "compiler": {
+          "raw": 1082,
+          "gzip9": 580
+        },
+        "expander": {
+          "raw": 1082,
+          "gzip9": 580
+        },
+        "identical": true
+      }
+    },
+    "expanderByteIdentical": true
+  },
+  {
+    "products": 3,
+    "combo": 13,
+    "features": {
+      "search": true,
+      "categories": false,
+      "cart": true,
+      "availability": true
+    },
+    "slots": [
+      "query",
+      "qty",
+      "count",
+      "total"
+    ],
+    "events": 2,
+    "listeners": 2,
+    "fragments": [
+      "normalize",
+      "filterByName",
+      "adjust",
+      "formatMoney"
+    ],
+    "styles": [
+      "base",
+      "search",
+      "cart"
+    ],
+    "outputs": [
+      "index.html",
+      "app.css",
+      "app.js"
+    ],
+    "elements": 32,
+    "jsGzipPinned": 784,
+    "totalGzipPinned": 1820,
+    "removed": 16,
+    "files": {
+      "index.html": {
+        "compiler": {
+          "raw": 1069,
+          "gzip9": 531
+        },
+        "expander": {
+          "raw": 1069,
+          "gzip9": 531
+        },
+        "identical": true
+      },
+      "app.css": {
+        "compiler": {
+          "raw": 1024,
+          "gzip9": 503
+        },
+        "expander": {
+          "raw": 1024,
+          "gzip9": 503
+        },
+        "identical": true
+      },
+      "app.js": {
+        "compiler": {
+          "raw": 1548,
+          "gzip9": 782
+        },
+        "expander": {
+          "raw": 1548,
+          "gzip9": 782
+        },
+        "identical": true
+      }
+    },
+    "expanderByteIdentical": true
+  },
+  {
+    "products": 3,
+    "combo": 14,
+    "features": {
+      "search": false,
+      "categories": true,
+      "cart": true,
+      "availability": true
+    },
+    "slots": [
+      "group",
+      "qty",
+      "count",
+      "total"
+    ],
+    "events": 2,
+    "listeners": 2,
+    "fragments": [
+      "filterByGroup",
+      "adjust",
+      "formatMoney"
+    ],
+    "styles": [
+      "base",
+      "categories",
+      "cart"
+    ],
+    "outputs": [
+      "index.html",
+      "app.css",
+      "app.js"
+    ],
+    "elements": 35,
+    "jsGzipPinned": 718,
+    "totalGzipPinned": 1806,
+    "removed": 16,
+    "files": {
+      "index.html": {
+        "compiler": {
+          "raw": 1234,
+          "gzip9": 583
+        },
+        "expander": {
+          "raw": 1234,
+          "gzip9": 583
+        },
+        "identical": true
+      },
+      "app.css": {
+        "compiler": {
+          "raw": 1025,
+          "gzip9": 503
+        },
+        "expander": {
+          "raw": 1025,
+          "gzip9": 503
+        },
+        "identical": true
+      },
+      "app.js": {
+        "compiler": {
+          "raw": 1428,
+          "gzip9": 712
+        },
+        "expander": {
+          "raw": 1428,
+          "gzip9": 712
+        },
+        "identical": true
+      }
+    },
+    "expanderByteIdentical": true
+  },
+  {
+    "products": 3,
+    "combo": 15,
+    "features": {
+      "search": true,
+      "categories": true,
+      "cart": true,
+      "availability": true
+    },
+    "slots": [
+      "query",
+      "group",
+      "qty",
+      "count",
+      "total"
+    ],
+    "events": 3,
+    "listeners": 3,
+    "fragments": [
+      "normalize",
+      "filterByName",
+      "filterByGroup",
+      "adjust",
+      "formatMoney"
+    ],
+    "styles": [
+      "base",
+      "search",
+      "categories",
+      "cart"
+    ],
+    "outputs": [
+      "index.html",
+      "app.css",
+      "app.js"
+    ],
+    "elements": 37,
+    "jsGzipPinned": 831,
+    "totalGzipPinned": 1947,
+    "removed": 10,
+    "files": {
+      "index.html": {
+        "compiler": {
+          "raw": 1285,
+          "gzip9": 605
+        },
+        "expander": {
+          "raw": 1285,
+          "gzip9": 605
+        },
+        "identical": true
+      },
+      "app.css": {
+        "compiler": {
+          "raw": 1031,
+          "gzip9": 507
+        },
+        "expander": {
+          "raw": 1031,
+          "gzip9": 507
+        },
+        "identical": true
+      },
+      "app.js": {
+        "compiler": {
+          "raw": 1676,
+          "gzip9": 825
+        },
+        "expander": {
+          "raw": 1676,
+          "gzip9": 825
+        },
+        "identical": true
+      }
+    },
+    "expanderByteIdentical": true
+  },
+  {
+    "products": 200,
+    "combo": 0,
+    "features": {
+      "search": false,
+      "categories": false,
+      "cart": false,
+      "availability": false
+    },
+    "slots": [],
+    "events": 0,
+    "listeners": 0,
+    "fragments": [],
+    "styles": [
+      "base"
+    ],
+    "outputs": [
+      "index.html",
+      "app.css"
+    ],
+    "elements": 611,
+    "jsGzipPinned": 0,
+    "totalGzipPinned": 1755,
+    "removed": 35,
+    "files": {
+      "index.html": {
+        "compiler": {
+          "raw": 10887,
+          "gzip9": 1414
+        },
+        "expander": {
+          "raw": 10887,
+          "gzip9": 1414
+        },
+        "identical": true
+      },
+      "app.css": {
+        "compiler": {
+          "raw": 556,
+          "gzip9": 345
+        },
+        "expander": {
+          "raw": 556,
+          "gzip9": 345
+        },
+        "identical": true
+      },
+      "app.js": {
+        "compiler": null,
+        "expander": null,
+        "identical": true
+      }
+    },
+    "expanderByteIdentical": true
+  },
+  {
+    "products": 200,
+    "combo": 1,
+    "features": {
+      "search": true,
+      "categories": false,
+      "cart": false,
+      "availability": false
+    },
+    "slots": [
+      "query"
+    ],
+    "events": 1,
+    "listeners": 1,
+    "fragments": [
+      "normalize",
+      "filterByName"
+    ],
+    "styles": [
+      "base",
+      "search"
+    ],
+    "outputs": [
+      "index.html",
+      "app.css",
+      "app.js"
+    ],
+    "elements": 615,
+    "jsGzipPinned": 359,
+    "totalGzipPinned": 2263,
+    "removed": 26,
+    "files": {
+      "index.html": {
+        "compiler": {
+          "raw": 11028,
+          "gzip9": 1515
+        },
+        "expander": {
+          "raw": 11028,
+          "gzip9": 1515
+        },
+        "identical": true
+      },
+      "app.css": {
+        "compiler": {
+          "raw": 677,
+          "gzip9": 395
+        },
+        "expander": {
+          "raw": 677,
+          "gzip9": 395
+        },
+        "identical": true
+      },
+      "app.js": {
+        "compiler": {
+          "raw": 577,
+          "gzip9": 358
+        },
+        "expander": {
+          "raw": 577,
+          "gzip9": 358
+        },
+        "identical": true
+      }
+    },
+    "expanderByteIdentical": true
+  },
+  {
+    "products": 200,
+    "combo": 2,
+    "features": {
+      "search": false,
+      "categories": true,
+      "cart": false,
+      "availability": false
+    },
+    "slots": [
+      "group"
+    ],
+    "events": 1,
+    "listeners": 1,
+    "fragments": [
+      "filterByGroup"
+    ],
+    "styles": [
+      "base",
+      "categories"
+    ],
+    "outputs": [
+      "index.html",
+      "app.css",
+      "app.js"
+    ],
+    "elements": 636,
+    "jsGzipPinned": 276,
+    "totalGzipPinned": 2550,
+    "removed": 26,
+    "files": {
+      "index.html": {
+        "compiler": {
+          "raw": 15183,
+          "gzip9": 1885
+        },
+        "expander": {
+          "raw": 15183,
+          "gzip9": 1885
+        },
+        "identical": true
+      },
+      "app.css": {
+        "compiler": {
+          "raw": 678,
+          "gzip9": 395
+        },
+        "expander": {
+          "raw": 678,
+          "gzip9": 395
+        },
+        "identical": true
+      },
+      "app.js": {
+        "compiler": {
+          "raw": 457,
+          "gzip9": 275
+        },
+        "expander": {
+          "raw": 457,
+          "gzip9": 275
+        },
+        "identical": true
+      }
+    },
+    "expanderByteIdentical": true
+  },
+  {
+    "products": 200,
+    "combo": 3,
+    "features": {
+      "search": true,
+      "categories": true,
+      "cart": false,
+      "availability": false
+    },
+    "slots": [
+      "query",
+      "group"
+    ],
+    "events": 2,
+    "listeners": 2,
+    "fragments": [
+      "normalize",
+      "filterByName",
+      "filterByGroup"
+    ],
+    "styles": [
+      "base",
+      "search",
+      "categories"
+    ],
+    "outputs": [
+      "index.html",
+      "app.css",
+      "app.js"
+    ],
+    "elements": 638,
+    "jsGzipPinned": 410,
+    "totalGzipPinned": 2716,
+    "removed": 20,
+    "files": {
+      "index.html": {
+        "compiler": {
+          "raw": 15234,
+          "gzip9": 1914
+        },
+        "expander": {
+          "raw": 15234,
+          "gzip9": 1914
+        },
+        "identical": true
+      },
+      "app.css": {
+        "compiler": {
+          "raw": 684,
+          "gzip9": 399
+        },
+        "expander": {
+          "raw": 684,
+          "gzip9": 399
+        },
+        "identical": true
+      },
+      "app.js": {
+        "compiler": {
+          "raw": 705,
+          "gzip9": 409
+        },
+        "expander": {
+          "raw": 705,
+          "gzip9": 409
+        },
+        "identical": true
+      }
+    },
+    "expanderByteIdentical": true
+  },
+  {
+    "products": 200,
+    "combo": 4,
+    "features": {
+      "search": false,
+      "categories": false,
+      "cart": true,
+      "availability": false
+    },
+    "slots": [
+      "qty",
+      "count",
+      "total"
+    ],
+    "events": 1,
+    "listeners": 1,
+    "fragments": [
+      "adjust",
+      "formatMoney"
+    ],
+    "styles": [
+      "base",
+      "cart"
+    ],
+    "outputs": [
+      "index.html",
+      "app.css",
+      "app.js"
+    ],
+    "elements": 1156,
+    "jsGzipPinned": 585,
+    "totalGzipPinned": 4571,
+    "removed": 24,
+    "files": {
+      "index.html": {
+        "compiler": {
+          "raw": 44730,
+          "gzip9": 3514
+        },
+        "expander": {
+          "raw": 44730,
+          "gzip9": 3514
+        },
+        "identical": true
+      },
+      "app.css": {
+        "compiler": {
+          "raw": 903,
+          "gzip9": 469
+        },
+        "expander": {
+          "raw": 903,
+          "gzip9": 469
+        },
+        "identical": true
+      },
+      "app.js": {
+        "compiler": {
+          "raw": 1084,
+          "gzip9": 582
+        },
+        "expander": {
+          "raw": 1084,
+          "gzip9": 582
+        },
+        "identical": true
+      }
+    },
+    "expanderByteIdentical": true
+  },
+  {
+    "products": 200,
+    "combo": 5,
+    "features": {
+      "search": true,
+      "categories": false,
+      "cart": true,
+      "availability": false
+    },
+    "slots": [
+      "query",
+      "qty",
+      "count",
+      "total"
+    ],
+    "events": 2,
+    "listeners": 2,
+    "fragments": [
+      "normalize",
+      "filterByName",
+      "adjust",
+      "formatMoney"
+    ],
+    "styles": [
+      "base",
+      "search",
+      "cart"
+    ],
+    "outputs": [
+      "index.html",
+      "app.css",
+      "app.js"
+    ],
+    "elements": 1159,
+    "jsGzipPinned": 786,
+    "totalGzipPinned": 4871,
+    "removed": 17,
+    "files": {
+      "index.html": {
+        "compiler": {
+          "raw": 44835,
+          "gzip9": 3580
+        },
+        "expander": {
+          "raw": 44835,
+          "gzip9": 3580
+        },
+        "identical": true
+      },
+      "app.css": {
+        "compiler": {
+          "raw": 1024,
+          "gzip9": 503
+        },
+        "expander": {
+          "raw": 1024,
+          "gzip9": 503
+        },
+        "identical": true
+      },
+      "app.js": {
+        "compiler": {
+          "raw": 1550,
+          "gzip9": 784
+        },
+        "expander": {
+          "raw": 1550,
+          "gzip9": 784
+        },
+        "identical": true
+      }
+    },
+    "expanderByteIdentical": true
+  },
+  {
+    "products": 200,
+    "combo": 6,
+    "features": {
+      "search": false,
+      "categories": true,
+      "cart": true,
+      "availability": false
+    },
+    "slots": [
+      "group",
+      "qty",
+      "count",
+      "total"
+    ],
+    "events": 2,
+    "listeners": 2,
+    "fragments": [
+      "filterByGroup",
+      "adjust",
+      "formatMoney"
+    ],
+    "styles": [
+      "base",
+      "categories",
+      "cart"
+    ],
+    "outputs": [
+      "index.html",
+      "app.css",
+      "app.js"
+    ],
+    "elements": 1180,
+    "jsGzipPinned": 721,
+    "totalGzipPinned": 5164,
+    "removed": 17,
+    "files": {
+      "index.html": {
+        "compiler": {
+          "raw": 48990,
+          "gzip9": 3938
+        },
+        "expander": {
+          "raw": 48990,
+          "gzip9": 3938
+        },
+        "identical": true
+      },
+      "app.css": {
+        "compiler": {
+          "raw": 1025,
+          "gzip9": 503
+        },
+        "expander": {
+          "raw": 1025,
+          "gzip9": 503
+        },
+        "identical": true
+      },
+      "app.js": {
+        "compiler": {
+          "raw": 1430,
+          "gzip9": 714
+        },
+        "expander": {
+          "raw": 1430,
+          "gzip9": 714
+        },
+        "identical": true
+      }
+    },
+    "expanderByteIdentical": true
+  },
+  {
+    "products": 200,
+    "combo": 7,
+    "features": {
+      "search": true,
+      "categories": true,
+      "cart": true,
+      "availability": false
+    },
+    "slots": [
+      "query",
+      "group",
+      "qty",
+      "count",
+      "total"
+    ],
+    "events": 3,
+    "listeners": 3,
+    "fragments": [
+      "normalize",
+      "filterByName",
+      "filterByGroup",
+      "adjust",
+      "formatMoney"
+    ],
+    "styles": [
+      "base",
+      "search",
+      "categories",
+      "cart"
+    ],
+    "outputs": [
+      "index.html",
+      "app.css",
+      "app.js"
+    ],
+    "elements": 1182,
+    "jsGzipPinned": 833,
+    "totalGzipPinned": 5308,
+    "removed": 11,
+    "files": {
+      "index.html": {
+        "compiler": {
+          "raw": 49041,
+          "gzip9": 3967
+        },
+        "expander": {
+          "raw": 49041,
+          "gzip9": 3967
+        },
+        "identical": true
+      },
+      "app.css": {
+        "compiler": {
+          "raw": 1031,
+          "gzip9": 507
+        },
+        "expander": {
+          "raw": 1031,
+          "gzip9": 507
+        },
+        "identical": true
+      },
+      "app.js": {
+        "compiler": {
+          "raw": 1678,
+          "gzip9": 828
+        },
+        "expander": {
+          "raw": 1678,
+          "gzip9": 828
+        },
+        "identical": true
+      }
+    },
+    "expanderByteIdentical": true
+  },
+  {
+    "products": 200,
+    "combo": 8,
+    "features": {
+      "search": false,
+      "categories": false,
+      "cart": false,
+      "availability": true
+    },
+    "slots": [],
+    "events": 0,
+    "listeners": 0,
+    "fragments": [],
+    "styles": [
+      "base"
+    ],
+    "outputs": [
+      "index.html",
+      "app.css"
+    ],
+    "elements": 630,
+    "jsGzipPinned": 0,
+    "totalGzipPinned": 1823,
+    "removed": 34,
+    "files": {
+      "index.html": {
+        "compiler": {
+          "raw": 11191,
+          "gzip9": 1481
+        },
+        "expander": {
+          "raw": 11191,
+          "gzip9": 1481
+        },
+        "identical": true
+      },
+      "app.css": {
+        "compiler": {
+          "raw": 556,
+          "gzip9": 345
+        },
+        "expander": {
+          "raw": 556,
+          "gzip9": 345
+        },
+        "identical": true
+      },
+      "app.js": {
+        "compiler": null,
+        "expander": null,
+        "identical": true
+      }
+    },
+    "expanderByteIdentical": true
+  },
+  {
+    "products": 200,
+    "combo": 9,
+    "features": {
+      "search": true,
+      "categories": false,
+      "cart": false,
+      "availability": true
+    },
+    "slots": [
+      "query"
+    ],
+    "events": 1,
+    "listeners": 1,
+    "fragments": [
+      "normalize",
+      "filterByName"
+    ],
+    "styles": [
+      "base",
+      "search"
+    ],
+    "outputs": [
+      "index.html",
+      "app.css",
+      "app.js"
+    ],
+    "elements": 634,
+    "jsGzipPinned": 359,
+    "totalGzipPinned": 2331,
+    "removed": 25,
+    "files": {
+      "index.html": {
+        "compiler": {
+          "raw": 11332,
+          "gzip9": 1582
+        },
+        "expander": {
+          "raw": 11332,
+          "gzip9": 1582
+        },
+        "identical": true
+      },
+      "app.css": {
+        "compiler": {
+          "raw": 677,
+          "gzip9": 395
+        },
+        "expander": {
+          "raw": 677,
+          "gzip9": 395
+        },
+        "identical": true
+      },
+      "app.js": {
+        "compiler": {
+          "raw": 577,
+          "gzip9": 358
+        },
+        "expander": {
+          "raw": 577,
+          "gzip9": 358
+        },
+        "identical": true
+      }
+    },
+    "expanderByteIdentical": true
+  },
+  {
+    "products": 200,
+    "combo": 10,
+    "features": {
+      "search": false,
+      "categories": true,
+      "cart": false,
+      "availability": true
+    },
+    "slots": [
+      "group"
+    ],
+    "events": 1,
+    "listeners": 1,
+    "fragments": [
+      "filterByGroup"
+    ],
+    "styles": [
+      "base",
+      "categories"
+    ],
+    "outputs": [
+      "index.html",
+      "app.css",
+      "app.js"
+    ],
+    "elements": 655,
+    "jsGzipPinned": 276,
+    "totalGzipPinned": 2642,
+    "removed": 25,
+    "files": {
+      "index.html": {
+        "compiler": {
+          "raw": 15487,
+          "gzip9": 1976
+        },
+        "expander": {
+          "raw": 15487,
+          "gzip9": 1976
+        },
+        "identical": true
+      },
+      "app.css": {
+        "compiler": {
+          "raw": 678,
+          "gzip9": 395
+        },
+        "expander": {
+          "raw": 678,
+          "gzip9": 395
+        },
+        "identical": true
+      },
+      "app.js": {
+        "compiler": {
+          "raw": 457,
+          "gzip9": 275
+        },
+        "expander": {
+          "raw": 457,
+          "gzip9": 275
+        },
+        "identical": true
+      }
+    },
+    "expanderByteIdentical": true
+  },
+  {
+    "products": 200,
+    "combo": 11,
+    "features": {
+      "search": true,
+      "categories": true,
+      "cart": false,
+      "availability": true
+    },
+    "slots": [
+      "query",
+      "group"
+    ],
+    "events": 2,
+    "listeners": 2,
+    "fragments": [
+      "normalize",
+      "filterByName",
+      "filterByGroup"
+    ],
+    "styles": [
+      "base",
+      "search",
+      "categories"
+    ],
+    "outputs": [
+      "index.html",
+      "app.css",
+      "app.js"
+    ],
+    "elements": 657,
+    "jsGzipPinned": 410,
+    "totalGzipPinned": 2809,
+    "removed": 19,
+    "files": {
+      "index.html": {
+        "compiler": {
+          "raw": 15538,
+          "gzip9": 2005
+        },
+        "expander": {
+          "raw": 15538,
+          "gzip9": 2005
+        },
+        "identical": true
+      },
+      "app.css": {
+        "compiler": {
+          "raw": 684,
+          "gzip9": 399
+        },
+        "expander": {
+          "raw": 684,
+          "gzip9": 399
+        },
+        "identical": true
+      },
+      "app.js": {
+        "compiler": {
+          "raw": 705,
+          "gzip9": 409
+        },
+        "expander": {
+          "raw": 705,
+          "gzip9": 409
+        },
+        "identical": true
+      }
+    },
+    "expanderByteIdentical": true
+  },
+  {
+    "products": 200,
+    "combo": 12,
+    "features": {
+      "search": false,
+      "categories": false,
+      "cart": true,
+      "availability": true
+    },
+    "slots": [
+      "qty",
+      "count",
+      "total"
+    ],
+    "events": 1,
+    "listeners": 1,
+    "fragments": [
+      "adjust",
+      "formatMoney"
+    ],
+    "styles": [
+      "base",
+      "cart"
+    ],
+    "outputs": [
+      "index.html",
+      "app.css",
+      "app.js"
+    ],
+    "elements": 1175,
+    "jsGzipPinned": 585,
+    "totalGzipPinned": 4590,
+    "removed": 23,
+    "files": {
+      "index.html": {
+        "compiler": {
+          "raw": 45034,
+          "gzip9": 3534
+        },
+        "expander": {
+          "raw": 45034,
+          "gzip9": 3534
+        },
+        "identical": true
+      },
+      "app.css": {
+        "compiler": {
+          "raw": 903,
+          "gzip9": 469
+        },
+        "expander": {
+          "raw": 903,
+          "gzip9": 469
+        },
+        "identical": true
+      },
+      "app.js": {
+        "compiler": {
+          "raw": 1084,
+          "gzip9": 582
+        },
+        "expander": {
+          "raw": 1084,
+          "gzip9": 582
+        },
+        "identical": true
+      }
+    },
+    "expanderByteIdentical": true
+  },
+  {
+    "products": 200,
+    "combo": 13,
+    "features": {
+      "search": true,
+      "categories": false,
+      "cart": true,
+      "availability": true
+    },
+    "slots": [
+      "query",
+      "qty",
+      "count",
+      "total"
+    ],
+    "events": 2,
+    "listeners": 2,
+    "fragments": [
+      "normalize",
+      "filterByName",
+      "adjust",
+      "formatMoney"
+    ],
+    "styles": [
+      "base",
+      "search",
+      "cart"
+    ],
+    "outputs": [
+      "index.html",
+      "app.css",
+      "app.js"
+    ],
+    "elements": 1178,
+    "jsGzipPinned": 786,
+    "totalGzipPinned": 4891,
+    "removed": 16,
+    "files": {
+      "index.html": {
+        "compiler": {
+          "raw": 45139,
+          "gzip9": 3598
+        },
+        "expander": {
+          "raw": 45139,
+          "gzip9": 3598
+        },
+        "identical": true
+      },
+      "app.css": {
+        "compiler": {
+          "raw": 1024,
+          "gzip9": 503
+        },
+        "expander": {
+          "raw": 1024,
+          "gzip9": 503
+        },
+        "identical": true
+      },
+      "app.js": {
+        "compiler": {
+          "raw": 1550,
+          "gzip9": 784
+        },
+        "expander": {
+          "raw": 1550,
+          "gzip9": 784
+        },
+        "identical": true
+      }
+    },
+    "expanderByteIdentical": true
+  },
+  {
+    "products": 200,
+    "combo": 14,
+    "features": {
+      "search": false,
+      "categories": true,
+      "cart": true,
+      "availability": true
+    },
+    "slots": [
+      "group",
+      "qty",
+      "count",
+      "total"
+    ],
+    "events": 2,
+    "listeners": 2,
+    "fragments": [
+      "filterByGroup",
+      "adjust",
+      "formatMoney"
+    ],
+    "styles": [
+      "base",
+      "categories",
+      "cart"
+    ],
+    "outputs": [
+      "index.html",
+      "app.css",
+      "app.js"
+    ],
+    "elements": 1199,
+    "jsGzipPinned": 721,
+    "totalGzipPinned": 5181,
+    "removed": 16,
+    "files": {
+      "index.html": {
+        "compiler": {
+          "raw": 49294,
+          "gzip9": 3951
+        },
+        "expander": {
+          "raw": 49294,
+          "gzip9": 3951
+        },
+        "identical": true
+      },
+      "app.css": {
+        "compiler": {
+          "raw": 1025,
+          "gzip9": 503
+        },
+        "expander": {
+          "raw": 1025,
+          "gzip9": 503
+        },
+        "identical": true
+      },
+      "app.js": {
+        "compiler": {
+          "raw": 1430,
+          "gzip9": 714
+        },
+        "expander": {
+          "raw": 1430,
+          "gzip9": 714
+        },
+        "identical": true
+      }
+    },
+    "expanderByteIdentical": true
+  },
+  {
+    "products": 200,
+    "combo": 15,
+    "features": {
+      "search": true,
+      "categories": true,
+      "cart": true,
+      "availability": true
+    },
+    "slots": [
+      "query",
+      "group",
+      "qty",
+      "count",
+      "total"
+    ],
+    "events": 3,
+    "listeners": 3,
+    "fragments": [
+      "normalize",
+      "filterByName",
+      "filterByGroup",
+      "adjust",
+      "formatMoney"
+    ],
+    "styles": [
+      "base",
+      "search",
+      "categories",
+      "cart"
+    ],
+    "outputs": [
+      "index.html",
+      "app.css",
+      "app.js"
+    ],
+    "elements": 1201,
+    "jsGzipPinned": 833,
+    "totalGzipPinned": 5322,
+    "removed": 10,
+    "files": {
+      "index.html": {
+        "compiler": {
+          "raw": 49345,
+          "gzip9": 3981
+        },
+        "expander": {
+          "raw": 49345,
+          "gzip9": 3981
+        },
+        "identical": true
+      },
+      "app.css": {
+        "compiler": {
+          "raw": 1031,
+          "gzip9": 507
+        },
+        "expander": {
+          "raw": 1031,
+          "gzip9": 507
+        },
+        "identical": true
+      },
+      "app.js": {
+        "compiler": {
+          "raw": 1678,
+          "gzip9": 828
+        },
+        "expander": {
+          "raw": 1678,
+          "gzip9": 828
+        },
+        "identical": true
+      }
+    },
+    "expanderByteIdentical": true
+  }
+]

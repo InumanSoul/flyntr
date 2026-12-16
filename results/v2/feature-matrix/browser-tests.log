@@ -1,0 +1,168 @@
+TAP version 13
+# Subtest: 16 feature combinations
+    # Subtest: c0 static
+    ok 1 - c0 static
+      ---
+      duration_ms: 295.866722
+      type: 'test'
+      ...
+    # Subtest: c1 search
+    ok 2 - c1 search
+      ---
+      duration_ms: 269.758794
+      type: 'test'
+      ...
+    # Subtest: c2 categories
+    ok 3 - c2 categories
+      ---
+      duration_ms: 244.777934
+      type: 'test'
+      ...
+    # Subtest: c3 search+categories
+    ok 4 - c3 search+categories
+      ---
+      duration_ms: 279.020197
+      type: 'test'
+      ...
+    # Subtest: c4 cart
+    ok 5 - c4 cart
+      ---
+      duration_ms: 331.17092
+      type: 'test'
+      ...
+    # Subtest: c5 search+cart
+    ok 6 - c5 search+cart
+      ---
+      duration_ms: 318.037317
+      type: 'test'
+      ...
+    # Subtest: c6 categories+cart
+    ok 7 - c6 categories+cart
+      ---
+      duration_ms: 317.360299
+      type: 'test'
+      ...
+    # Subtest: c7 search+categories+cart
+    ok 8 - c7 search+categories+cart
+      ---
+      duration_ms: 365.637851
+      type: 'test'
+      ...
+    # Subtest: c8 availability
+    ok 9 - c8 availability
+      ---
+      duration_ms: 162.612729
+      type: 'test'
+      ...
+    # Subtest: c9 search+availability
+    ok 10 - c9 search+availability
+      ---
+      duration_ms: 191.122845
+      type: 'test'
+      ...
+    # Subtest: c10 categories+availability
+    ok 11 - c10 categories+availability
+      ---
+      duration_ms: 176.635458
+      type: 'test'
+      ...
+    # Subtest: c11 search+categories+availability
+    ok 12 - c11 search+categories+availability
+      ---
+      duration_ms: 254.093196
+      type: 'test'
+      ...
+    # Subtest: c12 cart+availability
+    ok 13 - c12 cart+availability
+      ---
+      duration_ms: 302.610401
+      type: 'test'
+      ...
+    # Subtest: c13 search+cart+availability
+    ok 14 - c13 search+cart+availability
+      ---
+      duration_ms: 355.318114
+      type: 'test'
+      ...
+    # Subtest: c14 categories+cart+availability
+    ok 15 - c14 categories+cart+availability
+      ---
+      duration_ms: 364.817572
+      type: 'test'
+      ...
+    # Subtest: c15 search+categories+cart+availability
+    ok 16 - c15 search+categories+cart+availability
+      ---
+      duration_ms: 459.253826
+      type: 'test'
+      ...
+    1..16
+ok 1 - 16 feature combinations
+  ---
+  duration_ms: 4984.975086
+  type: 'suite'
+  ...
+# Subtest: edge cases (all features, full)
+    # Subtest: spec scenario 62.000 -> 37.000 with filters and fresh load
+    ok 1 - spec scenario 62.000 -> 37.000 with filters and fresh load
+      ---
+      duration_ms: 400.870024
+      type: 'test'
+      ...
+    # Subtest: JS disabled: prices readable
+    ok 2 - JS disabled: prices readable
+      ---
+      duration_ms: 135.021317
+      type: 'test'
+      ...
+    # Subtest: limit 1
+    ok 3 - limit 1
+      ---
+      duration_ms: 197.368842
+      type: 'test'
+      ...
+    # Subtest: limit 99
+    ok 4 - limit 99
+      ---
+      duration_ms: 3470.913367
+      type: 'test'
+      ...
+    # Subtest: empty source renders Sin resultados
+    ok 5 - empty source renders Sin resultados
+      ---
+      duration_ms: 273.972421
+      type: 'test'
+      ...
+    # Subtest: single product, free product, reversed order
+    ok 6 - single product, free product, reversed order
+      ---
+      duration_ms: 508.967252
+      type: 'test'
+      ...
+    # Subtest: malicious name is inert
+    ok 7 - malicious name is inert
+      ---
+      duration_ms: 238.82212
+      type: 'test'
+      ...
+    # Subtest: keyboard and visible focus
+    ok 8 - keyboard and visible focus
+      ---
+      duration_ms: 155.691815
+      type: 'test'
+      ...
+    1..8
+ok 2 - edge cases (all features, full)
+  ---
+  duration_ms: 5382.407083
+  type: 'suite'
+  ...
+1..2
+# tests 24
+# suites 2
+# pass 24
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 11133.372211
