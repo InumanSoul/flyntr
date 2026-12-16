@@ -1,0 +1,209 @@
+{
+  "chrome": "158.0.8127.88",
+  "date": "2026-12-16T14:58:50.180Z",
+  "method": "window.find(name,caseSensitive=false,backwards=false,wrap=true) is a proxy for native Find; AX names via CDP Accessibility.getFullAXTree",
+  "results": {
+    "exact-static-200": {
+      "products": 200,
+      "namesInInitialHtml": 200,
+      "elements": 610,
+      "inDom": 200,
+      "findMid": true,
+      "findLast": true,
+      "scripts": [],
+      "axProductNames": 200,
+      "jsEventListeners": 0,
+      "domNodes": 1027,
+      "requests": [
+        "/exact-static-200/"
+      ],
+      "pageErrors": [],
+      "scrollToMiddle": {
+        "scroller": "document",
+        "visibleMin": 88,
+        "visibleMax": 110,
+        "mountedAfter": 610,
+        "ms": 94.10000000009313
+      }
+    },
+    "exact-window-200": {
+      "products": 200,
+      "namesInInitialHtml": 9,
+      "elements": 52,
+      "inDom": 10,
+      "findMid": false,
+      "findLast": false,
+      "scripts": [],
+      "axProductNames": 10,
+      "jsEventListeners": 5,
+      "domNodes": 91,
+      "requests": [
+        "/exact-window-200/"
+      ],
+      "pageErrors": [],
+      "scrollToMiddle": {
+        "scroller": "div",
+        "visibleMin": 96,
+        "visibleMax": 105,
+        "mountedAfter": 56,
+        "ms": 84.1999999997206
+      }
+    },
+    "exact-static-1000": {
+      "products": 1000,
+      "namesInInitialHtml": 1000,
+      "elements": 3010,
+      "inDom": 1000,
+      "findMid": true,
+      "findLast": true,
+      "scripts": [],
+      "axProductNames": 1000,
+      "jsEventListeners": 0,
+      "domNodes": 5027,
+      "requests": [
+        "/exact-static-1000/"
+      ],
+      "pageErrors": [],
+      "scrollToMiddle": {
+        "scroller": "document",
+        "visibleMin": 488,
+        "visibleMax": 510,
+        "mountedAfter": 3010,
+        "ms": 92.90000000037253
+      }
+    },
+    "exact-window-1000": {
+      "products": 1000,
+      "namesInInitialHtml": 9,
+      "elements": 52,
+      "inDom": 10,
+      "findMid": false,
+      "findLast": false,
+      "scripts": [],
+      "axProductNames": 10,
+      "jsEventListeners": 5,
+      "domNodes": 91,
+      "requests": [
+        "/exact-window-1000/"
+      ],
+      "pageErrors": [],
+      "scrollToMiddle": {
+        "scroller": "div",
+        "visibleMin": 496,
+        "visibleMax": 505,
+        "mountedAfter": 56,
+        "ms": 88.39999999990687
+      }
+    },
+    "pedilac-A-200": {
+      "products": 200,
+      "namesInInitialHtml": 200,
+      "elements": 611,
+      "inDom": 200,
+      "findMid": true,
+      "findLast": true,
+      "scripts": [],
+      "axProductNames": 200,
+      "jsEventListeners": 0,
+      "domNodes": 1233,
+      "requests": [
+        "/pedilac-A-200/",
+        "/pedilac-A-200/app.css"
+      ],
+      "pageErrors": [],
+      "scrollToMiddle": {
+        "scroller": "section",
+        "visibleMin": 95,
+        "visibleMax": 105,
+        "mountedAfter": 611,
+        "ms": 93.10000000009313
+      }
+    },
+    "pedilac-C-200": {
+      "products": 200,
+      "namesInInitialHtml": 14,
+      "elements": 49,
+      "inDom": 12,
+      "findMid": false,
+      "findLast": false,
+      "scripts": [
+        {
+          "src": "http://127.0.0.1:41211/pedilac-C-200/app.js",
+          "inlineBytes": 0,
+          "type": null
+        }
+      ],
+      "axProductNames": 12,
+      "jsEventListeners": 4,
+      "domNodes": 123,
+      "requests": [
+        "/pedilac-C-200/",
+        "/pedilac-C-200/app.css",
+        "/pedilac-C-200/app.js"
+      ],
+      "pageErrors": [],
+      "scrollToMiddle": {
+        "scroller": "section",
+        "visibleMin": 95,
+        "visibleMax": 105,
+        "mountedAfter": 61,
+        "ms": 88.10000000009313
+      }
+    },
+    "pedilac-A-1000": {
+      "products": 1000,
+      "namesInInitialHtml": 1000,
+      "elements": 3011,
+      "inDom": 1000,
+      "findMid": true,
+      "findLast": true,
+      "scripts": [],
+      "axProductNames": 1000,
+      "jsEventListeners": 0,
+      "domNodes": 6033,
+      "requests": [
+        "/pedilac-A-1000/",
+        "/pedilac-A-1000/app.css"
+      ],
+      "pageErrors": [],
+      "scrollToMiddle": {
+        "scroller": "section",
+        "visibleMin": 495,
+        "visibleMax": 505,
+        "mountedAfter": 3011,
+        "ms": 93.20000000018626
+      }
+    },
+    "pedilac-C-1000": {
+      "products": 1000,
+      "namesInInitialHtml": 14,
+      "elements": 49,
+      "inDom": 12,
+      "findMid": false,
+      "findLast": false,
+      "scripts": [
+        {
+          "src": "http://127.0.0.1:41211/pedilac-C-1000/app.js",
+          "inlineBytes": 0,
+          "type": null
+        }
+      ],
+      "axProductNames": 12,
+      "jsEventListeners": 4,
+      "domNodes": 123,
+      "requests": [
+        "/pedilac-C-1000/",
+        "/pedilac-C-1000/app.css",
+        "/pedilac-C-1000/app.js"
+      ],
+      "pageErrors": [],
+      "scrollToMiddle": {
+        "scroller": "section",
+        "visibleMin": 495,
+        "visibleMax": 505,
+        "mountedAfter": 61,
+        "ms": 90.20000000018626
+      }
+    }
+  }
+}

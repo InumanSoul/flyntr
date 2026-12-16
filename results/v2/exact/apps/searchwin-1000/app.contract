@@ -1,0 +1,23 @@
+type Item = {
+  id: string,
+  name: string,
+  price: string,
+}
+
+data items: Item[] from "./items.json"
+
+component App:
+  state query = ""
+  derive needle = query.toLowerCase()
+  derive shown = needle == "" ? items : items.filter(p => p.name.toLowerCase().includes(needle))
+  action edit(value: string):
+    query = value
+  view:
+    main:
+      h1("Pedila")
+      input value=query input=edit aria-label="Buscar" testId="q"
+      list virtualized=true estimated-item-height=80 height=600 testId="list":
+        for p in shown key=p.id:
+          column height=80 testId=`p-${p.id}`:
+            text p.name
+            text p.price

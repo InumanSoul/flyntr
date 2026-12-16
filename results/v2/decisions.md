@@ -23,3 +23,7 @@
 - **PSS attribution.** One fresh browser per sample, with `--disable-features=SpareRendererForSitePerProcess`. `rendererPssKiB` is recorded only when exactly one renderer process existed (it was always one in the pilot). Otherwise it is null, and the aggregate is kept in a separate field.
 - **Incremental PSS** is the populated median minus the median of the same strategy's zero-product shell. It is not attributed to "the catalogue" beyond that difference.
 - **Pilot sizes.** 0, 200 and 10,000, with 3 fresh repetitions in a seeded shuffled order (seed 2026).
+
+## Exact investigation
+- The time box was respected (source review, 9 small apps, parity benchmarks). Findings are in `exact/README.md`.
+- **Unplanned ablation (kept because it changes the conclusion).** Exact's static list used about 7 MB less renderer PSS than our A at the same element count. A layout ablation (`profiles/shell`, `profiles/layer`) attributed this to our CSS: the inner `overflow:auto` scroller costs ~1.9 MB on an empty shell, and grid cards cost ~2 MB per 200 cards. The rendering strategy was not the cause. The v2 layout was **not** changed, because A–D must share one layout to be comparable. This is recorded as a finding for the next investment.

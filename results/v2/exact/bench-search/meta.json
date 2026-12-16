@@ -1,0 +1,63 @@
+{
+  "runs": [
+    {
+      "date": "2026-12-16T15:04:50.248Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "exact-search-parity",
+      "block": 0,
+      "viewport": "1280x900",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "reps": 8,
+      "seed": 78,
+      "cells": [
+        "blank",
+        "exact-searchfull-200",
+        "exact-searchwin-200",
+        "exact-searchfull-1000",
+        "exact-searchwin-1000",
+        "pedilac-A-search-200",
+        "pedilac-C-search-200",
+        "pedilac-A-search-1000",
+        "pedilac-C-search-1000"
+      ],
+      "argv": [
+        "--out",
+        "results/v2/exact/bench-search",
+        "--reps",
+        "8",
+        "--seed",
+        "78",
+        "--variants",
+        "",
+        "--profile",
+        "exact-search-parity",
+        "--extra",
+        "exact-searchfull-200=/home/user/ext/pedila-exact/out/searchfull-200:[data-testid=\"p-p0\"]",
+        "--extra",
+        "exact-searchwin-200=/home/user/ext/pedila-exact/out/searchwin-200:[data-testid=\"p-p0\"]",
+        "--extra",
+        "exact-searchfull-1000=/home/user/ext/pedila-exact/out/searchfull-1000:[data-testid=\"p-p0\"]",
+        "--extra",
+        "exact-searchwin-1000=/home/user/ext/pedila-exact/out/searchwin-1000:[data-testid=\"p-p0\"]",
+        "--extra",
+        "pedilac-A-search-200=tmp/variants/exactcmp-full-search-200/dist:#rows > li",
+        "--extra",
+        "pedilac-C-search-200=tmp/variants/exactcmp-windowed-search-200/dist:#rows > li",
+        "--extra",
+        "pedilac-A-search-1000=tmp/variants/exactcmp-full-search-1000/dist:#rows > li",
+        "--extra",
+        "pedilac-C-search-1000=tmp/variants/exactcmp-windowed-search-1000/dist:#rows > li"
+      ]
+    }
+  ]
+}

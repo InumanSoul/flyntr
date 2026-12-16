@@ -1,0 +1,63 @@
+{
+  "runs": [
+    {
+      "date": "2026-12-16T14:59:00.152Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "exact-parity",
+      "block": 0,
+      "viewport": "1280x900",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "reps": 10,
+      "seed": 77,
+      "cells": [
+        "blank",
+        "exact-static-200",
+        "exact-window-200",
+        "exact-static-1000",
+        "exact-window-1000",
+        "pedilac-A-200",
+        "pedilac-C-200",
+        "pedilac-A-1000",
+        "pedilac-C-1000"
+      ],
+      "argv": [
+        "--out",
+        "results/v2/exact/bench",
+        "--reps",
+        "10",
+        "--seed",
+        "77",
+        "--variants",
+        "",
+        "--profile",
+        "exact-parity",
+        "--extra",
+        "exact-static-200=/home/user/ext/pedila-exact/out/static-200:[data-testid=\"p-p0\"]",
+        "--extra",
+        "exact-window-200=/home/user/ext/pedila-exact/out/window-200:[data-testid=\"p-p0\"]",
+        "--extra",
+        "exact-static-1000=/home/user/ext/pedila-exact/out/static-1000:[data-testid=\"p-p0\"]",
+        "--extra",
+        "exact-window-1000=/home/user/ext/pedila-exact/out/window-1000:[data-testid=\"p-p0\"]",
+        "--extra",
+        "pedilac-A-200=tmp/variants/exactcmp-A-static-200/dist:#rows > li",
+        "--extra",
+        "pedilac-C-200=tmp/variants/exactcmp-C-static-200/dist:#rows > li",
+        "--extra",
+        "pedilac-A-1000=tmp/variants/exactcmp-A-static-1000/dist:#rows > li",
+        "--extra",
+        "pedilac-C-1000=tmp/variants/exactcmp-C-static-1000/dist:#rows > li"
+      ]
+    }
+  ]
+}

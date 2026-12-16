@@ -1,0 +1,57 @@
+{
+  "runs": [
+    {
+      "date": "2026-12-16T15:02:30.077Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "shell-ablation",
+      "block": 0,
+      "viewport": "1280x900",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "reps": 8,
+      "seed": 92,
+      "cells": [
+        "blank",
+        "text-only-0",
+        "A-shell-0",
+        "A-shell-docscroll-0",
+        "exact-static-0",
+        "exact-static-200",
+        "A-orig-200"
+      ],
+      "argv": [
+        "--out",
+        "results/v2/profiles/shell",
+        "--reps",
+        "8",
+        "--seed",
+        "92",
+        "--variants",
+        "",
+        "--profile",
+        "shell-ablation",
+        "--extra",
+        "text-only-0=tmp/layer/text-0:h1",
+        "--extra",
+        "A-shell-0=tmp/variants/exactcmp-A-static-0/dist:h1",
+        "--extra",
+        "A-shell-docscroll-0=tmp/layer/shell-doc-0:h1",
+        "--extra",
+        "exact-static-0=/home/user/ext/pedila-exact/out/static-0:h1",
+        "--extra",
+        "exact-static-200=/home/user/ext/pedila-exact/out/static-200:h1",
+        "--extra",
+        "A-orig-200=tmp/layer/orig-200:h1"
+      ]
+    }
+  ]
+}

@@ -57,8 +57,8 @@ for (const v of VARS) {
   }
 }
 for (const e of all("extra")) {
-  const [name, rest] = e.split("=");
-  const [dir, ready] = rest.split(":");
+  const name = e.slice(0, e.indexOf("=")), rest = e.slice(e.indexOf("=") + 1);
+  const dir = rest.includes(":") ? rest.slice(0, rest.indexOf(":")) : rest, ready = rest.includes(":") ? rest.slice(rest.indexOf(":") + 1) : null;
   dirs[name] = dir;
   cells.push({ key: name, impl: name.split("-")[0], strategy: name, size: Number((name.match(/(\d+)$/) || [])[1] ?? NaN), ready: ready || "body > *", extra: true });
 }

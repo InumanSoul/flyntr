@@ -1,0 +1,17 @@
+type Item = {
+  id: string,
+  name: string,
+  price: string,
+}
+
+data items: Item[] from "./items.json"
+
+component App:
+  view:
+    main:
+      h1("Pedila")
+      list virtualized=true estimated-item-height=80 height=600 testId="list":
+        for p in items key=p.id:
+          column height=80 testId=`p-${p.id}`:
+            text p.name
+            text p.price

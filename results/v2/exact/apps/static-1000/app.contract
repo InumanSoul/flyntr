@@ -1,0 +1,16 @@
+type Item = {
+  id: string,
+  name: string,
+  price: string,
+}
+
+data items: Item[] from "./items.json"
+
+component App:
+  view:
+    main:
+      h1("Pedila")
+      for p in items key=p.id:
+        column testId=`p-${p.id}`:
+          text p.name
+          text p.price

@@ -1,0 +1,60 @@
+{
+  "runs": [
+    {
+      "date": "2026-12-16T15:00:59.405Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "layer-ablation",
+      "block": 0,
+      "viewport": "1280x900",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "reps": 8,
+      "seed": 91,
+      "cells": [
+        "blank",
+        "A-orig-200",
+        "A-docscroll-200",
+        "A-noradius-200",
+        "A-nogrid-200",
+        "A-inlinecss-200",
+        "A-shell-0",
+        "exact-static-200"
+      ],
+      "argv": [
+        "--out",
+        "results/v2/profiles/layer",
+        "--reps",
+        "8",
+        "--seed",
+        "91",
+        "--variants",
+        "",
+        "--profile",
+        "layer-ablation",
+        "--extra",
+        "A-orig-200=tmp/layer/orig-200:#rows > li",
+        "--extra",
+        "A-docscroll-200=tmp/layer/docscroll-200:#rows > li",
+        "--extra",
+        "A-noradius-200=tmp/layer/noradius-200:#rows > li",
+        "--extra",
+        "A-nogrid-200=tmp/layer/nogrid-200:#rows > li",
+        "--extra",
+        "A-inlinecss-200=tmp/layer/inline-200:#rows > li",
+        "--extra",
+        "A-shell-0=tmp/variants/exactcmp-A-static-0/dist:main",
+        "--extra",
+        "exact-static-200=/home/user/ext/pedila-exact/out/static-200:[data-testid=\"p-p0\"]"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,406 @@
+{
+ "date": "2026-12-16T15:04:25.770Z",
+ "method": "fresh context per rep; page.fill(input,'sopa'); 3 rAF; CDP TaskDuration/ScriptDuration delta around fill+frames",
+ "samples": [
+  {
+   "rep": 0,
+   "variant": "exact-searchfull-200",
+   "taskMs": 34.119,
+   "scriptMs": 2.0510000000000006,
+   "visible": 22,
+   "correct": 1,
+   "elements": 210,
+   "errors": 0
+  },
+  {
+   "rep": 0,
+   "variant": "exact-searchwin-200",
+   "taskMs": 22.415,
+   "scriptMs": 2.4130000000000003,
+   "visible": 10,
+   "correct": 1,
+   "elements": 53,
+   "errors": 0
+  },
+  {
+   "rep": 0,
+   "variant": "exact-searchfull-1000",
+   "taskMs": 37.46400000000001,
+   "scriptMs": 9.611,
+   "visible": 22,
+   "correct": 1,
+   "elements": 1011,
+   "errors": 0
+  },
+  {
+   "rep": 0,
+   "variant": "exact-searchwin-1000",
+   "taskMs": 23.302999999999997,
+   "scriptMs": 2.3829999999999996,
+   "visible": 10,
+   "correct": 1,
+   "elements": 53,
+   "errors": 0
+  },
+  {
+   "rep": 0,
+   "variant": "pedilac-A-search-200",
+   "taskMs": 22.426,
+   "scriptMs": 1.123,
+   "visible": 9,
+   "correct": 1,
+   "elements": 615,
+   "errors": 0
+  },
+  {
+   "rep": 0,
+   "variant": "pedilac-C-search-200",
+   "taskMs": 25.043000000000003,
+   "scriptMs": 1.3210000000000002,
+   "visible": 9,
+   "correct": 1,
+   "elements": 52,
+   "errors": 0
+  },
+  {
+   "rep": 0,
+   "variant": "pedilac-A-search-1000",
+   "taskMs": 30.551000000000002,
+   "scriptMs": 2.264,
+   "visible": 9,
+   "correct": 1,
+   "elements": 3015,
+   "errors": 0
+  },
+  {
+   "rep": 0,
+   "variant": "pedilac-C-search-1000",
+   "taskMs": 19.380000000000003,
+   "scriptMs": 1.1450000000000002,
+   "visible": 9,
+   "correct": 1,
+   "elements": 52,
+   "errors": 0
+  },
+  {
+   "rep": 1,
+   "variant": "exact-searchfull-200",
+   "taskMs": 20.609,
+   "scriptMs": 2.0560000000000005,
+   "visible": 22,
+   "correct": 1,
+   "elements": 210,
+   "errors": 0
+  },
+  {
+   "rep": 1,
+   "variant": "exact-searchwin-200",
+   "taskMs": 20.630000000000003,
+   "scriptMs": 1.9500000000000004,
+   "visible": 10,
+   "correct": 1,
+   "elements": 53,
+   "errors": 0
+  },
+  {
+   "rep": 1,
+   "variant": "exact-searchfull-1000",
+   "taskMs": 31.565999999999995,
+   "scriptMs": 8.566,
+   "visible": 22,
+   "correct": 1,
+   "elements": 1011,
+   "errors": 0
+  },
+  {
+   "rep": 1,
+   "variant": "exact-searchwin-1000",
+   "taskMs": 20.375,
+   "scriptMs": 2.0900000000000007,
+   "visible": 10,
+   "correct": 1,
+   "elements": 53,
+   "errors": 0
+  },
+  {
+   "rep": 1,
+   "variant": "pedilac-A-search-200",
+   "taskMs": 19.786,
+   "scriptMs": 0.536,
+   "visible": 9,
+   "correct": 1,
+   "elements": 615,
+   "errors": 0
+  },
+  {
+   "rep": 1,
+   "variant": "pedilac-C-search-200",
+   "taskMs": 16.995,
+   "scriptMs": 0.7629999999999998,
+   "visible": 9,
+   "correct": 1,
+   "elements": 52,
+   "errors": 0
+  },
+  {
+   "rep": 1,
+   "variant": "pedilac-A-search-1000",
+   "taskMs": 25.289999999999992,
+   "scriptMs": 1.606,
+   "visible": 9,
+   "correct": 1,
+   "elements": 3015,
+   "errors": 0
+  },
+  {
+   "rep": 1,
+   "variant": "pedilac-C-search-1000",
+   "taskMs": 20.075000000000003,
+   "scriptMs": 1.222,
+   "visible": 9,
+   "correct": 1,
+   "elements": 52,
+   "errors": 0
+  },
+  {
+   "rep": 2,
+   "variant": "exact-searchfull-200",
+   "taskMs": 27.687000000000005,
+   "scriptMs": 2.5540000000000007,
+   "visible": 22,
+   "correct": 1,
+   "elements": 210,
+   "errors": 0
+  },
+  {
+   "rep": 2,
+   "variant": "exact-searchwin-200",
+   "taskMs": 23.449,
+   "scriptMs": 2.1410000000000005,
+   "visible": 10,
+   "correct": 1,
+   "elements": 53,
+   "errors": 0
+  },
+  {
+   "rep": 2,
+   "variant": "exact-searchfull-1000",
+   "taskMs": 42.70600000000001,
+   "scriptMs": 11.107,
+   "visible": 22,
+   "correct": 1,
+   "elements": 1011,
+   "errors": 0
+  },
+  {
+   "rep": 2,
+   "variant": "exact-searchwin-1000",
+   "taskMs": 24.002000000000002,
+   "scriptMs": 3.0409999999999995,
+   "visible": 10,
+   "correct": 1,
+   "elements": 53,
+   "errors": 0
+  },
+  {
+   "rep": 2,
+   "variant": "pedilac-A-search-200",
+   "taskMs": 21.143,
+   "scriptMs": 0.5680000000000001,
+   "visible": 9,
+   "correct": 1,
+   "elements": 615,
+   "errors": 0
+  },
+  {
+   "rep": 2,
+   "variant": "pedilac-C-search-200",
+   "taskMs": 18.49,
+   "scriptMs": 0.8850000000000001,
+   "visible": 9,
+   "correct": 1,
+   "elements": 52,
+   "errors": 0
+  },
+  {
+   "rep": 2,
+   "variant": "pedilac-A-search-1000",
+   "taskMs": 25.468999999999998,
+   "scriptMs": 1.6859999999999997,
+   "visible": 9,
+   "correct": 1,
+   "elements": 3015,
+   "errors": 0
+  },
+  {
+   "rep": 2,
+   "variant": "pedilac-C-search-1000",
+   "taskMs": 22.306,
+   "scriptMs": 1.4809999999999997,
+   "visible": 9,
+   "correct": 1,
+   "elements": 52,
+   "errors": 0
+  },
+  {
+   "rep": 3,
+   "variant": "exact-searchfull-200",
+   "taskMs": 27.082,
+   "scriptMs": 2.4699999999999998,
+   "visible": 22,
+   "correct": 1,
+   "elements": 210,
+   "errors": 0
+  },
+  {
+   "rep": 3,
+   "variant": "exact-searchwin-200",
+   "taskMs": 24.647,
+   "scriptMs": 2.236999999999999,
+   "visible": 10,
+   "correct": 1,
+   "elements": 53,
+   "errors": 0
+  },
+  {
+   "rep": 3,
+   "variant": "exact-searchfull-1000",
+   "taskMs": 37.86799999999999,
+   "scriptMs": 8.978,
+   "visible": 22,
+   "correct": 1,
+   "elements": 1011,
+   "errors": 0
+  },
+  {
+   "rep": 3,
+   "variant": "exact-searchwin-1000",
+   "taskMs": 27.403,
+   "scriptMs": 2.8640000000000003,
+   "visible": 10,
+   "correct": 1,
+   "elements": 53,
+   "errors": 0
+  },
+  {
+   "rep": 3,
+   "variant": "pedilac-A-search-200",
+   "taskMs": 19.669000000000004,
+   "scriptMs": 0.5090000000000001,
+   "visible": 9,
+   "correct": 1,
+   "elements": 615,
+   "errors": 0
+  },
+  {
+   "rep": 3,
+   "variant": "pedilac-C-search-200",
+   "taskMs": 20.756999999999998,
+   "scriptMs": 0.9590000000000002,
+   "visible": 9,
+   "correct": 1,
+   "elements": 52,
+   "errors": 0
+  },
+  {
+   "rep": 3,
+   "variant": "pedilac-A-search-1000",
+   "taskMs": 27.688000000000006,
+   "scriptMs": 1.652,
+   "visible": 9,
+   "correct": 1,
+   "elements": 3015,
+   "errors": 0
+  },
+  {
+   "rep": 3,
+   "variant": "pedilac-C-search-1000",
+   "taskMs": 18.919,
+   "scriptMs": 1.308,
+   "visible": 9,
+   "correct": 1,
+   "elements": 52,
+   "errors": 0
+  },
+  {
+   "rep": 4,
+   "variant": "exact-searchfull-200",
+   "taskMs": 22.786,
+   "scriptMs": 2.171000000000001,
+   "visible": 22,
+   "correct": 1,
+   "elements": 210,
+   "errors": 0
+  },
+  {
+   "rep": 4,
+   "variant": "exact-searchwin-200",
+   "taskMs": 19.469000000000005,
+   "scriptMs": 1.7920000000000003,
+   "visible": 10,
+   "correct": 1,
+   "elements": 53,
+   "errors": 0
+  },
+  {
+   "rep": 4,
+   "variant": "exact-searchfull-1000",
+   "taskMs": 36.88000000000001,
+   "scriptMs": 8.983000000000004,
+   "visible": 22,
+   "correct": 1,
+   "elements": 1011,
+   "errors": 0
+  },
+  {
+   "rep": 4,
+   "variant": "exact-searchwin-1000",
+   "taskMs": 24.587999999999997,
+   "scriptMs": 3.148999999999999,
+   "visible": 10,
+   "correct": 1,
+   "elements": 53,
+   "errors": 0
+  },
+  {
+   "rep": 4,
+   "variant": "pedilac-A-search-200",
+   "taskMs": 20.375999999999998,
+   "scriptMs": 0.4999999999999999,
+   "visible": 9,
+   "correct": 1,
+   "elements": 615,
+   "errors": 0
+  },
+  {
+   "rep": 4,
+   "variant": "pedilac-C-search-200",
+   "taskMs": 18.511,
+   "scriptMs": 0.7799999999999999,
+   "visible": 9,
+   "correct": 1,
+   "elements": 52,
+   "errors": 0
+  },
+  {
+   "rep": 4,
+   "variant": "pedilac-A-search-1000",
+   "taskMs": 26.326,
+   "scriptMs": 1.704,
+   "visible": 9,
+   "correct": 1,
+   "elements": 3015,
+   "errors": 0
+  },
+  {
+   "rep": 4,
+   "variant": "pedilac-C-search-1000",
+   "taskMs": 22.712999999999997,
+   "scriptMs": 1.7070000000000003,
+   "visible": 9,
+   "correct": 1,
+   "elements": 52,
+   "errors": 0
+  }
+ ]
+}
