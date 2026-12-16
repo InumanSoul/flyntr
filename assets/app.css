@@ -1,0 +1,8 @@
+body{font:1rem system-ui;color:#291641;background:#faf8ff;margin:5vw}
+main{max-width:60rem;margin:auto}
+ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr));gap:1rem;list-style:none;padding:0}
+li{background:white;border:1px solid #e8def4;padding:1rem;border-radius:1rem}
+input,select,button{font:inherit;padding:.65rem;border:1px solid #8568a3;border-radius:.6rem}
+button{min-width:44px;background:#5926af;color:white}
+button:disabled{background:#eee;color:#59545f}
+label{display:inline-block;margin:.3rem}
