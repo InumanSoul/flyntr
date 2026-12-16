@@ -1,0 +1,5 @@
+0 C0-5000                      ok=25.7 lcp=36.0 el=108 pss=81018/81134 peak=81134 n=1 search=8.1/1 mid=1 end=1 clear=1 err=0
+0 C0-0                         ok=17.7 lcp=32.0 el=40 pss=67530/67670 peak=67670 n=1 search=undefined/null mid=null end=null clear=null err=0
+0 H-5000                       ok=39.6 lcp=52.0 el=108 pss=79452/79574 peak=79574 n=1 search=10.0/1 mid=1 end=1 clear=1 err=0
+0 H-0                          ok=17.9 lcp=36.0 el=40 pss=67742/67826 peak=67826 n=1 search=undefined/null mid=null end=null clear=null err=0
+0 blank                        ok=15.5 lcp=undefined el=5 pss=55805/55909 peak=55909 n=1 search=undefined/null mid=null end=null clear=null err=0

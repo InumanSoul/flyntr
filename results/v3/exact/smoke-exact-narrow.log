@@ -1,0 +1,7 @@
+0 Vrn-long2000                 ok=103.5 lcp=132.0 el=56 pss=74185/74299 peak=74299 n=1 search=25.4/1 mid=1 end=0 clear=1 err=0
+0 EVn-long2000                 ok=123.3 lcp=152.0 el=45 pss=70908/71000 peak=71000 n=1 search=36.6/1 mid=1 end=1 clear=1 err=0
+0 EVn-0                        ok=96.7 lcp=128.0 el=13 pss=63164/63234 peak=63234 n=1 search=undefined/null mid=null end=null clear=null err=0
+0 A1rn-long2000                ok=387.2 lcp=476.0 el=6015 pss=101946/102060 peak=102060 n=1 search=76.2/1 mid=1 end=1 clear=1 err=0
+0 A1rn-0                       ok=90.0 lcp=120.0 el=15 pss=63264/63372 peak=63372 n=1 search=undefined/null mid=null end=null clear=null err=0
+0 Vrn-0                        ok=90.9 lcp=108.0 el=17 pss=65203/65281 peak=65281 n=1 search=undefined/null mid=null end=null clear=null err=0
+0 blank                        ok=59.0 lcp=undefined el=5 pss=56600/56690 peak=56690 n=1 search=undefined/null mid=null end=null clear=null err=0

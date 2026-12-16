@@ -1,0 +1,5 @@
+0 V-holdout-2000               ok=43.2 lcp=56.0 el=133 pss=86010/86106 peak=86106 n=1 search=7.6/1 mid=1 end=1 clear=1 err=0
+0 blank                        ok=14.0 lcp=undefined el=5 pss=54841/54939 peak=54939 n=1 search=undefined/null mid=null end=null clear=null err=0
+0 V-holdout-500                ok=26.8 lcp=40.0 el=133 pss=78847/78927 peak=78927 n=1 search=6.7/1 mid=1 end=1 clear=1 err=0
+0 A1-holdout-2000              ok=120.6 lcp=160.0 el=11675 pss=133637/133763 peak=133763 n=1 search=18.5/1 mid=1 end=1 clear=1 err=0
+0 A1-holdout-500               ok=47.0 lcp=68.0 el=2947 pss=95286/95326 peak=95326 n=1 search=7.2/1 mid=1 end=1 clear=1 err=0

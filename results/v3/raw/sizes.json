@@ -1,0 +1,879 @@
+{
+ "note": "gzip level 9 per part; parts gzipped separately, so they do not sum to transfer",
+ "arms": {
+  "A1-0": {
+   "js": {
+    "bytes": 1676,
+    "gzipBytes": 824
+   },
+   "data": {
+    "bytes": 0,
+    "gzipBytes": 0
+   },
+   "css": {
+    "bytes": 1031,
+    "gzipBytes": 507
+   },
+   "markup": {
+    "bytes": 1411,
+    "gzipBytes": 491
+   },
+   "totalTransferGzipBytes": 1842
+  },
+  "A1-1000": {
+   "js": {
+    "bytes": 1679,
+    "gzipBytes": 828
+   },
+   "data": {
+    "bytes": 0,
+    "gzipBytes": 0
+   },
+   "css": {
+    "bytes": 1031,
+    "gzipBytes": 507
+   },
+   "markup": {
+    "bytes": 243103,
+    "gzipBytes": 16214
+   },
+   "totalTransferGzipBytes": 17581
+  },
+  "A1-200": {
+   "js": {
+    "bytes": 1678,
+    "gzipBytes": 828
+   },
+   "data": {
+    "bytes": 0,
+    "gzipBytes": 0
+   },
+   "css": {
+    "bytes": 1031,
+    "gzipBytes": 507
+   },
+   "markup": {
+    "bytes": 49309,
+    "gzipBytes": 3955
+   },
+   "totalTransferGzipBytes": 5316
+  },
+  "A1-5000": {
+   "js": {
+    "bytes": 1679,
+    "gzipBytes": 829
+   },
+   "data": {
+    "bytes": 0,
+    "gzipBytes": 0
+   },
+   "css": {
+    "bytes": 1031,
+    "gzipBytes": 507
+   },
+   "markup": {
+    "bytes": 1229522,
+    "gzipBytes": 76328
+   },
+   "totalTransferGzipBytes": 77698
+  },
+  "A1-holdout-2000": {
+   "js": {
+    "bytes": 1679,
+    "gzipBytes": 829
+   },
+   "data": {
+    "bytes": 0,
+    "gzipBytes": 0
+   },
+   "css": {
+    "bytes": 1031,
+    "gzipBytes": 507
+   },
+   "markup": {
+    "bytes": 591093,
+    "gzipBytes": 57976
+   },
+   "totalTransferGzipBytes": 59341
+  },
+  "A1-holdout-500": {
+   "js": {
+    "bytes": 1678,
+    "gzipBytes": 828
+   },
+   "data": {
+    "bytes": 0,
+    "gzipBytes": 0
+   },
+   "css": {
+    "bytes": 1031,
+    "gzipBytes": 507
+   },
+   "markup": {
+    "bytes": 146756,
+    "gzipBytes": 15177
+   },
+   "totalTransferGzipBytes": 16540
+  },
+  "A1-long2000": {
+   "js": {
+    "bytes": 1679,
+    "gzipBytes": 829
+   },
+   "data": {
+    "bytes": 0,
+    "gzipBytes": 0
+   },
+   "css": {
+    "bytes": 1031,
+    "gzipBytes": 507
+   },
+   "markup": {
+    "bytes": 784658,
+    "gzipBytes": 32104
+   },
+   "totalTransferGzipBytes": 33473
+  },
+  "A1-mixed-1000": {
+   "js": {
+    "bytes": 1679,
+    "gzipBytes": 828
+   },
+   "data": {
+    "bytes": 0,
+    "gzipBytes": 0
+   },
+   "css": {
+    "bytes": 1031,
+    "gzipBytes": 507
+   },
+   "markup": {
+    "bytes": 341013,
+    "gzipBytes": 33912
+   },
+   "totalTransferGzipBytes": 35275
+  },
+  "A1-mixed-2000": {
+   "js": {
+    "bytes": 1679,
+    "gzipBytes": 829
+   },
+   "data": {
+    "bytes": 0,
+    "gzipBytes": 0
+   },
+   "css": {
+    "bytes": 1031,
+    "gzipBytes": 507
+   },
+   "markup": {
+    "bytes": 684437,
+    "gzipBytes": 66805
+   },
+   "totalTransferGzipBytes": 68170
+  },
+  "A1r-0": {
+   "js": {
+    "bytes": 577,
+    "gzipBytes": 358
+   },
+   "data": {
+    "bytes": 0,
+    "gzipBytes": 0
+   },
+   "css": {
+    "bytes": 677,
+    "gzipBytes": 395
+   },
+   "markup": {
+    "bytes": 449,
+    "gzipBytes": 303
+   },
+   "totalTransferGzipBytes": 1075
+  },
+  "A1r-1000": {
+   "js": {
+    "bytes": 577,
+    "gzipBytes": 358
+   },
+   "data": {
+    "bytes": 0,
+    "gzipBytes": 0
+   },
+   "css": {
+    "bytes": 677,
+    "gzipBytes": 395
+   },
+   "markup": {
+    "bytes": 53739,
+    "gzipBytes": 5910
+   },
+   "totalTransferGzipBytes": 6693
+  },
+  "A1r-5000": {
+   "js": {
+    "bytes": 577,
+    "gzipBytes": 358
+   },
+   "data": {
+    "bytes": 0,
+    "gzipBytes": 0
+   },
+   "css": {
+    "bytes": 677,
+    "gzipBytes": 395
+   },
+   "markup": {
+    "bytes": 275072,
+    "gzipBytes": 27900
+   },
+   "totalTransferGzipBytes": 28687
+  },
+  "A1rn-0": {
+   "js": {
+    "bytes": 577,
+    "gzipBytes": 358
+   },
+   "data": {
+    "bytes": 0,
+    "gzipBytes": 0
+   },
+   "css": {
+    "bytes": 677,
+    "gzipBytes": 395
+   },
+   "markup": {
+    "bytes": 449,
+    "gzipBytes": 303
+   },
+   "totalTransferGzipBytes": 1075
+  },
+  "A1rn-long2000": {
+   "js": {
+    "bytes": 577,
+    "gzipBytes": 358
+   },
+   "data": {
+    "bytes": 0,
+    "gzipBytes": 0
+   },
+   "css": {
+    "bytes": 677,
+    "gzipBytes": 395
+   },
+   "markup": {
+    "bytes": 213740,
+    "gzipBytes": 12273
+   },
+   "totalTransferGzipBytes": 13055
+  },
+  "C0-0": {
+   "js": {
+    "bytes": 6260,
+    "gzipBytes": 2525
+   },
+   "data": {
+    "bytes": 2,
+    "gzipBytes": 22
+   },
+   "css": {
+    "bytes": 1131,
+    "gzipBytes": 565
+   },
+   "markup": {
+    "bytes": 1483,
+    "gzipBytes": 524
+   },
+   "totalTransferGzipBytes": 3661
+  },
+  "C0-5000": {
+   "js": {
+    "bytes": 6260,
+    "gzipBytes": 2525
+   },
+   "data": {
+    "bytes": 294243,
+    "gzipBytes": 53607
+   },
+   "css": {
+    "bytes": 1131,
+    "gzipBytes": 565
+   },
+   "markup": {
+    "bytes": 4964,
+    "gzipBytes": 976
+   },
+   "totalTransferGzipBytes": 58206
+  },
+  "C0-holdout-2000": {
+   "js": {
+    "bytes": 6260,
+    "gzipBytes": 2525
+   },
+   "data": {
+    "bytes": 151108,
+    "gzipBytes": 37058
+   },
+   "css": {
+    "bytes": 1131,
+    "gzipBytes": 565
+   },
+   "markup": {
+    "bytes": 5584,
+    "gzipBytes": 1180
+   },
+   "totalTransferGzipBytes": 41469
+  },
+  "C0-long2000": {
+   "js": {
+    "bytes": 6260,
+    "gzipBytes": 2525
+   },
+   "data": {
+    "bytes": 219957,
+    "gzipBytes": 22743
+   },
+   "css": {
+    "bytes": 1131,
+    "gzipBytes": 565
+   },
+   "markup": {
+    "bytes": 6954,
+    "gzipBytes": 1080
+   },
+   "totalTransferGzipBytes": 27205
+  },
+  "C0-mixed-2000": {
+   "js": {
+    "bytes": 6260,
+    "gzipBytes": 2525
+   },
+   "data": {
+    "bytes": 183596,
+    "gzipBytes": 44443
+   },
+   "css": {
+    "bytes": 1131,
+    "gzipBytes": 565
+   },
+   "markup": {
+    "bytes": 6174,
+    "gzipBytes": 1269
+   },
+   "totalTransferGzipBytes": 48865
+  },
+  "C1-0": {
+   "js": {
+    "bytes": 6260,
+    "gzipBytes": 2525
+   },
+   "data": {
+    "bytes": 2,
+    "gzipBytes": 22
+   },
+   "css": {
+    "bytes": 1131,
+    "gzipBytes": 565
+   },
+   "markup": {
+    "bytes": 1483,
+    "gzipBytes": 524
+   },
+   "totalTransferGzipBytes": 3661
+  },
+  "C1-1000": {
+   "js": {
+    "bytes": 6260,
+    "gzipBytes": 2525
+   },
+   "data": {
+    "bytes": 55638,
+    "gzipBytes": 10786
+   },
+   "css": {
+    "bytes": 1131,
+    "gzipBytes": 565
+   },
+   "markup": {
+    "bytes": 4963,
+    "gzipBytes": 975
+   },
+   "totalTransferGzipBytes": 15240
+  },
+  "C1-5000": {
+   "js": {
+    "bytes": 6260,
+    "gzipBytes": 2525
+   },
+   "data": {
+    "bytes": 294243,
+    "gzipBytes": 53607
+   },
+   "css": {
+    "bytes": 1131,
+    "gzipBytes": 565
+   },
+   "markup": {
+    "bytes": 4964,
+    "gzipBytes": 976
+   },
+   "totalTransferGzipBytes": 58206
+  },
+  "E0-0": {
+   "js": {
+    "bytes": 12794,
+    "gzipBytes": 4461
+   },
+   "data": {
+    "bytes": 0,
+    "gzipBytes": 0
+   },
+   "css": {
+    "bytes": 167,
+    "gzipBytes": 157
+   },
+   "markup": {
+    "bytes": 446,
+    "gzipBytes": 302
+   },
+   "totalTransferGzipBytes": 4799
+  },
+  "E0-1000": {
+   "js": {
+    "bytes": 54572,
+    "gzipBytes": 13622
+   },
+   "data": {
+    "bytes": 0,
+    "gzipBytes": 0
+   },
+   "css": {
+    "bytes": 575,
+    "gzipBytes": 287
+   },
+   "markup": {
+    "bytes": 139622,
+    "gzipBytes": 9004
+   },
+   "totalTransferGzipBytes": 24035
+  },
+  "E0-5000": {
+   "js": {
+    "bytes": 235905,
+    "gzipBytes": 45215
+   },
+   "data": {
+    "bytes": 0,
+    "gzipBytes": 0
+   },
+   "css": {
+    "bytes": 575,
+    "gzipBytes": 287
+   },
+   "markup": {
+    "bytes": 708955,
+    "gzipBytes": 43100
+   },
+   "totalTransferGzipBytes": 89300
+  },
+  "EV-0": {
+   "js": {
+    "bytes": 31346,
+    "gzipBytes": 10126
+   },
+   "data": {
+    "bytes": 0,
+    "gzipBytes": 0
+   },
+   "css": {
+    "bytes": 150,
+    "gzipBytes": 148
+   },
+   "markup": {
+    "bytes": 506,
+    "gzipBytes": 326
+   },
+   "totalTransferGzipBytes": 10496
+  },
+  "EV-1000": {
+   "js": {
+    "bytes": 74499,
+    "gzipBytes": 20113
+   },
+   "data": {
+    "bytes": 0,
+    "gzipBytes": 0
+   },
+   "css": {
+    "bytes": 558,
+    "gzipBytes": 294
+   },
+   "markup": {
+    "bytes": 2731,
+    "gzipBytes": 630
+   },
+   "totalTransferGzipBytes": 21013
+  },
+  "EV-5000": {
+   "js": {
+    "bytes": 255832,
+    "gzipBytes": 51281
+   },
+   "data": {
+    "bytes": 0,
+    "gzipBytes": 0
+   },
+   "css": {
+    "bytes": 558,
+    "gzipBytes": 294
+   },
+   "markup": {
+    "bytes": 2732,
+    "gzipBytes": 631
+   },
+   "totalTransferGzipBytes": 51966
+  },
+  "EVn-0": {
+   "js": {
+    "bytes": 31346,
+    "gzipBytes": 10126
+   },
+   "data": {
+    "bytes": 0,
+    "gzipBytes": 0
+   },
+   "css": {
+    "bytes": 150,
+    "gzipBytes": 148
+   },
+   "markup": {
+    "bytes": 507,
+    "gzipBytes": 327
+   },
+   "totalTransferGzipBytes": 10496
+  },
+  "EVn-long2000": {
+   "js": {
+    "bytes": 224500,
+    "gzipBytes": 29414
+   },
+   "data": {
+    "bytes": 0,
+    "gzipBytes": 0
+   },
+   "css": {
+    "bytes": 558,
+    "gzipBytes": 294
+   },
+   "markup": {
+    "bytes": 3208,
+    "gzipBytes": 741
+   },
+   "totalTransferGzipBytes": 30203
+  },
+  "H-0": {
+   "js": {
+    "bytes": 7513,
+    "gzipBytes": 2925
+   },
+   "data": {
+    "bytes": 2,
+    "gzipBytes": 22
+   },
+   "css": {
+    "bytes": 1131,
+    "gzipBytes": 565
+   },
+   "markup": {
+    "bytes": 1483,
+    "gzipBytes": 524
+   },
+   "totalTransferGzipBytes": 4061
+  },
+  "H-5000": {
+   "js": {
+    "bytes": 7513,
+    "gzipBytes": 2925
+   },
+   "data": {
+    "bytes": 294243,
+    "gzipBytes": 53607
+   },
+   "css": {
+    "bytes": 1131,
+    "gzipBytes": 565
+   },
+   "markup": {
+    "bytes": 4964,
+    "gzipBytes": 976
+   },
+   "totalTransferGzipBytes": 58606
+  },
+  "V-0": {
+   "js": {
+    "bytes": 15548,
+    "gzipBytes": 5734
+   },
+   "data": {
+    "bytes": 2,
+    "gzipBytes": 22
+   },
+   "css": {
+    "bytes": 1212,
+    "gzipBytes": 591
+   },
+   "markup": {
+    "bytes": 1483,
+    "gzipBytes": 524
+   },
+   "totalTransferGzipBytes": 6896
+  },
+  "V-1000": {
+   "js": {
+    "bytes": 15548,
+    "gzipBytes": 5734
+   },
+   "data": {
+    "bytes": 55638,
+    "gzipBytes": 10786
+   },
+   "css": {
+    "bytes": 1212,
+    "gzipBytes": 591
+   },
+   "markup": {
+    "bytes": 4963,
+    "gzipBytes": 975
+   },
+   "totalTransferGzipBytes": 18475
+  },
+  "V-200": {
+   "js": {
+    "bytes": 15548,
+    "gzipBytes": 5734
+   },
+   "data": {
+    "bytes": 10890,
+    "gzipBytes": 2178
+   },
+   "css": {
+    "bytes": 1212,
+    "gzipBytes": 591
+   },
+   "markup": {
+    "bytes": 4949,
+    "gzipBytes": 974
+   },
+   "totalTransferGzipBytes": 9643
+  },
+  "V-5000": {
+   "js": {
+    "bytes": 15548,
+    "gzipBytes": 5734
+   },
+   "data": {
+    "bytes": 294243,
+    "gzipBytes": 53607
+   },
+   "css": {
+    "bytes": 1212,
+    "gzipBytes": 591
+   },
+   "markup": {
+    "bytes": 4964,
+    "gzipBytes": 976
+   },
+   "totalTransferGzipBytes": 61441
+  },
+  "V-holdout-2000": {
+   "js": {
+    "bytes": 15548,
+    "gzipBytes": 5734
+   },
+   "data": {
+    "bytes": 151108,
+    "gzipBytes": 37058
+   },
+   "css": {
+    "bytes": 1212,
+    "gzipBytes": 591
+   },
+   "markup": {
+    "bytes": 5584,
+    "gzipBytes": 1180
+   },
+   "totalTransferGzipBytes": 44704
+  },
+  "V-holdout-500": {
+   "js": {
+    "bytes": 15548,
+    "gzipBytes": 5734
+   },
+   "data": {
+    "bytes": 36313,
+    "gzipBytes": 9543
+   },
+   "css": {
+    "bytes": 1212,
+    "gzipBytes": 591
+   },
+   "markup": {
+    "bytes": 5724,
+    "gzipBytes": 1226
+   },
+   "totalTransferGzipBytes": 17106
+  },
+  "V-long2000": {
+   "js": {
+    "bytes": 15548,
+    "gzipBytes": 5734
+   },
+   "data": {
+    "bytes": 219957,
+    "gzipBytes": 22743
+   },
+   "css": {
+    "bytes": 1212,
+    "gzipBytes": 591
+   },
+   "markup": {
+    "bytes": 6954,
+    "gzipBytes": 1080
+   },
+   "totalTransferGzipBytes": 30440
+  },
+  "V-mixed-1000": {
+   "js": {
+    "bytes": 15548,
+    "gzipBytes": 5734
+   },
+   "data": {
+    "bytes": 89972,
+    "gzipBytes": 22600
+   },
+   "css": {
+    "bytes": 1212,
+    "gzipBytes": 591
+   },
+   "markup": {
+    "bytes": 6455,
+    "gzipBytes": 1313
+   },
+   "totalTransferGzipBytes": 30243
+  },
+  "V-mixed-2000": {
+   "js": {
+    "bytes": 15548,
+    "gzipBytes": 5734
+   },
+   "data": {
+    "bytes": 183596,
+    "gzipBytes": 44443
+   },
+   "css": {
+    "bytes": 1212,
+    "gzipBytes": 591
+   },
+   "markup": {
+    "bytes": 6174,
+    "gzipBytes": 1269
+   },
+   "totalTransferGzipBytes": 52100
+  },
+  "Vr-0": {
+   "js": {
+    "bytes": 15554,
+    "gzipBytes": 5732
+   },
+   "data": {
+    "bytes": 2,
+    "gzipBytes": 22
+   },
+   "css": {
+    "bytes": 858,
+    "gzipBytes": 478
+   },
+   "markup": {
+    "bytes": 521,
+    "gzipBytes": 338
+   },
+   "totalTransferGzipBytes": 6591
+  },
+  "Vr-1000": {
+   "js": {
+    "bytes": 15554,
+    "gzipBytes": 5732
+   },
+   "data": {
+    "bytes": 42174,
+    "gzipBytes": 7908
+   },
+   "css": {
+    "bytes": 858,
+    "gzipBytes": 478
+   },
+   "markup": {
+    "bytes": 1977,
+    "gzipBytes": 599
+   },
+   "totalTransferGzipBytes": 14985
+  },
+  "Vr-5000": {
+   "js": {
+    "bytes": 15554,
+    "gzipBytes": 5732
+   },
+   "data": {
+    "bytes": 223507,
+    "gzipBytes": 38810
+   },
+   "css": {
+    "bytes": 858,
+    "gzipBytes": 478
+   },
+   "markup": {
+    "bytes": 1978,
+    "gzipBytes": 601
+   },
+   "totalTransferGzipBytes": 45968
+  },
+  "Vrn-0": {
+   "js": {
+    "bytes": 15554,
+    "gzipBytes": 5732
+   },
+   "data": {
+    "bytes": 2,
+    "gzipBytes": 22
+   },
+   "css": {
+    "bytes": 858,
+    "gzipBytes": 478
+   },
+   "markup": {
+    "bytes": 521,
+    "gzipBytes": 338
+   },
+   "totalTransferGzipBytes": 6591
+  },
+  "Vrn-long2000": {
+   "js": {
+    "bytes": 15554,
+    "gzipBytes": 5732
+   },
+   "data": {
+    "bytes": 192175,
+    "gzipBytes": 17099
+   },
+   "css": {
+    "bytes": 858,
+    "gzipBytes": 478
+   },
+   "markup": {
+    "bytes": 2712,
+    "gzipBytes": 704
+   },
+   "totalTransferGzipBytes": 24216
+  }
+ }
+}

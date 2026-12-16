@@ -1,0 +1,13 @@
+0 E0-0                         ok=22.3 lcp=36.0 el=12 pss=61411/61493 peak=61493 n=1 search=undefined/null mid=null end=null clear=null err=0
+0 EV-1000                      ok=25.7 lcp=36.0 el=53 pss=72308/72446 peak=72446 n=1 search=5.4/1 mid=1 end=1 clear=1 err=0
+0 A1r-1000                     ok=40.6 lcp=56.0 el=3015 pss=93646/93678 peak=93678 n=1 search=8.0/1 mid=1 end=1 clear=1 err=0
+0 E0-5000                      ok=271.6 lcp=296.0 el=15012 pss=202474/202488 peak=202488 n=1 search=117.5/1 mid=1 end=1 clear=1 err=0
+0 A1r-5000                     ok=146.1 lcp=196.0 el=15015 pss=156420/156452 peak=156452 n=1 search=34.3/1 mid=1 end=1 clear=1 err=0
+0 A1r-0                        ok=17.5 lcp=36.0 el=15 pss=66419/66525 peak=66525 n=1 search=undefined/null mid=null end=null clear=null err=0
+0 EV-0                         ok=27.1 lcp=36.0 el=13 pss=62226/62308 peak=62308 n=1 search=undefined/null mid=null end=null clear=null err=0
+0 Vr-5000                      ok=32.3 lcp=48.0 el=65 pss=83733/83855 peak=83855 n=1 search=6.8/1 mid=1 end=1 clear=1 err=0
+0 E0-1000                      ok=100.4 lcp=128.0 el=3012 pss=96051/96149 peak=96149 n=1 search=17.4/1 mid=1 end=1 clear=1 err=0
+0 Vr-0                         ok=35.7 lcp=48.0 el=17 pss=66739/66831 peak=66831 n=1 search=undefined/null mid=null end=null clear=null err=0
+0 EV-5000                      ok=46.1 lcp=56.0 el=53 pss=79890/79986 peak=79986 n=1 search=10.4/1 mid=1 end=1 clear=1 err=0
+0 blank                        ok=16.6 lcp=undefined el=5 pss=55537/55641 peak=55641 n=1 search=undefined/null mid=null end=null clear=null err=0
+0 Vr-1000                      ok=22.3 lcp=36.0 el=65 pss=75702/75808 peak=75808 n=1 search=6.0/1 mid=1 end=1 clear=1 err=0

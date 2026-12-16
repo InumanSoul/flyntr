@@ -20,9 +20,10 @@ const hs = new Float64Array(N), hg = new Uint32Array(N), P = new Float64Array(N 
 let GEN = 1, minH = EST0, est = EST0, sumH = 0, nH = 0;
 const mounted = new Map(), pool = [];
 let first = 0, end = 0, pending = 0, mode = "measured", page = 0, pager = null, seq = 0;
-// Anchor as of the last frame. A width or font change can move content above
-// the list (document root) before the observer runs, so a new generation
-// restores this anchor rather than one read after the shift.
+// Anchor as of the last frame (scroll events always schedule one, and frames
+// run before resize observations). A width or font change can move content
+// above the list, and mounting can clamp the scroll position, before the
+// observer runs; corrections restore this anchor, not one read afterwards.
 let lastA = null;
 const stats = { frames: 0, maxLive: 0, stale: 0, invalid: 0, anchorFixes: 0, capClamps: 0, generations: 1 };
 const money = n => PREFIX + String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ".");
@@ -133,7 +134,9 @@ function now() { if (pending) cancelAnimationFrame(pending); pending = 0; frame(
 function absorb(entries, regen) {
   if (mode !== "measured") return;
   const [vs, H] = view();
-  const [[ap, off], atEnd] = regen && lastA ? lastA : [anchorAt(P, M, vs), vs > 0 && M > 0 && vs + H >= P[M] - 1];
+  // The anchor the reader last saw. Mounting rows or a geometry change can
+  // clamp or shift the scroll position before this runs; neither is intent.
+  const [[ap, off], atEnd] = lastA || [anchorAt(P, M, vs), vs > 0 && M > 0 && vs + H >= P[M] - 1];
   if (regen) {
     GEN++; stats.generations++;
     sumH = 0; nH = 0;
@@ -159,7 +162,10 @@ function absorb(entries, regen) {
   rebuild();
   spacers();
   const target = atEnd ? P[M] - H : P[ap] + off;
-  if (Math.abs(target - vs) > 0.5) { moveBy(target - vs); stats.anchorFixes++; }
+  // Re-read: new spacers can make the browser clamp the scroll position.
+  const now0 = view()[0];
+  if (Math.abs(target - now0) > 0.5) { moveBy(target - now0); stats.anchorFixes++; }
+  lastA = [[ap, off], atEnd];
   schedule();
 }
 

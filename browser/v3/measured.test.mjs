@@ -18,6 +18,8 @@ before(async () => {
     const arm = `t-V-${root}-${k}`;
     dirs[arm] = buildArm({ arm, fixture, renderer: "measured", features: "all", card: CARD, scrollRoot: root, section: true, containment: "none", debugHooks: true, limit: 12 }).dist;
   }
+  // Reduced workload (list + search), the shape used against Exact.
+  for (const root of ROOTS) dirs[`t-V-${root}-rlong`] = buildArm({ arm: `t-V-${root}-rlong`, fixture: "holdout-2000-long", renderer: "measured", features: "list-search", card: CARD, scrollRoot: root, section: true, containment: "none", debugHooks: true }).dist;
   srv = await serve(dirs);
   browser = await chromium.launch({ executablePath: CHROME, args: ["--disable-features=SpareRendererForSitePerProcess"] });
 });
@@ -123,6 +125,21 @@ for (const root of ROOTS) {
     assert.equal(await page.evaluate(() => __T.anchor().pos), "1");
     assert.ok(a.stats.maxLive <= a.st.cap);
     await ctx.close();
+  });
+
+  test(`${root}: one jump to the end lands at the end (all features and reduced)`, async () => {
+    // Regression: new spacers made the browser clamp the scroll position
+    // between reading it and correcting it, leaving the reader ~800 px short.
+    for (const k of ["long", "rlong"]) {
+      const { ctx, page } = await open(k === "long" ? A("long") : `t-V-${root}-rlong`, { width: 390, height: 844 });
+      const gap = await page.evaluate(async () => {
+        const s = __T.sc(); s.scrollTop = s.scrollHeight; await __T.frames(8);
+        const l = __T.lis().find(x => x.getAttribute("aria-posinset") === "2000");
+        return l ? l.getBoundingClientRect().bottom - (__T.portTop() + __T.portH()) : Infinity;
+      });
+      assert.ok(gap <= 1, `${k}: last row ends ${gap}px below the port after one jump`);
+      await ctx.close();
+    }
   });
 
   test(`${root}: upward scrolling over unmeasured rows keeps the anchor (<= 2 px)`, async () => {

@@ -1,0 +1,13 @@
+0 V-long2000                   ok=108.8 lcp=140.0 el=105 pss=78177/78263 peak=78263 n=1 search=27.1/1 mid=1 end=1 clear=1 err=0
+0 A1-long2000                  ok=274.7 lcp=328.0 el=11675 pss=133453/133491 peak=133491 n=1 search=139.0/1 mid=1 end=1 clear=1 err=0
+0 V-0                          ok=85.9 lcp=112.0 el=41 pss=64782/64876 peak=64876 n=1 search=undefined/null mid=null end=null clear=null err=0
+0 V-mixed-2000                 ok=137.0 lcp=168.0 el=109 pss=77574/77644 peak=77644 n=1 search=35.0/1 mid=1 end=1 clear=1 err=0
+0 A1-mixed-2000                ok=180.2 lcp=216.0 el=11675 pss=131890/131928 peak=131928 n=1 search=108.3/1 mid=1 end=1 clear=1 err=0
+0 C0-0                         ok=95.7 lcp=124.0 el=40 pss=65300/65410 peak=65410 n=1 search=undefined/null mid=null end=null clear=null err=0
+0 V-holdout-2000               ok=134.6 lcp=164.0 el=121 pss=77786/77872 peak=77872 n=1 search=38.6/1 mid=1 end=1 clear=1 err=0
+0 A1-holdout-2000              ok=226.3 lcp=264.0 el=11675 pss=133254/133304 peak=133304 n=1 search=102.5/1 mid=1 end=1 clear=1 err=0
+0 C0-mixed-2000                ok=716.3 lcp=860.0 el=11676 pss=133053/133135 peak=133135 n=1 search=173.5/1 mid=1 end=1 clear=1 err=0
+0 C0-long2000                  ok=727.3 lcp=884.0 el=11676 pss=134817/134895 peak=134895 n=1 search=339.7/1 mid=1 end=1 clear=1 err=0
+0 blank                        ok=41.9 lcp=undefined el=5 pss=56694/56794 peak=56794 n=1 search=undefined/null mid=null end=null clear=null err=0
+0 C0-holdout-2000              ok=644.6 lcp=776.0 el=11676 pss=132039/132165 peak=132165 n=1 search=108.6/1 mid=1 end=1 clear=1 err=0
+0 A1-0                         ok=79.7 lcp=92.0 el=39 pss=64370/64468 peak=64468 n=1 search=undefined/null mid=null end=null clear=null err=0

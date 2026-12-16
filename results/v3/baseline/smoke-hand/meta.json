@@ -1,0 +1,155 @@
+{
+  "runs": [
+    {
+      "date": "2026-12-16T22:44:58.630Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "desktop",
+      "block": 0,
+      "seed": 4006,
+      "viewport": "1280x900",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "early": 2500,
+      "late": 3000,
+      "query": "Sopa",
+      "cells": [
+        "blank",
+        "H-0",
+        "C0-0",
+        "H-5000",
+        "C0-5000"
+      ],
+      "argv": [
+        "--out",
+        "results/v3/baseline/smoke-hand",
+        "--arms",
+        "results/v3/baseline/p4-hand.json",
+        "--block",
+        "0",
+        "--seed",
+        "4006",
+        "--profile",
+        "desktop",
+        "--late",
+        "3000"
+      ]
+    }
+  ],
+  "records": {
+    "H-0": {
+      "arm": {
+        "arm": "H-0",
+        "fixture": "0",
+        "renderer": "hand-fixed"
+      },
+      "control": "handwritten windowed (Phase 2 control, fixed stride)"
+    },
+    "C0-0": {
+      "arm": {
+        "arm": "C0-0",
+        "fixture": "0",
+        "renderer": "fixed",
+        "features": "all",
+        "card": "grid",
+        "scrollRoot": "inner",
+        "section": true,
+        "containment": "none"
+      },
+      "experimentRevision": "v3-exp-1",
+      "spec": {
+        "experimentVersion": 1,
+        "app": "app.json",
+        "card": "grid",
+        "scrollRoot": "inner",
+        "section": true,
+        "containment": "none",
+        "renderer": "fixed",
+        "debugHooks": false
+      },
+      "strategy": "windowed",
+      "rows": 0,
+      "files": [
+        {
+          "name": "index.html",
+          "bytes": 1572,
+          "gzipBytes": 574,
+          "sha256": "13bc964f9163f41ebee25cdb19f3ede7098a6e93bdddbe7eee45e4e7c2dc5005"
+        },
+        {
+          "name": "app.css",
+          "bytes": 1131,
+          "gzipBytes": 566,
+          "sha256": "a5fbf5f456d79b9a5364f25dce95da429221d0f5e43cfca989aaf9eb4955a715"
+        },
+        {
+          "name": "app.js",
+          "bytes": 6260,
+          "gzipBytes": 2513,
+          "sha256": "038feecf735cd9b04bb841dc8dddfb2ed5b2c4881fabbe08beb9a8239a02908a"
+        }
+      ]
+    },
+    "H-5000": {
+      "arm": {
+        "arm": "H-5000",
+        "fixture": "5000",
+        "renderer": "hand-fixed"
+      },
+      "control": "handwritten windowed (Phase 2 control, fixed stride)"
+    },
+    "C0-5000": {
+      "arm": {
+        "arm": "C0-5000",
+        "fixture": "5000",
+        "renderer": "fixed",
+        "features": "all",
+        "card": "grid",
+        "scrollRoot": "inner",
+        "section": true,
+        "containment": "none"
+      },
+      "experimentRevision": "v3-exp-1",
+      "spec": {
+        "experimentVersion": 1,
+        "app": "app.json",
+        "card": "grid",
+        "scrollRoot": "inner",
+        "section": true,
+        "containment": "none",
+        "renderer": "fixed",
+        "debugHooks": false
+      },
+      "strategy": "windowed",
+      "rows": 5000,
+      "files": [
+        {
+          "name": "index.html",
+          "bytes": 299294,
+          "gzipBytes": 55362,
+          "sha256": "9c4fdee7a01e37945cc51c89aa0d231c8e3c344e59a92b7e5bb88216d1a4af65"
+        },
+        {
+          "name": "app.css",
+          "bytes": 1131,
+          "gzipBytes": 566,
+          "sha256": "a5fbf5f456d79b9a5364f25dce95da429221d0f5e43cfca989aaf9eb4955a715"
+        },
+        {
+          "name": "app.js",
+          "bytes": 6260,
+          "gzipBytes": 2513,
+          "sha256": "038feecf735cd9b04bb841dc8dddfb2ed5b2c4881fabbe08beb9a8239a02908a"
+        }
+      ]
+    }
+  }
+}

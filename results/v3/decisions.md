@@ -42,3 +42,9 @@
 - Two further failures after the first fixes, both real: (1) inner root: `#rows` still had `overflow-anchor:auto` (harmless inside a `none` scroller, but the contract says rows are never native anchors) — `#rows{overflow-anchor:none}` is now emitted for both roots; (2) document root: a 125% font change still moved the reader one row. Native anchoring cannot help: when only list rows are in view, every candidate is inside the opted-out subtree. The runtime now records its anchor every frame and a new geometry generation restores that pre-change anchor instead of reading one after the shift.
 - Re-run: grid 24/24, flex 24/24 (`variable/probes/*-rerun.log`); core oracle 6/6. The first-run logs are kept.
 - V JS size is re-measured from the P4 builds.
+
+## P4 smoke: one real V failure, fixed before the pilot
+- Smoke (1 block, 3 s late sample, all 51 arms) passed every correctness check except **Vrn-long2000 scrollEnd** (reduced workload, 390×844, long names): one jump to the end left the reader about 800 px short of the last row.
+- Cause: after mounting rows, the runtime rebuilt spacers and then corrected the scroll position using the offset it had read *before* the spacers changed. The browser clamped the position in between, so the correction was applied twice. A second issue in the same path: the "at end" intent was re-read after mounting instead of taken from the last frame.
+- Fix: corrections use the anchor and at-end intent recorded at the last frame, and re-read the scroll position right before moving. New probe "one jump to the end lands at the end (all features and reduced)" fails on the old code (verified: row 2000 never mounted) and passes now. Probes 26/26 (grid). The old multi-jump probe had masked this because it scrolled six times.
+- All V arms were rebuilt after the fix; smoke numbers for V are therefore pre-fix and are not used.

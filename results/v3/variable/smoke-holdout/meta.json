@@ -1,0 +1,229 @@
+{
+  "runs": [
+    {
+      "date": "2026-12-16T22:43:27.397Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "desktop",
+      "block": 0,
+      "seed": 4003,
+      "viewport": "1280x900",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "early": 2500,
+      "late": 3000,
+      "query": "Sopa",
+      "cells": [
+        "blank",
+        "A1-holdout-500",
+        "V-holdout-500",
+        "A1-holdout-2000",
+        "V-holdout-2000"
+      ],
+      "argv": [
+        "--out",
+        "results/v3/variable/smoke-holdout",
+        "--arms",
+        "results/v3/variable/p4-holdout.json",
+        "--block",
+        "0",
+        "--seed",
+        "4003",
+        "--profile",
+        "desktop",
+        "--late",
+        "3000"
+      ]
+    }
+  ],
+  "records": {
+    "A1-holdout-500": {
+      "arm": {
+        "arm": "A1-holdout-500",
+        "fixture": "holdout-500",
+        "renderer": "full",
+        "features": "all",
+        "card": "grid",
+        "scrollRoot": "inner",
+        "section": true,
+        "containment": "none"
+      },
+      "experimentRevision": "v3-exp-1",
+      "spec": {
+        "experimentVersion": 1,
+        "app": "app.json",
+        "card": "grid",
+        "scrollRoot": "inner",
+        "section": true,
+        "containment": "none",
+        "renderer": "full",
+        "debugHooks": false
+      },
+      "strategy": "full",
+      "rows": 500,
+      "files": [
+        {
+          "name": "index.html",
+          "bytes": 146792,
+          "gzipBytes": 15194,
+          "sha256": "cbd74d6cfa867e933f5d35b27775b8acaaca672d80b335c45fda616927dbbcec"
+        },
+        {
+          "name": "app.css",
+          "bytes": 1031,
+          "gzipBytes": 508,
+          "sha256": "db04d82b27c150d5f242cd9439748b388705123714d1f67c0e8d6a24b662071e"
+        },
+        {
+          "name": "app.js",
+          "bytes": 1678,
+          "gzipBytes": 833,
+          "sha256": "920c59df04562572568690ffe89af6da5b239b57475a074b82cd185b868210e9"
+        }
+      ]
+    },
+    "V-holdout-500": {
+      "arm": {
+        "arm": "V-holdout-500",
+        "fixture": "holdout-500",
+        "renderer": "measured",
+        "features": "all",
+        "card": "grid",
+        "scrollRoot": "inner",
+        "section": true,
+        "containment": "none"
+      },
+      "experimentRevision": "v3-exp-1",
+      "spec": {
+        "experimentVersion": 1,
+        "app": "app.json",
+        "card": "grid",
+        "scrollRoot": "inner",
+        "section": true,
+        "containment": "none",
+        "renderer": "measured",
+        "debugHooks": false
+      },
+      "strategy": "windowed",
+      "rows": 500,
+      "files": [
+        {
+          "name": "index.html",
+          "bytes": 42124,
+          "gzipBytes": 10765,
+          "sha256": "bd6e5dd957a38d828aa3012f5419f2200b2893b0926460bd09150e09a621f51c"
+        },
+        {
+          "name": "app.css",
+          "bytes": 1212,
+          "gzipBytes": 592,
+          "sha256": "aa5b95cb8f62ede2d32b9d0acef3761d7a384ba70c84230fc9057d6c41ec4c58"
+        },
+        {
+          "name": "app.js",
+          "bytes": 15187,
+          "gzipBytes": 5580,
+          "sha256": "ad47031f0f3be7f4239d6ad535c457b634d5d5480834a0d70d3f09ba35f859f4"
+        }
+      ]
+    },
+    "A1-holdout-2000": {
+      "arm": {
+        "arm": "A1-holdout-2000",
+        "fixture": "holdout-2000",
+        "renderer": "full",
+        "features": "all",
+        "card": "grid",
+        "scrollRoot": "inner",
+        "section": true,
+        "containment": "none"
+      },
+      "experimentRevision": "v3-exp-1",
+      "spec": {
+        "experimentVersion": 1,
+        "app": "app.json",
+        "card": "grid",
+        "scrollRoot": "inner",
+        "section": true,
+        "containment": "none",
+        "renderer": "full",
+        "debugHooks": false
+      },
+      "strategy": "full",
+      "rows": 2000,
+      "files": [
+        {
+          "name": "index.html",
+          "bytes": 591129,
+          "gzipBytes": 58049,
+          "sha256": "da0b56442ca51a076f437cfcef7a5bc9c7df858a2dbca7e27f470345bae4dc6f"
+        },
+        {
+          "name": "app.css",
+          "bytes": 1031,
+          "gzipBytes": 508,
+          "sha256": "db04d82b27c150d5f242cd9439748b388705123714d1f67c0e8d6a24b662071e"
+        },
+        {
+          "name": "app.js",
+          "bytes": 1679,
+          "gzipBytes": 834,
+          "sha256": "f11020998f3f13d50846874e19deba2dde8fcbe5cb89445c966eb707015a2baf"
+        }
+      ]
+    },
+    "V-holdout-2000": {
+      "arm": {
+        "arm": "V-holdout-2000",
+        "fixture": "holdout-2000",
+        "renderer": "measured",
+        "features": "all",
+        "card": "grid",
+        "scrollRoot": "inner",
+        "section": true,
+        "containment": "none"
+      },
+      "experimentRevision": "v3-exp-1",
+      "spec": {
+        "experimentVersion": 1,
+        "app": "app.json",
+        "card": "grid",
+        "scrollRoot": "inner",
+        "section": true,
+        "containment": "none",
+        "renderer": "measured",
+        "debugHooks": false
+      },
+      "strategy": "windowed",
+      "rows": 2000,
+      "files": [
+        {
+          "name": "index.html",
+          "bytes": 156779,
+          "gzipBytes": 38503,
+          "sha256": "0f716f340eb5a6393a44b590bc8acb8048aa06bdb7d25594ecbb62519e4fca3d"
+        },
+        {
+          "name": "app.css",
+          "bytes": 1212,
+          "gzipBytes": 592,
+          "sha256": "aa5b95cb8f62ede2d32b9d0acef3761d7a384ba70c84230fc9057d6c41ec4c58"
+        },
+        {
+          "name": "app.js",
+          "bytes": 15187,
+          "gzipBytes": 5580,
+          "sha256": "ad47031f0f3be7f4239d6ad535c457b634d5d5480834a0d70d3f09ba35f859f4"
+        }
+      ]
+    }
+  }
+}

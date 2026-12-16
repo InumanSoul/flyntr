@@ -5,6 +5,7 @@
 //
 //   node browser/v3/arms.mjs --check <arms.json>   validate a manifest
 //   node browser/v3/arms.mjs --build <arms.json>   build every arm, print records
+//   node browser/v3/arms.mjs --build-measured <arms.json>   rebuild only V arms
 import { execFileSync } from "node:child_process";
 import { mkdirSync, writeFileSync, readFileSync, rmSync, existsSync, copyFileSync } from "node:fs";
 import { join, dirname } from "node:path";
@@ -165,5 +166,6 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const seen = new Set();
   for (const a of arms) { if (seen.has(a.arm)) throw new Error(`duplicate arm ${a.arm}`); seen.add(a.arm); validateArm(a); }
   if (flag === "--build") for (const a of arms) console.log(JSON.stringify(buildArm(a).record));
+  else if (flag === "--build-measured") for (const a of arms.filter(x => x.renderer === "measured")) console.log(JSON.stringify(buildArm(a).record));
   else console.log(`${arms.length} arms valid`);
 }
