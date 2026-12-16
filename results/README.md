@@ -1,6 +1,6 @@
 # Results index
 
-All numbers come from the same machine (see `environment.txt`). The summary and interpretation are in `../REPORT.md` §5.
+All numbers come from the same machine (see `environment.txt`). The summary and interpretation are in `../docs/reports/phase-1.md` §5.
 
 | File | Content |
 |---|---|

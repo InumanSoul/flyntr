@@ -1,44 +1,20 @@
-# pedilac: Pedila Phase 1 compiler
+# pedilac
 
-A restricted ahead-of-time compiler: `app.json` + `menu.json` → `index.html`, `app.css`, `app.js`.
-Brief: `CLAUDE.md`, `Pedila-Phase-1.md`. Results and decisions: **`REPORT.md`**.
+An experimental Rust ahead-of-time compiler for a restricted web catalogue app: `app.json` + `menu.json` → static `index.html`, `app.css` and, only when features need it, `app.js`. It validates inputs, prunes unused features, picks a rendering strategy under hard requirements and budgets, and explains every decision.
 
-## Commands
+- Agent and contributor guide (commands, layout, rules): [`CLAUDE.md`](CLAUDE.md)
+- Phase reports: [`docs/reports/phase-1.md`](docs/reports/phase-1.md), [`docs/reports/phase-2.md`](docs/reports/phase-2.md)
+- Original briefs: [`docs/briefs/`](docs/briefs/)
 
+## Quick start
 ```sh
-cargo run -- check app.json                     # validate only; exit 0 / 2 (input) / 1 (I/O)
-cargo run -- ir app.json                        # pretty IR JSON on stdout
-cargo run -- build app.json --out dist          # emit index.html, app.css, app.js
-node bench.mjs                                  # generate bench/app.json + bench/menu.json (200 items)
-cargo run --release -- build bench/app.json --out dist-bench
+cargo build --release --locked
+target/release/pedilac check fixtures/v2/app.json
+target/release/pedilac explain fixtures/v2/app.json
+target/release/pedilac build fixtures/v2/app.json --out dist
+cargo test --release --locked
 ```
+Diagnostics go to stderr, one per line: `CODE file[:line:col] /json/pointer message`. Exit code 2 means an input error, 1 means I/O.
 
-Diagnostics go to stderr, one per line: `CODE file[:line:col] /json/pointer message`.
-
-## Reproduce everything
-
-Requires stable Rust (tested 1.97.0), Node 22, and a Chrome/Chromium binary (`CHROME=/path`, default `/usr/bin/google-chrome`).
-
-```sh
-cargo fmt --check
-cargo clippy --all-targets -- -D warnings
-cargo test                                      # 32 tests
-./run-browser-tests.sh                          # builds control + generated, runs 24 Playwright tests
-node browser/bench.mjs all results/raw          # sizes, load (20×2), interaction (100 cycles ×2 sessions ×2), heap
-node browser/heap-probe.mjs                     # heap-growth investigation without Playwright driving
-results/compiler-timing.sh > results/raw/compiler-timing.txt   # needs GNU time (/usr/bin/time)
-```
-
-Browser deps install with `cd browser && PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD=1 npm ci` (the system Chrome is used).
-
-## Layout
-
-```
-src/            source → validate → lower → ir → emit, plus diagnostics; main.rs is the thin CLI
-assets/app.css  fixed CSS asset
-tests/cli.rs    end-to-end compiler tests
-browser/        Playwright contract tests, static server, benchmark scripts
-control/        independent handwritten 200-item control (Node expander + reference JS)
-reference/      handwritten reference output (unchanged)
-results/        environment, input hashes, raw samples, logs
-```
+## Status
+Research prototype. Phase 2 showed that windowing pays off at 1k–10k products on desktop, but that the gain comes from the technique, not the code generator. See the Phase 2 report before extending it.
