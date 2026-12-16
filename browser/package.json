@@ -1,0 +1,12 @@
+{
+  "name": "pedila-browser-tests",
+  "private": true,
+  "type": "module",
+  "description": "Behavioral tests and benchmarks for Pedila Phase 1 (reference, control, generated)",
+  "scripts": {
+    "test": "node --test --test-concurrency=1 behavior.test.mjs"
+  },
+  "devDependencies": {
+    "playwright": "1.63.0"
+  }
+}

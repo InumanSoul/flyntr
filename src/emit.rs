@@ -248,7 +248,7 @@ pub fn emit_js(ir: &Ir) -> Result<String, Diagnostic> {
 const q = $("q"), group = $("group"), list = $("rows"), empty = $("empty"), summary = $("summary");
 const rows = list.children, qty = new Uint8Array(N);
 let count = 0, total = 0;
-const norm = s => s.trim().toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
+const norm = s => s.trim().toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
 const money = n => PREFIX + String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ".");
 "#,
     );
