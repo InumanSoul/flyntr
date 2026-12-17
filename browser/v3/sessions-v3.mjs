@@ -53,6 +53,9 @@ const HARNESS = () => {
     box: () => document.getElementById("list") || document.getElementById("rows") || document.querySelector("[data-testid='list']"),
     sc: () => { const b = L.box(); return ["auto", "scroll"].includes(getComputedStyle(b).overflowY) ? b : document.scrollingElement; },
     region: () => { const s = L.sc(), b = L.box().getBoundingClientRect(); const [t, h] = s === document.scrollingElement ? [0, innerHeight] : [s.getBoundingClientRect().top + s.clientTop, s.clientHeight]; return [Math.max(t, b.top), Math.min(t + h, b.bottom), b.left, b.right]; },
+    // The part of the region inside the window, for blank checks: at 390x844 the
+    // 70vh scroller ends below the viewport.
+    visible: () => { const [t, b, l, r] = L.region(); return [Math.max(t, 0), Math.min(b, innerHeight), l, r]; },
     frames: (n = 2) => new Promise(r => { const f = k => k ? requestAnimationFrame(() => f(k - 1)) : r(); f(n); }),
     matches: () => { const c = L.cards(); if (!c.length) return 0; const s = c[0].getAttribute("aria-setsize"); return s !== null ? Number(s) : c.length; },
     firstVisible: () => { const [t, b] = L.region(); const c = L.cards().map(x => [x, x.getBoundingClientRect()]).filter(([, r]) => r.height > 0 && r.bottom > t + 1 && r.top < b - 1).sort((x, y) => x[1].top - y[1].top)[0]; return c ? L.idx(c[0]) : null; },
@@ -152,7 +155,7 @@ async function session(srv, cell, s, order) {
     const tick = () => {
       if (!w.on) return;
       const now = performance.now(); if (now - w.last > 50) w.long++; w.last = now; w.frames++;
-      const [t, b, l, r] = __L.region();
+      const [t, b, l, r] = __L.visible();
       for (const y of [t + 4, (t + b) / 2, b - 4]) { const el = document.elementFromPoint((l + r) / 2, y); if (!el || !el.closest("#rows > li, [data-testid^='p-p']")) { w.blank++; break; } }
       const pos = new Map(__L.cards().map(c => [__L.idx(c), c.getBoundingClientRect().top]).filter(([, y]) => y > t - 200 && y < b + 200));
       if (w.prev) {

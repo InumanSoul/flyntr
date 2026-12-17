@@ -286,6 +286,416 @@
         "--profile",
         "desktop"
       ]
+    },
+    {
+      "date": "2026-12-17T09:39:48.195Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "desktop",
+      "block": 0,
+      "seed": 4206,
+      "viewport": "1280x900",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "early": 2500,
+      "late": 25000,
+      "query": "Sopa",
+      "cells": [
+        "blank",
+        "H-0",
+        "C0-0",
+        "H-5000",
+        "C0-5000"
+      ],
+      "argv": [
+        "--out",
+        "results/v3/baseline/screen-hand",
+        "--arms",
+        "results/v3/baseline/p4-hand.json",
+        "--block",
+        "0",
+        "--seed",
+        "4206",
+        "--profile",
+        "desktop"
+      ]
+    },
+    {
+      "date": "2026-12-17T09:39:52.196Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "desktop",
+      "block": 1,
+      "seed": 4206,
+      "viewport": "1280x900",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "early": 2500,
+      "late": 25000,
+      "query": "Sopa",
+      "cells": [
+        "blank",
+        "H-0",
+        "C0-0",
+        "H-5000",
+        "C0-5000"
+      ],
+      "argv": [
+        "--out",
+        "results/v3/baseline/screen-hand",
+        "--arms",
+        "results/v3/baseline/p4-hand.json",
+        "--block",
+        "1",
+        "--seed",
+        "4206",
+        "--profile",
+        "desktop"
+      ]
+    },
+    {
+      "date": "2026-12-17T09:39:56.044Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "desktop",
+      "block": 2,
+      "seed": 4206,
+      "viewport": "1280x900",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "early": 2500,
+      "late": 25000,
+      "query": "Sopa",
+      "cells": [
+        "blank",
+        "H-0",
+        "C0-0",
+        "H-5000",
+        "C0-5000"
+      ],
+      "argv": [
+        "--out",
+        "results/v3/baseline/screen-hand",
+        "--arms",
+        "results/v3/baseline/p4-hand.json",
+        "--block",
+        "2",
+        "--seed",
+        "4206",
+        "--profile",
+        "desktop"
+      ]
+    },
+    {
+      "date": "2026-12-17T09:39:59.918Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "desktop",
+      "block": 3,
+      "seed": 4206,
+      "viewport": "1280x900",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "early": 2500,
+      "late": 25000,
+      "query": "Sopa",
+      "cells": [
+        "blank",
+        "H-0",
+        "C0-0",
+        "H-5000",
+        "C0-5000"
+      ],
+      "argv": [
+        "--out",
+        "results/v3/baseline/screen-hand",
+        "--arms",
+        "results/v3/baseline/p4-hand.json",
+        "--block",
+        "3",
+        "--seed",
+        "4206",
+        "--profile",
+        "desktop"
+      ]
+    },
+    {
+      "date": "2026-12-17T09:40:03.879Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "desktop",
+      "block": 4,
+      "seed": 4206,
+      "viewport": "1280x900",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "early": 2500,
+      "late": 25000,
+      "query": "Sopa",
+      "cells": [
+        "blank",
+        "H-0",
+        "C0-0",
+        "H-5000",
+        "C0-5000"
+      ],
+      "argv": [
+        "--out",
+        "results/v3/baseline/screen-hand",
+        "--arms",
+        "results/v3/baseline/p4-hand.json",
+        "--block",
+        "4",
+        "--seed",
+        "4206",
+        "--profile",
+        "desktop"
+      ]
+    },
+    {
+      "date": "2026-12-17T09:49:56.967Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "desktop",
+      "block": 0,
+      "seed": 4206,
+      "viewport": "1280x900",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "early": 2500,
+      "late": 25000,
+      "query": "Sopa",
+      "cells": [
+        "blank",
+        "H-0",
+        "C0-0",
+        "H-5000",
+        "C0-5000"
+      ],
+      "argv": [
+        "--out",
+        "results/v3/baseline/screen-hand",
+        "--arms",
+        "results/v3/baseline/p4-hand.json",
+        "--block",
+        "0",
+        "--seed",
+        "4206",
+        "--profile",
+        "desktop"
+      ]
+    },
+    {
+      "date": "2026-12-17T09:50:00.661Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "desktop",
+      "block": 1,
+      "seed": 4206,
+      "viewport": "1280x900",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "early": 2500,
+      "late": 25000,
+      "query": "Sopa",
+      "cells": [
+        "blank",
+        "H-0",
+        "C0-0",
+        "H-5000",
+        "C0-5000"
+      ],
+      "argv": [
+        "--out",
+        "results/v3/baseline/screen-hand",
+        "--arms",
+        "results/v3/baseline/p4-hand.json",
+        "--block",
+        "1",
+        "--seed",
+        "4206",
+        "--profile",
+        "desktop"
+      ]
+    },
+    {
+      "date": "2026-12-17T09:50:04.330Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "desktop",
+      "block": 2,
+      "seed": 4206,
+      "viewport": "1280x900",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "early": 2500,
+      "late": 25000,
+      "query": "Sopa",
+      "cells": [
+        "blank",
+        "H-0",
+        "C0-0",
+        "H-5000",
+        "C0-5000"
+      ],
+      "argv": [
+        "--out",
+        "results/v3/baseline/screen-hand",
+        "--arms",
+        "results/v3/baseline/p4-hand.json",
+        "--block",
+        "2",
+        "--seed",
+        "4206",
+        "--profile",
+        "desktop"
+      ]
+    },
+    {
+      "date": "2026-12-17T09:50:08.013Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "desktop",
+      "block": 3,
+      "seed": 4206,
+      "viewport": "1280x900",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "early": 2500,
+      "late": 25000,
+      "query": "Sopa",
+      "cells": [
+        "blank",
+        "H-0",
+        "C0-0",
+        "H-5000",
+        "C0-5000"
+      ],
+      "argv": [
+        "--out",
+        "results/v3/baseline/screen-hand",
+        "--arms",
+        "results/v3/baseline/p4-hand.json",
+        "--block",
+        "3",
+        "--seed",
+        "4206",
+        "--profile",
+        "desktop"
+      ]
+    },
+    {
+      "date": "2026-12-17T09:50:11.664Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "desktop",
+      "block": 4,
+      "seed": 4206,
+      "viewport": "1280x900",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "early": 2500,
+      "late": 25000,
+      "query": "Sopa",
+      "cells": [
+        "blank",
+        "H-0",
+        "C0-0",
+        "H-5000",
+        "C0-5000"
+      ],
+      "argv": [
+        "--out",
+        "results/v3/baseline/screen-hand",
+        "--arms",
+        "results/v3/baseline/p4-hand.json",
+        "--block",
+        "4",
+        "--seed",
+        "4206",
+        "--profile",
+        "desktop"
+      ]
     }
   ],
   "records": {

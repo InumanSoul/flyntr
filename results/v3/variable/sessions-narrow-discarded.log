@@ -1,0 +1,39 @@
+A1-holdout-2000 s0 fail={"search":0,"category":0,"scroll":0,"top":0,"cart":0} wheel=148/148/0/0 focusDrop=0 live=2000 pss=141069 peak=238604 err=0
+C0-holdout-2000 s0 fail={"search":0,"category":0,"scroll":0,"top":0,"cart":0} wheel=128/128/3/0 focusDrop=0 live=2000 pss=163047 peak=302465 err=0
+node:internal/modules/run_main:123
+    triggerUncaughtException(
+    ^
+
+page.fill: Target page, context or browser has been closed
+Call log:
+[2m  - waiting for locator('#q')[22m
+[2m    - locator resolved to <input id="q" type="search"/>[22m
+[2m    - fill("")[22m
+[2m  - attempting fill action[22m
+[2m    - waiting for element to be visible, enabled and editable[22m
+
+    at session (/home/user/pedila/browser/v3/sessions-v3.mjs:125:16)
+    at async file:///home/user/pedila/browser/v3/sessions-v3.mjs:215:125 {
+  log: [
+    "  - waiting for locator('#q')",
+    '    - locator resolved to <input id="q" type="search"/>',
+    '    - fill("")',
+    '  - attempting fill action',
+    '    - waiting for element to be visible, enabled and editable'
+  ]
+}
+
+Node.js v22.23.5
+V-long2000 s0 fail={"search":0,"category":0,"scroll":100,"top":0,"cart":0} wheel=139/0/0/0 focusDrop=0 live=10 pss=88175 peak=111507 err=0
+A1-long2000 s0 fail={"search":0,"category":0,"scroll":100,"top":0,"cart":0} wheel=156/0/0/0 focusDrop=0 live=2000 pss=139782 peak=196514 err=0
+node:internal/modules/run_main:123
+    triggerUncaughtException(
+    ^
+
+page.evaluate: Target page, context or browser has been closed
+    at session (/home/user/pedila/browser/v3/sessions-v3.mjs:127:30)
+    at async file:///home/user/pedila/browser/v3/sessions-v3.mjs:215:125 {
+  log: []
+}
+
+Node.js v22.23.5

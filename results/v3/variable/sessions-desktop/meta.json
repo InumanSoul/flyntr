@@ -82,6 +82,172 @@
           }
         }
       ]
+    },
+    {
+      "date": "2026-12-17T09:41:05.413Z",
+      "argv": [
+        "--out",
+        "results/v3/variable/sessions-desktop",
+        "--arms",
+        "results/v3/variable/p4-desktop.json",
+        "--only",
+        "A1-1000,V-1000,C1-1000,A1-5000,V-5000,C1-5000",
+        "--sessions",
+        "10",
+        "--cycles",
+        "100",
+        "--seed",
+        "5101",
+        "--start",
+        "0"
+      ],
+      "seed": 5101,
+      "cycles": 100,
+      "sessions": 10,
+      "profile": "desktop",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "cells": [
+        {
+          "arm": "A1-1000",
+          "expect": {
+            "search": 334,
+            "category": 17,
+            "lastIndex": 999
+          }
+        },
+        {
+          "arm": "V-1000",
+          "expect": {
+            "search": 334,
+            "category": 17,
+            "lastIndex": 999
+          }
+        },
+        {
+          "arm": "C1-1000",
+          "expect": {
+            "search": 334,
+            "category": 17,
+            "lastIndex": 999
+          }
+        },
+        {
+          "arm": "A1-5000",
+          "expect": {
+            "search": 1667,
+            "category": 84,
+            "lastIndex": 4999
+          }
+        },
+        {
+          "arm": "V-5000",
+          "expect": {
+            "search": 1667,
+            "category": 84,
+            "lastIndex": 4999
+          }
+        },
+        {
+          "arm": "C1-5000",
+          "expect": {
+            "search": 1667,
+            "category": 84,
+            "lastIndex": 4999
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17T09:51:08.106Z",
+      "argv": [
+        "--out",
+        "results/v3/variable/sessions-desktop",
+        "--arms",
+        "results/v3/variable/p4-desktop.json",
+        "--only",
+        "A1-1000,V-1000,C1-1000,A1-5000,V-5000,C1-5000",
+        "--sessions",
+        "10",
+        "--cycles",
+        "100",
+        "--seed",
+        "5101",
+        "--start",
+        "0"
+      ],
+      "seed": 5101,
+      "cycles": 100,
+      "sessions": 10,
+      "profile": "desktop",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "cells": [
+        {
+          "arm": "A1-1000",
+          "expect": {
+            "search": 334,
+            "category": 17,
+            "lastIndex": 999
+          }
+        },
+        {
+          "arm": "V-1000",
+          "expect": {
+            "search": 334,
+            "category": 17,
+            "lastIndex": 999
+          }
+        },
+        {
+          "arm": "C1-1000",
+          "expect": {
+            "search": 334,
+            "category": 17,
+            "lastIndex": 999
+          }
+        },
+        {
+          "arm": "A1-5000",
+          "expect": {
+            "search": 1667,
+            "category": 84,
+            "lastIndex": 4999
+          }
+        },
+        {
+          "arm": "V-5000",
+          "expect": {
+            "search": 1667,
+            "category": 84,
+            "lastIndex": 4999
+          }
+        },
+        {
+          "arm": "C1-5000",
+          "expect": {
+            "search": 1667,
+            "category": 84,
+            "lastIndex": 4999
+          }
+        }
+      ]
     }
   ]
 }

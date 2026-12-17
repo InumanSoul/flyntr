@@ -409,6 +409,826 @@
         "--profile",
         "desktop"
       ]
+    },
+    {
+      "date": "2026-12-17T09:40:05.841Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "desktop",
+      "block": 0,
+      "seed": 4303,
+      "viewport": "1280x900",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "early": 2500,
+      "late": 25000,
+      "query": "Sopa",
+      "cells": [
+        "blank",
+        "A1-holdout-500",
+        "V-holdout-500",
+        "A1-holdout-2000",
+        "V-holdout-2000"
+      ],
+      "argv": [
+        "--out",
+        "results/v3/variable/confirm-holdout",
+        "--arms",
+        "results/v3/variable/p4-holdout.json",
+        "--block",
+        "0",
+        "--seed",
+        "4303",
+        "--profile",
+        "desktop"
+      ]
+    },
+    {
+      "date": "2026-12-17T09:40:09.719Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "desktop",
+      "block": 1,
+      "seed": 4303,
+      "viewport": "1280x900",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "early": 2500,
+      "late": 25000,
+      "query": "Sopa",
+      "cells": [
+        "blank",
+        "A1-holdout-500",
+        "V-holdout-500",
+        "A1-holdout-2000",
+        "V-holdout-2000"
+      ],
+      "argv": [
+        "--out",
+        "results/v3/variable/confirm-holdout",
+        "--arms",
+        "results/v3/variable/p4-holdout.json",
+        "--block",
+        "1",
+        "--seed",
+        "4303",
+        "--profile",
+        "desktop"
+      ]
+    },
+    {
+      "date": "2026-12-17T09:40:13.742Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "desktop",
+      "block": 2,
+      "seed": 4303,
+      "viewport": "1280x900",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "early": 2500,
+      "late": 25000,
+      "query": "Sopa",
+      "cells": [
+        "blank",
+        "A1-holdout-500",
+        "V-holdout-500",
+        "A1-holdout-2000",
+        "V-holdout-2000"
+      ],
+      "argv": [
+        "--out",
+        "results/v3/variable/confirm-holdout",
+        "--arms",
+        "results/v3/variable/p4-holdout.json",
+        "--block",
+        "2",
+        "--seed",
+        "4303",
+        "--profile",
+        "desktop"
+      ]
+    },
+    {
+      "date": "2026-12-17T09:40:17.892Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "desktop",
+      "block": 3,
+      "seed": 4303,
+      "viewport": "1280x900",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "early": 2500,
+      "late": 25000,
+      "query": "Sopa",
+      "cells": [
+        "blank",
+        "A1-holdout-500",
+        "V-holdout-500",
+        "A1-holdout-2000",
+        "V-holdout-2000"
+      ],
+      "argv": [
+        "--out",
+        "results/v3/variable/confirm-holdout",
+        "--arms",
+        "results/v3/variable/p4-holdout.json",
+        "--block",
+        "3",
+        "--seed",
+        "4303",
+        "--profile",
+        "desktop"
+      ]
+    },
+    {
+      "date": "2026-12-17T09:40:22.282Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "desktop",
+      "block": 4,
+      "seed": 4303,
+      "viewport": "1280x900",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "early": 2500,
+      "late": 25000,
+      "query": "Sopa",
+      "cells": [
+        "blank",
+        "A1-holdout-500",
+        "V-holdout-500",
+        "A1-holdout-2000",
+        "V-holdout-2000"
+      ],
+      "argv": [
+        "--out",
+        "results/v3/variable/confirm-holdout",
+        "--arms",
+        "results/v3/variable/p4-holdout.json",
+        "--block",
+        "4",
+        "--seed",
+        "4303",
+        "--profile",
+        "desktop"
+      ]
+    },
+    {
+      "date": "2026-12-17T09:40:26.502Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "desktop",
+      "block": 5,
+      "seed": 4303,
+      "viewport": "1280x900",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "early": 2500,
+      "late": 25000,
+      "query": "Sopa",
+      "cells": [
+        "blank",
+        "A1-holdout-500",
+        "V-holdout-500",
+        "A1-holdout-2000",
+        "V-holdout-2000"
+      ],
+      "argv": [
+        "--out",
+        "results/v3/variable/confirm-holdout",
+        "--arms",
+        "results/v3/variable/p4-holdout.json",
+        "--block",
+        "5",
+        "--seed",
+        "4303",
+        "--profile",
+        "desktop"
+      ]
+    },
+    {
+      "date": "2026-12-17T09:40:30.627Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "desktop",
+      "block": 6,
+      "seed": 4303,
+      "viewport": "1280x900",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "early": 2500,
+      "late": 25000,
+      "query": "Sopa",
+      "cells": [
+        "blank",
+        "A1-holdout-500",
+        "V-holdout-500",
+        "A1-holdout-2000",
+        "V-holdout-2000"
+      ],
+      "argv": [
+        "--out",
+        "results/v3/variable/confirm-holdout",
+        "--arms",
+        "results/v3/variable/p4-holdout.json",
+        "--block",
+        "6",
+        "--seed",
+        "4303",
+        "--profile",
+        "desktop"
+      ]
+    },
+    {
+      "date": "2026-12-17T09:40:34.543Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "desktop",
+      "block": 7,
+      "seed": 4303,
+      "viewport": "1280x900",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "early": 2500,
+      "late": 25000,
+      "query": "Sopa",
+      "cells": [
+        "blank",
+        "A1-holdout-500",
+        "V-holdout-500",
+        "A1-holdout-2000",
+        "V-holdout-2000"
+      ],
+      "argv": [
+        "--out",
+        "results/v3/variable/confirm-holdout",
+        "--arms",
+        "results/v3/variable/p4-holdout.json",
+        "--block",
+        "7",
+        "--seed",
+        "4303",
+        "--profile",
+        "desktop"
+      ]
+    },
+    {
+      "date": "2026-12-17T09:40:38.666Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "desktop",
+      "block": 8,
+      "seed": 4303,
+      "viewport": "1280x900",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "early": 2500,
+      "late": 25000,
+      "query": "Sopa",
+      "cells": [
+        "blank",
+        "A1-holdout-500",
+        "V-holdout-500",
+        "A1-holdout-2000",
+        "V-holdout-2000"
+      ],
+      "argv": [
+        "--out",
+        "results/v3/variable/confirm-holdout",
+        "--arms",
+        "results/v3/variable/p4-holdout.json",
+        "--block",
+        "8",
+        "--seed",
+        "4303",
+        "--profile",
+        "desktop"
+      ]
+    },
+    {
+      "date": "2026-12-17T09:40:42.640Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "desktop",
+      "block": 9,
+      "seed": 4303,
+      "viewport": "1280x900",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "early": 2500,
+      "late": 25000,
+      "query": "Sopa",
+      "cells": [
+        "blank",
+        "A1-holdout-500",
+        "V-holdout-500",
+        "A1-holdout-2000",
+        "V-holdout-2000"
+      ],
+      "argv": [
+        "--out",
+        "results/v3/variable/confirm-holdout",
+        "--arms",
+        "results/v3/variable/p4-holdout.json",
+        "--block",
+        "9",
+        "--seed",
+        "4303",
+        "--profile",
+        "desktop"
+      ]
+    },
+    {
+      "date": "2026-12-17T09:50:13.600Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "desktop",
+      "block": 0,
+      "seed": 4303,
+      "viewport": "1280x900",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "early": 2500,
+      "late": 25000,
+      "query": "Sopa",
+      "cells": [
+        "blank",
+        "A1-holdout-500",
+        "V-holdout-500",
+        "A1-holdout-2000",
+        "V-holdout-2000"
+      ],
+      "argv": [
+        "--out",
+        "results/v3/variable/confirm-holdout",
+        "--arms",
+        "results/v3/variable/p4-holdout.json",
+        "--block",
+        "0",
+        "--seed",
+        "4303",
+        "--profile",
+        "desktop"
+      ]
+    },
+    {
+      "date": "2026-12-17T09:50:17.364Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "desktop",
+      "block": 1,
+      "seed": 4303,
+      "viewport": "1280x900",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "early": 2500,
+      "late": 25000,
+      "query": "Sopa",
+      "cells": [
+        "blank",
+        "A1-holdout-500",
+        "V-holdout-500",
+        "A1-holdout-2000",
+        "V-holdout-2000"
+      ],
+      "argv": [
+        "--out",
+        "results/v3/variable/confirm-holdout",
+        "--arms",
+        "results/v3/variable/p4-holdout.json",
+        "--block",
+        "1",
+        "--seed",
+        "4303",
+        "--profile",
+        "desktop"
+      ]
+    },
+    {
+      "date": "2026-12-17T09:50:21.062Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "desktop",
+      "block": 2,
+      "seed": 4303,
+      "viewport": "1280x900",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "early": 2500,
+      "late": 25000,
+      "query": "Sopa",
+      "cells": [
+        "blank",
+        "A1-holdout-500",
+        "V-holdout-500",
+        "A1-holdout-2000",
+        "V-holdout-2000"
+      ],
+      "argv": [
+        "--out",
+        "results/v3/variable/confirm-holdout",
+        "--arms",
+        "results/v3/variable/p4-holdout.json",
+        "--block",
+        "2",
+        "--seed",
+        "4303",
+        "--profile",
+        "desktop"
+      ]
+    },
+    {
+      "date": "2026-12-17T09:50:24.740Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "desktop",
+      "block": 3,
+      "seed": 4303,
+      "viewport": "1280x900",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "early": 2500,
+      "late": 25000,
+      "query": "Sopa",
+      "cells": [
+        "blank",
+        "A1-holdout-500",
+        "V-holdout-500",
+        "A1-holdout-2000",
+        "V-holdout-2000"
+      ],
+      "argv": [
+        "--out",
+        "results/v3/variable/confirm-holdout",
+        "--arms",
+        "results/v3/variable/p4-holdout.json",
+        "--block",
+        "3",
+        "--seed",
+        "4303",
+        "--profile",
+        "desktop"
+      ]
+    },
+    {
+      "date": "2026-12-17T09:50:28.338Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "desktop",
+      "block": 4,
+      "seed": 4303,
+      "viewport": "1280x900",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "early": 2500,
+      "late": 25000,
+      "query": "Sopa",
+      "cells": [
+        "blank",
+        "A1-holdout-500",
+        "V-holdout-500",
+        "A1-holdout-2000",
+        "V-holdout-2000"
+      ],
+      "argv": [
+        "--out",
+        "results/v3/variable/confirm-holdout",
+        "--arms",
+        "results/v3/variable/p4-holdout.json",
+        "--block",
+        "4",
+        "--seed",
+        "4303",
+        "--profile",
+        "desktop"
+      ]
+    },
+    {
+      "date": "2026-12-17T09:50:32.021Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "desktop",
+      "block": 5,
+      "seed": 4303,
+      "viewport": "1280x900",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "early": 2500,
+      "late": 25000,
+      "query": "Sopa",
+      "cells": [
+        "blank",
+        "A1-holdout-500",
+        "V-holdout-500",
+        "A1-holdout-2000",
+        "V-holdout-2000"
+      ],
+      "argv": [
+        "--out",
+        "results/v3/variable/confirm-holdout",
+        "--arms",
+        "results/v3/variable/p4-holdout.json",
+        "--block",
+        "5",
+        "--seed",
+        "4303",
+        "--profile",
+        "desktop"
+      ]
+    },
+    {
+      "date": "2026-12-17T09:50:35.868Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "desktop",
+      "block": 6,
+      "seed": 4303,
+      "viewport": "1280x900",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "early": 2500,
+      "late": 25000,
+      "query": "Sopa",
+      "cells": [
+        "blank",
+        "A1-holdout-500",
+        "V-holdout-500",
+        "A1-holdout-2000",
+        "V-holdout-2000"
+      ],
+      "argv": [
+        "--out",
+        "results/v3/variable/confirm-holdout",
+        "--arms",
+        "results/v3/variable/p4-holdout.json",
+        "--block",
+        "6",
+        "--seed",
+        "4303",
+        "--profile",
+        "desktop"
+      ]
+    },
+    {
+      "date": "2026-12-17T09:50:39.560Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "desktop",
+      "block": 7,
+      "seed": 4303,
+      "viewport": "1280x900",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "early": 2500,
+      "late": 25000,
+      "query": "Sopa",
+      "cells": [
+        "blank",
+        "A1-holdout-500",
+        "V-holdout-500",
+        "A1-holdout-2000",
+        "V-holdout-2000"
+      ],
+      "argv": [
+        "--out",
+        "results/v3/variable/confirm-holdout",
+        "--arms",
+        "results/v3/variable/p4-holdout.json",
+        "--block",
+        "7",
+        "--seed",
+        "4303",
+        "--profile",
+        "desktop"
+      ]
+    },
+    {
+      "date": "2026-12-17T09:50:43.311Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "desktop",
+      "block": 8,
+      "seed": 4303,
+      "viewport": "1280x900",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "early": 2500,
+      "late": 25000,
+      "query": "Sopa",
+      "cells": [
+        "blank",
+        "A1-holdout-500",
+        "V-holdout-500",
+        "A1-holdout-2000",
+        "V-holdout-2000"
+      ],
+      "argv": [
+        "--out",
+        "results/v3/variable/confirm-holdout",
+        "--arms",
+        "results/v3/variable/p4-holdout.json",
+        "--block",
+        "8",
+        "--seed",
+        "4303",
+        "--profile",
+        "desktop"
+      ]
+    },
+    {
+      "date": "2026-12-17T09:50:47.029Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "desktop",
+      "block": 9,
+      "seed": 4303,
+      "viewport": "1280x900",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "early": 2500,
+      "late": 25000,
+      "query": "Sopa",
+      "cells": [
+        "blank",
+        "A1-holdout-500",
+        "V-holdout-500",
+        "A1-holdout-2000",
+        "V-holdout-2000"
+      ],
+      "argv": [
+        "--out",
+        "results/v3/variable/confirm-holdout",
+        "--arms",
+        "results/v3/variable/p4-holdout.json",
+        "--block",
+        "9",
+        "--seed",
+        "4303",
+        "--profile",
+        "desktop"
+      ]
     }
   ],
   "records": {

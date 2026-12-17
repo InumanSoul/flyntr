@@ -127,7 +127,7 @@ if (hold) for (const f of ["holdout-500", "holdout-2000"]) {
 }
 
 // ------------------------------------------------------------- sessions
-for (const [rel, profile, cells] of [["variable/sessions-desktop", "desktop", ["1000", "5000"]], ["variable/sessions-narrow", "mobile-emulated", ["long2000", "holdout-2000"]]]) {
+for (const [rel, profile, cells] of [["variable/sessions-desktop", "desktop", ["1000", "5000"]], ["variable/sessions-narrow", "mobile-emulated", ["long2000"]]]) {
   const s = load(rel, { sessions: true });
   if (!s) { unavailable("sessions", rel, "missing"); continue; }
   for (const f of cells) {

@@ -1,0 +1,89 @@
+{
+  "runs": [
+    {
+      "date": "2026-12-17T09:32:04.408Z",
+      "argv": [
+        "--out",
+        "results/v3/variable/sessions-narrow",
+        "--arms",
+        "results/v3/variable/p4-narrow.json",
+        "--profile",
+        "mobile-emulated",
+        "--only",
+        "A1-long2000,V-long2000,C0-long2000,A1-holdout-2000,V-holdout-2000,C0-holdout-2000",
+        "--sessions",
+        "10",
+        "--cycles",
+        "100",
+        "--seed",
+        "5201",
+        "--start",
+        "0"
+      ],
+      "seed": 5201,
+      "cycles": 100,
+      "sessions": 10,
+      "profile": "mobile-emulated",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "cells": [
+        {
+          "arm": "A1-long2000",
+          "expect": {
+            "search": 667,
+            "category": 34,
+            "lastIndex": 1999
+          }
+        },
+        {
+          "arm": "V-long2000",
+          "expect": {
+            "search": 667,
+            "category": 34,
+            "lastIndex": 1999
+          }
+        },
+        {
+          "arm": "C0-long2000",
+          "expect": {
+            "search": 667,
+            "category": 34,
+            "lastIndex": 1999
+          }
+        },
+        {
+          "arm": "A1-holdout-2000",
+          "expect": {
+            "search": 162,
+            "category": 8,
+            "lastIndex": 1999
+          }
+        },
+        {
+          "arm": "V-holdout-2000",
+          "expect": {
+            "search": 162,
+            "category": 8,
+            "lastIndex": 1999
+          }
+        },
+        {
+          "arm": "C0-holdout-2000",
+          "expect": {
+            "search": 162,
+            "category": 8,
+            "lastIndex": 1999
+          }
+        }
+      ]
+    }
+  ]
+}
