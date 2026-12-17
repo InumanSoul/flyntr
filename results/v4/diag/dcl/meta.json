@@ -1,0 +1,21 @@
+{
+ "date": "2026-12-17T17:08:40.959Z",
+ "node": "v22.23.5",
+ "reps": 10,
+ "categories": [
+  "devtools.timeline",
+  "disabled-by-default-devtools.timeline",
+  "v8.execute",
+  "blink.user_timing",
+  "loading",
+  "disabled-by-default-v8.cpu_profiler"
+ ],
+ "argv": [
+  "--out",
+  "results/v4/diag/dcl",
+  "--arms",
+  "results/v4/manifests/dcl.json",
+  "--reps",
+  "10"
+ ]
+}

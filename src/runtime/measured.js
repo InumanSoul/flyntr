@@ -271,7 +271,13 @@ function rStart() {
     moveBy(P[el._pos] - H / 2 - vs);
     now();
   });
-  now();
+  // Like the Phase 3 renderer V: with adopted rows, the first frame comes
+  // from the initial ResizeObserver callback (absorb -> schedule), so the
+  // first paint shows the baked rows and overscan mounts a frame later. A
+  // synchronous frame here cost 4-10 ms of first correct viewport in the
+  // pilot (decisions.md D28). Without adopted rows there is no observer
+  // callback to wait for.
+  if (!mounted.size) now();
 }
 function rDispose() {
   if (pending) cancelAnimationFrame(pending);

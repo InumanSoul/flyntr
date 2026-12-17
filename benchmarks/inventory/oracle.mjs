@@ -12,10 +12,10 @@ export const group3 = n => String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ".");
 const derived = r => ({ ...r, available: r.onHand - r.reserved, value: r.onHand * r.unitPrice });
 
 export class Oracle {
-  constructor(data) {
+  constructor(data, { sort = [{ field: "sku", dir: 1 }] } = {}) {
     this.recs = new Map(data.items.map(r => [r.id, derived(r)]));
     this.query = ""; this.exact = { category: "", warehouse: "" };
-    this.sort = [{ field: "sku", dir: 1 }];
+    this.sort = sort.map(x => ({ ...x }));
     this.selected = new Set();
     this.active = null; // {id, field, text, err}
     this.revs = new Map(data.items.map(r => [r.id, r.revision]));

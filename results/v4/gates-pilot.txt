@@ -1,0 +1,63 @@
+pass         G1 correctness | catalog desktop cold
+pass         G1 correctness | catalog narrow cold
+pass         G1 correctness | inventory desktop cold
+unavailable  G1 correctness | catalog desktop cycles | pilot samples missing
+unavailable  G1 correctness | catalog narrow cycles | pilot samples missing
+unavailable  G1 correctness | inventory desktop cycles | pilot samples missing
+pass         G2 shared architecture | catalog cards vs inventory table
+fail         G3 catalog preservation (time) | F-1000 vs V-1000 | firstCorrectViewportMs | diff 9.30 ms ci [4.10, 9.40] tol 3.30
+inconclusive G3 catalog preservation (time) | F-1000 vs V-1000 | domContentLoadedMs | diff 10.40 ms ci [-0.10, 11.10] tol 4.05
+inconclusive G3 catalog preservation (time) | F-1000 vs V-1000 | lcpMs | diff 8.00 ms ci [4.00, 16.00] tol 5.20
+pass         G3 catalog preservation (time) | F-1000 vs V-1000 | searchTaskMs | diff 1.35 ms ci [-2.70, 1.41] tol 2.00
+inconclusive G3 catalog preservation (time) | F-1000 vs V-1000 | scrollEndTaskMs | diff 0.02 ms ci [-0.34, 2.19] tol 2.00
+inconclusive G3 catalog preservation (memory) | F-1000 vs V-1000 | incremental pssLateKiB | inc ratio 1.210 ci [0.627, 2.105]
+pass         G3 catalog preservation (time) | F-holdout-2000-long vs V-holdout-2000-long | firstCorrectViewportMs | diff -48.50 ms ci [-75.00, 13.10] tol 19.71
+pass         G3 catalog preservation (time) | F-holdout-2000-long vs V-holdout-2000-long | domContentLoadedMs | diff -74.30 ms ci [-74.30, -36.40] tol 27.65
+pass         G3 catalog preservation (time) | F-holdout-2000-long vs V-holdout-2000-long | lcpMs | diff -52.00 ms ci [-84.00, 12.00] tol 22.80
+pass         G3 catalog preservation (time) | F-holdout-2000-long vs V-holdout-2000-long | searchTaskMs | diff -0.10 ms ci [-15.84, 5.54] tol 5.96
+inconclusive G3 catalog preservation (time) | F-holdout-2000-long vs V-holdout-2000-long | scrollEndTaskMs | diff 3.80 ms ci [-8.12, 18.07] tol 3.20
+inconclusive G3 catalog preservation (memory) | F-holdout-2000-long vs V-holdout-2000-long | incremental pssLateKiB | inc ratio 1.094 ci [0.855, 1.153]
+pass         G3 catalog preservation (size) | F-1000 app.js
+pass         G4 inventory vs vanilla (time) | inv-F-items-1000 vs inv-vanilla-items-1000 | firstCorrectViewportMs | diff -4.20 ms ci [-15.30, 0.80] tol 6.38
+inconclusive G4 inventory vs vanilla (time) | inv-F-items-1000 vs inv-vanilla-items-1000 | domContentLoadedMs | diff 7.60 ms ci [-2.50, 7.80] tol 5.55
+inconclusive G4 inventory vs vanilla (time) | inv-F-items-1000 vs inv-vanilla-items-1000 | searchTaskMs | diff 3.14 ms ci [-2.49, 7.84] tol 2.00
+inconclusive G4 inventory vs vanilla (time) | inv-F-items-1000 vs inv-vanilla-items-1000 | sortTaskMs | diff 4.26 ms ci [0.53, 6.59] tol 2.00
+pass         G4 inventory vs vanilla (time) | inv-F-items-1000 vs inv-vanilla-items-1000 | scrollEndTaskMs | diff -5.20 ms ci [-6.65, -1.40] tol 2.00
+inconclusive G4 inventory vs vanilla (time) | inv-F-items-1000 vs inv-vanilla-items-1000 | editMs | diff -0.90 ms ci [-2.70, 3.70] tol 2.25
+pass         G4 inventory vs vanilla (memory) | inv-F-items-1000 vs inv-vanilla-items-1000 | incremental pssLateKiB | inc ratio 1.012 ci [0.873, 1.066]
+pass         R inventory vs React (reported, not gating) | inv-F-items-1000 vs inv-react-items-1000 | firstCorrectViewportMs | diff -41.20 ms ci [-58.20, -24.80] tol 10.08
+inconclusive R inventory vs React (reported, not gating) | inv-F-items-1000 vs inv-react-items-1000 | domContentLoadedMs | diff 13.60 ms ci [2.40, 13.80] tol 4.95
+pass         R inventory vs React (reported, not gating) | inv-F-items-1000 vs inv-react-items-1000 | searchTaskMs | diff -5.97 ms ci [-10.75, -5.97] tol 2.79
+pass         R inventory vs React (reported, not gating) | inv-F-items-1000 vs inv-react-items-1000 | sortTaskMs | diff -0.94 ms ci [-3.18, 2.05] tol 2.16
+pass         R inventory vs React (reported, not gating) | inv-F-items-1000 vs inv-react-items-1000 | scrollEndTaskMs | diff -10.14 ms ci [-11.73, -2.70] tol 2.25
+pass         R inventory vs React (reported, not gating) | inv-F-items-1000 vs inv-react-items-1000 | editMs | diff -18.40 ms ci [-20.50, -11.90] tol 4.00
+pass         R inventory vs React (reported, not gating) | inv-F-items-1000 vs inv-react-items-1000 | incremental pssLateKiB | inc ratio 0.903 ci [0.810, 1.006]
+pass         G4 inventory vs vanilla (time) | inv-F-items-10000 vs inv-vanilla-items-10000 | firstCorrectViewportMs | diff -46.10 ms ci [-136.00, -42.60] tol 16.03
+pass         G4 inventory vs vanilla (time) | inv-F-items-10000 vs inv-vanilla-items-10000 | domContentLoadedMs | diff -44.30 ms ci [-128.50, -39.60] tol 15.13
+inconclusive G4 inventory vs vanilla (time) | inv-F-items-10000 vs inv-vanilla-items-10000 | searchTaskMs | diff 1.75 ms ci [-4.05, 8.48] tol 3.95
+inconclusive G4 inventory vs vanilla (time) | inv-F-items-10000 vs inv-vanilla-items-10000 | sortTaskMs | diff 9.69 ms ci [-0.10, 24.64] tol 3.49
+pass         G4 inventory vs vanilla (time) | inv-F-items-10000 vs inv-vanilla-items-10000 | scrollEndTaskMs | diff -4.67 ms ci [-17.67, -3.98] tol 2.00
+inconclusive G4 inventory vs vanilla (time) | inv-F-items-10000 vs inv-vanilla-items-10000 | editMs | diff 0.10 ms ci [-2.30, 9.40] tol 2.00
+pass         G4 inventory vs vanilla (memory) | inv-F-items-10000 vs inv-vanilla-items-10000 | incremental pssLateKiB | inc ratio 0.851 ci [0.832, 0.876]
+pass         R inventory vs React (reported, not gating) | inv-F-items-10000 vs inv-react-items-10000 | firstCorrectViewportMs | diff -66.90 ms ci [-102.20, -66.90] tol 18.11
+inconclusive R inventory vs React (reported, not gating) | inv-F-items-10000 vs inv-react-items-10000 | domContentLoadedMs | diff 21.20 ms ci [-3.20, 21.20] tol 8.58
+pass         R inventory vs React (reported, not gating) | inv-F-items-10000 vs inv-react-items-10000 | searchTaskMs | diff -5.49 ms ci [-25.62, 1.45] tol 4.67
+pass         R inventory vs React (reported, not gating) | inv-F-items-10000 vs inv-react-items-10000 | sortTaskMs | diff -17.49 ms ci [-17.49, -11.05] tol 6.21
+pass         R inventory vs React (reported, not gating) | inv-F-items-10000 vs inv-react-items-10000 | scrollEndTaskMs | diff -7.57 ms ci [-9.78, -5.00] tol 2.03
+pass         R inventory vs React (reported, not gating) | inv-F-items-10000 vs inv-react-items-10000 | editMs | diff -26.50 ms ci [-30.30, -10.90] tol 4.35
+pass         R inventory vs React (reported, not gating) | inv-F-items-10000 vs inv-react-items-10000 | incremental pssLateKiB | inc ratio 0.825 ci [0.806, 0.843]
+pass         G4 inventory vs vanilla (time) | inv-F-holdout-7500 vs inv-vanilla-holdout-7500 | firstCorrectViewportMs | diff -22.10 ms ci [-43.30, -9.60] tol 12.61
+pass         G4 inventory vs vanilla (time) | inv-F-holdout-7500 vs inv-vanilla-holdout-7500 | domContentLoadedMs | diff -18.80 ms ci [-39.40, -5.90] tol 11.65
+inconclusive G4 inventory vs vanilla (time) | inv-F-holdout-7500 vs inv-vanilla-holdout-7500 | searchTaskMs | diff -3.71 ms ci [-13.41, 4.72] tol 4.65
+inconclusive G4 inventory vs vanilla (time) | inv-F-holdout-7500 vs inv-vanilla-holdout-7500 | sortTaskMs | diff 2.64 ms ci [-3.53, 21.78] tol 3.46
+inconclusive G4 inventory vs vanilla (time) | inv-F-holdout-7500 vs inv-vanilla-holdout-7500 | scrollEndTaskMs | diff 1.16 ms ci [0.57, 3.56] tol 2.00
+pass         G4 inventory vs vanilla (time) | inv-F-holdout-7500 vs inv-vanilla-holdout-7500 | editMs | diff 0.60 ms ci [-0.70, 1.90] tol 2.00
+pass         G4 inventory vs vanilla (memory) | inv-F-holdout-7500 vs inv-vanilla-holdout-7500 | incremental pssLateKiB | inc ratio 0.889 ci [0.866, 0.911]
+pass         R inventory vs React (reported, not gating) | inv-F-holdout-7500 vs inv-react-holdout-7500 | firstCorrectViewportMs | diff -78.10 ms ci [-94.70, -66.30] tol 18.21
+inconclusive R inventory vs React (reported, not gating) | inv-F-holdout-7500 vs inv-react-holdout-7500 | domContentLoadedMs | diff 2.30 ms ci [-16.70, 14.30] tol 9.54
+pass         R inventory vs React (reported, not gating) | inv-F-holdout-7500 vs inv-react-holdout-7500 | searchTaskMs | diff -6.11 ms ci [-15.53, 0.54] tol 4.89
+pass         R inventory vs React (reported, not gating) | inv-F-holdout-7500 vs inv-react-holdout-7500 | sortTaskMs | diff -16.10 ms ci [-16.10, -3.78] tol 5.34
+pass         R inventory vs React (reported, not gating) | inv-F-holdout-7500 vs inv-react-holdout-7500 | scrollEndTaskMs | diff -12.49 ms ci [-15.71, -6.03] tol 2.69
+pass         R inventory vs React (reported, not gating) | inv-F-holdout-7500 vs inv-react-holdout-7500 | editMs | diff -30.50 ms ci [-38.40, -28.50] tol 4.80
+pass         R inventory vs React (reported, not gating) | inv-F-holdout-7500 vs inv-react-holdout-7500 | incremental pssLateKiB | inc ratio 0.860 ci [0.807, 0.881]
+unavailable  G5 static site | documentation | docs benchmark missing

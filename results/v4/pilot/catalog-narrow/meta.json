@@ -1,0 +1,338 @@
+{
+  "runs": [
+    {
+      "date": "2026-12-17T16:39:15.653Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "mobile-emulated",
+      "mode": "cold",
+      "block": 0,
+      "session": 0,
+      "seed": 6102,
+      "cycles": 0,
+      "viewport": "390x844 dpr3 mobile emulation, CPU 4x throttle (NOT a real device)",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "early": 2500,
+      "late": 25000,
+      "catalogQuery": "Gris",
+      "inventoryQuery": "CA-",
+      "cells": [
+        "V-0",
+        "A1-0",
+        "F-0",
+        "V-holdout-2000-long",
+        "A1-holdout-2000-long",
+        "F-holdout-2000-long"
+      ],
+      "argv": [
+        "--out",
+        "results/v4/pilot/catalog-narrow",
+        "--arms",
+        "results/v4/manifests/catalog-narrow.json",
+        "--block",
+        "0",
+        "--seed",
+        "6102",
+        "--profile",
+        "mobile-emulated"
+      ]
+    },
+    {
+      "date": "2026-12-17T16:41:52.751Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "mobile-emulated",
+      "mode": "cold",
+      "block": 1,
+      "session": 0,
+      "seed": 6102,
+      "cycles": 0,
+      "viewport": "390x844 dpr3 mobile emulation, CPU 4x throttle (NOT a real device)",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "early": 2500,
+      "late": 25000,
+      "catalogQuery": "Gris",
+      "inventoryQuery": "CA-",
+      "cells": [
+        "V-0",
+        "A1-0",
+        "F-0",
+        "V-holdout-2000-long",
+        "A1-holdout-2000-long",
+        "F-holdout-2000-long"
+      ],
+      "argv": [
+        "--out",
+        "results/v4/pilot/catalog-narrow",
+        "--arms",
+        "results/v4/manifests/catalog-narrow.json",
+        "--block",
+        "1",
+        "--seed",
+        "6102",
+        "--profile",
+        "mobile-emulated"
+      ]
+    },
+    {
+      "date": "2026-12-17T16:44:29.896Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "mobile-emulated",
+      "mode": "cold",
+      "block": 2,
+      "session": 0,
+      "seed": 6102,
+      "cycles": 0,
+      "viewport": "390x844 dpr3 mobile emulation, CPU 4x throttle (NOT a real device)",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "early": 2500,
+      "late": 25000,
+      "catalogQuery": "Gris",
+      "inventoryQuery": "CA-",
+      "cells": [
+        "V-0",
+        "A1-0",
+        "F-0",
+        "V-holdout-2000-long",
+        "A1-holdout-2000-long",
+        "F-holdout-2000-long"
+      ],
+      "argv": [
+        "--out",
+        "results/v4/pilot/catalog-narrow",
+        "--arms",
+        "results/v4/manifests/catalog-narrow.json",
+        "--block",
+        "2",
+        "--seed",
+        "6102",
+        "--profile",
+        "mobile-emulated"
+      ]
+    }
+  ],
+  "records": {
+    "V-0": {
+      "arm": {
+        "arm": "V-0",
+        "kind": "catalog-frozen",
+        "fixture": "neutral/0",
+        "renderer": "measured",
+        "features": "all"
+      },
+      "files": [
+        {
+          "name": "index.html",
+          "bytes": 1572,
+          "gzipBytes": 571,
+          "sha256": "13bc964f9163f41ebee25cdb19f3ede7098a6e93bdddbe7eee45e4e7c2dc5005"
+        },
+        {
+          "name": "app.css",
+          "bytes": 1212,
+          "gzipBytes": 591,
+          "sha256": "aa5b95cb8f62ede2d32b9d0acef3761d7a384ba70c84230fc9057d6c41ec4c58"
+        },
+        {
+          "name": "app.js",
+          "bytes": 15548,
+          "gzipBytes": 5734,
+          "sha256": "e0850079f7806a4622c31eb5c2605c5ddfd35d80e0a90fa319688af3d7bd4fee"
+        }
+      ],
+      "source": "browser/v3/arms.mjs (Phase 3 experiment build)"
+    },
+    "A1-0": {
+      "arm": {
+        "arm": "A1-0",
+        "kind": "catalog-frozen",
+        "fixture": "neutral/0",
+        "renderer": "full",
+        "features": "all"
+      },
+      "files": [
+        {
+          "name": "index.html",
+          "bytes": 1447,
+          "gzipBytes": 511,
+          "sha256": "248c8f15e8690cd520a9d301941640046d8671d660e6a90d0683daebefc047b3"
+        },
+        {
+          "name": "app.css",
+          "bytes": 1031,
+          "gzipBytes": 507,
+          "sha256": "db04d82b27c150d5f242cd9439748b388705123714d1f67c0e8d6a24b662071e"
+        },
+        {
+          "name": "app.js",
+          "bytes": 1676,
+          "gzipBytes": 824,
+          "sha256": "6d86b9bfa70b9e2e80fe2d10681491af448362459209e9ecd2550e492c03f487"
+        }
+      ],
+      "source": "browser/v3/arms.mjs (Phase 3 experiment build)"
+    },
+    "F-0": {
+      "arm": {
+        "arm": "F-0",
+        "kind": "catalog-flyntr",
+        "fixture": "neutral/0",
+        "renderer": "measured",
+        "features": "all",
+        "title": "Pedila · Cocina del barrio"
+      },
+      "files": [
+        {
+          "name": "index.html",
+          "bytes": 1572,
+          "gzipBytes": 571,
+          "sha256": "13bc964f9163f41ebee25cdb19f3ede7098a6e93bdddbe7eee45e4e7c2dc5005"
+        },
+        {
+          "name": "app.css",
+          "bytes": 1212,
+          "gzipBytes": 591,
+          "sha256": "aa5b95cb8f62ede2d32b9d0acef3761d7a384ba70c84230fc9057d6c41ec4c58"
+        },
+        {
+          "name": "app.js",
+          "bytes": 24466,
+          "gzipBytes": 8906,
+          "sha256": "793fe22db69b02f714ca1ec120aee70f1408b3800b70aeb023e77c3788dd76d6"
+        },
+        {
+          "name": "fragments.json",
+          "bytes": 1302,
+          "gzipBytes": 563,
+          "sha256": "0fc191ec003ea20dc28fea4ca597994e638b6f0e603727b91dd94682452ab492"
+        }
+      ],
+      "source": "flyntr build"
+    },
+    "V-holdout-2000-long": {
+      "arm": {
+        "arm": "V-holdout-2000-long",
+        "kind": "catalog-frozen",
+        "fixture": "neutral/holdout-2000-long",
+        "renderer": "measured",
+        "features": "all"
+      },
+      "files": [
+        {
+          "name": "index.html",
+          "bytes": 227678,
+          "gzipBytes": 23798,
+          "sha256": "099914619e2feecd2341793db30e3c6f4ee16c4527bb2a5b700ddfa472e2e1da"
+        },
+        {
+          "name": "app.css",
+          "bytes": 1212,
+          "gzipBytes": 591,
+          "sha256": "aa5b95cb8f62ede2d32b9d0acef3761d7a384ba70c84230fc9057d6c41ec4c58"
+        },
+        {
+          "name": "app.js",
+          "bytes": 15548,
+          "gzipBytes": 5734,
+          "sha256": "e0850079f7806a4622c31eb5c2605c5ddfd35d80e0a90fa319688af3d7bd4fee"
+        }
+      ],
+      "source": "browser/v3/arms.mjs (Phase 3 experiment build)"
+    },
+    "A1-holdout-2000-long": {
+      "arm": {
+        "arm": "A1-holdout-2000-long",
+        "kind": "catalog-frozen",
+        "fixture": "neutral/holdout-2000-long",
+        "renderer": "full",
+        "features": "all"
+      },
+      "files": [
+        {
+          "name": "index.html",
+          "bytes": 786573,
+          "gzipBytes": 32120,
+          "sha256": "69c3660bc1a059025750a3fd66c2883db54602b11d83e2e0abda30cb83dec7b8"
+        },
+        {
+          "name": "app.css",
+          "bytes": 1031,
+          "gzipBytes": 507,
+          "sha256": "db04d82b27c150d5f242cd9439748b388705123714d1f67c0e8d6a24b662071e"
+        },
+        {
+          "name": "app.js",
+          "bytes": 1679,
+          "gzipBytes": 829,
+          "sha256": "f11020998f3f13d50846874e19deba2dde8fcbe5cb89445c966eb707015a2baf"
+        }
+      ],
+      "source": "browser/v3/arms.mjs (Phase 3 experiment build)"
+    },
+    "F-holdout-2000-long": {
+      "arm": {
+        "arm": "F-holdout-2000-long",
+        "kind": "catalog-flyntr",
+        "fixture": "neutral/holdout-2000-long",
+        "renderer": "measured",
+        "features": "all",
+        "title": "Pedila · Cocina del barrio"
+      },
+      "files": [
+        {
+          "name": "index.html",
+          "bytes": 227678,
+          "gzipBytes": 23798,
+          "sha256": "099914619e2feecd2341793db30e3c6f4ee16c4527bb2a5b700ddfa472e2e1da"
+        },
+        {
+          "name": "app.css",
+          "bytes": 1212,
+          "gzipBytes": 591,
+          "sha256": "aa5b95cb8f62ede2d32b9d0acef3761d7a384ba70c84230fc9057d6c41ec4c58"
+        },
+        {
+          "name": "app.js",
+          "bytes": 24466,
+          "gzipBytes": 8906,
+          "sha256": "793fe22db69b02f714ca1ec120aee70f1408b3800b70aeb023e77c3788dd76d6"
+        },
+        {
+          "name": "fragments.json",
+          "bytes": 1305,
+          "gzipBytes": 565,
+          "sha256": "a9f60e1229e2c55e73f2c140ccdf79060042c650251a793e67b455906f19ff16"
+        }
+      ],
+      "source": "flyntr build"
+    }
+  }
+}
