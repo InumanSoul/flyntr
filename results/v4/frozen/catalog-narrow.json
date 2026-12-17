@@ -1,0 +1,51 @@
+{
+ "note": "Catalog narrow long2000 (390x844 DPR3 emulation, CPU 4x; NOT a device).",
+ "profile": "mobile-emulated",
+ "query": "Gris",
+ "arms": [
+  {
+   "arm": "V-0",
+   "kind": "catalog-frozen",
+   "fixture": "neutral/0",
+   "renderer": "measured",
+   "features": "all"
+  },
+  {
+   "arm": "A1-0",
+   "kind": "catalog-frozen",
+   "fixture": "neutral/0",
+   "renderer": "full",
+   "features": "all"
+  },
+  {
+   "arm": "F-0",
+   "kind": "catalog-flyntr",
+   "fixture": "neutral/0",
+   "renderer": "measured",
+   "features": "all",
+   "title": "Pedila · Cocina del barrio"
+  },
+  {
+   "arm": "V-holdout-2000-long",
+   "kind": "catalog-frozen",
+   "fixture": "neutral/holdout-2000-long",
+   "renderer": "measured",
+   "features": "all"
+  },
+  {
+   "arm": "A1-holdout-2000-long",
+   "kind": "catalog-frozen",
+   "fixture": "neutral/holdout-2000-long",
+   "renderer": "full",
+   "features": "all"
+  },
+  {
+   "arm": "F-holdout-2000-long",
+   "kind": "catalog-flyntr",
+   "fixture": "neutral/holdout-2000-long",
+   "renderer": "measured",
+   "features": "all",
+   "title": "Pedila · Cocina del barrio"
+  }
+ ]
+}

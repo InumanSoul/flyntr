@@ -1,0 +1,7 @@
+{
+ "date": "2026-12-17T19:30:36.313Z",
+ "commit": "456dc53f1de20eb883e86651b54dbe456ba8232a",
+ "uncommittedPaths": 4,
+ "files": 113,
+ "note": "Confirmation inputs. Arms were rebuilt with force; run.sh STAGE=confirm verifies every hash first."
+}

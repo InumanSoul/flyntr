@@ -1,0 +1,51 @@
+{
+ "note": "Catalog 1k desktop (neutral fixtures). V = frozen Phase 3 renderer (src/experiment), A1 = full reference, F = Flyntr shared runtime; each with its zero shell.",
+ "profile": "desktop",
+ "query": "Gris",
+ "arms": [
+  {
+   "arm": "V-0",
+   "kind": "catalog-frozen",
+   "fixture": "neutral/0",
+   "renderer": "measured",
+   "features": "all"
+  },
+  {
+   "arm": "A1-0",
+   "kind": "catalog-frozen",
+   "fixture": "neutral/0",
+   "renderer": "full",
+   "features": "all"
+  },
+  {
+   "arm": "F-0",
+   "kind": "catalog-flyntr",
+   "fixture": "neutral/0",
+   "renderer": "measured",
+   "features": "all",
+   "title": "Pedila · Cocina del barrio"
+  },
+  {
+   "arm": "V-1000",
+   "kind": "catalog-frozen",
+   "fixture": "neutral/1000",
+   "renderer": "measured",
+   "features": "all"
+  },
+  {
+   "arm": "A1-1000",
+   "kind": "catalog-frozen",
+   "fixture": "neutral/1000",
+   "renderer": "full",
+   "features": "all"
+  },
+  {
+   "arm": "F-1000",
+   "kind": "catalog-flyntr",
+   "fixture": "neutral/1000",
+   "renderer": "measured",
+   "features": "all",
+   "title": "Pedila · Cocina del barrio"
+  }
+ ]
+}
