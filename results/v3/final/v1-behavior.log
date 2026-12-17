@@ -1,0 +1,182 @@
+TAP version 13
+# Subtest: contract: reference
+    # Subtest: initial rows, summary zero, no control on sop
+    ok 1 - initial rows, summary zero, no control on sop
+      ---
+      duration_ms: 252.639391
+      type: 'test'
+      ...
+    # Subtest: readable prices with JS disabled
+    ok 2 - readable prices with JS disabled
+      ---
+      duration_ms: 155.138726
+      type: 'test'
+      ...
+    # Subtest: accessible labels, keyboard operation and visible focus
+    ok 3 - accessible labels, keyboard operation and visible focus
+      ---
+      duration_ms: 195.731114
+      type: 'test'
+      ...
+    # Subtest: spec scenario: add, filter, empty state, clear, remove
+    ok 4 - spec scenario: add, filter, empty state, clear, remove
+      ---
+      duration_ms: 405.887658
+      type: 'test'
+      ...
+    # Subtest: search hides a selected row but keeps its quantity
+    ok 5 - search hides a selected row but keeps its quantity
+      ---
+      duration_ms: 219.402617
+      type: 'test'
+      ...
+    # Subtest: prevents underflow and additions above the limit
+    ok 6 - prevents underflow and additions above the limit
+      ---
+      duration_ms: 753.85549
+      type: 'test'
+      ...
+    # Subtest: add mutates only that row and the summary; row identity unchanged
+    ok 7 - add mutates only that row and the summary; row identity unchanged
+      ---
+      duration_ms: 217.404284
+      type: 'test'
+      ...
+    # Subtest: no requests for menu JSON, IR, third-party JS or fonts
+    ok 8 - no requests for menu JSON, IR, third-party JS or fonts
+      ---
+      duration_ms: 267.694323
+      type: 'test'
+      ...
+    1..8
+ok 1 - contract: reference
+  ---
+  duration_ms: 2742.680943
+  type: 'suite'
+  ...
+# Subtest: contract: generated
+    # Subtest: initial rows, summary zero, no control on sop
+    ok 1 - initial rows, summary zero, no control on sop
+      ---
+      duration_ms: 153.398483
+      type: 'test'
+      ...
+    # Subtest: readable prices with JS disabled
+    ok 2 - readable prices with JS disabled
+      ---
+      duration_ms: 150.534582
+      type: 'test'
+      ...
+    # Subtest: accessible labels, keyboard operation and visible focus
+    ok 3 - accessible labels, keyboard operation and visible focus
+      ---
+      duration_ms: 175.701694
+      type: 'test'
+      ...
+    # Subtest: spec scenario: add, filter, empty state, clear, remove
+    ok 4 - spec scenario: add, filter, empty state, clear, remove
+      ---
+      duration_ms: 369.536753
+      type: 'test'
+      ...
+    # Subtest: search hides a selected row but keeps its quantity
+    ok 5 - search hides a selected row but keeps its quantity
+      ---
+      duration_ms: 200.531577
+      type: 'test'
+      ...
+    # Subtest: prevents underflow and additions above the limit
+    ok 6 - prevents underflow and additions above the limit
+      ---
+      duration_ms: 744.737379
+      type: 'test'
+      ...
+    # Subtest: add mutates only that row and the summary; row identity unchanged
+    ok 7 - add mutates only that row and the summary; row identity unchanged
+      ---
+      duration_ms: 203.900299
+      type: 'test'
+      ...
+    # Subtest: no requests for menu JSON, IR, third-party JS or fonts
+    ok 8 - no requests for menu JSON, IR, third-party JS or fonts
+      ---
+      duration_ms: 265.172117
+      type: 'test'
+      ...
+    1..8
+ok 2 - contract: generated
+  ---
+  duration_ms: 2264.203727
+  type: 'suite'
+  ...
+# Subtest: variants: generated from modified inputs
+    # Subtest: limit 1 caps quantity at 1
+    ok 1 - limit 1 caps quantity at 1
+      ---
+      duration_ms: 155.293296
+      type: 'test'
+      ...
+    # Subtest: reordered products and new title (with & and quotes)
+    ok 2 - reordered products and new title (with & and quotes)
+      ---
+      duration_ms: 167.885971
+      type: 'test'
+      ...
+    # Subtest: free product is purchasable and adds Gs. 0
+    ok 3 - free product is purchasable and adds Gs. 0
+      ---
+      duration_ms: 191.964169
+      type: 'test'
+      ...
+    # Subtest: empty menu shows empty state, with and without JS
+    ok 4 - empty menu shows empty state, with and without JS
+      ---
+      duration_ms: 249.955762
+      type: 'test'
+      ...
+    # Subtest: malicious name renders literally, no elements or handlers
+    ok 5 - malicious name renders literally, no elements or handlers
+      ---
+      duration_ms: 252.289476
+      type: 'test'
+      ...
+    1..5
+ok 3 - variants: generated from modified inputs
+  ---
+  duration_ms: 1017.80091
+  type: 'suite'
+  ...
+# Subtest: 200-item fixture: handwritten control vs generated
+    # Subtest: identical DOM after load
+    ok 1 - identical DOM after load
+      ---
+      duration_ms: 259.258709
+      type: 'test'
+      ...
+    # Subtest: control: benchmark cycle yields expected state
+    ok 2 - control: benchmark cycle yields expected state
+      ---
+      duration_ms: 287.341001
+      type: 'test'
+      ...
+    # Subtest: generated-bench: benchmark cycle yields expected state
+    ok 3 - generated-bench: benchmark cycle yields expected state
+      ---
+      duration_ms: 284.493974
+      type: 'test'
+      ...
+    1..3
+ok 4 - 200-item fixture: handwritten control vs generated
+  ---
+  duration_ms: 831.413665
+  type: 'suite'
+  ...
+1..4
+# tests 24
+# suites 4
+# pass 24
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 7896.24471

@@ -1,0 +1,430 @@
+{
+ "note": "Same server (gzip 9, no-store) for every arm. Search: Exact matches name.includes(lowercased query); Pedila matches a normalized (accent-folded) name. Counts are compared against the plain includes count.",
+ "rows": [
+  {
+   "profile": "desktop",
+   "arm": "E0-1000",
+   "contentEncoding": "gzip",
+   "cacheControl": "no-store",
+   "top": {
+    "mounted": 1000,
+    "firstHeights": [
+     80,
+     80,
+     80,
+     80,
+     80,
+     80,
+     80,
+     80,
+     80,
+     80,
+     80,
+     80
+    ],
+    "port": {
+     "root": "inner",
+     "h": 630
+    },
+    "scrollHeight": 80000,
+    "card": {
+     "paddingTop": "13.75px",
+     "paddingLeft": "16px",
+     "paddingRight": "52px",
+     "borderBottom": "1px"
+    },
+    "nameFont": {
+     "family": "system-ui, sans-serif",
+     "size": "16px",
+     "weight": "700",
+     "lineHeight": "normal"
+    },
+    "csp": null,
+    "scripts": []
+   },
+   "search": {
+    "visibleCards": 333,
+    "setsize": null,
+    "expected": 333
+   }
+  },
+  {
+   "profile": "desktop",
+   "arm": "EV-1000",
+   "contentEncoding": "gzip",
+   "cacheControl": "no-store",
+   "top": {
+    "mounted": 10,
+    "firstHeights": [
+     80,
+     80,
+     80,
+     80,
+     80,
+     80,
+     80,
+     80,
+     80,
+     80
+    ],
+    "port": {
+     "root": "inner",
+     "h": 630
+    },
+    "scrollHeight": 80000,
+    "card": {
+     "paddingTop": "13.75px",
+     "paddingLeft": "16px",
+     "paddingRight": "52px",
+     "borderBottom": "1px"
+    },
+    "nameFont": {
+     "family": "system-ui, sans-serif",
+     "size": "16px",
+     "weight": "700",
+     "lineHeight": "normal"
+    },
+    "csp": null,
+    "scripts": []
+   },
+   "search": {
+    "visibleCards": 10,
+    "setsize": null,
+    "expected": 333
+   }
+  },
+  {
+   "profile": "desktop",
+   "arm": "A1r-1000",
+   "contentEncoding": "gzip",
+   "cacheControl": "no-store",
+   "top": {
+    "mounted": 1000,
+    "firstHeights": [
+     80,
+     80,
+     80,
+     80,
+     80,
+     80,
+     80,
+     80,
+     80,
+     80,
+     80,
+     80
+    ],
+    "port": {
+     "root": "inner",
+     "h": 630
+    },
+    "scrollHeight": 80000,
+    "card": {
+     "paddingTop": "8px",
+     "paddingLeft": "16px",
+     "paddingRight": "16px",
+     "borderBottom": "1px"
+    },
+    "nameFont": {
+     "family": "system-ui",
+     "size": "16px",
+     "weight": "700",
+     "lineHeight": "normal"
+    },
+    "csp": null,
+    "scripts": [
+     "src:classic"
+    ]
+   },
+   "search": {
+    "visibleCards": 333,
+    "setsize": null,
+    "expected": 333
+   }
+  },
+  {
+   "profile": "desktop",
+   "arm": "Vr-1000",
+   "contentEncoding": "gzip",
+   "cacheControl": "no-store",
+   "top": {
+    "mounted": 16,
+    "firstHeights": [
+     80,
+     80,
+     80,
+     80,
+     80,
+     80,
+     80,
+     80,
+     80,
+     80,
+     80,
+     80
+    ],
+    "port": {
+     "root": "inner",
+     "h": 630
+    },
+    "scrollHeight": 80000,
+    "card": {
+     "paddingTop": "8px",
+     "paddingLeft": "16px",
+     "paddingRight": "16px",
+     "borderBottom": "1px"
+    },
+    "nameFont": {
+     "family": "system-ui",
+     "size": "16px",
+     "weight": "700",
+     "lineHeight": "normal"
+    },
+    "csp": null,
+    "scripts": [
+     "src:classic"
+    ]
+   },
+   "search": {
+    "visibleCards": 16,
+    "setsize": 333,
+    "expected": 333
+   }
+  },
+  {
+   "profile": "desktop",
+   "arm": "EV-5000",
+   "contentEncoding": "gzip",
+   "cacheControl": "no-store",
+   "top": {
+    "mounted": 10,
+    "firstHeights": [
+     80,
+     80,
+     80,
+     80,
+     80,
+     80,
+     80,
+     80,
+     80,
+     80
+    ],
+    "port": {
+     "root": "inner",
+     "h": 630
+    },
+    "scrollHeight": 400000,
+    "card": {
+     "paddingTop": "13.75px",
+     "paddingLeft": "16px",
+     "paddingRight": "52px",
+     "borderBottom": "1px"
+    },
+    "nameFont": {
+     "family": "system-ui, sans-serif",
+     "size": "16px",
+     "weight": "700",
+     "lineHeight": "normal"
+    },
+    "csp": null,
+    "scripts": []
+   },
+   "search": {
+    "visibleCards": 10,
+    "setsize": null,
+    "expected": 1666
+   }
+  },
+  {
+   "profile": "desktop",
+   "arm": "Vr-5000",
+   "contentEncoding": "gzip",
+   "cacheControl": "no-store",
+   "top": {
+    "mounted": 16,
+    "firstHeights": [
+     80,
+     80,
+     80,
+     80,
+     80,
+     80,
+     80,
+     80,
+     80,
+     80,
+     80,
+     80
+    ],
+    "port": {
+     "root": "inner",
+     "h": 630
+    },
+    "scrollHeight": 400000,
+    "card": {
+     "paddingTop": "8px",
+     "paddingLeft": "16px",
+     "paddingRight": "16px",
+     "borderBottom": "1px"
+    },
+    "nameFont": {
+     "family": "system-ui",
+     "size": "16px",
+     "weight": "700",
+     "lineHeight": "normal"
+    },
+    "csp": null,
+    "scripts": [
+     "src:classic"
+    ]
+   },
+   "search": {
+    "visibleCards": 16,
+    "setsize": 1666,
+    "expected": 1666
+   }
+  },
+  {
+   "profile": "mobile-emulated",
+   "arm": "EVn-long2000",
+   "contentEncoding": "gzip",
+   "cacheControl": "no-store",
+   "top": {
+    "mounted": 8,
+    "firstHeights": [
+     100,
+     100,
+     100,
+     100,
+     100,
+     100,
+     100,
+     100
+    ],
+    "port": {
+     "root": "inner",
+     "h": 591
+    },
+    "scrollHeight": 160200,
+    "card": {
+     "paddingTop": "13.75px",
+     "paddingLeft": "16px",
+     "paddingRight": "52px",
+     "borderBottom": "1px"
+    },
+    "nameFont": {
+     "family": "system-ui, sans-serif",
+     "size": "16px",
+     "weight": "700",
+     "lineHeight": "normal"
+    },
+    "csp": null,
+    "scripts": []
+   },
+   "search": {
+    "visibleCards": 8,
+    "setsize": null,
+    "expected": 666
+   }
+  },
+  {
+   "profile": "mobile-emulated",
+   "arm": "A1rn-long2000",
+   "contentEncoding": "gzip",
+   "cacheControl": "no-store",
+   "top": {
+    "mounted": 2000,
+    "firstHeights": [
+     97,
+     80,
+     97,
+     97,
+     80,
+     97,
+     97,
+     80,
+     97,
+     97,
+     80,
+     97
+    ],
+    "port": {
+     "root": "inner",
+     "h": 591
+    },
+    "scrollHeight": 182661,
+    "card": {
+     "paddingTop": "8px",
+     "paddingLeft": "16px",
+     "paddingRight": "16px",
+     "borderBottom": "1px"
+    },
+    "nameFont": {
+     "family": "system-ui",
+     "size": "16px",
+     "weight": "700",
+     "lineHeight": "normal"
+    },
+    "csp": null,
+    "scripts": [
+     "src:classic"
+    ]
+   },
+   "search": {
+    "visibleCards": 666,
+    "setsize": null,
+    "expected": 666
+   }
+  },
+  {
+   "profile": "mobile-emulated",
+   "arm": "Vrn-long2000",
+   "contentEncoding": "gzip",
+   "cacheControl": "no-store",
+   "top": {
+    "mounted": 13,
+    "firstHeights": [
+     97,
+     80,
+     97,
+     97,
+     80,
+     97,
+     97,
+     80,
+     97,
+     97,
+     80,
+     97
+    ],
+    "port": {
+     "root": "inner",
+     "h": 591
+    },
+    "scrollHeight": 182667,
+    "card": {
+     "paddingTop": "8px",
+     "paddingLeft": "16px",
+     "paddingRight": "16px",
+     "borderBottom": "1px"
+    },
+    "nameFont": {
+     "family": "system-ui",
+     "size": "16px",
+     "weight": "700",
+     "lineHeight": "normal"
+    },
+    "csp": null,
+    "scripts": [
+     "src:classic"
+    ]
+   },
+   "search": {
+    "visibleCards": 13,
+    "setsize": 666,
+    "expected": 666
+   }
+  }
+ ]
+}

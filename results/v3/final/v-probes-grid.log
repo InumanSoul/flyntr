@@ -1,0 +1,34 @@
+✔ document: empty and one-row lists (547.092478ms)
+✔ document: narrow long names mount a bounded window with no fallback (3099.205989ms)
+✔ document: jump to last, then top; the end is reachable and stable (682.215619ms)
+✔ document: one jump to the end lands at the end (all features and reduced) (693.688159ms)
+✔ document: upward scrolling over unmeasured rows keeps the anchor (<= 2 px) (2390.665577ms)
+✔ document: focus survives far scrolling; Tab and Shift+Tab continue from the pin (618.36442ms)
+✔ document: recycle X -> Y -> X rebinds every field and keeps quantities (412.177038ms)
+✔ document: font change, delayed content, orientation and zoom re-measure (862.599271ms)
+✔ document: a real delayed image grows a card without moving the anchor (1264.092939ms)
+✔ document: rapid scroll + filter + zero matches (601.341428ms)
+✔ document: missing ResizeObserver falls back to full before init, flagged (202.813347ms)
+✔ document: invalid heights and stale callbacks are rejected; a flood degrades to pages (307.9645ms)
+✔ document: 100 mount/unmount cycles stay bounded (DOM nodes, pool, live rows) (6841.666343ms)
+✔ inner: empty and one-row lists (364.651975ms)
+✔ inner: narrow long names mount a bounded window with no fallback (3020.024538ms)
+✔ inner: jump to last, then top; the end is reachable and stable (663.89844ms)
+✔ inner: one jump to the end lands at the end (all features and reduced) (646.707596ms)
+✔ inner: upward scrolling over unmeasured rows keeps the anchor (<= 2 px) (2423.253428ms)
+✔ inner: focus survives far scrolling; Tab and Shift+Tab continue from the pin (637.144244ms)
+✔ inner: recycle X -> Y -> X rebinds every field and keeps quantities (408.336667ms)
+✔ inner: font change, delayed content, orientation and zoom re-measure (864.591714ms)
+✔ inner: a real delayed image grows a card without moving the anchor (1266.626499ms)
+✔ inner: rapid scroll + filter + zero matches (608.55588ms)
+✔ inner: missing ResizeObserver falls back to full before init, flagged (191.424073ms)
+✔ inner: invalid heights and stale callbacks are rejected; a flood degrades to pages (290.457803ms)
+✔ inner: 100 mount/unmount cycles stay bounded (DOM nodes, pool, live rows) (6846.924588ms)
+ℹ tests 26
+ℹ suites 0
+ℹ pass 26
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 37718.808309
