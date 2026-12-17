@@ -48,3 +48,7 @@
 - Cause: after mounting rows, the runtime rebuilt spacers and then corrected the scroll position using the offset it had read *before* the spacers changed. The browser clamped the position in between, so the correction was applied twice. A second issue in the same path: the "at end" intent was re-read after mounting instead of taken from the last frame.
 - Fix: corrections use the anchor and at-end intent recorded at the last frame, and re-read the scroll position right before moving. New probe "one jump to the end lands at the end (all features and reduced)" fails on the old code (verified: row 2000 never mounted) and passes now. Probes 26/26 (grid). The old multi-jump probe had masked this because it scrolled six times.
 - All V arms were rebuilt after the fix; smoke numbers for V are therefore pre-fix and are not used.
+
+## Interruption and resume
+- The cloud VM restarted at about 00:10 UTC on 17 Dec during pilot block 2 (exact-narrow and hand groups unfinished), killing the chain. Nothing measured is lost: rows are appended per sample.
+- Runners are now resumable: `bench-v3` skips a (block, arm) cell whose last metric is on disk and cuts a torn final line; `sessions-v3` skips finished (session, arm) pairs; `stats.lines` skips a torn line and reports it. `run-p4-all.sh` runs every stage idempotently. A cell interrupted mid-sample is re-run in full; its earlier partial rows stay in the file and the later complete row wins in the index.

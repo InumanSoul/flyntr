@@ -207,5 +207,10 @@ meta.runs.push({ date: new Date().toISOString(), argv, seed: SEED, cycles: CYCLE
 writeFileSync(metaPath, JSON.stringify(meta, null, 2) + "\n");
 const r = rng(SEED);
 let order = 0;
-for (let s = 0; s < SESSIONS; s++) for (const cell of shuffle(cells, r)) { if (s >= START) await session(srv, cell, s, order); order++; }
+// Resume: skip (session, arm) pairs whose final checkpoint is on disk.
+const DONE = new Set();
+if (existsSync(FILE)) for (const l of readFileSync(FILE, "utf8").split("\n")) {
+  try { const x = JSON.parse(l); if (x.checkpoint === `c${CYCLES}` && x.metric === "rendererCount") DONE.add(`${x.session}|${x.arm}`); } catch {}
+}
+for (let s = 0; s < SESSIONS; s++) for (const cell of shuffle(cells, r)) { if (s >= START && !DONE.has(`${s}|${cell.arm}`)) await session(srv, cell, s, order); order++; }
 await srv.close();

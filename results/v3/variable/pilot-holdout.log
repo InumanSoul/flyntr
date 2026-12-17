@@ -1,0 +1,15 @@
+0 A1-holdout-2000              ok=126.9 lcp=160.0 el=11675 pss=130895/125622 peak=130967 n=1 search=24.3/1 mid=1 end=1 clear=1 err=0
+0 V-holdout-2000               ok=30.5 lcp=48.0 el=133 pss=80614/75373 peak=80702 n=1 search=8.8/1 mid=1 end=1 clear=1 err=0
+0 blank                        ok=13.3 lcp=undefined el=5 pss=52985/53008 peak=53053 n=1 search=undefined/null mid=null end=null clear=null err=0
+0 A1-holdout-500               ok=61.8 lcp=84.0 el=2947 pss=91712/86439 peak=91726 n=1 search=11.4/1 mid=1 end=1 clear=1 err=0
+0 V-holdout-500                ok=35.7 lcp=52.0 el=133 pss=73775/68553 peak=73851 n=1 search=9.6/1 mid=1 end=1 clear=1 err=0
+1 A1-holdout-2000              ok=119.7 lcp=164.0 el=11675 pss=129735/124493 peak=129809 n=1 search=21.9/1 mid=1 end=1 clear=1 err=0
+1 blank                        ok=15.0 lcp=undefined el=5 pss=52562/52625 peak=52631 n=1 search=undefined/null mid=null end=null clear=null err=0
+1 V-holdout-500                ok=35.4 lcp=52.0 el=133 pss=74328/69018 peak=74352 n=1 search=11.4/1 mid=1 end=1 clear=1 err=0
+1 V-holdout-2000               ok=27.5 lcp=44.0 el=133 pss=79862/74594 peak=79930 n=1 search=7.3/1 mid=1 end=1 clear=1 err=0
+1 A1-holdout-500               ok=46.8 lcp=64.0 el=2947 pss=90066/84796 peak=90138 n=1 search=6.8/1 mid=1 end=1 clear=1 err=0
+2 V-holdout-2000               ok=22.6 lcp=40.0 el=133 pss=80251/75003 peak=80321 n=1 search=6.4/1 mid=1 end=1 clear=1 err=0
+2 A1-holdout-2000              ok=112.7 lcp=148.0 el=11675 pss=130393/125123 peak=130464 n=1 search=16.6/1 mid=1 end=1 clear=1 err=0
+2 V-holdout-500                ok=19.4 lcp=28.0 el=133 pss=74559/68928 peak=74631 n=1 search=6.3/1 mid=1 end=1 clear=1 err=0
+2 blank                        ok=12.5 lcp=undefined el=5 pss=51906/52005 peak=52042 n=1 search=undefined/null mid=null end=null clear=null err=0
+2 A1-holdout-500               ok=58.0 lcp=76.0 el=2947 pss=90984/85661 peak=90988 n=1 search=6.8/1 mid=1 end=1 clear=1 err=0

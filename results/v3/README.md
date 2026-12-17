@@ -23,9 +23,11 @@ All commands run from the repository root, on Linux, with Chrome at `/usr/bin/go
 
 ```sh
 node results/v3/make-p4-arms.mjs                # regenerate the P4 manifests (A1 = grid, inner, section)
+results/v3/run-p4-all.sh                        # every P4 stage in order; re-run it to resume after an interruption
 STAGE=smoke   results/v3/run-p4.sh              # 1 block, 3 s late sample, every group (~8 min)
 STAGE=confirm results/v3/run-p4.sh              # 20 blocks (holdout and Exact groups: 10), about 7 h
-STAGE=confirm START=7 results/v3/run-p4.sh      # resume from block 7
+STAGE=confirm results/v3/run-p4.sh              # re-running skips every finished (block, arm) cell
+STAGE=confirm START=7 results/v3/run-p4.sh      # or start at block 7
 STAGE=confirm SETS="desktop narrow" results/v3/run-p4.sh   # only some groups
 results/v3/run-sessions.sh                      # 10 x 100-cycle sessions per decision cell; START= resumes
 results/v3/run-retention.sh                     # retention drivers, 0/10/100/1,000 cycles + 30 s

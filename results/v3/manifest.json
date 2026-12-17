@@ -1,0 +1,697 @@
+{
+ "phase": "3.0/3.1",
+ "frozenAt": "draft",
+ "commit": "671b76a771dd440c3d35206102efa7c8746bb959",
+ "pedilacSha256": "ccee0aa491f0ccadda1957a66c25ebf6537e9246ed936560045e7a28031adb0c",
+ "toolchain": {
+  "rustc": "rustc 1.97.0 (2d8144b78 2026-07-07)",
+  "node": "v22.23.5",
+  "chrome": "Google Chrome for Testing 158.0.8127.88",
+  "exact": "caaaea2f2e946a72007f3dfe2644328131530b21"
+ },
+ "machine": "Linux container VM, 4 cores, no GPU; not a phone",
+ "fixtures": {
+  "0": {
+   "path": "fixtures/scale/0/menu.json",
+   "sha256": "d504a014ac8c4121c5d2416c1ab30f5ae5012b4e6de4313de1ae165347f798ed",
+   "products": 0
+  },
+  "200": {
+   "path": "fixtures/scale/200/menu.json",
+   "sha256": "2800bba957c9d080ebac05958cc73a19a5e2bdfd7f3e14787241d0f203a81eb3",
+   "products": 200
+  },
+  "1000": {
+   "path": "fixtures/scale/1000/menu.json",
+   "sha256": "98dff625b3149204caef361ba3d8c73882316350cf2435f223462e277ff4942e",
+   "products": 1000
+  },
+  "5000": {
+   "path": "fixtures/scale/5000/menu.json",
+   "sha256": "82cafc64133947666fbd9444ea4bcebe5231337edd4f4a046bce37d7438b22f4",
+   "products": 5000
+  },
+  "mixed-1000": {
+   "path": "fixtures/v3/mixed-1000/menu.json",
+   "sha256": "1e72114f13c1640b4786bf0ba2eb6b1e473438d37ad68bf1eb6b36ff92ae2340",
+   "products": 1000
+  },
+  "holdout-2000-long": {
+   "path": "fixtures/scale/holdout-2000-long/menu.json",
+   "sha256": "08d2ed06f2dec2c70da2943c9a3ce363921f8afa8ada60907a2e48b4e9d18027",
+   "products": 2000
+  },
+  "holdout-2000": {
+   "path": "fixtures/v3/holdout-2000/menu.json",
+   "sha256": "dc62c960dd0e729a00e22f67e7ae66d7a333d9f4563e418d0eaba9f8f67ea731",
+   "products": 2000
+  },
+  "mixed-2000": {
+   "path": "fixtures/v3/mixed-2000/menu.json",
+   "sha256": "76db2931f1f297b3d49241f42a0fe8df3166150ca45cdd675a13ecceb56990b1",
+   "products": 2000
+  },
+  "holdout-500": {
+   "path": "fixtures/v3/holdout-500/menu.json",
+   "sha256": "ab8ba6c22b3fae34c4b941d4ac3615a8216ad561949b38b17ee1cc66509694e7",
+   "products": 500
+  }
+ },
+ "groups": {
+  "desktop": {
+   "manifest": "variable/p4-desktop.json",
+   "profile": "desktop",
+   "confirmationBlocks": 20,
+   "seed": 4301,
+   "presentation": {
+    "card": "grid",
+    "scrollRoot": "inner",
+    "section": true,
+    "containment": "none"
+   },
+   "arms": [
+    {
+     "arm": "A1-0",
+     "fixture": "0",
+     "renderer": "full",
+     "features": "all",
+     "card": "grid",
+     "scrollRoot": "inner",
+     "section": true,
+     "containment": "none"
+    },
+    {
+     "arm": "V-0",
+     "fixture": "0",
+     "renderer": "measured",
+     "features": "all",
+     "card": "grid",
+     "scrollRoot": "inner",
+     "section": true,
+     "containment": "none"
+    },
+    {
+     "arm": "C1-0",
+     "fixture": "0",
+     "renderer": "fixed",
+     "features": "all",
+     "card": "grid",
+     "scrollRoot": "inner",
+     "section": true,
+     "containment": "none"
+    },
+    {
+     "arm": "A1-200",
+     "fixture": "200",
+     "renderer": "full",
+     "features": "all",
+     "card": "grid",
+     "scrollRoot": "inner",
+     "section": true,
+     "containment": "none"
+    },
+    {
+     "arm": "V-200",
+     "fixture": "200",
+     "renderer": "measured",
+     "features": "all",
+     "card": "grid",
+     "scrollRoot": "inner",
+     "section": true,
+     "containment": "none"
+    },
+    {
+     "arm": "A1-1000",
+     "fixture": "1000",
+     "renderer": "full",
+     "features": "all",
+     "card": "grid",
+     "scrollRoot": "inner",
+     "section": true,
+     "containment": "none"
+    },
+    {
+     "arm": "V-1000",
+     "fixture": "1000",
+     "renderer": "measured",
+     "features": "all",
+     "card": "grid",
+     "scrollRoot": "inner",
+     "section": true,
+     "containment": "none"
+    },
+    {
+     "arm": "C1-1000",
+     "fixture": "1000",
+     "renderer": "fixed",
+     "features": "all",
+     "card": "grid",
+     "scrollRoot": "inner",
+     "section": true,
+     "containment": "none"
+    },
+    {
+     "arm": "A1-5000",
+     "fixture": "5000",
+     "renderer": "full",
+     "features": "all",
+     "card": "grid",
+     "scrollRoot": "inner",
+     "section": true,
+     "containment": "none"
+    },
+    {
+     "arm": "V-5000",
+     "fixture": "5000",
+     "renderer": "measured",
+     "features": "all",
+     "card": "grid",
+     "scrollRoot": "inner",
+     "section": true,
+     "containment": "none"
+    },
+    {
+     "arm": "C1-5000",
+     "fixture": "5000",
+     "renderer": "fixed",
+     "features": "all",
+     "card": "grid",
+     "scrollRoot": "inner",
+     "section": true,
+     "containment": "none"
+    },
+    {
+     "arm": "A1-mixed-1000",
+     "fixture": "mixed-1000",
+     "renderer": "full",
+     "features": "all",
+     "card": "grid",
+     "scrollRoot": "inner",
+     "section": true,
+     "containment": "none"
+    },
+    {
+     "arm": "V-mixed-1000",
+     "fixture": "mixed-1000",
+     "renderer": "measured",
+     "features": "all",
+     "card": "grid",
+     "scrollRoot": "inner",
+     "section": true,
+     "containment": "none"
+    }
+   ]
+  },
+  "narrow": {
+   "manifest": "variable/p4-narrow.json",
+   "profile": "mobile-emulated",
+   "confirmationBlocks": 20,
+   "seed": 4302,
+   "presentation": {
+    "card": "grid",
+    "scrollRoot": "inner",
+    "section": true,
+    "containment": "none"
+   },
+   "arms": [
+    {
+     "arm": "A1-0",
+     "fixture": "0",
+     "renderer": "full",
+     "features": "all",
+     "card": "grid",
+     "scrollRoot": "inner",
+     "section": true,
+     "containment": "none"
+    },
+    {
+     "arm": "V-0",
+     "fixture": "0",
+     "renderer": "measured",
+     "features": "all",
+     "card": "grid",
+     "scrollRoot": "inner",
+     "section": true,
+     "containment": "none"
+    },
+    {
+     "arm": "C0-0",
+     "fixture": "0",
+     "renderer": "fixed",
+     "features": "all",
+     "card": "grid",
+     "scrollRoot": "inner",
+     "section": true,
+     "containment": "none"
+    },
+    {
+     "arm": "A1-long2000",
+     "fixture": "holdout-2000-long",
+     "renderer": "full",
+     "features": "all",
+     "card": "grid",
+     "scrollRoot": "inner",
+     "section": true,
+     "containment": "none"
+    },
+    {
+     "arm": "V-long2000",
+     "fixture": "holdout-2000-long",
+     "renderer": "measured",
+     "features": "all",
+     "card": "grid",
+     "scrollRoot": "inner",
+     "section": true,
+     "containment": "none"
+    },
+    {
+     "arm": "C0-long2000",
+     "fixture": "holdout-2000-long",
+     "renderer": "fixed",
+     "features": "all",
+     "card": "grid",
+     "scrollRoot": "inner",
+     "section": true,
+     "containment": "none"
+    },
+    {
+     "arm": "A1-holdout-2000",
+     "fixture": "holdout-2000",
+     "renderer": "full",
+     "features": "all",
+     "card": "grid",
+     "scrollRoot": "inner",
+     "section": true,
+     "containment": "none"
+    },
+    {
+     "arm": "V-holdout-2000",
+     "fixture": "holdout-2000",
+     "renderer": "measured",
+     "features": "all",
+     "card": "grid",
+     "scrollRoot": "inner",
+     "section": true,
+     "containment": "none"
+    },
+    {
+     "arm": "C0-holdout-2000",
+     "fixture": "holdout-2000",
+     "renderer": "fixed",
+     "features": "all",
+     "card": "grid",
+     "scrollRoot": "inner",
+     "section": true,
+     "containment": "none"
+    },
+    {
+     "arm": "A1-mixed-2000",
+     "fixture": "mixed-2000",
+     "renderer": "full",
+     "features": "all",
+     "card": "grid",
+     "scrollRoot": "inner",
+     "section": true,
+     "containment": "none"
+    },
+    {
+     "arm": "V-mixed-2000",
+     "fixture": "mixed-2000",
+     "renderer": "measured",
+     "features": "all",
+     "card": "grid",
+     "scrollRoot": "inner",
+     "section": true,
+     "containment": "none"
+    },
+    {
+     "arm": "C0-mixed-2000",
+     "fixture": "mixed-2000",
+     "renderer": "fixed",
+     "features": "all",
+     "card": "grid",
+     "scrollRoot": "inner",
+     "section": true,
+     "containment": "none"
+    }
+   ]
+  },
+  "holdout": {
+   "manifest": "variable/p4-holdout.json",
+   "profile": "desktop",
+   "confirmationBlocks": 10,
+   "seed": 4303,
+   "presentation": {
+    "card": "grid",
+    "scrollRoot": "inner",
+    "section": true,
+    "containment": "none"
+   },
+   "arms": [
+    {
+     "arm": "A1-holdout-500",
+     "fixture": "holdout-500",
+     "renderer": "full",
+     "features": "all",
+     "card": "grid",
+     "scrollRoot": "inner",
+     "section": true,
+     "containment": "none"
+    },
+    {
+     "arm": "V-holdout-500",
+     "fixture": "holdout-500",
+     "renderer": "measured",
+     "features": "all",
+     "card": "grid",
+     "scrollRoot": "inner",
+     "section": true,
+     "containment": "none"
+    },
+    {
+     "arm": "A1-holdout-2000",
+     "fixture": "holdout-2000",
+     "renderer": "full",
+     "features": "all",
+     "card": "grid",
+     "scrollRoot": "inner",
+     "section": true,
+     "containment": "none"
+    },
+    {
+     "arm": "V-holdout-2000",
+     "fixture": "holdout-2000",
+     "renderer": "measured",
+     "features": "all",
+     "card": "grid",
+     "scrollRoot": "inner",
+     "section": true,
+     "containment": "none"
+    }
+   ]
+  },
+  "exact-desktop": {
+   "manifest": "exact/p4-exact-desktop.json",
+   "profile": "desktop",
+   "confirmationBlocks": 10,
+   "seed": 4304,
+   "presentation": {
+    "card": "grid",
+    "scrollRoot": "inner",
+    "section": true,
+    "containment": "none"
+   },
+   "arms": [
+    {
+     "arm": "E0-0",
+     "fixture": "0",
+     "renderer": "exact",
+     "features": "list-search",
+     "exactMode": "full",
+     "scrollRoot": "inner",
+     "portPx": 630
+    },
+    {
+     "arm": "EV-0",
+     "fixture": "0",
+     "renderer": "exact",
+     "features": "list-search",
+     "exactMode": "virtualized",
+     "scrollRoot": "inner",
+     "portPx": 630
+    },
+    {
+     "arm": "A1r-0",
+     "fixture": "0",
+     "renderer": "full",
+     "features": "list-search",
+     "card": "grid",
+     "scrollRoot": "inner",
+     "section": true,
+     "containment": "none"
+    },
+    {
+     "arm": "Vr-0",
+     "fixture": "0",
+     "renderer": "measured",
+     "features": "list-search",
+     "card": "grid",
+     "scrollRoot": "inner",
+     "section": true,
+     "containment": "none"
+    },
+    {
+     "arm": "E0-1000",
+     "fixture": "1000",
+     "renderer": "exact",
+     "features": "list-search",
+     "exactMode": "full",
+     "scrollRoot": "inner",
+     "portPx": 630
+    },
+    {
+     "arm": "EV-1000",
+     "fixture": "1000",
+     "renderer": "exact",
+     "features": "list-search",
+     "exactMode": "virtualized",
+     "scrollRoot": "inner",
+     "portPx": 630
+    },
+    {
+     "arm": "A1r-1000",
+     "fixture": "1000",
+     "renderer": "full",
+     "features": "list-search",
+     "card": "grid",
+     "scrollRoot": "inner",
+     "section": true,
+     "containment": "none"
+    },
+    {
+     "arm": "Vr-1000",
+     "fixture": "1000",
+     "renderer": "measured",
+     "features": "list-search",
+     "card": "grid",
+     "scrollRoot": "inner",
+     "section": true,
+     "containment": "none"
+    },
+    {
+     "arm": "E0-5000",
+     "fixture": "5000",
+     "renderer": "exact",
+     "features": "list-search",
+     "exactMode": "full",
+     "scrollRoot": "inner",
+     "portPx": 630
+    },
+    {
+     "arm": "EV-5000",
+     "fixture": "5000",
+     "renderer": "exact",
+     "features": "list-search",
+     "exactMode": "virtualized",
+     "scrollRoot": "inner",
+     "portPx": 630
+    },
+    {
+     "arm": "A1r-5000",
+     "fixture": "5000",
+     "renderer": "full",
+     "features": "list-search",
+     "card": "grid",
+     "scrollRoot": "inner",
+     "section": true,
+     "containment": "none"
+    },
+    {
+     "arm": "Vr-5000",
+     "fixture": "5000",
+     "renderer": "measured",
+     "features": "list-search",
+     "card": "grid",
+     "scrollRoot": "inner",
+     "section": true,
+     "containment": "none"
+    }
+   ]
+  },
+  "exact-narrow": {
+   "manifest": "exact/p4-exact-narrow.json",
+   "profile": "mobile-emulated",
+   "confirmationBlocks": 10,
+   "seed": 4305,
+   "presentation": {
+    "card": "grid",
+    "scrollRoot": "inner",
+    "section": true,
+    "containment": "none"
+   },
+   "arms": [
+    {
+     "arm": "EVn-0",
+     "fixture": "0",
+     "renderer": "exact",
+     "features": "list-search",
+     "exactMode": "virtualized",
+     "scrollRoot": "inner",
+     "portPx": 591
+    },
+    {
+     "arm": "A1rn-0",
+     "fixture": "0",
+     "renderer": "full",
+     "features": "list-search",
+     "card": "grid",
+     "scrollRoot": "inner",
+     "section": true,
+     "containment": "none"
+    },
+    {
+     "arm": "Vrn-0",
+     "fixture": "0",
+     "renderer": "measured",
+     "features": "list-search",
+     "card": "grid",
+     "scrollRoot": "inner",
+     "section": true,
+     "containment": "none"
+    },
+    {
+     "arm": "EVn-long2000",
+     "fixture": "holdout-2000-long",
+     "renderer": "exact",
+     "features": "list-search",
+     "exactMode": "virtualized",
+     "scrollRoot": "inner",
+     "portPx": 591
+    },
+    {
+     "arm": "A1rn-long2000",
+     "fixture": "holdout-2000-long",
+     "renderer": "full",
+     "features": "list-search",
+     "card": "grid",
+     "scrollRoot": "inner",
+     "section": true,
+     "containment": "none"
+    },
+    {
+     "arm": "Vrn-long2000",
+     "fixture": "holdout-2000-long",
+     "renderer": "measured",
+     "features": "list-search",
+     "card": "grid",
+     "scrollRoot": "inner",
+     "section": true,
+     "containment": "none"
+    }
+   ]
+  },
+  "hand": {
+   "manifest": "baseline/p4-hand.json",
+   "profile": "desktop",
+   "confirmationBlocks": 20,
+   "seed": 4306,
+   "presentation": {
+    "card": "grid",
+    "scrollRoot": "inner",
+    "section": true,
+    "containment": "none"
+   },
+   "arms": [
+    {
+     "arm": "H-0",
+     "fixture": "0",
+     "renderer": "hand-fixed"
+    },
+    {
+     "arm": "C0-0",
+     "fixture": "0",
+     "renderer": "fixed",
+     "features": "all",
+     "card": "grid",
+     "scrollRoot": "inner",
+     "section": true,
+     "containment": "none"
+    },
+    {
+     "arm": "H-5000",
+     "fixture": "5000",
+     "renderer": "hand-fixed"
+    },
+    {
+     "arm": "C0-5000",
+     "fixture": "5000",
+     "renderer": "fixed",
+     "features": "all",
+     "card": "grid",
+     "scrollRoot": "inner",
+     "section": true,
+     "containment": "none"
+    }
+   ]
+  }
+ },
+ "sampling": {
+  "coldPerSample": "fresh browser, one renderer, --disable-features=SpareRendererForSitePerProcess",
+  "early": 2500,
+  "late": 25000,
+  "primary": "late (25 s), no forced GC before it",
+  "query": "Sopa",
+  "stages": {
+   "smoke": "1 block, late 3 s, seed 4000+g",
+   "pilot": "3 blocks, seed 4100+g",
+   "screen": "5 blocks, seed 4200+g",
+   "confirm": "20 blocks (holdout, exact: 10), seed 4300+g"
+  },
+  "sessions": {
+   "perCell": 10,
+   "cycles": 100,
+   "seeds": {
+    "desktop": 5101,
+    "narrow": 5201
+   }
+  },
+  "retention": {
+   "checkpoints": [
+    0,
+    10,
+    100,
+    1000
+   ],
+   "quietMs": 30000,
+   "sessions": 2
+  }
+ },
+ "statistics": {
+  "bootstrap": "percentile, 95%, resampling whole blocks or sessions",
+  "draws": 10000,
+  "seed": 3301,
+  "savings": "1 - median(candidate increment) / median(control increment)",
+  "increment": "arm PSS minus its own zero-product shell in the same block",
+  "verdict": "pass if the interval is wholly on the passing side, fail if wholly on the other, else inconclusive",
+  "noiseFloorKiB": 2048
+ },
+ "gates": {
+  "layout": "parity pass and >= 20% incremental PSS saving vs A0 at both 200 and 1,000 (P2)",
+  "vMemory": ">= 40% lower incremental PSS vs A1 at 1,000 and 5,000 (desktop)",
+  "vElements": ">= 80% fewer elements vs A1 at 1,000 and 5,000",
+  "vStartupWin": ">= 25% faster first correct viewport vs A1 (only for a startup-win claim)",
+  "narrow": "no full fallback, blank windows, clipping, focus loss or cap violation; first viewport and search within UX guardrail vs A1 on long2000 and holdout-2000",
+  "smallMenu": "at 200 keep A1 unless V shows a confirmed material benefit",
+  "ux": "candidate - A1 <= max(10% of A1, 2 ms) at the upper 95% bound, for first viewport, controls ready, search/clear and interaction p95",
+  "payload": "< 10 KiB gzip executable JS for V including recovery code; data reported separately",
+  "peak": "unforced peak PSS <= A1 + 10%",
+  "reuse": "prefer Exact if EV matches Vr within the guardrails on the reduced workload"
+ },
+ "exclusions": [
+  "Flex and block cards: fail parity at 200% text and narrow widths (parity/), excluded from P2 and P4",
+  "Exact arms: reduced workload only (list + search), inner root with a fixed px port (630 desktop, 591 narrow); Exact silently mounts every row otherwise",
+  "Smoke numbers for V predate the end-of-list fix and are not used",
+  "Real device: unavailable (device/rows.jsonl); emulation is never substituted",
+  "Image stress: not run as a cold matrix; the v2 schema has no image field and adding one would change the v2 contract. Covered only by the V probe with a real delayed image"
+ ]
+}

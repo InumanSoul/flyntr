@@ -8,7 +8,7 @@
 // Usage: node browser/v3/bench-v3.mjs --out DIR --arms arms.json [--only a,b]
 //        [--block 0] [--seed 1] [--profile desktop|mobile-emulated]
 //        [--early 2500] [--late 25000] [--query Sopa]
-import { mkdirSync, writeFileSync, appendFileSync, readFileSync, existsSync } from "node:fs";
+import { mkdirSync, writeFileSync, appendFileSync, readFileSync, existsSync, truncateSync } from "node:fs";
 import { join } from "node:path";
 import { chromium } from "playwright";
 import { serve } from "../server.mjs";
@@ -29,6 +29,14 @@ const ARGS = ["--disable-background-networking", "--disable-component-update", "
   "--disable-features=SpareRendererForSitePerProcess"];
 mkdirSync(OUT, { recursive: true });
 const SAMPLES = join(OUT, "samples.jsonl");
+// Resume: a cell whose block already has its last metric (wallMs) is skipped,
+// so an interrupted block can be re-run. A torn last line is cut first.
+const DONE = new Set();
+if (existsSync(SAMPLES)) {
+  const txt = readFileSync(SAMPLES, "utf8");
+  if (txt.length && !txt.endsWith("\n")) truncateSync(SAMPLES, Buffer.byteLength(txt.slice(0, txt.lastIndexOf("\n") + 1)));
+  for (const l of txt.split("\n")) { try { const x = JSON.parse(l); if (x.metric === "wallMs") DONE.add(`${x.block}|${x.arm}`); } catch {} }
+}
 
 function rng(seed) { let a = seed >>> 0; return () => { a = (a + 0x6D2B79F5) >>> 0; let t = a; t = Math.imul(t ^ (t >>> 15), t | 1); t ^= t + Math.imul(t ^ (t >>> 7), t | 61); return ((t ^ (t >>> 14)) >>> 0) / 4294967296; }; }
 const shuffle = (xs, r) => { const a = [...xs]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(r() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
@@ -217,6 +225,7 @@ writeFileSync(metaPath, JSON.stringify(meta, null, 2) + "\n");
 const r = rng(SEED * 1000 + BLOCK);
 let order = 0;
 for (const cell of shuffle(cells, r)) {
+  if (DONE.has(`${BLOCK}|${cell.arm}`)) { order++; continue; }
   const row = await sample(srv, cell, order++);
   process.stdout.write(`${BLOCK} ${cell.arm.padEnd(28)} ok=${row.firstCorrectViewportMs?.toFixed(1)} lcp=${row.lcpMs?.toFixed(1)} el=${row.elements} pss=${row.pssEarlyKiB}/${row.pssLateKiB} peak=${row.pssUnforcedPeakKiB} n=${row.rendererCount} search=${row.searchTaskMs?.toFixed(1)}/${row.searchCorrect} mid=${row.scrollMidCorrect} end=${row.scrollEndCorrect} clear=${row.clearCorrect} err=${row.pageErrors}\n`);
 }

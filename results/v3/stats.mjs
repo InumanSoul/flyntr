@@ -10,7 +10,8 @@ export const SEED = 3301, DRAWS = 10000;
 export function rng(seed) { let a = seed >>> 0; return () => { a = (a + 0x6D2B79F5) >>> 0; let t = a; t = Math.imul(t ^ (t >>> 15), t | 1); t ^= t + Math.imul(t ^ (t >>> 7), t | 61); return ((t ^ (t >>> 14)) >>> 0) / 4294967296; }; }
 export const med = xs => { const s = xs.filter(x => x != null && Number.isFinite(x)).sort((a, b) => a - b); const n = s.length; return n ? (n % 2 ? s[(n - 1) / 2] : (s[n / 2 - 1] + s[n / 2]) / 2) : null; };
 export const pct = (xs, p) => { const s = [...xs].sort((a, b) => a - b); return s.length ? s[Math.min(s.length - 1, Math.max(0, Math.ceil(p * s.length) - 1))] : null; };
-export const lines = f => readFileSync(f, "utf8").trim().split("\n").filter(Boolean).map(l => JSON.parse(l));
+// A torn line (a run killed mid-write) is skipped and reported on stderr.
+export const lines = f => readFileSync(f, "utf8").split("\n").filter(Boolean).flatMap(l => { try { return [JSON.parse(l)]; } catch { console.error(`skipped torn line in ${f}`); return []; } });
 
 const PRES = ["renderer", "card", "scrollRoot", "section", "containment", "features", "exactMode"];
 
