@@ -4,7 +4,9 @@ version = "0.1.0"
 edition = "2024"
 rust-version = "1.85"
 publish = false
-description = "Pedila Phase 1: restricted ahead-of-time compiler for a static catalogue route"
+default-run = "pedilac"
+# Package id stays `pedilac` so historical automation (cargo run, CARGO_BIN_EXE_pedilac, bundles) keeps working.
+description = "Flyntr: experimental ahead-of-time application compiler (legacy package id pedilac)"
 
 [lib]
 name = "pedilac"
@@ -13,6 +15,10 @@ path = "src/lib.rs"
 [[bin]]
 name = "pedilac"
 path = "src/main.rs"
+
+[[bin]]
+name = "flyntr"
+path = "src/bin/flyntr.rs"
 
 [dependencies]
 flate2 = { version = "1", default-features = false, features = ["rust_backend"] }

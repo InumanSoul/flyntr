@@ -1,9 +1,11 @@
-//! Pedila Phase 1 compiler: `source -> validate -> lower -> ir -> emit`.
+//! Flyntr (legacy crate name `pedilac`): an experimental ahead-of-time
+//! application compiler. Phase 1 pipeline: `source -> validate -> lower -> ir -> emit`.
 //!
 //! The library is pure apart from [`source::load`] (reads inputs) and
 //! [`emit::write_out`] (writes outputs). Everything in between is
 //! deterministic and order-preserving.
 
+pub mod cli;
 pub mod diagnostics;
 pub mod emit;
 pub mod experiment;
