@@ -1,0 +1,389 @@
+{
+ "note": "Phase 3 confirmation vs Phase 4 repro, medians over blocks; null = arm not in the Phase 3 cell",
+ "rows": [
+  {
+   "profile": "desktop",
+   "arm": "V-200",
+   "metric": "firstCorrectViewportMs",
+   "phase3": 33.15000000037253,
+   "phase4repro": 48,
+   "ratio": 1.4479638008887057
+  },
+  {
+   "profile": "desktop",
+   "arm": "V-200",
+   "metric": "lcpMs",
+   "phase3": 48,
+   "phase4repro": 68,
+   "ratio": 1.4166666666666667
+  },
+  {
+   "profile": "desktop",
+   "arm": "V-200",
+   "metric": "incremental pssLateKiB",
+   "phase3": 5573,
+   "phase4repro": 5783,
+   "ratio": 1.0376816795262875
+  },
+  {
+   "profile": "desktop",
+   "arm": "A1-5000",
+   "metric": "firstCorrectViewportMs",
+   "phase3": 182.6999999997206,
+   "phase4repro": 229.79999999981374,
+   "ratio": 1.257799671593679
+  },
+  {
+   "profile": "desktop",
+   "arm": "A1-5000",
+   "metric": "lcpMs",
+   "phase3": 218,
+   "phase4repro": 272,
+   "ratio": 1.2477064220183487
+  },
+  {
+   "profile": "desktop",
+   "arm": "A1-5000",
+   "metric": "incremental pssLateKiB",
+   "phase3": 140626.5,
+   "phase4repro": 143011,
+   "ratio": 1.016956263577633
+  },
+  {
+   "profile": "desktop",
+   "arm": "C0-1000",
+   "metric": "firstCorrectViewportMs",
+   "phase3": null,
+   "phase4repro": 49.40000000037253,
+   "ratio": null
+  },
+  {
+   "profile": "desktop",
+   "arm": "C0-1000",
+   "metric": "lcpMs",
+   "phase3": null,
+   "phase4repro": 68,
+   "ratio": null
+  },
+  {
+   "profile": "desktop",
+   "arm": "C0-1000",
+   "metric": "incremental pssLateKiB",
+   "phase3": null,
+   "phase4repro": 7390,
+   "ratio": null
+  },
+  {
+   "profile": "desktop",
+   "arm": "A1-200",
+   "metric": "firstCorrectViewportMs",
+   "phase3": 41.100000001490116,
+   "phase4repro": 54.199999999953434,
+   "ratio": 1.318734793138403
+  },
+  {
+   "profile": "desktop",
+   "arm": "A1-200",
+   "metric": "lcpMs",
+   "phase3": 60,
+   "phase4repro": 76,
+   "ratio": 1.2666666666666666
+  },
+  {
+   "profile": "desktop",
+   "arm": "A1-200",
+   "metric": "incremental pssLateKiB",
+   "phase3": 11962.5,
+   "phase4repro": 11221,
+   "ratio": 0.9380146290491118
+  },
+  {
+   "profile": "desktop",
+   "arm": "A1-1000",
+   "metric": "firstCorrectViewportMs",
+   "phase3": 95.14999999990687,
+   "phase4repro": 112.5999999998603,
+   "ratio": 1.183394640041729
+  },
+  {
+   "profile": "desktop",
+   "arm": "A1-1000",
+   "metric": "lcpMs",
+   "phase3": 130,
+   "phase4repro": 156,
+   "ratio": 1.2
+  },
+  {
+   "profile": "desktop",
+   "arm": "A1-1000",
+   "metric": "incremental pssLateKiB",
+   "phase3": 38794.5,
+   "phase4repro": 38764,
+   "ratio": 0.9992138060807588
+  },
+  {
+   "profile": "desktop",
+   "arm": "C0-5000",
+   "metric": "firstCorrectViewportMs",
+   "phase3": null,
+   "phase4repro": 51.10000000009313,
+   "ratio": null
+  },
+  {
+   "profile": "desktop",
+   "arm": "C0-5000",
+   "metric": "lcpMs",
+   "phase3": null,
+   "phase4repro": 68,
+   "ratio": null
+  },
+  {
+   "profile": "desktop",
+   "arm": "C0-5000",
+   "metric": "incremental pssLateKiB",
+   "phase3": null,
+   "phase4repro": 10905,
+   "ratio": null
+  },
+  {
+   "profile": "desktop",
+   "arm": "V-5000",
+   "metric": "firstCorrectViewportMs",
+   "phase3": 39.85000000055879,
+   "phase4repro": 49.60000000009313,
+   "ratio": 1.2446675031216468
+  },
+  {
+   "profile": "desktop",
+   "arm": "V-5000",
+   "metric": "lcpMs",
+   "phase3": 56,
+   "phase4repro": 68,
+   "ratio": 1.2142857142857142
+  },
+  {
+   "profile": "desktop",
+   "arm": "V-5000",
+   "metric": "incremental pssLateKiB",
+   "phase3": 15409,
+   "phase4repro": 15978,
+   "ratio": 1.036926471542605
+  },
+  {
+   "profile": "desktop",
+   "arm": "V-1000",
+   "metric": "firstCorrectViewportMs",
+   "phase3": 31,
+   "phase4repro": 43.09999999962747,
+   "ratio": 1.3903225806331443
+  },
+  {
+   "profile": "desktop",
+   "arm": "V-1000",
+   "metric": "lcpMs",
+   "phase3": 46,
+   "phase4repro": 56,
+   "ratio": 1.2173913043478262
+  },
+  {
+   "profile": "desktop",
+   "arm": "V-1000",
+   "metric": "incremental pssLateKiB",
+   "phase3": 8706,
+   "phase4repro": 8365,
+   "ratio": 0.9608316103836435
+  },
+  {
+   "profile": "desktop",
+   "arm": "blank",
+   "metric": "firstCorrectViewportMs",
+   "phase3": 13.350000000558794,
+   "phase4repro": 16.800000000046566,
+   "ratio": 1.2584269662429488
+  },
+  {
+   "profile": "desktop",
+   "arm": "blank",
+   "metric": "lcpMs",
+   "phase3": null,
+   "phase4repro": null,
+   "ratio": null
+  },
+  {
+   "profile": "desktop",
+   "arm": "blank",
+   "metric": "incremental pssLateKiB",
+   "phase3": null,
+   "phase4repro": null,
+   "ratio": null
+  },
+  {
+   "profile": "narrow",
+   "arm": "C0-mixed-2000-s41",
+   "metric": "firstCorrectViewportMs",
+   "phase3": null,
+   "phase4repro": 161.39999999990687,
+   "ratio": null
+  },
+  {
+   "profile": "narrow",
+   "arm": "C0-mixed-2000-s41",
+   "metric": "lcpMs",
+   "phase3": null,
+   "phase4repro": 200,
+   "ratio": null
+  },
+  {
+   "profile": "narrow",
+   "arm": "C0-mixed-2000-s41",
+   "metric": "incremental pssLateKiB",
+   "phase3": null,
+   "phase4repro": 66334,
+   "ratio": null
+  },
+  {
+   "profile": "narrow",
+   "arm": "V-long2000",
+   "metric": "firstCorrectViewportMs",
+   "phase3": 123.90000000037253,
+   "phase4repro": 157.39999999990687,
+   "ratio": 1.270379338171377
+  },
+  {
+   "profile": "narrow",
+   "arm": "V-long2000",
+   "metric": "lcpMs",
+   "phase3": 156,
+   "phase4repro": 200,
+   "ratio": 1.2820512820512822
+  },
+  {
+   "profile": "narrow",
+   "arm": "V-long2000",
+   "metric": "incremental pssLateKiB",
+   "phase3": 10726,
+   "phase4repro": 10784,
+   "ratio": 1.0054074212194668
+  },
+  {
+   "profile": "narrow",
+   "arm": "V-mixed-2000-s41",
+   "metric": "firstCorrectViewportMs",
+   "phase3": null,
+   "phase4repro": 155.60000000009313,
+   "ratio": null
+  },
+  {
+   "profile": "narrow",
+   "arm": "V-mixed-2000-s41",
+   "metric": "lcpMs",
+   "phase3": null,
+   "phase4repro": 188,
+   "ratio": null
+  },
+  {
+   "profile": "narrow",
+   "arm": "V-mixed-2000-s41",
+   "metric": "incremental pssLateKiB",
+   "phase3": null,
+   "phase4repro": 10721,
+   "ratio": null
+  },
+  {
+   "profile": "narrow",
+   "arm": "A1-long2000",
+   "metric": "firstCorrectViewportMs",
+   "phase3": 245.5499999988824,
+   "phase4repro": 239.19999999995343,
+   "ratio": 0.9741396864224888
+  },
+  {
+   "profile": "narrow",
+   "arm": "A1-long2000",
+   "metric": "lcpMs",
+   "phase3": 280,
+   "phase4repro": 280,
+   "ratio": 1
+  },
+  {
+   "profile": "narrow",
+   "arm": "A1-long2000",
+   "metric": "incremental pssLateKiB",
+   "phase3": 69338,
+   "phase4repro": 66768,
+   "ratio": 0.9629351870547175
+  },
+  {
+   "profile": "narrow",
+   "arm": "A1-mixed-2000-s41",
+   "metric": "firstCorrectViewportMs",
+   "phase3": null,
+   "phase4repro": 237.1999999997206,
+   "ratio": null
+  },
+  {
+   "profile": "narrow",
+   "arm": "A1-mixed-2000-s41",
+   "metric": "lcpMs",
+   "phase3": null,
+   "phase4repro": 288,
+   "ratio": null
+  },
+  {
+   "profile": "narrow",
+   "arm": "A1-mixed-2000-s41",
+   "metric": "incremental pssLateKiB",
+   "phase3": null,
+   "phase4repro": 65845,
+   "ratio": null
+  },
+  {
+   "profile": "narrow",
+   "arm": "C0-long2000",
+   "metric": "firstCorrectViewportMs",
+   "phase3": 828.1500000003725,
+   "phase4repro": 164.89999999990687,
+   "ratio": 0.19911851717663792
+  },
+  {
+   "profile": "narrow",
+   "arm": "C0-long2000",
+   "metric": "lcpMs",
+   "phase3": 982,
+   "phase4repro": 196,
+   "ratio": 0.19959266802443992
+  },
+  {
+   "profile": "narrow",
+   "arm": "C0-long2000",
+   "metric": "incremental pssLateKiB",
+   "phase3": 68541,
+   "phase4repro": 68047,
+   "ratio": 0.9927926350651435
+  },
+  {
+   "profile": "narrow",
+   "arm": "blank",
+   "metric": "firstCorrectViewportMs",
+   "phase3": 47,
+   "phase4repro": 82.4000000001397,
+   "ratio": 1.7531914893646745
+  },
+  {
+   "profile": "narrow",
+   "arm": "blank",
+   "metric": "lcpMs",
+   "phase3": null,
+   "phase4repro": null,
+   "ratio": null
+  },
+  {
+   "profile": "narrow",
+   "arm": "blank",
+   "metric": "incremental pssLateKiB",
+   "phase3": null,
+   "phase4repro": null,
+   "ratio": null
+  }
+ ]
+}

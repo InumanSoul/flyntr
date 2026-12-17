@@ -1,0 +1,128 @@
+[
+ {
+  "pair": [
+   "F-0",
+   "V-0"
+  ],
+  "index.html": "identical",
+  "app.css": "identical",
+  "flyntrAppJs": {
+   "bytes": 24884,
+   "gzipBytes": 9073,
+   "sha256": "bebbabed57e4d18a9573639bcd1832c683f07264cecf7c961a7923ca5334857e"
+  },
+  "frozenVAppJs": {
+   "bytes": 15548,
+   "gzipBytes": 5734,
+   "sha256": "e0850079f7806a4622c31eb5c2605c5ddfd35d80e0a90fa319688af3d7bd4fee"
+  },
+  "status": "pass"
+ },
+ {
+  "pair": [
+   "F-1000",
+   "V-1000"
+  ],
+  "index.html": "identical",
+  "app.css": "identical",
+  "flyntrAppJs": {
+   "bytes": 24884,
+   "gzipBytes": 9073,
+   "sha256": "bebbabed57e4d18a9573639bcd1832c683f07264cecf7c961a7923ca5334857e"
+  },
+  "frozenVAppJs": {
+   "bytes": 15548,
+   "gzipBytes": 5734,
+   "sha256": "e0850079f7806a4622c31eb5c2605c5ddfd35d80e0a90fa319688af3d7bd4fee"
+  },
+  "status": "pass"
+ },
+ {
+  "pair": [
+   "F-holdout-2000-long",
+   "V-holdout-2000-long"
+  ],
+  "index.html": "identical",
+  "app.css": "identical",
+  "flyntrAppJs": {
+   "bytes": 24884,
+   "gzipBytes": 9073,
+   "sha256": "bebbabed57e4d18a9573639bcd1832c683f07264cecf7c961a7923ca5334857e"
+  },
+  "frozenVAppJs": {
+   "bytes": 15548,
+   "gzipBytes": 5734,
+   "sha256": "e0850079f7806a4622c31eb5c2605c5ddfd35d80e0a90fa319688af3d7bd4fee"
+  },
+  "status": "pass"
+ },
+ {
+  "inventory": "items-1000",
+  "sizes": {
+   "F": {
+    "appJsBytes": 36180,
+    "appJsGzip": 12639,
+    "htmlBytes": 115133,
+    "htmlGzip": 26251
+   },
+   "vanilla": {
+    "appJsBytes": 19461,
+    "appJsGzip": 6358,
+    "htmlBytes": 199253,
+    "htmlGzip": 28171
+   },
+   "react": {
+    "appJsBytes": 279135,
+    "appJsGzip": 86122,
+    "htmlBytes": 196683,
+    "htmlGzip": 27352
+   }
+  }
+ },
+ {
+  "inventory": "items-10000",
+  "sizes": {
+   "F": {
+    "appJsBytes": 36180,
+    "appJsGzip": 12639,
+    "htmlBytes": 1049957,
+    "htmlGzip": 235298
+   },
+   "vanilla": {
+    "appJsBytes": 19461,
+    "appJsGzip": 6358,
+    "htmlBytes": 1980046,
+    "htmlGzip": 267628
+   },
+   "react": {
+    "appJsBytes": 279135,
+    "appJsGzip": 86122,
+    "htmlBytes": 1977475,
+    "htmlGzip": 266838
+   }
+  }
+ },
+ {
+  "inventory": "holdout-7500",
+  "sizes": {
+   "F": {
+    "appJsBytes": 36180,
+    "appJsGzip": 12639,
+    "htmlBytes": 1108870,
+    "htmlGzip": 226935
+   },
+   "vanilla": {
+    "appJsBytes": 19461,
+    "appJsGzip": 6358,
+    "htmlBytes": 1803259,
+    "htmlGzip": 252113
+   },
+   "react": {
+    "appJsBytes": 279135,
+    "appJsGzip": 86122,
+    "htmlBytes": 1800689,
+    "htmlGzip": 251315
+   }
+  }
+ }
+]

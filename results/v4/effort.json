@@ -1,0 +1,211 @@
+{
+ "method": "non-blank lines excluding comment-only lines; bytes are raw file bytes",
+ "areas": [
+  {
+   "area": "compiler (v3 input, validation, IR, emission)",
+   "files": [
+    {
+     "file": "src/compiler/mod.rs",
+     "lines": 867,
+     "bytes": 32018
+    },
+    {
+     "file": "src/compiler/ir.rs",
+     "lines": 55,
+     "bytes": 2411
+    },
+    {
+     "file": "src/compiler/out.rs",
+     "lines": 133,
+     "bytes": 5119
+    },
+    {
+     "file": "src/compiler/runtime.rs",
+     "lines": 124,
+     "bytes": 4461
+    }
+   ],
+   "lines": 1179,
+   "bytes": 44009
+  },
+  {
+   "area": "collection core (shared JS)",
+   "files": [
+    {
+     "file": "src/runtime/collection.js",
+     "lines": 111,
+     "bytes": 4972
+    }
+   ],
+   "lines": 111,
+   "bytes": 4972
+  },
+  {
+   "area": "measured runtime (shared JS)",
+   "files": [
+    {
+     "file": "src/experiment/measured-core.js",
+     "lines": 28,
+     "bytes": 1516
+    },
+    {
+     "file": "src/runtime/measured.js",
+     "lines": 241,
+     "bytes": 12920
+    }
+   ],
+   "lines": 269,
+   "bytes": 14436
+  },
+  {
+   "area": "transport adapter (shared JS)",
+   "files": [
+    {
+     "file": "src/runtime/transport.js",
+     "lines": 202,
+     "bytes": 11128
+    }
+   ],
+   "lines": 202,
+   "bytes": 11128
+  },
+  {
+   "area": "catalog view adapter",
+   "files": [
+    {
+     "file": "src/compiler/cards.rs",
+     "lines": 559,
+     "bytes": 21092
+    },
+    {
+     "file": "src/runtime/view-cards.js",
+     "lines": 118,
+     "bytes": 4915
+    },
+    {
+     "file": "src/runtime/view-cards-images.js",
+     "lines": 15,
+     "bytes": 964
+    }
+   ],
+   "lines": 692,
+   "bytes": 26971
+  },
+  {
+   "area": "inventory view adapter",
+   "files": [
+    {
+     "file": "src/compiler/table.rs",
+     "lines": 728,
+     "bytes": 27230
+    },
+    {
+     "file": "src/runtime/view-table.js",
+     "lines": 276,
+     "bytes": 14580
+    }
+   ],
+   "lines": 1004,
+   "bytes": 41810
+  },
+  {
+   "area": "documentation site",
+   "files": [
+    {
+     "file": "src/compiler/site.rs",
+     "lines": 585,
+     "bytes": 23629
+    },
+    {
+     "file": "src/runtime/site-search.js",
+     "lines": 28,
+     "bytes": 1537
+    }
+   ],
+   "lines": 613,
+   "bytes": 25166
+  },
+  {
+   "area": "debug hooks",
+   "files": [
+    {
+     "file": "src/runtime/hooks.js",
+     "lines": 9,
+     "bytes": 636
+    },
+    {
+     "file": "src/runtime/hooks-table.js",
+     "lines": 19,
+     "bytes": 974
+    }
+   ],
+   "lines": 28,
+   "bytes": 1610
+  },
+  {
+   "area": "control: vanilla inventory",
+   "files": [
+    {
+     "file": "benchmarks/inventory/vanilla/app.js",
+     "lines": 346,
+     "bytes": 19461
+    }
+   ],
+   "lines": 346,
+   "bytes": 19461
+  },
+  {
+   "area": "control: React + TanStack inventory",
+   "files": [
+    {
+     "file": "benchmarks/inventory/react/src/main.jsx",
+     "lines": 264,
+     "bytes": 17332
+    },
+    {
+     "file": "benchmarks/inventory/react/build.mjs",
+     "lines": 8,
+     "bytes": 656
+    }
+   ],
+   "lines": 272,
+   "bytes": 17988
+  },
+  {
+   "area": "example spec: catalog",
+   "files": [
+    {
+     "file": "examples/catalog/app.json",
+     "lines": 25,
+     "bytes": 915
+    }
+   ],
+   "lines": 25,
+   "bytes": 915
+  },
+  {
+   "area": "example spec: inventory",
+   "files": [
+    {
+     "file": "examples/inventory/app.json",
+     "lines": 56,
+     "bytes": 2220
+    }
+   ],
+   "lines": 56,
+   "bytes": 2220
+  },
+  {
+   "area": "example spec: documentation",
+   "files": [
+    {
+     "file": "examples/documentation/app.json",
+     "lines": 15,
+     "bytes": 583
+    }
+   ],
+   "lines": 15,
+   "bytes": 583
+  }
+ ]
+}
