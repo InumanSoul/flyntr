@@ -299,6 +299,106 @@
         "--profile",
         "desktop"
       ]
+    },
+    {
+      "date": "2026-12-17T01:06:46.478Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "desktop",
+      "block": 0,
+      "seed": 4101,
+      "viewport": "1280x900",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "early": 2500,
+      "late": 25000,
+      "query": "Sopa",
+      "cells": [
+        "blank",
+        "A1-0",
+        "V-0",
+        "C1-0",
+        "A1-200",
+        "V-200",
+        "A1-1000",
+        "V-1000",
+        "C1-1000",
+        "A1-5000",
+        "V-5000",
+        "C1-5000",
+        "A1-mixed-1000",
+        "V-mixed-1000"
+      ],
+      "argv": [
+        "--out",
+        "results/v3/variable/pilot-desktop",
+        "--arms",
+        "results/v3/variable/p4-desktop.json",
+        "--block",
+        "0",
+        "--seed",
+        "4101",
+        "--profile",
+        "desktop"
+      ]
+    },
+    {
+      "date": "2026-12-17T01:06:51.302Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "desktop",
+      "block": 1,
+      "seed": 4101,
+      "viewport": "1280x900",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "early": 2500,
+      "late": 25000,
+      "query": "Sopa",
+      "cells": [
+        "blank",
+        "A1-0",
+        "V-0",
+        "C1-0",
+        "A1-200",
+        "V-200",
+        "A1-1000",
+        "V-1000",
+        "C1-1000",
+        "A1-5000",
+        "V-5000",
+        "C1-5000",
+        "A1-mixed-1000",
+        "V-mixed-1000"
+      ],
+      "argv": [
+        "--out",
+        "results/v3/variable/pilot-desktop",
+        "--arms",
+        "results/v3/variable/p4-desktop.json",
+        "--block",
+        "1",
+        "--seed",
+        "4101",
+        "--profile",
+        "desktop"
+      ]
     }
   ],
   "records": {

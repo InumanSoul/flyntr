@@ -257,6 +257,92 @@
         "--profile",
         "mobile-emulated"
       ]
+    },
+    {
+      "date": "2026-12-17T01:06:49.861Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "mobile-emulated",
+      "block": 0,
+      "seed": 4105,
+      "viewport": "390x844 dpr3 mobile emulation, CPU 4x throttle (NOT a real device)",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "early": 2500,
+      "late": 25000,
+      "query": "Sopa",
+      "cells": [
+        "blank",
+        "EVn-0",
+        "A1rn-0",
+        "Vrn-0",
+        "EVn-long2000",
+        "A1rn-long2000",
+        "Vrn-long2000"
+      ],
+      "argv": [
+        "--out",
+        "results/v3/exact/pilot-exact-narrow",
+        "--arms",
+        "results/v3/exact/p4-exact-narrow.json",
+        "--block",
+        "0",
+        "--seed",
+        "4105",
+        "--profile",
+        "mobile-emulated"
+      ]
+    },
+    {
+      "date": "2026-12-17T01:06:53.826Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "mobile-emulated",
+      "block": 1,
+      "seed": 4105,
+      "viewport": "390x844 dpr3 mobile emulation, CPU 4x throttle (NOT a real device)",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "early": 2500,
+      "late": 25000,
+      "query": "Sopa",
+      "cells": [
+        "blank",
+        "EVn-0",
+        "A1rn-0",
+        "Vrn-0",
+        "EVn-long2000",
+        "A1rn-long2000",
+        "Vrn-long2000"
+      ],
+      "argv": [
+        "--out",
+        "results/v3/exact/pilot-exact-narrow",
+        "--arms",
+        "results/v3/exact/p4-exact-narrow.json",
+        "--block",
+        "1",
+        "--seed",
+        "4105",
+        "--profile",
+        "mobile-emulated"
+      ]
     }
   ],
   "records": {

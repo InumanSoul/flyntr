@@ -8,3 +8,8 @@
 1 C0-5000                      ok=29.0 lcp=40.0 el=108 pss=77322/72065 peak=77390 n=1 search=7.8/1 mid=1 end=1 clear=1 err=0
 1 H-0                          ok=14.9 lcp=32.0 el=40 pss=63148/60663 peak=63216 n=1 search=undefined/null mid=null end=null clear=null err=0
 1 C0-0                         ok=12.9 lcp=28.0 el=40 pss=62964/60486 peak=63032 n=1 search=undefined/null mid=null end=null clear=null err=0
+2 H-5000                       ok=34.3 lcp=48.0 el=108 pss=79540/74308 peak=79656 n=1 search=6.7/1 mid=1 end=1 clear=1 err=0
+2 C0-5000                      ok=27.5 lcp=40.0 el=108 pss=82657/77055 peak=82779 n=1 search=6.8/1 mid=1 end=1 clear=1 err=0
+2 H-0                          ok=12.4 lcp=44.0 el=40 pss=68211/65791 peak=68307 n=1 search=undefined/null mid=null end=null clear=null err=0
+2 blank                        ok=10.8 lcp=undefined el=5 pss=56798/56848 peak=56890 n=1 search=undefined/null mid=null end=null clear=null err=0
+2 C0-0                         ok=19.8 lcp=32.0 el=40 pss=68211/65776 peak=68303 n=1 search=undefined/null mid=null end=null clear=null err=0

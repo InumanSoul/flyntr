@@ -18,3 +18,4 @@
 2 EVn-0                        ok=63.4 lcp=72.0 el=13 pss=59422/59340 peak=59492 n=1 search=undefined/null mid=null end=null clear=null err=0
 2 blank                        ok=35.1 lcp=undefined el=5 pss=53957/53994 peak=54026 n=1 search=undefined/null mid=null end=null clear=null err=0
 2 Vrn-long2000                 ok=245.0 lcp=272.0 el=56 pss=75407/73657 peak=75533 n=1 search=34.6/1 mid=1 end=1 clear=1 err=0
+2 A1rn-0                       ok=60.0 lcp=84.0 el=15 pss=63963/63103 peak=64085 n=1 search=undefined/null mid=null end=null clear=null err=0
