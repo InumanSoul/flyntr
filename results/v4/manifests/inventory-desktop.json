@@ -1,0 +1,71 @@
+{
+ "note": "Inventory 1k, 10k and holdout 7.5k desktop: Flyntr vs optimized vanilla vs React+TanStack Virtual; shells = same build with zero items.",
+ "profile": "desktop",
+ "invQuery": "CA-",
+ "arms": [
+  {
+   "arm": "inv-F-empty",
+   "kind": "inventory-flyntr",
+   "data": "empty",
+   "renderer": "measured"
+  },
+  {
+   "arm": "inv-vanilla-empty",
+   "kind": "inventory-vanilla",
+   "data": "empty"
+  },
+  {
+   "arm": "inv-react-empty",
+   "kind": "inventory-react",
+   "data": "empty"
+  },
+  {
+   "arm": "inv-F-items-1000",
+   "kind": "inventory-flyntr",
+   "data": "items-1000",
+   "renderer": "measured"
+  },
+  {
+   "arm": "inv-vanilla-items-1000",
+   "kind": "inventory-vanilla",
+   "data": "items-1000"
+  },
+  {
+   "arm": "inv-react-items-1000",
+   "kind": "inventory-react",
+   "data": "items-1000"
+  },
+  {
+   "arm": "inv-F-items-10000",
+   "kind": "inventory-flyntr",
+   "data": "items-10000",
+   "renderer": "measured"
+  },
+  {
+   "arm": "inv-vanilla-items-10000",
+   "kind": "inventory-vanilla",
+   "data": "items-10000"
+  },
+  {
+   "arm": "inv-react-items-10000",
+   "kind": "inventory-react",
+   "data": "items-10000"
+  },
+  {
+   "arm": "inv-F-holdout-7500",
+   "kind": "inventory-flyntr",
+   "data": "holdout-7500",
+   "renderer": "measured"
+  },
+  {
+   "arm": "inv-vanilla-holdout-7500",
+   "kind": "inventory-vanilla",
+   "data": "holdout-7500"
+  },
+  {
+   "arm": "inv-react-holdout-7500",
+   "kind": "inventory-react",
+   "data": "holdout-7500"
+  }
+ ]
+}

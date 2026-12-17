@@ -1,0 +1,27 @@
+{
+ "note": "4.0 DCL trace, desktop 1k historical fixture.",
+ "arms": [
+  {
+   "arm": "dcl-A1-1000",
+   "kind": "catalog-frozen",
+   "fixture": "1000",
+   "renderer": "full",
+   "features": "all"
+  },
+  {
+   "arm": "dcl-V-1000",
+   "kind": "catalog-frozen",
+   "fixture": "1000",
+   "renderer": "measured",
+   "features": "all"
+  },
+  {
+   "arm": "dcl-F-1000",
+   "kind": "catalog-flyntr",
+   "fixture": "1000",
+   "renderer": "measured",
+   "features": "all",
+   "title": "Pedila · Cocina del barrio"
+  }
+ ]
+}

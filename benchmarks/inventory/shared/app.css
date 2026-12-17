@@ -1,0 +1,25 @@
+[hidden]{display:none!important}
+body{font:1rem system-ui;color:#291641;background:#faf8ff;margin:3vw}
+main{max-width:84rem;margin:auto}
+.bar label{display:inline-block;margin:.3rem}
+input,select{font:inherit;padding:.5rem;border:1px solid #8568a3;border-radius:.6rem}
+#totals{margin:.5rem .3rem}
+#list{height:70vh;overflow:auto;border:1px solid #e8def4;border-radius:1rem;background:white;overflow-anchor:none}
+table{border-collapse:separate;border-spacing:0;width:100%;min-width:92rem;table-layout:fixed}
+th,td{box-sizing:border-box;padding:.25rem .5rem;border-bottom:1px solid #e8def4;text-align:left;vertical-align:middle;overflow-wrap:anywhere}
+thead th{position:sticky;top:0;background:white;z-index:1;font-weight:600}
+tbody tr{height:3.25rem}
+.n{text-align:right;font-variant-numeric:tabular-nums}
+th button{font:inherit;font-weight:600;background:none;border:0;padding:.25rem;min-height:44px;color:inherit;text-align:inherit;cursor:pointer}
+th[aria-sort=ascending] button::after{content:" \2191"}
+th[aria-sort=descending] button::after{content:" \2193"}
+td button{font:inherit;min-height:44px;min-width:44px;width:100%;text-align:right;background:none;border:1px solid transparent;border-radius:.4rem;padding:0 .4rem;color:inherit}
+td button:hover,td button:focus{border-color:#8568a3}
+.ed-in{width:100%;box-sizing:border-box;text-align:right;min-height:44px}
+.err{display:block;color:#a1001f;font-size:.8rem;text-align:left}
+.err:empty{display:none}
+input[type=checkbox]{width:1.25rem;height:1.25rem;margin:.6rem}
+.c-sel{width:3.5rem;text-align:center;padding:0}
+tbody .sp,tbody .sp td{height:auto;padding:0;border:0}
+tr.pending td{opacity:.7}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}

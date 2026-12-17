@@ -1,0 +1,226 @@
+{
+ "categories": [
+  {
+   "id": "c0",
+   "label": "Categoría 0"
+  },
+  {
+   "id": "c1",
+   "label": "Categoría 1"
+  },
+  {
+   "id": "c2",
+   "label": "Categoría 2"
+  },
+  {
+   "id": "c3",
+   "label": "Categoría 3"
+  },
+  {
+   "id": "c4",
+   "label": "Categoría 4"
+  },
+  {
+   "id": "c5",
+   "label": "Categoría 5"
+  },
+  {
+   "id": "c6",
+   "label": "Categoría 6"
+  },
+  {
+   "id": "c7",
+   "label": "Categoría 7"
+  },
+  {
+   "id": "c8",
+   "label": "Categoría 8"
+  },
+  {
+   "id": "c9",
+   "label": "Categoría 9"
+  },
+  {
+   "id": "c10",
+   "label": "Categoría 10"
+  },
+  {
+   "id": "c11",
+   "label": "Categoría 11"
+  },
+  {
+   "id": "c12",
+   "label": "Categoría 12"
+  },
+  {
+   "id": "c13",
+   "label": "Categoría 13"
+  },
+  {
+   "id": "c14",
+   "label": "Categoría 14"
+  },
+  {
+   "id": "c15",
+   "label": "Categoría 15"
+  },
+  {
+   "id": "c16",
+   "label": "Categoría 16"
+  },
+  {
+   "id": "c17",
+   "label": "Categoría 17"
+  },
+  {
+   "id": "c18",
+   "label": "Categoría 18"
+  },
+  {
+   "id": "c19",
+   "label": "Categoría 19"
+  }
+ ],
+ "products": [
+  {
+   "id": "p0",
+   "name": "Repisa piñón 0",
+   "category": "c0",
+   "price": 8000,
+   "available": false
+  },
+  {
+   "id": "p1",
+   "name": "Hilo de baúl 1",
+   "category": "c1",
+   "price": 8100,
+   "available": true
+  },
+  {
+   "id": "p2",
+   "name": "Gris candelero 2",
+   "category": "c2",
+   "price": 8200,
+   "available": true
+  },
+  {
+   "id": "p3",
+   "name": "Repisa piñón 3",
+   "category": "c3",
+   "price": 8300,
+   "available": true
+  },
+  {
+   "id": "p4",
+   "name": "Hilo de baúl 4",
+   "category": "c4",
+   "price": 8400,
+   "available": true
+  },
+  {
+   "id": "p5",
+   "name": "Gris candelero 5",
+   "category": "c5",
+   "price": 8500,
+   "available": true
+  },
+  {
+   "id": "p6",
+   "name": "Repisa piñón 6",
+   "category": "c6",
+   "price": 8600,
+   "available": true
+  },
+  {
+   "id": "p7",
+   "name": "Hilo de baúl 7",
+   "category": "c7",
+   "price": 8700,
+   "available": true
+  },
+  {
+   "id": "p8",
+   "name": "Gris candelero 8",
+   "category": "c8",
+   "price": 8800,
+   "available": true
+  },
+  {
+   "id": "p9",
+   "name": "Repisa piñón 9",
+   "category": "c9",
+   "price": 8900,
+   "available": true
+  },
+  {
+   "id": "p10",
+   "name": "Hilo de baúl 10",
+   "category": "c10",
+   "price": 9000,
+   "available": true
+  },
+  {
+   "id": "p11",
+   "name": "Gris candelero 11",
+   "category": "c11",
+   "price": 9100,
+   "available": false
+  },
+  {
+   "id": "p12",
+   "name": "Repisa piñón 12",
+   "category": "c12",
+   "price": 9200,
+   "available": true
+  },
+  {
+   "id": "p13",
+   "name": "Hilo de baúl 13",
+   "category": "c13",
+   "price": 9300,
+   "available": true
+  },
+  {
+   "id": "p14",
+   "name": "Gris candelero 14",
+   "category": "c14",
+   "price": 9400,
+   "available": true
+  },
+  {
+   "id": "p15",
+   "name": "Repisa piñón 15",
+   "category": "c15",
+   "price": 9500,
+   "available": true
+  },
+  {
+   "id": "p16",
+   "name": "Hilo de baúl 16",
+   "category": "c16",
+   "price": 9600,
+   "available": true
+  },
+  {
+   "id": "p17",
+   "name": "Gris candelero 17",
+   "category": "c17",
+   "price": 9700,
+   "available": true
+  },
+  {
+   "id": "p18",
+   "name": "Repisa piñón 18",
+   "category": "c18",
+   "price": 9800,
+   "available": true
+  },
+  {
+   "id": "p19",
+   "name": "Hilo de baúl 19",
+   "category": "c19",
+   "price": 9900,
+   "available": true
+  }
+ ]
+}

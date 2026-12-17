@@ -1,0 +1,121 @@
+{
+ "note": "4.0 baseline repro, desktop 1280x900 DPR1. Same definitions as results/v3/variable/p4-desktop.json (A1, V) plus C0.",
+ "presentation": {
+  "card": "grid",
+  "scrollRoot": "inner",
+  "section": true,
+  "containment": "none"
+ },
+ "arms": [
+  {
+   "arm": "A1-0",
+   "fixture": "0",
+   "renderer": "full",
+   "features": "all",
+   "card": "grid",
+   "scrollRoot": "inner",
+   "section": true,
+   "containment": "none"
+  },
+  {
+   "arm": "V-0",
+   "fixture": "0",
+   "renderer": "measured",
+   "features": "all",
+   "card": "grid",
+   "scrollRoot": "inner",
+   "section": true,
+   "containment": "none"
+  },
+  {
+   "arm": "C0-0",
+   "fixture": "0",
+   "renderer": "fixed",
+   "features": "all",
+   "card": "grid",
+   "scrollRoot": "inner",
+   "section": true,
+   "containment": "none"
+  },
+  {
+   "arm": "A1-200",
+   "fixture": "200",
+   "renderer": "full",
+   "features": "all",
+   "card": "grid",
+   "scrollRoot": "inner",
+   "section": true,
+   "containment": "none"
+  },
+  {
+   "arm": "V-200",
+   "fixture": "200",
+   "renderer": "measured",
+   "features": "all",
+   "card": "grid",
+   "scrollRoot": "inner",
+   "section": true,
+   "containment": "none"
+  },
+  {
+   "arm": "A1-1000",
+   "fixture": "1000",
+   "renderer": "full",
+   "features": "all",
+   "card": "grid",
+   "scrollRoot": "inner",
+   "section": true,
+   "containment": "none"
+  },
+  {
+   "arm": "V-1000",
+   "fixture": "1000",
+   "renderer": "measured",
+   "features": "all",
+   "card": "grid",
+   "scrollRoot": "inner",
+   "section": true,
+   "containment": "none"
+  },
+  {
+   "arm": "C0-1000",
+   "fixture": "1000",
+   "renderer": "fixed",
+   "features": "all",
+   "card": "grid",
+   "scrollRoot": "inner",
+   "section": true,
+   "containment": "none"
+  },
+  {
+   "arm": "A1-5000",
+   "fixture": "5000",
+   "renderer": "full",
+   "features": "all",
+   "card": "grid",
+   "scrollRoot": "inner",
+   "section": true,
+   "containment": "none"
+  },
+  {
+   "arm": "V-5000",
+   "fixture": "5000",
+   "renderer": "measured",
+   "features": "all",
+   "card": "grid",
+   "scrollRoot": "inner",
+   "section": true,
+   "containment": "none"
+  },
+  {
+   "arm": "C0-5000",
+   "fixture": "5000",
+   "renderer": "fixed",
+   "features": "all",
+   "card": "grid",
+   "scrollRoot": "inner",
+   "section": true,
+   "containment": "none"
+  }
+ ]
+}

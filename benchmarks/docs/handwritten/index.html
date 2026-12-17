@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Flyntr</title>
+<link rel="stylesheet" href="style.css">
+<a class="skip" href="#main">Skip to content</a>
+<header><a href="./">Flyntr</a> <span>Experimental ahead-of-time application compiler</span></header>
+<nav aria-label="Documentation"><ul>
+<li><a href="./" aria-current="page">Home</a></li>
+<li><a href="getting-started/">Getting started</a></li>
+<li><a href="architecture/">Architecture</a></li>
+<li><a href="benchmarks/">Benchmarks</a></li>
+<li><a href="cli/">CLI reference</a></li>
+</ul></nav>
+<main id="main" tabindex="-1">
+<h1>Flyntr</h1>
+<p>Flyntr is an experimental ahead-of-time compiler for small web applications. It reads a declarative application file and its data, validates both, and emits static HTML, CSS and, only when a feature needs it, a small script.</p>
+<blockquote><p>Flyntr is a research project. It is not published as a package, has no stable API, and every performance claim on this site comes from one headless Linux VM with emulated mobile profiles. No phone has been tested.</p></blockquote>
+<h2>What it builds today</h2>
+<ul>
+<li><strong>catalog</strong>: a product list with search, a category filter and a cart, rendered either as full HTML or with a measured window of rows.</li>
+<li><strong>inventory</strong>: an editable table with search, exact filters, sorting, selection, totals and validated edits, from a snapshot or a local API.</li>
+<li><strong>documentation</strong>: this site. The default build ships no JavaScript at all.</li>
+</ul>
+<h2>Where to go next</h2>
+<ul>
+<li><a href="getting-started/">Getting started</a> builds the three examples from a clean checkout.</li>
+<li><a href="architecture/">Architecture</a> explains which parts are shared and which are per view.</li>
+<li><a href="benchmarks/">Benchmarks</a> lists what was measured, how, and what was not.</li>
+<li><a href="cli/">CLI reference</a> documents every command.</li>
+</ul>
+</main>
+<footer>Handwritten comparison page (Phase 4.4 control).</footer>
+</html>

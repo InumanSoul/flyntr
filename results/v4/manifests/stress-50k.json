@@ -1,0 +1,39 @@
+{
+ "note": "50k stress, measured lists only (no full arms).",
+ "profile": "desktop",
+ "invQuery": "CA-",
+ "arms": [
+  {
+   "arm": "inv-F-empty",
+   "kind": "inventory-flyntr",
+   "data": "empty",
+   "renderer": "measured"
+  },
+  {
+   "arm": "inv-vanilla-empty",
+   "kind": "inventory-vanilla",
+   "data": "empty"
+  },
+  {
+   "arm": "inv-react-empty",
+   "kind": "inventory-react",
+   "data": "empty"
+  },
+  {
+   "arm": "inv-F-items-50000",
+   "kind": "inventory-flyntr",
+   "data": "items-50000",
+   "renderer": "measured"
+  },
+  {
+   "arm": "inv-vanilla-items-50000",
+   "kind": "inventory-vanilla",
+   "data": "items-50000"
+  },
+  {
+   "arm": "inv-react-items-50000",
+   "kind": "inventory-react",
+   "data": "items-50000"
+  }
+ ]
+}

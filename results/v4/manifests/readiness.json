@@ -1,0 +1,28 @@
+{
+ "note": "4.0 readiness probes, desktop 1k historical fixture (Phase 3 cell) + Flyntr extracted.",
+ "profile": "desktop",
+ "arms": [
+  {
+   "arm": "rd-A1-1000",
+   "kind": "catalog-frozen",
+   "fixture": "1000",
+   "renderer": "full",
+   "features": "all"
+  },
+  {
+   "arm": "rd-V-1000",
+   "kind": "catalog-frozen",
+   "fixture": "1000",
+   "renderer": "measured",
+   "features": "all"
+  },
+  {
+   "arm": "rd-F-1000",
+   "kind": "catalog-flyntr",
+   "fixture": "1000",
+   "renderer": "measured",
+   "features": "all",
+   "title": "Pedila · Cocina del barrio"
+  }
+ ]
+}

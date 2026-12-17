@@ -6,6 +6,7 @@
 //! deterministic and order-preserving.
 
 pub mod cli;
+pub mod compiler;
 pub mod diagnostics;
 pub mod emit;
 pub mod experiment;
@@ -32,6 +33,18 @@ pub fn compile_ir(app_path: &Path) -> Result<(ir::Ir, Vec<std::path::PathBuf>), 
 
 use source::Loaded;
 
+/// The app text if `app_path` is a Flyntr version-3 file (read once, capped).
+fn v3_text(app_path: &Path) -> Result<Option<String>, Failure> {
+    let Ok(meta) = std::fs::symlink_metadata(app_path) else {
+        return Ok(None);
+    };
+    if !meta.is_file() || meta.len() > source::MAX_INPUT_BYTES {
+        return Ok(None);
+    }
+    let text = compiler::read_input(app_path, source::MAX_INPUT_BYTES)?;
+    Ok(compiler::is_v3(&text).then_some(text))
+}
+
 fn load_profile(p: Option<&Path>) -> Result<Option<v2::select::LoadedProfile>, Failure> {
     p.map(v2::select::load_profile).transpose()
 }
@@ -43,6 +56,9 @@ fn load_profile(p: Option<&Path>) -> Result<Option<v2::select::LoadedProfile>, F
 /// # Errors
 /// See [`compile_ir`] and [`v2::compile_v2`].
 pub fn check(app_path: &Path, profile: Option<&Path>) -> Result<(), Failure> {
+    if let Some(text) = v3_text(app_path)? {
+        return compiler::compile(app_path, &text).map(|_| ());
+    }
     match source::load_any(app_path)? {
         Loaded::V1(s) => validate::validate(s).map(|_| ()),
         Loaded::V2(s) => v2::compile_v2(s, load_profile(profile)?.as_ref()).map(|_| ()),
@@ -54,6 +70,10 @@ pub fn check(app_path: &Path, profile: Option<&Path>) -> Result<(), Failure> {
 /// # Errors
 /// See [`check`].
 pub fn ir_json(app_path: &Path, profile: Option<&Path>) -> Result<String, Failure> {
+    if let Some(text) = v3_text(app_path)? {
+        let b = compiler::compile(app_path, &text)?;
+        return Ok(serde_json::to_string_pretty(&b.ir).expect("ir serializes") + "\n");
+    }
     match source::load_any(app_path)? {
         Loaded::V1(s) => Ok(lower::lower(validate::validate(s)?).to_pretty_json()),
         Loaded::V2(s) => {
@@ -67,6 +87,10 @@ pub fn ir_json(app_path: &Path, profile: Option<&Path>) -> Result<String, Failur
 /// # Errors
 /// See [`check`]; v1 specs are rejected with `E_VERSION`.
 pub fn explain_json(app_path: &Path, profile: Option<&Path>) -> Result<String, Failure> {
+    if let Some(text) = v3_text(app_path)? {
+        let b = compiler::compile(app_path, &text)?;
+        return Ok(serde_json::to_string_pretty(&b.fragments).expect("manifest serializes") + "\n");
+    }
     match source::load_any(app_path)? {
         Loaded::V1(s) => Err(diagnostics::Diagnostic::new(
             diagnostics::Code::Version,
@@ -87,6 +111,10 @@ pub fn explain_json(app_path: &Path, profile: Option<&Path>) -> Result<String, F
 /// # Errors
 /// See [`check`] and [`emit::write_files`].
 pub fn build(app_path: &Path, out: &Path, profile: Option<&Path>) -> Result<(), Failure> {
+    if let Some(text) = v3_text(app_path)? {
+        let b = compiler::compile(app_path, &text)?;
+        return compiler::out::write_tree(&b.files, out, &b.inputs);
+    }
     match source::load_any(app_path)? {
         Loaded::V1(s) => {
             let inputs = s.input_paths.clone();

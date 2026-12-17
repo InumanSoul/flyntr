@@ -1,0 +1,14 @@
+{
+  "name": "flyntr-bench-inventory-react",
+  "private": true,
+  "description": "Phase 4 control: React + TanStack Virtual inventory table (benchmark only, never published)",
+  "type": "module",
+  "dependencies": {
+    "@tanstack/react-virtual": "3.15.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}

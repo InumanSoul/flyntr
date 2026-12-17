@@ -1,0 +1,25 @@
+{
+  "version": 3,
+  "kind": "collection",
+  "title": "Catálogo",
+  "lang": "es-PY",
+  "currency": "PYG",
+  "data": {"kind": "snapshot", "file": "products.json", "records": "products", "enums": {"category": "categories"}},
+  "collection": {
+    "key": "id",
+    "maxRecords": 50000,
+    "fields": [
+      {"name": "id", "type": "id"},
+      {"name": "name", "type": "text"},
+      {"name": "category", "type": "enum"},
+      {"name": "price", "type": "money", "min": 0, "max": 100000000},
+      {"name": "available", "type": "bool"}
+    ],
+    "search": ["name"],
+    "filters": ["category"],
+    "renderer": "measured"
+  },
+  "view": {"kind": "cards", "title": "name", "price": "price", "group": "category", "availability": "available", "cart": {"maxPerItem": 9}},
+  "requirements": {"allItemsInHtml": false, "nativeFind": false, "completeListInAccessibilityTree": false},
+  "budgets": {"maxJsGzipBytes": 10240}
+}

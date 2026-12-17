@@ -1,0 +1,9 @@
+:root{color-scheme:light dark;font:16px/1.5 system-ui,sans-serif}
+body{max-width:46rem;margin:0 auto;padding:1rem}
+.skip{position:absolute;left:-999px}.skip:focus{left:1rem;top:1rem}
+header{display:flex;gap:1rem;align-items:baseline;flex-wrap:wrap}
+header a{font-weight:700;font-size:1.25rem}
+nav ul{display:flex;flex-wrap:wrap;gap:.25rem 1rem;padding:0;list-style:none}
+blockquote{margin:1rem 0;padding:.5rem 1rem;border-left:4px solid #888}
+a:focus-visible{outline:2px solid;outline-offset:2px}
+footer{margin-top:2rem;font-size:.875rem}

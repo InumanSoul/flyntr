@@ -1,0 +1,28 @@
+{
+ "note": "4.0 readiness probes, narrow long2000 (emulation).",
+ "profile": "mobile-emulated",
+ "arms": [
+  {
+   "arm": "rdn-A1-long",
+   "kind": "catalog-frozen",
+   "fixture": "holdout-2000-long",
+   "renderer": "full",
+   "features": "all"
+  },
+  {
+   "arm": "rdn-V-long",
+   "kind": "catalog-frozen",
+   "fixture": "holdout-2000-long",
+   "renderer": "measured",
+   "features": "all"
+  },
+  {
+   "arm": "rdn-F-long",
+   "kind": "catalog-flyntr",
+   "fixture": "holdout-2000-long",
+   "renderer": "measured",
+   "features": "all",
+   "title": "Pedila · Cocina del barrio"
+  }
+ ]
+}

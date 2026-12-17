@@ -5,7 +5,16 @@ import { test, before, after } from "node:test";
 import assert from "node:assert/strict";
 import { chromium } from "playwright";
 import { serve } from "../server.mjs";
-import { buildArm } from "./arms.mjs";
+import { buildArm as buildV3 } from "./arms.mjs";
+// IMPL=flyntr runs the same probes against the Phase 4 extracted renderer
+// (flyntr v3 cards build; grid cards, inner root only).
+const IMPL = process.env.IMPL || "frozen";
+const buildArm = a => {
+  if (IMPL !== "flyntr") return buildV3(a);
+  if (a.card !== "grid" || a.scrollRoot !== "inner") throw new Error("IMPL=flyntr needs CARD=grid ROOTS=inner");
+  return flyntr.buildArm({ arm: "p-" + a.arm, kind: "catalog-flyntr", fixture: a.fixture, renderer: a.renderer, features: a.features, debugHooks: true, title: "Pedila · Cocina del barrio", ...(a.limit ? { limit: a.limit } : {}) });
+};
+const flyntr = IMPL === "flyntr" ? await import("../../benchmarks/arms.mjs") : null;
 
 const CHROME = process.env.CHROME || "/usr/bin/google-chrome";
 const ROOTS = (process.env.ROOTS || "document,inner").split(",");

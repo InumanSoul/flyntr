@@ -1,0 +1,92 @@
+{
+  "items-200": {
+    "records": 200,
+    "seed": 7001,
+    "longNames": false,
+    "sha256": "3f721b51d7966a4d269b071fdf336271db7a7022595571c42cc698c6245764e8",
+    "bytes": 40148,
+    "nameLength": {
+      "min": 4,
+      "median": 19,
+      "max": 96
+    },
+    "duplicateNames": 37,
+    "zeroStock": 16,
+    "free": 3,
+    "fullyReserved": 9,
+    "inventoryValue": 159595247400,
+    "valueSafe": true
+  },
+  "items-1000": {
+    "records": 1000,
+    "seed": 7002,
+    "longNames": false,
+    "sha256": "33f1a66374c00fc0022f2c5fadc2925f5fde9edc9e867759c73b0a47ce715d5b",
+    "bytes": 197345,
+    "nameLength": {
+      "min": 4,
+      "median": 18,
+      "max": 110
+    },
+    "duplicateNames": 326,
+    "zeroStock": 82,
+    "free": 26,
+    "fullyReserved": 23,
+    "inventoryValue": 1145538271153,
+    "valueSafe": true
+  },
+  "items-10000": {
+    "records": 10000,
+    "seed": 7003,
+    "longNames": false,
+    "sha256": "2a7f7bcf5967872d93628be26dc510de573c703629a10725b35c7161fbdcebd4",
+    "bytes": 1987137,
+    "nameLength": {
+      "min": 4,
+      "median": 19,
+      "max": 106
+    },
+    "duplicateNames": 5484,
+    "zeroStock": 827,
+    "free": 304,
+    "fullyReserved": 335,
+    "inventoryValue": 12111825154759,
+    "valueSafe": true
+  },
+  "items-50000": {
+    "records": 50000,
+    "seed": 7004,
+    "longNames": false,
+    "sha256": "aa8b56d7b1e51bfd6043586be1515ba8600e3aa7b7dabc63c396caad836438d9",
+    "bytes": 9917690,
+    "nameLength": {
+      "min": 4,
+      "median": 19,
+      "max": 111
+    },
+    "duplicateNames": 34835,
+    "zeroStock": 4128,
+    "free": 1522,
+    "fullyReserved": 1539,
+    "inventoryValue": 56965091601813,
+    "valueSafe": true
+  },
+  "holdout-7500": {
+    "records": 7500,
+    "seed": 7105,
+    "longNames": true,
+    "sha256": "27f4c2f3cdfb55dcd5754ab3db3bb4737d0a59749edd9d2e75ac3ae54d8269b0",
+    "bytes": 1807851,
+    "nameLength": {
+      "min": 4,
+      "median": 70,
+      "max": 171
+    },
+    "duplicateNames": 1230,
+    "zeroStock": 602,
+    "free": 205,
+    "fullyReserved": 229,
+    "inventoryValue": 8907752206491,
+    "valueSafe": true
+  }
+}

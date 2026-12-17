@@ -1,0 +1,166 @@
+{
+  "0": {
+    "historical": "scale/0/menu.json",
+    "historicalSha256": "d504a014ac8c4121c5d2416c1ab30f5ae5012b4e6de4313de1ae165347f798ed",
+    "sha256": "d504a014ac8c4121c5d2416c1ab30f5ae5012b4e6de4313de1ae165347f798ed",
+    "bytes": 1080,
+    "products": 0,
+    "nameLength": null
+  },
+  "20": {
+    "historical": "scale/20/menu.json",
+    "historicalSha256": "e0e1059f7c36b28b6ff830fc99a3752a933d15b792b24dd5c0e01c041d632232",
+    "sha256": "e889b51ca3588b8da3aba8c349b156c35c57d8ce5775d79b790f72ff10ef8e55",
+    "bytes": 3406,
+    "products": 20,
+    "nameLength": {
+      "min": 14,
+      "median": 15,
+      "max": 17
+    }
+  },
+  "200": {
+    "historical": "scale/200/menu.json",
+    "historicalSha256": "2800bba957c9d080ebac05958cc73a19a5e2bdfd7f3e14787241d0f203a81eb3",
+    "sha256": "7cabfa26e701e457211c6264217be39a57ab2c4d00d37ba99b885342c9091e31",
+    "bytes": 24893,
+    "products": 200,
+    "nameLength": {
+      "min": 14,
+      "median": 16,
+      "max": 18
+    }
+  },
+  "1000": {
+    "historical": "scale/1000/menu.json",
+    "historicalSha256": "98dff625b3149204caef361ba3d8c73882316350cf2435f223462e277ff4942e",
+    "sha256": "7c21ca8967d8e8f5e51d90a2146aadb03f25e3cb9eceb9c7356c824a5f30beca",
+    "bytes": 121179,
+    "products": 1000,
+    "nameLength": {
+      "min": 14,
+      "median": 16,
+      "max": 18
+    }
+  },
+  "5000": {
+    "historical": "scale/5000/menu.json",
+    "historicalSha256": "82cafc64133947666fbd9444ea4bcebe5231337edd4f4a046bce37d7438b22f4",
+    "sha256": "c0944e9fd34f13397e210c61e4b201c86a44e5ff7edcc4519cf551f930a2c238",
+    "bytes": 614209,
+    "products": 5000,
+    "nameLength": {
+      "min": 14,
+      "median": 17,
+      "max": 19
+    }
+  },
+  "10000": {
+    "historical": "scale/10000/menu.json",
+    "historicalSha256": "06010b2ed41ac1ebfe25f7a561eea5e6e8e64ae9ad56432cb7c8a8154e264130",
+    "sha256": "e9437834e8f1a29dccfe9db854a4e311f91d52d05f7c2de97c1537ddb8e30571",
+    "bytes": 1230578,
+    "products": 10000,
+    "nameLength": {
+      "min": 14,
+      "median": 17,
+      "max": 19
+    }
+  },
+  "holdout-2000": {
+    "historical": "v3/holdout-2000/menu.json",
+    "historicalSha256": "dc62c960dd0e729a00e22f67e7ae66d7a333d9f4563e418d0eaba9f8f67ea731",
+    "sha256": "1fe5193f573735a39d63b608bef3c6bc3f9658711ed6eaa9eb3f4ca7e459122c",
+    "bytes": 280128,
+    "products": 2000,
+    "nameLength": {
+      "min": 12,
+      "median": 33,
+      "max": 88
+    }
+  },
+  "holdout-2000-long": {
+    "historical": "scale/holdout-2000-long/menu.json",
+    "historicalSha256": "08d2ed06f2dec2c70da2943c9a3ce363921f8afa8ada60907a2e48b4e9d18027",
+    "sha256": "10a4de870dd4844fcb04065b4d5f4260bff6bc0533749bc4c888362345923096",
+    "bytes": 349104,
+    "products": 2000,
+    "nameLength": {
+      "min": 64,
+      "median": 69,
+      "max": 72
+    }
+  },
+  "holdout-500": {
+    "historical": "v3/holdout-500/menu.json",
+    "historicalSha256": "ab8ba6c22b3fae34c4b941d4ac3615a8216ad561949b38b17ee1cc66509694e7",
+    "sha256": "bc8e4e6ae674fe3fb6be93399438f78ccce109c823856134ed255af51faffdf5",
+    "bytes": 69628,
+    "products": 500,
+    "nameLength": {
+      "min": 12,
+      "median": 32,
+      "max": 86
+    }
+  },
+  "mixed-1000": {
+    "historical": "v3/mixed-1000/menu.json",
+    "historicalSha256": "1e72114f13c1640b4786bf0ba2eb6b1e473438d37ad68bf1eb6b36ff92ae2340",
+    "sha256": "ff207d611de71c86c2b5b48a0418d4a024fd784295d98d74ebce02c0cdc272a5",
+    "bytes": 155585,
+    "products": 1000,
+    "nameLength": {
+      "min": 6,
+      "median": 50,
+      "max": 98
+    }
+  },
+  "mixed-2000": {
+    "historical": "v3/mixed-2000/menu.json",
+    "historicalSha256": "76db2931f1f297b3d49241f42a0fe8df3166150ca45cdd675a13ecceb56990b1",
+    "sha256": "2ee041112e2edcafef780ce0228ebc1262582f7b9ff4e2e6e10211812303c049",
+    "bytes": 312864,
+    "products": 2000,
+    "nameLength": {
+      "min": 7,
+      "median": 51,
+      "max": 99
+    }
+  },
+  "edge-48": {
+    "historical": "v3/edge-48/menu.json",
+    "historicalSha256": "62949f3e7f2a718b99939b57d136753f22af5fd8c9f36c923ca35057e2819301",
+    "sha256": "8b6495cba851b17464e11d39937f9242de122256a3fec0b5b9e17bfb8c79e2e5",
+    "bytes": 7919,
+    "products": 48,
+    "nameLength": {
+      "min": 6,
+      "median": 50,
+      "max": 78
+    }
+  },
+  "one": {
+    "historical": "v3/one/menu.json",
+    "historicalSha256": "5e7fdc67463417b89a6feb0cdfac4cc2aac0cc0721efc4b08744f9f8970a6eed",
+    "sha256": "ae32e9d096c084257de6b64cbea282d35bdc5d5364b5a3585d796df8864eb7e9",
+    "bytes": 1196,
+    "products": 1,
+    "nameLength": {
+      "min": 16,
+      "median": 16,
+      "max": 16
+    }
+  },
+  "v2-example": {
+    "historical": "v2/menu.json",
+    "historicalSha256": "1efc739ca536281cba6757daefb3e0ec800d46ad865c47fa8e8caf372f3bd09b",
+    "sha256": "40bce3d4d3353fe38be47e835fce0ac19a834a8d3c37fbc42088dbf33046a5b3",
+    "bytes": 486,
+    "products": 3,
+    "nameLength": {
+      "min": 12,
+      "median": 12,
+      "max": 14
+    }
+  }
+}

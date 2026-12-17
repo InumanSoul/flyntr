@@ -1,5 +1,6 @@
 //! Phase 4.0: the `flyntr` binary and the legacy `pedilac` binary share
 //! one CLI entry point and produce byte-identical outputs.
+#![allow(clippy::many_single_char_names)]
 
 use std::fs;
 use std::path::{Path, PathBuf};

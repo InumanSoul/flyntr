@@ -4,3 +4,8 @@
 /dist*
 /target
 /tmp
+/examples/inventory/data/items-10000.json
+/examples/inventory/data/items-50000.json
+/examples/inventory/data/holdout-7500.json
+/benchmarks/inventory/react/node_modules
+/benchmarks/inventory/react/dist

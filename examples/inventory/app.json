@@ -1,0 +1,56 @@
+{
+  "version": 3,
+  "kind": "collection",
+  "title": "Inventario",
+  "lang": "es-PY",
+  "currency": "PYG",
+  "data": {"kind": "snapshot", "file": "data/items-200.json", "records": "items",
+           "enums": {"category": "categories", "warehouse": "warehouses"}},
+  "collection": {
+    "key": "id",
+    "maxRecords": 50000,
+    "fields": [
+      {"name": "id", "type": "id"},
+      {"name": "sku", "type": "text"},
+      {"name": "name", "type": "text"},
+      {"name": "category", "type": "enum"},
+      {"name": "warehouse", "type": "enum"},
+      {"name": "onHand", "type": "int", "min": 0, "max": 100000},
+      {"name": "reserved", "type": "int", "min": 0, "max": 100000, "atMost": "onHand"},
+      {"name": "unitPrice", "type": "money", "min": 0, "max": 1000000},
+      {"name": "updated", "type": "timestamp"},
+      {"name": "revision", "type": "int", "min": 1, "max": 9007199254740991}
+    ],
+    "derived": [
+      {"name": "available", "op": "sub", "of": ["onHand", "reserved"], "type": "int"},
+      {"name": "value", "op": "mul", "of": ["onHand", "unitPrice"], "type": "money"}
+    ],
+    "search": ["sku", "name"],
+    "filters": ["category", "warehouse"],
+    "sortable": ["sku", "name", "onHand", "available", "unitPrice", "value"],
+    "sort": [{"field": "sku", "direction": "asc"}],
+    "renderer": "measured"
+  },
+  "view": {
+    "kind": "table",
+    "labelField": "sku",
+    "revision": "revision",
+    "columns": [
+      {"field": "sku", "label": "SKU"},
+      {"field": "name", "label": "Nombre"},
+      {"field": "category", "label": "Categoría"},
+      {"field": "warehouse", "label": "Depósito"},
+      {"field": "onHand", "label": "Existencias"},
+      {"field": "reserved", "label": "Reservado"},
+      {"field": "available", "label": "Disponible"},
+      {"field": "unitPrice", "label": "Precio unitario"},
+      {"field": "value", "label": "Valor"},
+      {"field": "updated", "label": "Actualizado"}
+    ],
+    "edit": ["onHand", "unitPrice"],
+    "selection": true,
+    "totals": [{"label": "Valor del inventario", "sum": "value"}]
+  },
+  "requirements": {"allItemsInHtml": false, "nativeFind": false, "completeListInAccessibilityTree": false},
+  "budgets": {"maxJsGzipBytes": 20480}
+}

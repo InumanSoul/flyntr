@@ -1,0 +1,15 @@
+{
+  "version": 3,
+  "kind": "site",
+  "title": "Flyntr",
+  "lang": "en",
+  "tagline": "Experimental ahead-of-time application compiler",
+  "pages": [
+    {"slug": "", "title": "Home", "file": "content/index.md"},
+    {"slug": "getting-started", "title": "Getting started", "file": "content/getting-started.md"},
+    {"slug": "architecture", "title": "Architecture", "file": "content/architecture.md"},
+    {"slug": "benchmarks", "title": "Benchmarks", "file": "content/benchmarks.md"},
+    {"slug": "cli", "title": "CLI reference", "file": "content/cli.md"}
+  ],
+  "search": false
+}

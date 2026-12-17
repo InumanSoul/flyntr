@@ -1,0 +1,101 @@
+{
+ "note": "4.0 baseline repro, 390x844 DPR3 4x CPU emulation (not a device). long2000 = the Phase 2 failure; mixed-2000-s41 = fresh mixed fixture.",
+ "presentation": {
+  "card": "grid",
+  "scrollRoot": "inner",
+  "section": true,
+  "containment": "none"
+ },
+ "arms": [
+  {
+   "arm": "A1-0",
+   "fixture": "0",
+   "renderer": "full",
+   "features": "all",
+   "card": "grid",
+   "scrollRoot": "inner",
+   "section": true,
+   "containment": "none"
+  },
+  {
+   "arm": "V-0",
+   "fixture": "0",
+   "renderer": "measured",
+   "features": "all",
+   "card": "grid",
+   "scrollRoot": "inner",
+   "section": true,
+   "containment": "none"
+  },
+  {
+   "arm": "C0-0",
+   "fixture": "0",
+   "renderer": "fixed",
+   "features": "all",
+   "card": "grid",
+   "scrollRoot": "inner",
+   "section": true,
+   "containment": "none"
+  },
+  {
+   "arm": "A1-long2000",
+   "fixture": "holdout-2000-long",
+   "renderer": "full",
+   "features": "all",
+   "card": "grid",
+   "scrollRoot": "inner",
+   "section": true,
+   "containment": "none"
+  },
+  {
+   "arm": "V-long2000",
+   "fixture": "holdout-2000-long",
+   "renderer": "measured",
+   "features": "all",
+   "card": "grid",
+   "scrollRoot": "inner",
+   "section": true,
+   "containment": "none"
+  },
+  {
+   "arm": "C0-long2000",
+   "fixture": "holdout-2000-long",
+   "renderer": "fixed",
+   "features": "all",
+   "card": "grid",
+   "scrollRoot": "inner",
+   "section": true,
+   "containment": "none"
+  },
+  {
+   "arm": "A1-mixed-2000-s41",
+   "fixture": "mixed-2000-s41",
+   "renderer": "full",
+   "features": "all",
+   "card": "grid",
+   "scrollRoot": "inner",
+   "section": true,
+   "containment": "none"
+  },
+  {
+   "arm": "V-mixed-2000-s41",
+   "fixture": "mixed-2000-s41",
+   "renderer": "measured",
+   "features": "all",
+   "card": "grid",
+   "scrollRoot": "inner",
+   "section": true,
+   "containment": "none"
+  },
+  {
+   "arm": "C0-mixed-2000-s41",
+   "fixture": "mixed-2000-s41",
+   "renderer": "fixed",
+   "features": "all",
+   "card": "grid",
+   "scrollRoot": "inner",
+   "section": true,
+   "containment": "none"
+  }
+ ]
+}

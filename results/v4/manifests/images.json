@@ -1,0 +1,30 @@
+{
+ "note": "4.0 image sidecar, catalog 1k desktop, Flyntr measured.",
+ "profile": "desktop",
+ "arms": [
+  {
+   "arm": "img-none-1000",
+   "kind": "catalog-flyntr",
+   "fixture": "neutral/1000",
+   "renderer": "measured",
+   "features": "all",
+   "images": "none"
+  },
+  {
+   "arm": "img-reserved-1000",
+   "kind": "catalog-flyntr",
+   "fixture": "neutral/1000",
+   "renderer": "measured",
+   "features": "all",
+   "images": "reserved"
+  },
+  {
+   "arm": "img-natural-1000",
+   "kind": "catalog-flyntr",
+   "fixture": "neutral/1000",
+   "renderer": "measured",
+   "features": "all",
+   "images": "natural"
+  }
+ ]
+}

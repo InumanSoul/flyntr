@@ -1,0 +1,14 @@
+{
+  "mixed-2000-s41": {
+    "products": 2000,
+    "seed": 41,
+    "sha256": "30c9956409abbdaea16188fd62d502d512da385e3abbfea1cd7e0dbc09a6a26f",
+    "bytes": 311726,
+    "unavailable": 182,
+    "nameLength": {
+      "min": 7,
+      "median": 51,
+      "max": 98
+    }
+  }
+}

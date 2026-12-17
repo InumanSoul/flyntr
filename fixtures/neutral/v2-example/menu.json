@@ -1,0 +1,35 @@
+{
+ "categories": [
+  {
+   "id": "home",
+   "label": "Hogar"
+  },
+  {
+   "id": "office",
+   "label": "Oficina"
+  }
+ ],
+ "products": [
+  {
+   "id": "a1",
+   "name": "Repisa piñón",
+   "category": "home",
+   "price": 25000,
+   "available": true
+  },
+  {
+   "id": "a2",
+   "name": "Gris candelero",
+   "category": "home",
+   "price": 8000,
+   "available": false
+  },
+  {
+   "id": "a3",
+   "name": "Hilo de baúl",
+   "category": "office",
+   "price": 12000,
+   "available": true
+  }
+ ]
+}

@@ -32,7 +32,12 @@ const KEYS = {
 };
 
 export function fixturePath(name) {
-  for (const d of ["fixtures/v3", "fixtures/scale"]) {
+  // Phase 4: "neutral/<set>" names the neutral-word copy (fixtures/neutral); historical names resolve as before.
+  if (name.startsWith("neutral/") && /^neutral\/[A-Za-z0-9-]+$/.test(name)) {
+    const p = join(ROOT, "fixtures", name, "menu.json");
+    if (existsSync(p)) return p;
+  }
+  for (const d of ["fixtures/v3", "fixtures/scale", "fixtures/v4"]) {
     const p = join(ROOT, d, name, "menu.json");
     if (existsSync(p)) return p;
   }
