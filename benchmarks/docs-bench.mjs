@@ -9,7 +9,7 @@
 import { mkdirSync, appendFileSync, readFileSync, writeFileSync, rmSync } from "node:fs";
 import { join } from "node:path";
 import { execFileSync } from "node:child_process";
-import { chromium } from "playwright";
+import { chromium } from "../browser/v4/pw.mjs";
 import { serve } from "./server.mjs";
 import { ROOT } from "./arms.mjs";
 

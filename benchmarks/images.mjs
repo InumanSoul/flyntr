@@ -13,7 +13,7 @@
 // Usage: node benchmarks/images.mjs --out DIR --arms arms.json [--reps 10] [--delay 300] [--step 120]
 import { mkdirSync, appendFileSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
-import { chromium } from "playwright";
+import { chromium } from "../browser/v4/pw.mjs";
 import { serve } from "./server.mjs";
 import { buildArm } from "./arms.mjs";
 

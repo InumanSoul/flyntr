@@ -8,7 +8,7 @@
 // Usage: node benchmarks/dcl-trace.mjs --out DIR --arms arms.json [--reps 10]
 import { mkdirSync, appendFileSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
-import { chromium } from "playwright";
+import { chromium } from "../browser/v4/pw.mjs";
 import { serve } from "./server.mjs";
 import { buildArm } from "./arms.mjs";
 
@@ -29,9 +29,10 @@ function analyse(events, url) {
   const parse = events.find(e => e.name === "ParseHTML" && e.args?.beginData?.url?.startsWith(url));
   if (!parse) return null;
   const pid = parse.pid, tid = parse.tid;
-  const dclMark = events.find(e => e.pid === pid && e.name === "domContentLoadedEventEnd" && e.args?.data?.isOutermostMainFrame !== false)
-    ?? events.find(e => e.pid === pid && e.name === "MarkDOMContent");
-  const navStart = events.find(e => e.pid === pid && e.name === "navigationStart" && e.args?.data?.documentLoaderURL?.startsWith(url));
+  // The last DCL start/end in this renderer belongs to our navigation (earlier ones are about:blank).
+  const marks = name => events.filter(e => e.pid === pid && e.name === name).sort((a, b) => a.ts - b.ts);
+  const dclMark = marks("domContentLoadedEventStart").at(-1) ?? marks("MarkDOMContent").at(-1);
+  const navStart = marks("navigationStart").filter(e => (e.args?.data?.documentLoaderURL ?? "").startsWith(url)).at(-1) ?? marks("navigationStart").at(-1);
   const dclTs = dclMark?.ts ?? null;
   const main = events.filter(e => e.pid === pid && e.tid === tid && e.ph === "X" && (dclTs === null || e.ts < dclTs));
   const sum = name => main.filter(e => e.name === name).reduce((s, e) => s + (e.dur || 0), 0) / 1000;
@@ -40,11 +41,14 @@ function analyse(events, url) {
   // CPU samples (ProfileChunk) before DCL, self time by function.
   const nodes = new Map(), self = new Map();
   let t = null;
-  for (const e of events.filter(e => e.pid === pid && e.name === "ProfileChunk")) {
+  // The sampling profiler may report under another pid: keep the profile whose frames include app.js.
+  const chunks = events.filter(e => e.name === "ProfileChunk");
+  const ids = new Set(chunks.filter(e => (e.args?.data?.cpuProfile?.nodes ?? []).some(n => /\/app\.js$/.test(n.callFrame?.url ?? ""))).map(e => e.pid + ":" + e.id));
+  for (const e of chunks.filter(e => ids.has(e.pid + ":" + e.id))) {
     const cp = e.args?.data?.cpuProfile; if (!cp) continue;
     for (const n of cp.nodes ?? []) nodes.set(n.id, n.callFrame);
     const deltas = e.args.data.timeDeltas ?? [];
-    if (t === null) { const prof = events.find(x => x.pid === pid && x.name === "Profile" && x.id === e.id); t = prof?.args?.data?.startTime ?? e.ts; }
+    if (t === null) { const prof = events.find(x => x.pid === e.pid && x.name === "Profile" && x.id === e.id); t = prof?.args?.data?.startTime ?? e.ts; }
     (cp.samples ?? []).forEach((id, i) => {
       t += deltas[i] ?? 0;
       if (dclTs !== null && t >= dclTs) return;

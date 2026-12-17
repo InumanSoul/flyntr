@@ -3,7 +3,7 @@
 // Flyntr build; idiomatic production React (memoized rows, keyed
 // virtualizer, dynamic measurement). Built with esbuild, minified,
 // NODE_ENV=production (see build.mjs).
-import { StrictMode, memo, useCallback, useLayoutEffect, useMemo, useReducer, useRef, useState } from "react";
+import { StrictMode, memo, useCallback, useEffect, useLayoutEffect, useMemo, useReducer, useRef, useState } from "react";
 import { createRoot } from "react-dom/client";
 import { useVirtualizer, defaultRangeExtractor } from "@tanstack/react-virtual";
 
@@ -100,14 +100,34 @@ function App() {
     if (pin !== undefined && !base.includes(pin)) return pin < base[0] ? [pin, ...base] : [...base, pin];
     return base;
   }, [indexOf]);
+  const est = useMemo(() => 3.25 * (parseFloat(getComputedStyle(document.documentElement).fontSize) || 16), []);
   const v = useVirtualizer({
     count: rows.length,
     getScrollElement: () => listRef.current,
-    estimateSize: () => 52,
+    // Rows are 3.25rem at the root font seen at mount (TanStack does not
+    // re-run estimates when the font changes; measured rows are re-measured).
+    estimateSize: () => est,
     overscan: 12,
     scrollMargin: headH,
     getItemKey: i => rows[i].id,
     rangeExtractor,
+  });
+  // Same end rule as the other arms: at the end of the list, re-measured
+  // rows keep the view at the end (TanStack's default only adjusts for rows
+  // above the scroll offset).
+  // "At end" is decided from the last user scroll, before re-measured rows grow the list.
+  const atEnd = useRef(false);
+  useEffect(() => {
+    const el = listRef.current;
+    // Capture phase: runs before the virtualizer's own scroll handler re-renders rows.
+    const on = () => { atEnd.current = el.scrollTop > 0 && el.scrollTop + el.clientHeight >= el.scrollHeight - 1; };
+    el.addEventListener("scroll", on, { passive: true, capture: true });
+    return () => el.removeEventListener("scroll", on, { capture: true });
+  }, []);
+  v.shouldAdjustScrollPositionOnItemSizeChange = (item, delta, inst) => atEnd.current || item.start < inst.getScrollOffset();
+  useLayoutEffect(() => {
+    const el = listRef.current;
+    if (atEnd.current && el.scrollTop + el.clientHeight < el.scrollHeight - 1) el.scrollTop = el.scrollHeight;
   });
   // Anchor restore after reorders caused by edits.
   useLayoutEffect(() => {

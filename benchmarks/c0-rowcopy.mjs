@@ -9,7 +9,7 @@
 // Usage: node benchmarks/c0-rowcopy.mjs --out DIR [--fixture 5000] [--reps 10] [--late 25000]
 import { mkdirSync, readFileSync, writeFileSync, appendFileSync, copyFileSync, rmSync } from "node:fs";
 import { join } from "node:path";
-import { chromium } from "playwright";
+import { chromium } from "../browser/v4/pw.mjs";
 import { serve } from "./server.mjs";
 import { ROOT } from "./arms.mjs";
 import { buildArm as buildV3Arm } from "../browser/v3/arms.mjs";
@@ -60,12 +60,13 @@ for (let rep = 0; rep < REPS; rep++) for (const arm of rep % 2 ? Object.keys(dir
   const page = await (await browser.newContext({ viewport: { width: 1280, height: 900 } })).newPage();
   const cdp = await page.context().newCDPSession(page);
   await cdp.send("HeapProfiler.enable");
-  await cdp.send("HeapProfiler.startSampling", { samplingInterval: 4096 });
+  // Count collected objects too: the copy is transient, so live-only sampling would hide it.
+  await cdp.send("HeapProfiler.startSampling", { samplingInterval: 4096, includeObjectsCollectedByMajorGC: true, includeObjectsCollectedByMinorGC: true });
   const t0 = Date.now();
   await page.goto(`${srv.base}/${arm}/`, { waitUntil: "load" });
   await page.waitForTimeout(Math.max(0, 3000 - (Date.now() - t0)));
   const { profile } = await cdp.send("HeapProfiler.stopSampling");
-  // Allocation self size by function (sampled, still-live-at-stop and collected alike are not separated by CDP: this is "sampled live").
+  // Allocation self size by function (sampled; includes objects already collected, so transient copies count).
   const by = new Map();
   const walk = n => { const k = `${n.callFrame.functionName || "(anon)"}:${n.callFrame.lineNumber}`; by.set(k, (by.get(k) || 0) + n.selfSize); n.children.forEach(walk); };
   walk(profile.head);

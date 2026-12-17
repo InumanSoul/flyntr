@@ -10,7 +10,7 @@
 //          [--profile desktop|mobile-emulated] [--settle 3000] [--seed 1]
 import { mkdirSync, appendFileSync, readFileSync, existsSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
-import { chromium } from "playwright";
+import { chromium } from "../browser/v4/pw.mjs";
 import { serve } from "./server.mjs";
 import { buildArm, ROOT } from "./arms.mjs";
 import { fixturePath } from "../browser/v3/arms.mjs";
@@ -43,12 +43,13 @@ for (const a of MANIFEST.arms) {
 const WATCH = (exp) => {
   window.__probe = null;
   const check = () => {
+    // Cards are identified by their heading (A1 full rows carry no data-key).
     if (exp.kind === "cart") {
-      const li = document.querySelector(`#rows > li[data-key="${CSS.escape(exp.key)}"]`);
+      const li = [...document.querySelectorAll("#rows > li")].find(l => l.querySelector("h2")?.textContent === exp.key);
       return li?.querySelector("span")?.textContent === "1" && /·\s*1\s*·/.test(document.getElementById("summary")?.textContent ?? "");
     }
     const box = document.getElementById("list"), b = box.getBoundingClientRect();
-    const keys = [...document.querySelectorAll("#rows > li:not([hidden])")].filter(c => { const r = c.getBoundingClientRect(); return r.height > 0 && r.bottom > b.top && r.top < b.bottom; }).map(c => c.dataset.key);
+    const keys = [...document.querySelectorAll("#rows > li:not([hidden])")].filter(c => { const r = c.getBoundingClientRect(); return r.height > 0 && r.bottom > b.top && r.top < b.bottom; }).map(c => c.querySelector("h2")?.textContent);
     const set = new Set(exp.keys);
     return keys.length > 0 && keys[0] === exp.keys[0] && keys.every(k => set.has(k));
   };
@@ -57,9 +58,9 @@ const WATCH = (exp) => {
 };
 function expected(cell, probe, arg) {
   const ps = cell.menu.products;
-  if (probe === "search") return { kind: "keys", keys: ps.filter(p => norm(p.name).includes(norm(arg))).map(p => p.id) };
-  if (probe === "category") return { kind: "keys", keys: ps.filter(p => p.category === arg).map(p => p.id) };
-  return { kind: "cart", key: arg };
+  if (probe === "search") return { kind: "keys", keys: ps.filter(p => norm(p.name).includes(norm(arg))).map(p => p.name) };
+  if (probe === "category") return { kind: "keys", keys: ps.filter(p => p.category === arg).map(p => p.name) };
+  return { kind: "cart", key: ps.find(p => p.id === arg).name };
 }
 
 async function probe(srv, cell, name, rep) {
@@ -73,9 +74,10 @@ async function probe(srv, cell, name, rep) {
   const firstAvail = cell.menu.products.find(p => p.available !== false);
   const arg = name === "search" ? last.name : name === "category" ? cat : firstAvail.id;
   await page.goto(`${srv.base}/${cell.arm}/`, { waitUntil: "commit" });
-  const sel = name === "search" ? "#q" : name === "category" ? "#group" : `#rows > li[data-key="${firstAvail.id}"] button[data-step="1"]`;
+  const sel = name === "search" ? "#q:not([disabled])" : name === "category" ? "#group:not([disabled])"
+    : `xpath=//ul[@id="rows"]/li[h2[.=${JSON.stringify(firstAvail.name)}]]//button[@data-step="1"][not(@disabled)]`;
   // First visible enabled control.
-  await page.waitForSelector(sel + ":not([disabled])", { state: "visible", timeout: 15000 });
+  await page.waitForSelector(sel, { state: "visible", timeout: 15000 });
   const before = await page.evaluate(() => ({ t: performance.now(), rs: document.readyState, dcl: performance.getEntriesByType("navigation")[0]?.domContentLoadedEventEnd || 0 }));
   await page.evaluate(WATCH, expected(cell, name, arg));
   // Trusted input only, issued immediately, never retried.

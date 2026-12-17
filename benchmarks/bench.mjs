@@ -18,7 +18,7 @@
 //          [--early 2500] [--late 25000] [--cycles 100 --session 0]
 import { mkdirSync, writeFileSync, appendFileSync, readFileSync, existsSync, truncateSync } from "node:fs";
 import { join } from "node:path";
-import { chromium } from "playwright";
+import { chromium } from "../browser/v4/pw.mjs";
 import { serve } from "./server.mjs";
 import { buildArm, inventoryData, ROOT } from "./arms.mjs";
 import { fixturePath } from "../browser/v3/arms.mjs";
@@ -123,8 +123,10 @@ const STEP = async ([name, arg]) => {
   if (name === "scrollMid") s.scrollTop = (s.scrollHeight - s.clientHeight) / 2;
   if (name === "scrollEnd") s.scrollTop = s.scrollHeight;
   if (name === "scrollTop") s.scrollTop = 0;
+  // The native setter: frameworks that track input values (React) see the change like a user edit.
+  const setValue = (el, v) => Object.getOwnPropertyDescriptor(HTMLInputElement.prototype, "value").set.call(el, v);
   if (name === "search" || name === "clear") {
-    q.value = name === "search" ? arg : ""; q.dispatchEvent(new Event("input", { bubbles: true }));
+    setValue(q, name === "search" ? arg : ""); q.dispatchEvent(new Event("input", { bubbles: true }));
     if (name === "clear") s.scrollTop = 0;
   }
   if (name === "sort") [...document.querySelectorAll("#grid thead button")].find(b => b.textContent.trim() === arg).click();
@@ -137,9 +139,12 @@ const STEP = async ([name, arg]) => {
     const cur = Number(btn.textContent.replace(/\D/g, ""));
     t = performance.now();
     btn.click();
-    const inp = tr.cells[col].querySelector("input") || document.activeElement;
+    // An implementation may render the editor asynchronously (React batches): wait for it, inside the timed span.
+    let inp = null;
+    for (let k = 0; k < 10 && !(inp = document.querySelector(`#rows > tr[data-key="${CSS.escape(key)}"] input.ed-in`)); k++) await L.frames(1);
+    if (!inp) return { ms: null, key, value: null, totals: null, ...L.view(), noEditor: true };
     const next = String(cur >= 100000 ? cur - arg.delta : cur + arg.delta);
-    inp.value = next; inp.dispatchEvent(new Event("input", { bubbles: true }));
+    setValue(inp, next); inp.dispatchEvent(new Event("input", { bubbles: true }));
     inp.dispatchEvent(new KeyboardEvent("keydown", { key: "Enter", bubbles: true, cancelable: true }));
     await L.frames(2);
     const ms = performance.now() - t;
@@ -230,6 +235,7 @@ async function runSteps(s, cell, oracle) {
     const r = await s.page.evaluate(STEP, [name, arg]);
     const b = await metrics(s.cdp);
     const correct = cell.workload === "inventory" ? inventoryCheck(oracle, name, r) : catalogCheck(cell, name, r);
+    if (!correct && process.env.DEBUG) console.error("INCORRECT", cell.arm, name, JSON.stringify({ ...r, titles: undefined }).slice(0, 600), cell.workload === "inventory" ? JSON.stringify(oracle.vis().slice(0, 3)) + " n=" + oracle.vis().length : "");
     it[name] = { ms: r.ms, blankPx: r.blankPx, correct: correct ? 1 : 0, taskMs: (b.TaskDuration - a.TaskDuration) * 1000,
       layoutMs: ((b.LayoutDuration - a.LayoutDuration) + (b.RecalcStyleDuration - a.RecalcStyleDuration)) * 1000 };
   }

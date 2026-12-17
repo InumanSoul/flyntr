@@ -142,10 +142,12 @@
   function anchor() {
     if (!rows.length) return null;
     const [y] = viewport(), i = rowAt(y);
-    return lastAnchor || { id: rows[i].id, off: y - offsets[i] };
+    return lastAnchor || { id: rows[i].id, off: y - offsets[i], end: y > 0 && y + list.clientHeight >= list.scrollHeight - 1 };
   }
   function restore(a) {
     if (!a) return;
+    // At the end of the list, stay at the end while rows near it are re-measured.
+    if (a.end) { if (list.scrollTop + list.clientHeight < list.scrollHeight - 0.5) list.scrollTop = list.scrollHeight; return; }
     const i = indexOf.get(a.id);
     if (i === undefined) return;
     const want = offsets[i] + a.off;
@@ -167,7 +169,7 @@
   function render() {
     raf = 0;
     const [y, h] = viewport();
-    lastAnchor = rows.length ? { id: rows[rowAt(y)].id, off: y - offsets[rowAt(y)] } : null;
+    lastAnchor = rows.length ? { id: rows[rowAt(y)].id, off: y - offsets[rowAt(y)], end: y + list.clientHeight >= list.scrollHeight - 1 && y > 0 } : null;
     const over = h * OVERSCAN_VIEWPORTS;
     start = rows.length ? rowAt(Math.max(0, y - over)) : 0;
     stop = rows.length ? Math.min(rows.length, rowAt(y + h + over) + 1) : 0;
