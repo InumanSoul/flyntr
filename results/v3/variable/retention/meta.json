@@ -1,0 +1,245 @@
+{
+  "date": "2026-12-17T11:29:37.732Z",
+  "checkpoints": [
+    0,
+    10,
+    100,
+    1000
+  ],
+  "quietMs": 30000,
+  "sessions": 2,
+  "args": [
+    "--disable-background-networking",
+    "--disable-component-update",
+    "--no-first-run",
+    "--disable-default-apps",
+    "--disable-extensions",
+    "--disable-sync",
+    "--metrics-recording-only",
+    "--disable-features=SpareRendererForSitePerProcess"
+  ],
+  "cycle": "+ first card, - first card, search 'Sopa', clear",
+  "plan": [
+    {
+      "v": "blank",
+      "driver": "idle-blank",
+      "s": 0
+    },
+    {
+      "v": "A1-200",
+      "driver": "idle",
+      "s": 0
+    },
+    {
+      "v": "A1-200",
+      "driver": "cdp",
+      "s": 0
+    },
+    {
+      "v": "A1-200",
+      "driver": "cdp-text",
+      "s": 0
+    },
+    {
+      "v": "A1-200",
+      "driver": "cdp-click",
+      "s": 0
+    },
+    {
+      "v": "A1-200",
+      "driver": "cdp-free",
+      "s": 0
+    },
+    {
+      "v": "A1-200",
+      "driver": "assign",
+      "s": 0
+    },
+    {
+      "v": "A1-200",
+      "driver": "inpage",
+      "s": 0
+    },
+    {
+      "v": "V-200",
+      "driver": "idle",
+      "s": 0
+    },
+    {
+      "v": "V-200",
+      "driver": "cdp",
+      "s": 0
+    },
+    {
+      "v": "V-200",
+      "driver": "cdp-text",
+      "s": 0
+    },
+    {
+      "v": "V-200",
+      "driver": "cdp-click",
+      "s": 0
+    },
+    {
+      "v": "V-200",
+      "driver": "cdp-free",
+      "s": 0
+    },
+    {
+      "v": "V-200",
+      "driver": "assign",
+      "s": 0
+    },
+    {
+      "v": "V-200",
+      "driver": "inpage",
+      "s": 0
+    },
+    {
+      "v": "V-5000",
+      "driver": "idle",
+      "s": 0
+    },
+    {
+      "v": "V-5000",
+      "driver": "cdp",
+      "s": 0
+    },
+    {
+      "v": "V-5000",
+      "driver": "cdp-text",
+      "s": 0
+    },
+    {
+      "v": "V-5000",
+      "driver": "cdp-click",
+      "s": 0
+    },
+    {
+      "v": "V-5000",
+      "driver": "cdp-free",
+      "s": 0
+    },
+    {
+      "v": "V-5000",
+      "driver": "assign",
+      "s": 0
+    },
+    {
+      "v": "V-5000",
+      "driver": "inpage",
+      "s": 0
+    },
+    {
+      "v": "blank",
+      "driver": "idle-blank",
+      "s": 1
+    },
+    {
+      "v": "A1-200",
+      "driver": "idle",
+      "s": 1
+    },
+    {
+      "v": "A1-200",
+      "driver": "cdp",
+      "s": 1
+    },
+    {
+      "v": "A1-200",
+      "driver": "cdp-text",
+      "s": 1
+    },
+    {
+      "v": "A1-200",
+      "driver": "cdp-click",
+      "s": 1
+    },
+    {
+      "v": "A1-200",
+      "driver": "cdp-free",
+      "s": 1
+    },
+    {
+      "v": "A1-200",
+      "driver": "assign",
+      "s": 1
+    },
+    {
+      "v": "A1-200",
+      "driver": "inpage",
+      "s": 1
+    },
+    {
+      "v": "V-200",
+      "driver": "idle",
+      "s": 1
+    },
+    {
+      "v": "V-200",
+      "driver": "cdp",
+      "s": 1
+    },
+    {
+      "v": "V-200",
+      "driver": "cdp-text",
+      "s": 1
+    },
+    {
+      "v": "V-200",
+      "driver": "cdp-click",
+      "s": 1
+    },
+    {
+      "v": "V-200",
+      "driver": "cdp-free",
+      "s": 1
+    },
+    {
+      "v": "V-200",
+      "driver": "assign",
+      "s": 1
+    },
+    {
+      "v": "V-200",
+      "driver": "inpage",
+      "s": 1
+    },
+    {
+      "v": "V-5000",
+      "driver": "idle",
+      "s": 1
+    },
+    {
+      "v": "V-5000",
+      "driver": "cdp",
+      "s": 1
+    },
+    {
+      "v": "V-5000",
+      "driver": "cdp-text",
+      "s": 1
+    },
+    {
+      "v": "V-5000",
+      "driver": "cdp-click",
+      "s": 1
+    },
+    {
+      "v": "V-5000",
+      "driver": "cdp-free",
+      "s": 1
+    },
+    {
+      "v": "V-5000",
+      "driver": "assign",
+      "s": 1
+    },
+    {
+      "v": "V-5000",
+      "driver": "inpage",
+      "s": 1
+    }
+  ],
+  "chrome": "158.0.8127.88"
+}
