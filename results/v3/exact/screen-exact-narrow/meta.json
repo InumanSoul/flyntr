@@ -85,6 +85,221 @@
         "--profile",
         "mobile-emulated"
       ]
+    },
+    {
+      "date": "2026-12-17T01:07:01.434Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "mobile-emulated",
+      "block": 0,
+      "seed": 4205,
+      "viewport": "390x844 dpr3 mobile emulation, CPU 4x throttle (NOT a real device)",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "early": 2500,
+      "late": 25000,
+      "query": "Sopa",
+      "cells": [
+        "blank",
+        "EVn-0",
+        "A1rn-0",
+        "Vrn-0",
+        "EVn-long2000",
+        "A1rn-long2000",
+        "Vrn-long2000"
+      ],
+      "argv": [
+        "--out",
+        "results/v3/exact/screen-exact-narrow",
+        "--arms",
+        "results/v3/exact/p4-exact-narrow.json",
+        "--block",
+        "0",
+        "--seed",
+        "4205",
+        "--profile",
+        "mobile-emulated"
+      ]
+    },
+    {
+      "date": "2026-12-17T01:07:05.215Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "mobile-emulated",
+      "block": 1,
+      "seed": 4205,
+      "viewport": "390x844 dpr3 mobile emulation, CPU 4x throttle (NOT a real device)",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "early": 2500,
+      "late": 25000,
+      "query": "Sopa",
+      "cells": [
+        "blank",
+        "EVn-0",
+        "A1rn-0",
+        "Vrn-0",
+        "EVn-long2000",
+        "A1rn-long2000",
+        "Vrn-long2000"
+      ],
+      "argv": [
+        "--out",
+        "results/v3/exact/screen-exact-narrow",
+        "--arms",
+        "results/v3/exact/p4-exact-narrow.json",
+        "--block",
+        "1",
+        "--seed",
+        "4205",
+        "--profile",
+        "mobile-emulated"
+      ]
+    },
+    {
+      "date": "2026-12-17T01:27:47.569Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "mobile-emulated",
+      "block": 2,
+      "seed": 4205,
+      "viewport": "390x844 dpr3 mobile emulation, CPU 4x throttle (NOT a real device)",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "early": 2500,
+      "late": 25000,
+      "query": "Sopa",
+      "cells": [
+        "blank",
+        "EVn-0",
+        "A1rn-0",
+        "Vrn-0",
+        "EVn-long2000",
+        "A1rn-long2000",
+        "Vrn-long2000"
+      ],
+      "argv": [
+        "--out",
+        "results/v3/exact/screen-exact-narrow",
+        "--arms",
+        "results/v3/exact/p4-exact-narrow.json",
+        "--block",
+        "2",
+        "--seed",
+        "4205",
+        "--profile",
+        "mobile-emulated"
+      ]
+    },
+    {
+      "date": "2026-12-17T01:52:20.694Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "mobile-emulated",
+      "block": 3,
+      "seed": 4205,
+      "viewport": "390x844 dpr3 mobile emulation, CPU 4x throttle (NOT a real device)",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "early": 2500,
+      "late": 25000,
+      "query": "Sopa",
+      "cells": [
+        "blank",
+        "EVn-0",
+        "A1rn-0",
+        "Vrn-0",
+        "EVn-long2000",
+        "A1rn-long2000",
+        "Vrn-long2000"
+      ],
+      "argv": [
+        "--out",
+        "results/v3/exact/screen-exact-narrow",
+        "--arms",
+        "results/v3/exact/p4-exact-narrow.json",
+        "--block",
+        "3",
+        "--seed",
+        "4205",
+        "--profile",
+        "mobile-emulated"
+      ]
+    },
+    {
+      "date": "2026-12-17T02:16:55.447Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "mobile-emulated",
+      "block": 4,
+      "seed": 4205,
+      "viewport": "390x844 dpr3 mobile emulation, CPU 4x throttle (NOT a real device)",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "early": 2500,
+      "late": 25000,
+      "query": "Sopa",
+      "cells": [
+        "blank",
+        "EVn-0",
+        "A1rn-0",
+        "Vrn-0",
+        "EVn-long2000",
+        "A1rn-long2000",
+        "Vrn-long2000"
+      ],
+      "argv": [
+        "--out",
+        "results/v3/exact/screen-exact-narrow",
+        "--arms",
+        "results/v3/exact/p4-exact-narrow.json",
+        "--block",
+        "4",
+        "--seed",
+        "4205",
+        "--profile",
+        "mobile-emulated"
+      ]
     }
   ],
   "records": {

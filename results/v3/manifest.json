@@ -1,7 +1,7 @@
 {
  "phase": "3.0/3.1",
- "frozenAt": "draft",
- "commit": "671b76a771dd440c3d35206102efa7c8746bb959",
+ "frozenAt": "2026-12-17T02:22:03.865Z",
+ "commit": "0ea6b0645a07c15abb1aff758ee2280bbb749ea9",
  "pedilacSha256": "ccee0aa491f0ccadda1957a66c25ebf6537e9246ed936560045e7a28031adb0c",
  "toolchain": {
   "rustc": "rustc 1.97.0 (2d8144b78 2026-07-07)",
@@ -690,6 +690,7 @@
  "exclusions": [
   "Flex and block cards: fail parity at 200% text and narrow widths (parity/), excluded from P2 and P4",
   "Exact arms: reduced workload only (list + search), inner root with a fixed px port (630 desktop, 591 narrow); Exact silently mounts every row otherwise",
+  "Name collision: fixtures/scale/holdout-2000 (Phase 2) and fixtures/v3/holdout-2000 (seed 32) differ; every Phase 3 arm resolves fixtures/v3 first, so holdout-2000 here is the new seed-32 holdout",
   "Smoke numbers for V predate the end-of-list fix and are not used",
   "Real device: unavailable (device/rows.jsonl); emulation is never substituted",
   "Image stress: not run as a cold matrix; the v2 schema has no image field and adding one would change the v2 contract. Covered only by the V probe with a real delayed image"

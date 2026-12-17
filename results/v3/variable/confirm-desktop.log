@@ -1,0 +1,8 @@
+0 V-200                        ok=33.4 lcp=48.0 el=133 pss=72939/67286 peak=73014 n=1 search=7.2/1 mid=1 end=1 clear=1 err=0
+0 A1-200                       ok=37.4 lcp=52.0 el=1201 pss=79458/74138 peak=79473 n=1 search=6.4/1 mid=1 end=1 clear=1 err=0
+0 A1-1000                      ok=84.3 lcp=120.0 el=5857 pss=104047/98711 peak=104057 n=1 search=13.4/1 mid=1 end=1 clear=1 err=0
+0 V-mixed-1000                 ok=26.9 lcp=40.0 el=133 pss=73959/68765 peak=74029 n=1 search=10.7/1 mid=1 end=1 clear=1 err=0
+0 A1-mixed-1000                ok=111.1 lcp=144.0 el=5857 pss=104577/99333 peak=104649 n=1 search=14.1/1 mid=1 end=1 clear=1 err=0
+0 V-1000                       ok=33.4 lcp=48.0 el=133 pss=74603/69290 peak=74623 n=1 search=7.8/1 mid=1 end=1 clear=1 err=0
+0 C1-5000                      ok=32.3 lcp=48.0 el=108 pss=75592/70338 peak=75662 n=1 search=9.6/1 mid=1 end=1 clear=1 err=0
+0 V-5000                       ok=33.8 lcp=48.0 el=133 pss=80671/75433 peak=80741 n=1 search=10.0/1 mid=1 end=1 clear=1 err=0
