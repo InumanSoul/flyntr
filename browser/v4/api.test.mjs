@@ -166,6 +166,23 @@ test("lost acknowledgement: committed write is confirmed by a re-read, never re-
   await ctx.close();
 });
 
+test("connection reset after commit: a browser re-send is absorbed by expectedRevision, no false conflict", async (t) => {
+  const { page, ctx, errors } = await open();
+  const it = sorted()[8];
+  mock.schedule([{ kind: "PATCH item", action: "reset" }]);
+  await edit(page, it.id, "Precio unitario", "3434");
+  await until(page, id => window.__inv.dump().revisions[id] === 2, it.id);
+  await page.waitForTimeout(100);
+  assert.equal(await cell(page, it.id, "Precio unitario"), "Gs. 3.434");
+  assert.equal(mock.item(it.id).revision, 2, "applied once");
+  const d = await dump(page);
+  assert.equal(d.draft, null, "no conflict editor");
+  const k = kinds();
+  t.diagnostic("network timeline: " + k.join(", "));
+  assert.deepEqual(errors, []);
+  await ctx.close();
+});
+
 test("timeout without commit rolls back only that mutation", async () => {
   const { page, ctx, errors } = await open();
   const [it, other] = [sorted()[6], sorted()[7]];

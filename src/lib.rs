@@ -45,6 +45,24 @@ fn v3_text(app_path: &Path) -> Result<Option<String>, Failure> {
     Ok(compiler::is_v3(&text).then_some(text))
 }
 
+/// Version-3 files have no strategy selection: `--profile` is refused.
+fn v3_compile(
+    app_path: &Path,
+    text: &str,
+    profile: Option<&Path>,
+) -> Result<compiler::Built, Failure> {
+    if profile.is_some() {
+        return Err(diagnostics::Diagnostic::new(
+            diagnostics::Code::Range,
+            source::display_name(app_path),
+            "",
+            "--profile applies to v2 auto only; version-3 apps declare their renderer",
+        )
+        .into());
+    }
+    compiler::compile(app_path, text)
+}
+
 fn load_profile(p: Option<&Path>) -> Result<Option<v2::select::LoadedProfile>, Failure> {
     p.map(v2::select::load_profile).transpose()
 }
@@ -57,7 +75,7 @@ fn load_profile(p: Option<&Path>) -> Result<Option<v2::select::LoadedProfile>, F
 /// See [`compile_ir`] and [`v2::compile_v2`].
 pub fn check(app_path: &Path, profile: Option<&Path>) -> Result<(), Failure> {
     if let Some(text) = v3_text(app_path)? {
-        return compiler::compile(app_path, &text).map(|_| ());
+        return v3_compile(app_path, &text, profile).map(|_| ());
     }
     match source::load_any(app_path)? {
         Loaded::V1(s) => validate::validate(s).map(|_| ()),
@@ -71,7 +89,7 @@ pub fn check(app_path: &Path, profile: Option<&Path>) -> Result<(), Failure> {
 /// See [`check`].
 pub fn ir_json(app_path: &Path, profile: Option<&Path>) -> Result<String, Failure> {
     if let Some(text) = v3_text(app_path)? {
-        let b = compiler::compile(app_path, &text)?;
+        let b = v3_compile(app_path, &text, profile)?;
         return Ok(serde_json::to_string_pretty(&b.ir).expect("ir serializes") + "\n");
     }
     match source::load_any(app_path)? {
@@ -88,7 +106,7 @@ pub fn ir_json(app_path: &Path, profile: Option<&Path>) -> Result<String, Failur
 /// See [`check`]; v1 specs are rejected with `E_VERSION`.
 pub fn explain_json(app_path: &Path, profile: Option<&Path>) -> Result<String, Failure> {
     if let Some(text) = v3_text(app_path)? {
-        let b = compiler::compile(app_path, &text)?;
+        let b = v3_compile(app_path, &text, profile)?;
         return Ok(serde_json::to_string_pretty(&b.fragments).expect("manifest serializes") + "\n");
     }
     match source::load_any(app_path)? {
@@ -112,7 +130,7 @@ pub fn explain_json(app_path: &Path, profile: Option<&Path>) -> Result<String, F
 /// See [`check`] and [`emit::write_files`].
 pub fn build(app_path: &Path, out: &Path, profile: Option<&Path>) -> Result<(), Failure> {
     if let Some(text) = v3_text(app_path)? {
-        let b = compiler::compile(app_path, &text)?;
+        let b = v3_compile(app_path, &text, profile)?;
         return compiler::out::write_tree(&b.files, out, &b.inputs);
     }
     match source::load_any(app_path)? {

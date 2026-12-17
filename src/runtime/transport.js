@@ -8,17 +8,17 @@
 //
 // Limits (all bounded): one active snapshot (recs); at most one in-flight
 // read (older reads are aborted, and a late result is ignored by
-// generation); at most one in-flight write per ID (pending); a tombstone
+// generation); at most one in-flight write per ID (writes); a tombstone
 // list of deleted IDs capped at MAX_TOMB, oldest evicted first. No
 // response bodies are retained after they are applied.
 const READ_TIMEOUT = 10000, WRITE_TIMEOUT = 4000, MAX_TOMB = 1024;
 const stateEl = $("state");
 let tState = "idle", readGen = 0, readCtl = null, snapRev = -1, everLoaded = false, retryBtn = null;
-const pending = new Map(); // id -> {before, f, v, expected, ctl, newer}
+const writes = new Map(); // id -> {before, f, v, expected, ctl, newer}
 const tomb = new Map(); // id -> revision at deletion (insertion order = age)
 const tTimeline = []; // bounded log of transport events (last 200)
 const xstats = { reads: 0, readsIgnored: 0, readsAborted: 0, writes: 0, conflicts: 0, rollbacks: 0, rereads: 0, invalid: 0, netMs: 0, decodeMs: 0, applyMs: 0 };
-const tPending = id => pending.has(id);
+const tPending = id => writes.has(id);
 function log(ev) { tTimeline.push([Math.round(performance.now()), ev]); if (tTimeline.length > 200) tTimeline.shift(); }
 function setState(s, text) {
   tState = s;
@@ -122,14 +122,14 @@ function applySnapshot(items, rev) {
     const tr = tomb.get(id);
     if (tr !== undefined) { if (rk >= 0 && r[rk] > tr) tomb.delete(id); else continue; } // no silent resurrection
     const s = slotOf.get(id), cur = s === undefined || !alive[s] ? null : recs[s];
-    const p = pending.get(id);
+    const p = writes.get(id);
     if (p) { if (rk < 0 || r[rk] > p.expected) p.newer = r; continue; } // reconciled when the write settles
     if (cur && rk >= 0 && r[rk] < cur[rk]) continue; // never overwrite a newer row revision
     if (cur && sameRec(cur, r)) continue;
     list.push(r);
   }
   const removed = [];
-  for (let s = 0; s < N; s++) if (alive[s] && !present.has(recs[s][KEY]) && !pending.has(recs[s][KEY])) removed.push(recs[s][KEY]);
+  for (let s = 0; s < N; s++) if (alive[s] && !present.has(recs[s][KEY]) && !writes.has(recs[s][KEY])) removed.push(recs[s][KEY]);
   for (const id of removed) bury(id, rk >= 0 ? recs[slotOf.get(id)][rk] : 0);
   if (list.length || removed.length) applyRecords(list, removed, false);
 }
@@ -141,12 +141,12 @@ function bury(id, rev) { tomb.delete(id); tomb.set(id, rev); if (tomb.size > MAX
 // committed version is kept until the server answers.
 function tPatch(s, f, v) {
   const id = recs[s][KEY];
-  if (pending.has(id)) return false;
+  if (writes.has(id)) return false;
   const before = recs[s].slice(0, DERIVED_AT), next = before.slice();
   next[f] = v;
   const ctl = new AbortController();
   const p = { before, f, v, expected: REV >= 0 ? before[REV] : 0, ctl, newer: null };
-  pending.set(id, p);
+  writes.set(id, p);
   xstats.writes++;
   applyRecords([next], [], true);
   log("patch " + id + " " + API_FIELDS[f][0] + "=" + v);
@@ -157,11 +157,11 @@ function tPatch(s, f, v) {
   return true;
 }
 function settle(id, p, res) {
-  if (pending.get(id) !== p) return;
+  if (writes.get(id) !== p) return;
   if (res.status === 200) {
     let r;
     try { r = vDecode(res.body); tCheck(res.body); } catch { xstats.invalid++; return uncertain(id, p, new Error("invalid")); }
-    pending.delete(id);
+    writes.delete(id);
     log("ok " + id);
     return applyRecords([newest(r, p.newer)], [], false);
   }
@@ -169,7 +169,14 @@ function settle(id, p, res) {
     xstats.conflicts++;
     let cur;
     try { tCheck(res.body.current); cur = vDecode(res.body.current); } catch { return uncertain(id, p, new Error("invalid")); }
-    pending.delete(id);
+    writes.delete(id);
+    // A 409 whose current record already holds exactly our value one revision
+    // after the expected one is our own write seen twice (an ack lost on a
+    // reset connection that the browser's network stack re-sent): committed.
+    if (REV >= 0 && cur[REV] === p.expected + 1 && cur[p.f] === p.v) {
+      log("committed (409 echo) " + id);
+      return applyRecords([cur], [], false);
+    }
     log("conflict " + id);
     applyRecords([cur], [], false);
     // Keep the user's input, show the server value, require an explicit retry.
@@ -180,12 +187,12 @@ function settle(id, p, res) {
     }
     return;
   }
-  if (res.status === 404) { pending.delete(id); log("gone " + id); bury(id, p.expected); say(T.deleted); return applyRecords([], [id], false); }
+  if (res.status === 404) { writes.delete(id); log("gone " + id); bury(id, p.expected); say(T.deleted); return applyRecords([], [id], false); }
   // 422, 500 and other definite failures: roll back this mutation only.
   rollback(id, p, T.saveFailed);
 }
 function rollback(id, p, text) {
-  pending.delete(id);
+  writes.delete(id);
   xstats.rollbacks++;
   log("rollback " + id);
   applyRecords([p.newer || p.before], [], false);
@@ -194,16 +201,16 @@ function rollback(id, p, text) {
 // Timeout, dropped response or network error: the write may have
 // committed. Re-read the record before deciding; never re-send the PATCH.
 async function uncertain(id, p, e) {
-  if (pending.get(id) !== p) return;
+  if (writes.get(id) !== p) return;
   xstats.rereads++;
   log("uncertain " + id + " " + (e && e.name));
   let res;
   try { res = await fetchJson(ENDPOINT + "/" + encodeURIComponent(id), {}, READ_TIMEOUT); } catch { return rollback(id, p, T.saveFailed); }
-  if (pending.get(id) !== p) return;
-  if (res.status === 404) { pending.delete(id); bury(id, p.expected); say(T.deleted); return applyRecords([], [id], false); }
+  if (writes.get(id) !== p) return;
+  if (res.status === 404) { writes.delete(id); bury(id, p.expected); say(T.deleted); return applyRecords([], [id], false); }
   let r;
   try { tCheck(res.body); r = vDecode(res.body); } catch { return rollback(id, p, T.saveFailed); }
-  pending.delete(id);
+  writes.delete(id);
   const committed = REV >= 0 ? r[REV] > p.expected && r[p.f] === p.v : r[p.f] === p.v;
   log((committed ? "committed " : "not applied ") + id);
   applyRecords([r], [], false);
@@ -219,6 +226,6 @@ function tStart() {
 function tDispose() {
   readGen++;
   readCtl?.abort();
-  for (const p of pending.values()) p.ctl.abort();
-  pending.clear();
+  for (const p of writes.values()) p.ctl.abort();
+  writes.clear();
 }

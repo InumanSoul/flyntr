@@ -1,0 +1,78 @@
+{
+  "collection": {
+    "fields": [
+      {
+        "derived": false,
+        "index": 0,
+        "name": "id",
+        "type": "id"
+      },
+      {
+        "derived": false,
+        "index": 1,
+        "name": "name",
+        "type": "text"
+      },
+      {
+        "derived": false,
+        "index": 2,
+        "name": "category",
+        "type": "enum"
+      },
+      {
+        "derived": false,
+        "index": 3,
+        "max": 100000000,
+        "min": 0,
+        "name": "price",
+        "type": "money"
+      },
+      {
+        "derived": false,
+        "index": 4,
+        "name": "available",
+        "type": "bool"
+      }
+    ],
+    "filterFields": [
+      "category"
+    ],
+    "key": "id",
+    "maxRecords": 50000,
+    "projection": "cards",
+    "records": 3,
+    "renderer": "measured",
+    "rowState": [
+      "quantity"
+    ],
+    "searchFields": [
+      "name"
+    ],
+    "sort": [
+      {
+        "direction": "asc",
+        "field": "id"
+      }
+    ],
+    "sortable": [],
+    "source": "products",
+    "transport": "snapshot"
+  },
+  "document": {
+    "lang": "es-PY",
+    "title": "Catálogo"
+  },
+  "fragments": [
+    "collection-core",
+    "measured-core",
+    "view-cards",
+    "measured-runtime"
+  ],
+  "irVersion": 3,
+  "kind": "collection",
+  "requirements": {
+    "allItemsInHtml": false,
+    "completeListInAccessibilityTree": false,
+    "nativeFind": false
+  }
+}

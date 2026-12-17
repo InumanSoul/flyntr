@@ -359,7 +359,8 @@ pub(crate) fn build(c: &Collection) -> Result<Built, Failure> {
     let col = &a.collection;
     let api = a.data.kind == DataKind::Api;
     let mut rows = full_rows(c);
-    let presorted = col.sort.is_empty() || presort(c, &mut rows);
+    // API data arrives at runtime in server order: only snapshot rows can be presorted.
+    let presorted = col.sort.is_empty() || (!api && presort(c, &mut rows));
     let declared = c.fields.iter().filter(|f| !f.derived).count();
     let ncol = v.columns.len() + usize::from(v.selection);
     let lf = c.field(&v.label_field).expect("resolved");

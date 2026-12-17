@@ -1,0 +1,144 @@
+{
+  "collection": {
+    "fields": [
+      {
+        "derived": false,
+        "index": 0,
+        "name": "id",
+        "type": "id"
+      },
+      {
+        "derived": false,
+        "index": 1,
+        "name": "sku",
+        "type": "text"
+      },
+      {
+        "derived": false,
+        "index": 2,
+        "name": "name",
+        "type": "text"
+      },
+      {
+        "derived": false,
+        "index": 3,
+        "name": "category",
+        "type": "enum"
+      },
+      {
+        "derived": false,
+        "index": 4,
+        "name": "warehouse",
+        "type": "enum"
+      },
+      {
+        "derived": false,
+        "index": 5,
+        "max": 100000,
+        "min": 0,
+        "name": "onHand",
+        "type": "int"
+      },
+      {
+        "derived": false,
+        "index": 6,
+        "max": 100000,
+        "min": 0,
+        "name": "reserved",
+        "type": "int"
+      },
+      {
+        "derived": false,
+        "index": 7,
+        "max": 1000000,
+        "min": 0,
+        "name": "unitPrice",
+        "type": "money"
+      },
+      {
+        "derived": false,
+        "index": 8,
+        "name": "updated",
+        "type": "timestamp"
+      },
+      {
+        "derived": false,
+        "index": 9,
+        "max": 9007199254740991,
+        "min": 1,
+        "name": "revision",
+        "type": "int"
+      },
+      {
+        "derived": true,
+        "index": 10,
+        "max": 100000,
+        "min": 0,
+        "name": "available",
+        "type": "int"
+      },
+      {
+        "derived": true,
+        "index": 11,
+        "max": 100000000000,
+        "min": 0,
+        "name": "value",
+        "type": "money"
+      }
+    ],
+    "filterFields": [
+      "category",
+      "warehouse"
+    ],
+    "key": "id",
+    "maxRecords": 50000,
+    "projection": "table",
+    "records": 200,
+    "renderer": "measured",
+    "rowState": [
+      "selected",
+      "draft"
+    ],
+    "searchFields": [
+      "sku",
+      "name"
+    ],
+    "sort": [
+      {
+        "direction": "asc",
+        "field": "sku"
+      },
+      {
+        "direction": "asc",
+        "field": "id"
+      }
+    ],
+    "sortable": [
+      "sku",
+      "name",
+      "onHand",
+      "available",
+      "unitPrice",
+      "value"
+    ],
+    "source": "items",
+    "transport": "snapshot"
+  },
+  "document": {
+    "lang": "es-PY",
+    "title": "Inventario"
+  },
+  "fragments": [
+    "collection-core",
+    "measured-core",
+    "view-table",
+    "measured-runtime"
+  ],
+  "irVersion": 3,
+  "kind": "collection",
+  "requirements": {
+    "allItemsInHtml": false,
+    "completeListInAccessibilityTree": false,
+    "nativeFind": false
+  }
+}

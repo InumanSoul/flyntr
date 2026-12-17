@@ -1,0 +1,139 @@
+{
+  "document": {
+    "lang": "en",
+    "title": "Flyntr"
+  },
+  "fragments": [],
+  "irVersion": 3,
+  "kind": "site",
+  "logo": false,
+  "pages": [
+    {
+      "headings": [
+        {
+          "id": "flyntr",
+          "level": 1
+        },
+        {
+          "id": "what-it-builds-today",
+          "level": 2
+        },
+        {
+          "id": "where-to-go-next",
+          "level": 2
+        }
+      ],
+      "slug": "",
+      "title": "Home"
+    },
+    {
+      "headings": [
+        {
+          "id": "getting-started",
+          "level": 1
+        },
+        {
+          "id": "installation",
+          "level": 2
+        },
+        {
+          "id": "build-the-examples",
+          "level": 2
+        },
+        {
+          "id": "generate-larger-data",
+          "level": 2
+        },
+        {
+          "id": "rebuilding",
+          "level": 2
+        }
+      ],
+      "slug": "getting-started",
+      "title": "Getting started"
+    },
+    {
+      "headings": [
+        {
+          "id": "architecture",
+          "level": 1
+        },
+        {
+          "id": "ownership",
+          "level": 2
+        },
+        {
+          "id": "runtime-fragments",
+          "level": 2
+        },
+        {
+          "id": "measured-rendering",
+          "level": 2
+        },
+        {
+          "id": "static-sites",
+          "level": 2
+        },
+        {
+          "id": "what-is-not-here",
+          "level": 2
+        }
+      ],
+      "slug": "architecture",
+      "title": "Architecture"
+    },
+    {
+      "headings": [
+        {
+          "id": "benchmarks",
+          "level": 1
+        },
+        {
+          "id": "method",
+          "level": 2
+        },
+        {
+          "id": "results",
+          "level": 2
+        }
+      ],
+      "slug": "benchmarks",
+      "title": "Benchmarks"
+    },
+    {
+      "headings": [
+        {
+          "id": "cli-reference",
+          "level": 1
+        },
+        {
+          "id": "check",
+          "level": 2
+        },
+        {
+          "id": "ir",
+          "level": 2
+        },
+        {
+          "id": "explain",
+          "level": 2
+        },
+        {
+          "id": "build",
+          "level": 2
+        },
+        {
+          "id": "experiment",
+          "level": 2
+        },
+        {
+          "id": "errors",
+          "level": 2
+        }
+      ],
+      "slug": "cli",
+      "title": "CLI reference"
+    }
+  ],
+  "search": false
+}

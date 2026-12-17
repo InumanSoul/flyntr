@@ -5,7 +5,9 @@
 //         -> 200 item | 409 {current} | 422 {error} | 404
 // The store is resettable and seeded. A scripted scheduler decides each
 // response: ok, delay(ms), hold(tag) until released, drop (apply, then
-// destroy the socket: a lost acknowledgement), malformed, http(status),
+// never answer: a lost acknowledgement; the client times out), reset (apply,
+// then destroy the socket; Chrome may transparently re-send the request on a
+// reused connection, which is recorded), malformed, http(status),
 // or never (no answer; the client times out). Every request is recorded in
 // a replayable timeline with network wait, server time and outcome.
 const MAX = { onHand: 100000, unitPrice: 1000000 };
@@ -71,7 +73,8 @@ export function createMock(data) {
     const [status, out] = respond(rec, req, res, path, body);
     rec.status = status;
     rec.serverMs = +(performance.now() - t0).toFixed(1);
-    if (step.action === "drop") { rec.status = "dropped"; res.socket?.destroy(); return; }
+    if (step.action === "drop") { rec.status = "dropped"; return; } // applied, never answered
+    if (step.action === "reset") { rec.status = "reset"; res.socket?.destroy(); return; }
     if (step.action === "malformed") return send(res, 200, null, step.body ?? "{\"revision\":");
     send(res, status, out);
   }

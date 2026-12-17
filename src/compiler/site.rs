@@ -37,9 +37,17 @@ impl SiteLang {
     }
 }
 
+#[derive(Debug, Clone, Copy, Deserialize)]
+#[serde(rename_all = "lowercase")]
+enum SiteKind {
+    Site,
+}
+
 #[derive(Debug, Clone, Deserialize)]
 #[serde(deny_unknown_fields, rename_all = "camelCase")]
 pub struct SiteApp {
+    #[allow(dead_code)]
+    kind: SiteKind,
     pub version: u8,
     pub title: String,
     pub lang: SiteLang,

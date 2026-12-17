@@ -44,8 +44,13 @@ pub const MAX_SAFE: u64 = (1 << 53) - 1;
 
 // ------------------------------------------------------------------ spec
 
-#[derive(Debug, Clone, Deserialize)]
-#[serde(tag = "kind", rename_all = "lowercase")]
+#[derive(Debug, Clone, Copy, Deserialize)]
+#[serde(rename_all = "lowercase")]
+enum CollectionKind {
+    Collection,
+}
+
+#[derive(Debug, Clone)]
 #[allow(clippy::large_enum_variant)] // parsed once per build, never stored in bulk
 pub enum AppV3 {
     Collection(CollectionApp),
@@ -55,6 +60,10 @@ pub enum AppV3 {
 #[derive(Debug, Clone, Deserialize)]
 #[serde(deny_unknown_fields, rename_all = "camelCase")]
 pub struct CollectionApp {
+    /// Always "collection" (dispatch happens before parsing; kept so the
+    /// struct parses the file directly and serde reports line:column).
+    #[allow(dead_code)]
+    kind: CollectionKind,
     pub version: u8,
     pub title: String,
     pub lang: Lang,
@@ -254,7 +263,12 @@ fn cap(mut list: Vec<Diagnostic>) -> Vec<Diagnostic> {
         let file = list[0].file.clone();
         list.truncate(MAX_DIAGNOSTICS);
         let code = list[0].code;
-        list.push(Diagnostic::new(code, &file, "", format!("{more} more problems not shown")));
+        list.push(Diagnostic::new(
+            code,
+            &file,
+            "",
+            format!("{more} more problems not shown"),
+        ));
     }
     list
 }
@@ -293,7 +307,24 @@ pub fn is_v3(text: &str) -> bool {
 /// # Errors
 /// `E_PARSE` (shape, unknown keys) and `E_VERSION`.
 pub fn parse_app(text: &str, name: &str) -> Result<AppV3, Failure> {
-    let app: AppV3 = source::parse(text, name)?;
+    // Dispatch on `kind`, then parse the concrete struct from the text so
+    // shape errors keep their line:column (internally tagged enums lose it).
+    let kind = serde_json::from_str::<Value>(text)
+        .ok()
+        .and_then(|v| v.get("kind").and_then(Value::as_str).map(str::to_owned));
+    let app = match kind.as_deref() {
+        Some("collection") => AppV3::Collection(source::parse(text, name)?),
+        Some("site") => AppV3::Site(source::parse(text, name)?),
+        _ => {
+            return Err(Diagnostic::new(
+                Code::Range,
+                name,
+                "/kind",
+                "expected \"collection\" or \"site\"",
+            )
+            .into());
+        }
+    };
     let v = match &app {
         AppV3::Collection(c) => c.version,
         AppV3::Site(s) => s.version,
@@ -663,7 +694,8 @@ fn resolve_fields(app: &CollectionApp, name: &str) -> Result<Vec<Field>, Failure
     } else if let Some(p) = text_problem_v2(&app.title) {
         e.push(Code::Range, "/title", p);
     }
-    if app.debug_hooks && c.renderer != Renderer::Measured && matches!(app.view, ViewSpec::Cards(_)) {
+    if app.debug_hooks && c.renderer != Renderer::Measured && matches!(app.view, ViewSpec::Cards(_))
+    {
         e.push(
             Code::Range,
             "/debugHooks",
@@ -828,8 +860,22 @@ fn load_records(
             }
         }
         out.push(row);
-        if e.list.len() > 50 {
-            break;
+        if e.list.len() >= MAX_DIAGNOSTICS && i + 1 < items.len() {
+            // Stop early: report what was seen and where checking stopped.
+            let note = format!(
+                "stopped after {} problems at record {} of {}",
+                e.list.len(),
+                i + 1,
+                items.len()
+            );
+            e.list.truncate(MAX_DIAGNOSTICS);
+            e.list.push(Diagnostic::new(
+                Code::Range,
+                data_name,
+                format!("/{key}/{}", i + 1),
+                note,
+            ));
+            return Err(Failure(e.list));
         }
     }
     e.done()?;
