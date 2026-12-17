@@ -14,7 +14,7 @@ const argv = process.argv.slice(2);
 const STAGE = argv.includes("--stage") ? argv[argv.indexOf("--stage") + 1] : "confirm";
 const DIR = join(HERE, STAGE);
 const COLD = ["firstCorrectViewportMs", "domContentLoadedMs", "lcpMs", "searchTaskMs", "clearTaskMs", "sortTaskMs", "scrollMidTaskMs", "scrollEndTaskMs", "editMs",
-  "searchBlankPx", "scrollEndBlankPx", "elements", "domNodes", "liveRows", "transferBytes", "pssLateKiB", "heapUnforcedLateBytes", "heapPostGcBytes"];
+  "searchBlankPx", "scrollEndBlankPx", "elements", "domNodes", "liveRows", "transferBytes", "pssLateKiB", "pssAnonLateKiB", "heapUnforcedLateBytes", "heapPostGcBytes"];
 const CYC = ["cycleMs", "pssLateKiB", "pssAfterGcKiB", "heapPostGcBytes", "heapUnforcedLateBytes", "domNodes", "jsListeners"];
 const fmt = v => v == null ? "n/a" : Math.abs(v.median) >= 1000 ? Math.round(v.median).toString() : v.median.toFixed(1);
 const ci = v => v?.ci95 ? ` [${v.ci95.map(x => Math.abs(x) >= 1000 ? Math.round(x) : x.toFixed(1)).join(", ")}]` : "";

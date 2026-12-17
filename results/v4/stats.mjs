@@ -48,7 +48,7 @@ export function summarize(rows, profile, metrics) {
       const fn = b => ix.get(b, arm, m), v = stat(fn, ix.blocks);
       o[m] = v === null ? null : { median: v, ci95: bootstrap(ix.blocks, bs => stat(fn, bs), { draws: 2000 }) };
     }
-    for (const m of ["pssLateKiB", "pssEarlyKiB", "pssUnforcedPeakKiB"]) {
+    for (const m of ["pssLateKiB", "pssEarlyKiB", "pssUnforcedPeakKiB", "pssAnonLateKiB"]) {
       const fn = b => inc(b, arm, m), v = stat(fn, ix.blocks);
       o["inc_" + m] = v === null ? null : { median: v, ci95: bootstrap(ix.blocks, bs => stat(fn, bs), { draws: 2000 }) };
     }

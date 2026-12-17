@@ -5,8 +5,8 @@
 // elements, PSS at --late ms (single renderer only); for the search variant
 // the time from first trusted keystroke to the first result link.
 //
-// Usage: node benchmarks/docs-bench.mjs --out DIR [--reps 20] [--late 5000] [--profile desktop|mobile-emulated]
-import { mkdirSync, appendFileSync, readFileSync, writeFileSync, rmSync } from "node:fs";
+// Usage: node benchmarks/docs-bench.mjs --out DIR [--reps 20] [--late 5000] [--profile desktop|mobile-emulated] [--css-split]
+import { mkdirSync, appendFileSync, readFileSync, writeFileSync, rmSync, cpSync, copyFileSync } from "node:fs";
 import { join } from "node:path";
 import { execFileSync } from "node:child_process";
 import { chromium } from "../browser/v4/pw.mjs";
@@ -27,6 +27,15 @@ const BIN = join(ROOT, "target/release/flyntr");
 execFileSync(BIN, ["build", join(ROOT, "examples/documentation/app.json"), "--out", join(B, "flyntr")]);
 execFileSync(BIN, ["build", join(ROOT, "examples/documentation/app-search.json"), "--out", join(B, "flyntr-search")]);
 const dirs = { "flyntr": join(B, "flyntr"), "flyntr-search": join(B, "flyntr-search"), "handwritten": join(ROOT, "benchmarks/docs/handwritten") };
+// --css-split (diagnostic, decisions.md D29): replace the search variant with
+// the Flyntr build carrying the handwritten page's stylesheet, so an FCP gap
+// can be attributed to markup or to CSS. The gate input stays the default run.
+if (argv.includes("--css-split")) {
+  delete dirs["flyntr-search"];
+  cpSync(join(B, "flyntr"), join(B, "flyntr-mincss"), { recursive: true });
+  copyFileSync(join(ROOT, "benchmarks/docs/handwritten/style.css"), join(B, "flyntr-mincss/style.css"));
+  dirs["flyntr-mincss"] = join(B, "flyntr-mincss");
+}
 const pss = pid => { try { return Number(readFileSync(`/proc/${pid}/smaps_rollup`, "utf8").match(/^Pss:\s+(\d+)/m)[1]); } catch { return null; } };
 const srv = await serve(dirs);
 writeFileSync(join(OUT, "meta.json"), JSON.stringify({ date: new Date().toISOString(), profile: PROFILE, reps: REPS, late: LATE, argv }, null, 1) + "\n");

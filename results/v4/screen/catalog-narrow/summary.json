@@ -1,0 +1,772 @@
+{
+ "stage": "screen",
+ "cell": "catalog-narrow",
+ "sha256": "41b728978a45e30ee132f8eb633fac31077d079ab2117cfaaf47d3449d341cdd",
+ "samples": 1260,
+ "profiles": {
+  "mobile-emulated": {
+   "V-holdout-2000-long": {
+    "kind": "catalog-frozen",
+    "renderer": "measured",
+    "features": "all",
+    "transport": null,
+    "mutation": null,
+    "fixture": "neutral/holdout-2000-long",
+    "n": 2000,
+    "workload": "catalog",
+    "shell": "V-0",
+    "blocks": 5,
+    "firstCorrectViewportMs": {
+     "median": 185.90000000037253,
+     "ci95": [
+      177.5,
+      206.19999999925494
+     ]
+    },
+    "domContentLoadedMs": {
+     "median": 240,
+     "ci95": [
+      161.2000000011176,
+      255
+     ]
+    },
+    "lcpMs": {
+     "median": 220,
+     "ci95": [
+      216,
+      244
+     ]
+    },
+    "searchTaskMs": {
+     "median": 63.90599999999996,
+     "ci95": [
+      44.61199999999999,
+      95.86399999999995
+     ]
+    },
+    "clearTaskMs": {
+     "median": 38.45299999999996,
+     "ci95": [
+      31.001,
+      51.560999999999964
+     ]
+    },
+    "scrollMidTaskMs": {
+     "median": 42.08399999999995,
+     "ci95": [
+      33.95300000000007,
+      47.546000000000035
+     ]
+    },
+    "scrollEndTaskMs": {
+     "median": 38.81800000000002,
+     "ci95": [
+      30.555,
+      61.86599999999998
+     ]
+    },
+    "searchBlankPx": {
+     "median": 0,
+     "ci95": [
+      0,
+      0
+     ]
+    },
+    "scrollEndBlankPx": {
+     "median": 0,
+     "ci95": [
+      0,
+      0
+     ]
+    },
+    "elements": {
+     "median": 105,
+     "ci95": [
+      105,
+      105
+     ]
+    },
+    "domNodes": {
+     "median": 392,
+     "ci95": [
+      392,
+      392
+     ]
+    },
+    "liveRows": {
+     "median": 11,
+     "ci95": [
+      11,
+      11
+     ]
+    },
+    "transferBytes": {
+     "median": 31323,
+     "ci95": [
+      31323,
+      31323
+     ]
+    },
+    "pssLateKiB": {
+     "median": 71038,
+     "ci95": [
+      69903,
+      71987
+     ]
+    },
+    "heapUnforcedLateBytes": {
+     "median": 2464904,
+     "ci95": [
+      2450972,
+      2467228
+     ]
+    },
+    "heapPostGcBytes": {
+     "median": 1741112,
+     "ci95": [
+      1739368,
+      1741136
+     ]
+    },
+    "inc_pssLateKiB": {
+     "median": 10097,
+     "ci95": [
+      8375,
+      11817
+     ]
+    },
+    "inc_pssEarlyKiB": {
+     "median": 11092,
+     "ci95": [
+      9374,
+      12871
+     ]
+    },
+    "inc_pssUnforcedPeakKiB": {
+     "median": 11064,
+     "ci95": [
+      9413,
+      12851
+     ]
+    }
+   },
+   "F-0": {
+    "kind": "catalog-flyntr",
+    "renderer": "measured",
+    "features": "all",
+    "transport": null,
+    "mutation": null,
+    "fixture": "neutral/0",
+    "n": 0,
+    "workload": "catalog",
+    "shell": "F-0",
+    "blocks": 5,
+    "firstCorrectViewportMs": {
+     "median": 145.30000000074506,
+     "ci95": [
+      116.40000000037253,
+      161.09999999962747
+     ]
+    },
+    "domContentLoadedMs": {
+     "median": 135.59999999962747,
+     "ci95": [
+      110.10000000149012,
+      147.89999999850988
+     ]
+    },
+    "lcpMs": {
+     "median": 164,
+     "ci95": [
+      140,
+      188
+     ]
+    },
+    "searchTaskMs": null,
+    "clearTaskMs": null,
+    "scrollMidTaskMs": null,
+    "scrollEndTaskMs": null,
+    "searchBlankPx": null,
+    "scrollEndBlankPx": null,
+    "elements": {
+     "median": 41,
+     "ci95": [
+      41,
+      41
+     ]
+    },
+    "domNodes": {
+     "median": 195,
+     "ci95": [
+      195,
+      195
+     ]
+    },
+    "liveRows": {
+     "median": 0,
+     "ci95": [
+      0,
+      0
+     ]
+    },
+    "transferBytes": {
+     "median": 11435,
+     "ci95": [
+      11435,
+      11435
+     ]
+    },
+    "pssLateKiB": {
+     "median": 60517,
+     "ci95": [
+      60119,
+      60881
+     ]
+    },
+    "heapUnforcedLateBytes": {
+     "median": 1889248,
+     "ci95": [
+      1889232,
+      1889256
+     ]
+    },
+    "heapPostGcBytes": {
+     "median": 1354620,
+     "ci95": [
+      1354620,
+      1354620
+     ]
+    },
+    "inc_pssLateKiB": {
+     "median": 0,
+     "ci95": [
+      0,
+      0
+     ]
+    },
+    "inc_pssEarlyKiB": {
+     "median": 0,
+     "ci95": [
+      0,
+      0
+     ]
+    },
+    "inc_pssUnforcedPeakKiB": {
+     "median": 0,
+     "ci95": [
+      0,
+      0
+     ]
+    }
+   },
+   "F-holdout-2000-long": {
+    "kind": "catalog-flyntr",
+    "renderer": "measured",
+    "features": "all",
+    "transport": null,
+    "mutation": null,
+    "fixture": "neutral/holdout-2000-long",
+    "n": 2000,
+    "workload": "catalog",
+    "shell": "F-0",
+    "blocks": 5,
+    "firstCorrectViewportMs": {
+     "median": 192.59999999962747,
+     "ci95": [
+      152.19999999925494,
+      230.90000000037253
+     ]
+    },
+    "domContentLoadedMs": {
+     "median": 201.80000000074506,
+     "ci95": [
+      153.2999999988824,
+      304.90000000037253
+     ]
+    },
+    "lcpMs": {
+     "median": 220,
+     "ci95": [
+      188,
+      276
+     ]
+    },
+    "searchTaskMs": {
+     "median": 77.015,
+     "ci95": [
+      59.185999999999964,
+      108.46300000000004
+     ]
+    },
+    "clearTaskMs": {
+     "median": 35.10199999999997,
+     "ci95": [
+      28.56000000000003,
+      53.647
+     ]
+    },
+    "scrollMidTaskMs": {
+     "median": 38.23599999999993,
+     "ci95": [
+      31.915000000000028,
+      52.006
+     ]
+    },
+    "scrollEndTaskMs": {
+     "median": 33.679999999999936,
+     "ci95": [
+      22.421000000000024,
+      36.333999999999975
+     ]
+    },
+    "searchBlankPx": {
+     "median": 0,
+     "ci95": [
+      0,
+      0
+     ]
+    },
+    "scrollEndBlankPx": {
+     "median": 0,
+     "ci95": [
+      0,
+      0
+     ]
+    },
+    "elements": {
+     "median": 105,
+     "ci95": [
+      105,
+      105
+     ]
+    },
+    "domNodes": {
+     "median": 379,
+     "ci95": [
+      379,
+      379
+     ]
+    },
+    "liveRows": {
+     "median": 11,
+     "ci95": [
+      11,
+      11
+     ]
+    },
+    "transferBytes": {
+     "median": 34662,
+     "ci95": [
+      34662,
+      34662
+     ]
+    },
+    "pssLateKiB": {
+     "median": 71897,
+     "ci95": [
+      71469,
+      72047
+     ]
+    },
+    "heapUnforcedLateBytes": {
+     "median": 2278216,
+     "ci95": [
+      2271684,
+      2291244
+     ]
+    },
+    "heapPostGcBytes": {
+     "median": 1788792,
+     "ci95": [
+      1786800,
+      1788832
+     ]
+    },
+    "inc_pssLateKiB": {
+     "median": 11360,
+     "ci95": [
+      11004,
+      11613
+     ]
+    },
+    "inc_pssEarlyKiB": {
+     "median": 12293,
+     "ci95": [
+      11941,
+      12586
+     ]
+    },
+    "inc_pssUnforcedPeakKiB": {
+     "median": 12285,
+     "ci95": [
+      11971,
+      12594
+     ]
+    }
+   },
+   "A1-0": {
+    "kind": "catalog-frozen",
+    "renderer": "full",
+    "features": "all",
+    "transport": null,
+    "mutation": null,
+    "fixture": "neutral/0",
+    "n": 0,
+    "workload": "catalog",
+    "shell": "A1-0",
+    "blocks": 5,
+    "firstCorrectViewportMs": {
+     "median": 128.09999999962747,
+     "ci95": [
+      112.79999999888241,
+      183.40000000037253
+     ]
+    },
+    "domContentLoadedMs": {
+     "median": 90.59999999962747,
+     "ci95": [
+      77.69999999925494,
+      128.90000000037253
+     ]
+    },
+    "lcpMs": {
+     "median": 144,
+     "ci95": [
+      116,
+      208
+     ]
+    },
+    "searchTaskMs": null,
+    "clearTaskMs": null,
+    "scrollMidTaskMs": null,
+    "scrollEndTaskMs": null,
+    "searchBlankPx": null,
+    "scrollEndBlankPx": null,
+    "elements": {
+     "median": 39,
+     "ci95": [
+      39,
+      39
+     ]
+    },
+    "domNodes": {
+     "median": 188,
+     "ci95": [
+      188,
+      188
+     ]
+    },
+    "liveRows": {
+     "median": 0,
+     "ci95": [
+      0,
+      0
+     ]
+    },
+    "transferBytes": {
+     "median": 3042,
+     "ci95": [
+      3042,
+      3042
+     ]
+    },
+    "pssLateKiB": {
+     "median": 59829,
+     "ci95": [
+      59056,
+      60011
+     ]
+    },
+    "heapUnforcedLateBytes": {
+     "median": 1826724,
+     "ci95": [
+      1826720,
+      1826732
+     ]
+    },
+    "heapPostGcBytes": {
+     "median": 1304944,
+     "ci95": [
+      1304944,
+      1304944
+     ]
+    },
+    "inc_pssLateKiB": {
+     "median": 0,
+     "ci95": [
+      0,
+      0
+     ]
+    },
+    "inc_pssEarlyKiB": {
+     "median": 0,
+     "ci95": [
+      0,
+      0
+     ]
+    },
+    "inc_pssUnforcedPeakKiB": {
+     "median": 0,
+     "ci95": [
+      0,
+      0
+     ]
+    }
+   },
+   "A1-holdout-2000-long": {
+    "kind": "catalog-frozen",
+    "renderer": "full",
+    "features": "all",
+    "transport": null,
+    "mutation": null,
+    "fixture": "neutral/holdout-2000-long",
+    "n": 2000,
+    "workload": "catalog",
+    "shell": "A1-0",
+    "blocks": 5,
+    "firstCorrectViewportMs": {
+     "median": 395.19999999925494,
+     "ci95": [
+      232,
+      449.6000000014901
+     ]
+    },
+    "domContentLoadedMs": {
+     "median": 1168.4000000003725,
+     "ci95": [
+      865.9000000003725,
+      1325.9000000003725
+     ]
+    },
+    "lcpMs": {
+     "median": 332,
+     "ci95": [
+      264,
+      532
+     ]
+    },
+    "searchTaskMs": {
+     "median": 204.17799999999974,
+     "ci95": [
+      198.87200000000016,
+      304.3809999999998
+     ]
+    },
+    "clearTaskMs": {
+     "median": 1054.64,
+     "ci95": [
+      919.3719999999996,
+      1311.8309999999997
+     ]
+    },
+    "scrollMidTaskMs": {
+     "median": 103.9639999999995,
+     "ci95": [
+      80.58299999999986,
+      108.20899999999955
+     ]
+    },
+    "scrollEndTaskMs": {
+     "median": 92.43000000000023,
+     "ci95": [
+      77.5629999999996,
+      94.3379999999996
+     ]
+    },
+    "searchBlankPx": {
+     "median": 0,
+     "ci95": [
+      0,
+      0
+     ]
+    },
+    "scrollEndBlankPx": {
+     "median": 0,
+     "ci95": [
+      0,
+      0
+     ]
+    },
+    "elements": {
+     "median": 11675,
+     "ci95": [
+      11675,
+      11675
+     ]
+    },
+    "domNodes": {
+     "median": 27083,
+     "ci95": [
+      27083,
+      27083
+     ]
+    },
+    "liveRows": {
+     "median": 2000,
+     "ci95": [
+      2000,
+      2000
+     ]
+    },
+    "transferBytes": {
+     "median": 34656,
+     "ci95": [
+      34656,
+      34656
+     ]
+    },
+    "pssLateKiB": {
+     "median": 127247,
+     "ci95": [
+      126383,
+      131307
+     ]
+    },
+    "heapUnforcedLateBytes": {
+     "median": 1379980,
+     "ci95": [
+      1379964,
+      1383232
+     ]
+    },
+    "heapPostGcBytes": {
+     "median": 1361960,
+     "ci95": [
+      1361944,
+      1362436
+     ]
+    },
+    "inc_pssLateKiB": {
+     "median": 67534,
+     "ci95": [
+      66375,
+      71296
+     ]
+    },
+    "inc_pssEarlyKiB": {
+     "median": 68459,
+     "ci95": [
+      65466,
+      72565
+     ]
+    },
+    "inc_pssUnforcedPeakKiB": {
+     "median": 68672,
+     "ci95": [
+      68307,
+      72541
+     ]
+    }
+   },
+   "V-0": {
+    "kind": "catalog-frozen",
+    "renderer": "measured",
+    "features": "all",
+    "transport": null,
+    "mutation": null,
+    "fixture": "neutral/0",
+    "n": 0,
+    "workload": "catalog",
+    "shell": "V-0",
+    "blocks": 5,
+    "firstCorrectViewportMs": {
+     "median": 167.80000000074506,
+     "ci95": [
+      103.70000000111759,
+      179.80000000074506
+     ]
+    },
+    "domContentLoadedMs": {
+     "median": 155.5,
+     "ci95": [
+      93.60000000149012,
+      167.7000000011176
+     ]
+    },
+    "lcpMs": {
+     "median": 172,
+     "ci95": [
+      128,
+      208
+     ]
+    },
+    "searchTaskMs": null,
+    "clearTaskMs": null,
+    "scrollMidTaskMs": null,
+    "scrollEndTaskMs": null,
+    "searchBlankPx": null,
+    "scrollEndBlankPx": null,
+    "elements": {
+     "median": 41,
+     "ci95": [
+      41,
+      41
+     ]
+    },
+    "domNodes": {
+     "median": 195,
+     "ci95": [
+      195,
+      195
+     ]
+    },
+    "liveRows": {
+     "median": 0,
+     "ci95": [
+      0,
+      0
+     ]
+    },
+    "transferBytes": {
+     "median": 8096,
+     "ci95": [
+      8096,
+      8096
+     ]
+    },
+    "pssLateKiB": {
+     "median": 60973,
+     "ci95": [
+      60170,
+      61528
+     ]
+    },
+    "heapUnforcedLateBytes": {
+     "median": 1874252,
+     "ci95": [
+      1874248,
+      1875484
+     ]
+    },
+    "heapPostGcBytes": {
+     "median": 1339744,
+     "ci95": [
+      1339744,
+      1339744
+     ]
+    },
+    "inc_pssLateKiB": {
+     "median": 0,
+     "ci95": [
+      0,
+      0
+     ]
+    },
+    "inc_pssEarlyKiB": {
+     "median": 0,
+     "ci95": [
+      0,
+      0
+     ]
+    },
+    "inc_pssUnforcedPeakKiB": {
+     "median": 0,
+     "ci95": [
+      0,
+      0
+     ]
+    }
+   }
+  }
+ }
+}

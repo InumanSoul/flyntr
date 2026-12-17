@@ -1,0 +1,18 @@
+{
+ "date": "2026-12-17T17:25:40.607Z",
+ "node": "v22.23.5",
+ "profile": "mobile-emulated",
+ "reps": 10,
+ "settle": 3000,
+ "argv": [
+  "--out",
+  "results/v4/diag/readiness-narrow",
+  "--arms",
+  "results/v4/manifests/readiness-narrow.json",
+  "--reps",
+  "10",
+  "--profile",
+  "mobile-emulated"
+ ],
+ "viewport": "390x844 dpr3 mobile emulation, CPU 4x throttle (NOT a real device)"
+}

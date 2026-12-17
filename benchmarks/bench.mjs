@@ -196,7 +196,7 @@ function readProc(pid) {
   try {
     const roll = readFileSync(`/proc/${pid}/smaps_rollup`, "utf8");
     const kb = k => Number((roll.match(new RegExp(`^${k}:\\s+(\\d+)`, "m")) || [])[1]);
-    return { pss: kb("Pss"), rss: kb("Rss"), priv: kb("Private_Dirty") + kb("Private_Clean") };
+    return { pss: kb("Pss"), rss: kb("Rss"), priv: kb("Private_Dirty") + kb("Private_Clean"), anon: Number.isFinite(kb("Pss_Anon")) ? kb("Pss_Anon") : null };
   } catch { return null; }
 }
 async function renderers(browser) {
@@ -262,7 +262,7 @@ async function cold(srv, cell, order) {
     const p = s.one ? readProc(s.one) : null;
     if (p && (peak === null || p.pss > peak)) peak = p.pss;
     const heap = await s.cdp.send("Runtime.getHeapUsage");
-    mem[label] = { pssKiB: p?.pss ?? null, privateKiB: p?.priv ?? null, rssKiB: p?.rss ?? null, heapUnforcedBytes: heap.usedSize };
+    mem[label] = { pssKiB: p?.pss ?? null, anonKiB: p?.anon ?? null, privateKiB: p?.priv ?? null, rssKiB: p?.rss ?? null, heapUnforcedBytes: heap.usedSize };
   }
   const doc = await s.page.evaluate(() => {
     const nav = performance.getEntriesByType("navigation")[0];
@@ -282,8 +282,8 @@ async function cold(srv, cell, order) {
     firstCorrectViewportMs: s.okFound ? doc.ok : null, domContentLoadedMs: doc.dcl, lcpMs: doc.lcp, loadMs: doc.load,
     elements: doc.elements, liveRows: doc.liveRows, liveRowsAfterInteraction: maxLive, transferBytes: doc.transfer,
     domNodes: dom?.nodes ?? null, jsListeners: dom?.jsEventListeners ?? null, rendererCount: s.pids ? s.pids.length : null,
-    pssEarlyKiB: mem.early.pssKiB, pssLateKiB: mem.late.pssKiB, privateLateKiB: mem.late.privateKiB, rssLateKiB: mem.late.rssKiB,
-    pssUnforcedPeakKiB: peak, pssAfterGcKiB: pAfterGc?.pss ?? null,
+    pssEarlyKiB: mem.early.pssKiB, pssLateKiB: mem.late.pssKiB, pssAnonLateKiB: mem.late.anonKiB, privateLateKiB: mem.late.privateKiB, rssLateKiB: mem.late.rssKiB,
+    pssUnforcedPeakKiB: peak, pssAfterGcKiB: pAfterGc?.pss ?? null, pssAnonAfterGcKiB: pAfterGc?.anon ?? null,
     heapUnforcedEarlyBytes: mem.early.heapUnforcedBytes, heapUnforcedLateBytes: mem.late.heapUnforcedBytes, heapPostGcBytes: heapGc.usedSize,
     ...Object.fromEntries(steps.flatMap(k => [[k + "Ms", it[k]?.ms ?? null], [k + "TaskMs", it[k]?.taskMs ?? null],
       [k + "LayoutMs", it[k]?.layoutMs ?? null], [k + "BlankPx", it[k]?.blankPx ?? null], [k + "Correct", it[k]?.correct ?? null]])),
@@ -322,7 +322,7 @@ async function cycles(srv, cell, order) {
   await s.browser.close();
   cycleMs.sort((a, b) => a - b);
   Object.assign(row, { cycles: CYCLES, incorrectSteps: wrong, cycleMedianMs: cycleMs[cycleMs.length >> 1], cycleP95Ms: cycleMs[Math.floor(cycleMs.length * 0.95)],
-    pssAfterGcKiB: pGc?.pss ?? null, heapPostGcBytes: heapGc.usedSize, pageErrors: s.errors.length, wallMs: Date.now() - s.t0 });
+    pssAfterGcKiB: pGc?.pss ?? null, pssAnonAfterGcKiB: pGc?.anon ?? null, heapPostGcBytes: heapGc.usedSize, pageErrors: s.errors.length, wallMs: Date.now() - s.t0 });
   write(base(cell, order), row);
   return row;
 }

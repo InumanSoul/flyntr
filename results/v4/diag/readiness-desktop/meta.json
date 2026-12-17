@@ -1,0 +1,16 @@
+{
+ "date": "2026-12-17T17:24:46.046Z",
+ "node": "v22.23.5",
+ "profile": "desktop",
+ "reps": 10,
+ "settle": 3000,
+ "argv": [
+  "--out",
+  "results/v4/diag/readiness-desktop",
+  "--arms",
+  "results/v4/manifests/readiness.json",
+  "--reps",
+  "10"
+ ],
+ "viewport": "1280x900"
+}

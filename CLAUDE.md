@@ -1,10 +1,12 @@
-# pedilac: agent guide
+# Flyntr: agent guide
 
-pedilac is an experimental Rust ahead-of-time compiler for one restricted kind of app: a static restaurant catalogue (`app.json` + `menu.json` → `index.html`, `app.css`, optional `app.js`). It has two contracts:
-- **v1** (Phase 1): fixed layout, golden IR in `expected.ir.json`, reference output in `reference/`.
+Flyntr (formerly pedilac; the Cargo package and the legacy `pedilac` binary keep that id) is an experimental Rust ahead-of-time compiler and rendering runtime for restricted web applications. It has four contracts:
+- **v1** (Phase 1): a fixed-layout catalogue, golden IR in `expected.ir.json`, reference output in `reference/`.
 - **v2** (Phase 1.5/2): feature flags, rendering strategies (`full` | `deferred` | `windowed` | `packed` | `auto`), hard requirements, budgets, an `explain` command and a profile-driven selector.
+- **experiment** (Phase 3, benchmark-only): see below.
+- **v3** (Phase 4): `"version": 3` plus `"kind": "collection" | "site"` → `src/compiler/`. Collections (catalog cards, inventory table) share one collection core and one measured runtime; sites (documentation) ship no JS by default. Golden IR in `tests/golden/v3-*.ir.json`, fragment manifest in `dist/fragments.json`.
 
-Read `docs/reports/phase-3.md` (and `phase-2.md`) before proposing new work. They explain what the evidence does and does not support.
+Read `results/v4/report.md`, then `docs/reports/phase-3.md` (and `phase-2.md`), before proposing new work. They explain what the evidence does and does not support.
 - **experiment** (Phase 3, benchmark-only, outside the v2 contract): `pedilac experiment <spec.json> --out <dir>` builds presentation and renderer variants (card grid|flex|block, scroll root, section, containment, renderer full|fixed|measured). The default presentation reproduces `pedilac build` byte for byte.
 
 ## Commands

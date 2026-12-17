@@ -1,0 +1,14 @@
+{
+ "date": "2026-12-17T18:10:08.472Z",
+ "profile": "mobile-emulated",
+ "reps": 20,
+ "late": 5000,
+ "argv": [
+  "--out",
+  "results/v4/diag/docs-narrow",
+  "--reps",
+  "20",
+  "--profile",
+  "mobile-emulated"
+ ]
+}

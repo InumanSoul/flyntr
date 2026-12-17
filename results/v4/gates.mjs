@@ -84,8 +84,10 @@ for (const [k, n] of [["cd", "catalog desktop cold"], ["cn", "catalog narrow col
   const T = ["firstCorrectViewportMs", "domContentLoadedMs", "lcpMs", "searchTaskMs", "scrollEndTaskMs"];
   for (const m of T) timeGuard(C.cd, "desktop", "F-1000", "V-1000", m, "G3 catalog preservation (time)");
   memGuard(C.cd, "desktop", "F-1000", "V-1000", "G3 catalog preservation (memory)");
+  memGuard(C.cd, "desktop", "F-1000", "V-1000", "A anonymous PSS (reported, not gating; D30)", "pssAnonLateKiB");
   for (const m of T) timeGuard(C.cn, "mobile-emulated", "F-holdout-2000-long", "V-holdout-2000-long", m, "G3 catalog preservation (time)");
   memGuard(C.cn, "mobile-emulated", "F-holdout-2000-long", "V-holdout-2000-long", "G3 catalog preservation (memory)");
+  memGuard(C.cn, "mobile-emulated", "F-holdout-2000-long", "V-holdout-2000-long", "A anonymous PSS (reported, not gating; D30)", "pssAnonLateKiB");
   const js = join(ROOT, "tmp/v4/arms/F-1000/dist/app.js");
   if (existsSync(js)) { const g = gzipSync(readFileSync(js), { level: constants.Z_BEST_COMPRESSION }).length; add({ gate: "G3 catalog preservation (size)", cell: "F-1000 app.js", gzipBytes: g, limit: 10240, status: g < 10240 ? "pass" : "fail" }); }
   else unavailable("G3 catalog preservation (size)", "F-1000 app.js", "build missing");
@@ -97,6 +99,7 @@ for (const [k, n] of [["cd", "catalog desktop cold"], ["cn", "catalog narrow col
   for (const d of ["items-1000", "items-10000", "holdout-7500"]) {
     for (const m of T) timeGuard(C.id, "desktop", `inv-F-${d}`, `inv-vanilla-${d}`, m, "G4 inventory vs vanilla (time)");
     memGuard(C.id, "desktop", `inv-F-${d}`, `inv-vanilla-${d}`, "G4 inventory vs vanilla (memory)");
+    memGuard(C.id, "desktop", `inv-F-${d}`, `inv-vanilla-${d}`, "A anonymous PSS (reported, not gating; D30)", "pssAnonLateKiB");
     for (const m of T) timeGuard(C.id, "desktop", `inv-F-${d}`, `inv-react-${d}`, m, "R inventory vs React (reported, not gating)");
     memGuard(C.id, "desktop", `inv-F-${d}`, `inv-react-${d}`, "R inventory vs React (reported, not gating)");
   }

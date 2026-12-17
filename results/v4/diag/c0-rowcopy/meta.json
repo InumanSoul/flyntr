@@ -1,0 +1,63 @@
+{
+ "date": "2026-12-17T17:28:47.901Z",
+ "fixture": "5000",
+ "reps": 10,
+ "late": 25000,
+ "argv": [
+  "--out",
+  "results/v4/diag/c0-rowcopy",
+  "--fixture",
+  "5000",
+  "--reps",
+  "10"
+ ],
+ "edit": {
+  "from": "const recs = raw.map(r => ({ key: r[0], title: r[1], display: r[2], group: r[3], unit: r[4], sold: r[5] }));\nraw = null;\nconst N = recs.length;\nconst key = i => recs[i].key, title = i => recs[i].title, display = i => recs[i].display;\nconst groupOf = i => recs[i].group;\nconst unit = i => recs[i].unit === null ? -1 : recs[i].unit;\nconst sold = i => recs[i].sold === 1;",
+  "to": "const recs = raw;\nraw = null;\nconst N = recs.length;\nconst key = i => recs[i][0], title = i => recs[i][1], display = i => recs[i][2];\nconst groupOf = i => recs[i][3];\nconst unit = i => recs[i][4] === null ? -1 : recs[i][4];\nconst sold = i => recs[i][5] === 1;"
+ },
+ "historicalC0": {
+  "arm": {
+   "arm": "C0-5000",
+   "fixture": "5000",
+   "renderer": "fixed",
+   "features": "all",
+   "card": "grid",
+   "scrollRoot": "inner",
+   "section": true,
+   "containment": "none"
+  },
+  "experimentRevision": "v3-exp-1",
+  "spec": {
+   "experimentVersion": 1,
+   "app": "app.json",
+   "card": "grid",
+   "scrollRoot": "inner",
+   "section": true,
+   "containment": "none",
+   "renderer": "fixed",
+   "debugHooks": false
+  },
+  "strategy": "windowed",
+  "rows": 5000,
+  "files": [
+   {
+    "name": "index.html",
+    "bytes": 299294,
+    "gzipBytes": 55362,
+    "sha256": "9c4fdee7a01e37945cc51c89aa0d231c8e3c344e59a92b7e5bb88216d1a4af65"
+   },
+   {
+    "name": "app.css",
+    "bytes": 1131,
+    "gzipBytes": 566,
+    "sha256": "a5fbf5f456d79b9a5364f25dce95da429221d0f5e43cfca989aaf9eb4955a715"
+   },
+   {
+    "name": "app.js",
+    "bytes": 6260,
+    "gzipBytes": 2513,
+    "sha256": "038feecf735cd9b04bb841dc8dddfb2ed5b2c4881fabbe08beb9a8239a02908a"
+   }
+  ]
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "date": "2026-12-17T18:04:41.755Z",
+ "profile": "desktop",
+ "reps": 20,
+ "late": 5000,
+ "argv": [
+  "--out",
+  "results/v4/diag/docs-desktop",
+  "--reps",
+  "20"
+ ]
+}
