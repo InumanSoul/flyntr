@@ -1,0 +1,1526 @@
+{
+  "runs": [
+    {
+      "date": "2026-12-17T02:28:04.990Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "mobile-emulated",
+      "block": 0,
+      "seed": 4302,
+      "viewport": "390x844 dpr3 mobile emulation, CPU 4x throttle (NOT a real device)",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "early": 2500,
+      "late": 25000,
+      "query": "Sopa",
+      "cells": [
+        "blank",
+        "A1-0",
+        "V-0",
+        "C0-0",
+        "A1-long2000",
+        "V-long2000",
+        "C0-long2000",
+        "A1-holdout-2000",
+        "V-holdout-2000",
+        "C0-holdout-2000",
+        "A1-mixed-2000",
+        "V-mixed-2000",
+        "C0-mixed-2000"
+      ],
+      "argv": [
+        "--out",
+        "results/v3/variable/confirm-narrow",
+        "--arms",
+        "results/v3/variable/p4-narrow.json",
+        "--block",
+        "0",
+        "--seed",
+        "4302",
+        "--profile",
+        "mobile-emulated"
+      ]
+    },
+    {
+      "date": "2026-12-17T02:52:38.308Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "mobile-emulated",
+      "block": 1,
+      "seed": 4302,
+      "viewport": "390x844 dpr3 mobile emulation, CPU 4x throttle (NOT a real device)",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "early": 2500,
+      "late": 25000,
+      "query": "Sopa",
+      "cells": [
+        "blank",
+        "A1-0",
+        "V-0",
+        "C0-0",
+        "A1-long2000",
+        "V-long2000",
+        "C0-long2000",
+        "A1-holdout-2000",
+        "V-holdout-2000",
+        "C0-holdout-2000",
+        "A1-mixed-2000",
+        "V-mixed-2000",
+        "C0-mixed-2000"
+      ],
+      "argv": [
+        "--out",
+        "results/v3/variable/confirm-narrow",
+        "--arms",
+        "results/v3/variable/p4-narrow.json",
+        "--block",
+        "1",
+        "--seed",
+        "4302",
+        "--profile",
+        "mobile-emulated"
+      ]
+    },
+    {
+      "date": "2026-12-17T03:17:11.546Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "mobile-emulated",
+      "block": 2,
+      "seed": 4302,
+      "viewport": "390x844 dpr3 mobile emulation, CPU 4x throttle (NOT a real device)",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "early": 2500,
+      "late": 25000,
+      "query": "Sopa",
+      "cells": [
+        "blank",
+        "A1-0",
+        "V-0",
+        "C0-0",
+        "A1-long2000",
+        "V-long2000",
+        "C0-long2000",
+        "A1-holdout-2000",
+        "V-holdout-2000",
+        "C0-holdout-2000",
+        "A1-mixed-2000",
+        "V-mixed-2000",
+        "C0-mixed-2000"
+      ],
+      "argv": [
+        "--out",
+        "results/v3/variable/confirm-narrow",
+        "--arms",
+        "results/v3/variable/p4-narrow.json",
+        "--block",
+        "2",
+        "--seed",
+        "4302",
+        "--profile",
+        "mobile-emulated"
+      ]
+    },
+    {
+      "date": "2026-12-17T03:41:44.890Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "mobile-emulated",
+      "block": 3,
+      "seed": 4302,
+      "viewport": "390x844 dpr3 mobile emulation, CPU 4x throttle (NOT a real device)",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "early": 2500,
+      "late": 25000,
+      "query": "Sopa",
+      "cells": [
+        "blank",
+        "A1-0",
+        "V-0",
+        "C0-0",
+        "A1-long2000",
+        "V-long2000",
+        "C0-long2000",
+        "A1-holdout-2000",
+        "V-holdout-2000",
+        "C0-holdout-2000",
+        "A1-mixed-2000",
+        "V-mixed-2000",
+        "C0-mixed-2000"
+      ],
+      "argv": [
+        "--out",
+        "results/v3/variable/confirm-narrow",
+        "--arms",
+        "results/v3/variable/p4-narrow.json",
+        "--block",
+        "3",
+        "--seed",
+        "4302",
+        "--profile",
+        "mobile-emulated"
+      ]
+    },
+    {
+      "date": "2026-12-17T04:06:18.505Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "mobile-emulated",
+      "block": 4,
+      "seed": 4302,
+      "viewport": "390x844 dpr3 mobile emulation, CPU 4x throttle (NOT a real device)",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "early": 2500,
+      "late": 25000,
+      "query": "Sopa",
+      "cells": [
+        "blank",
+        "A1-0",
+        "V-0",
+        "C0-0",
+        "A1-long2000",
+        "V-long2000",
+        "C0-long2000",
+        "A1-holdout-2000",
+        "V-holdout-2000",
+        "C0-holdout-2000",
+        "A1-mixed-2000",
+        "V-mixed-2000",
+        "C0-mixed-2000"
+      ],
+      "argv": [
+        "--out",
+        "results/v3/variable/confirm-narrow",
+        "--arms",
+        "results/v3/variable/p4-narrow.json",
+        "--block",
+        "4",
+        "--seed",
+        "4302",
+        "--profile",
+        "mobile-emulated"
+      ]
+    },
+    {
+      "date": "2026-12-17T04:30:51.754Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "mobile-emulated",
+      "block": 5,
+      "seed": 4302,
+      "viewport": "390x844 dpr3 mobile emulation, CPU 4x throttle (NOT a real device)",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "early": 2500,
+      "late": 25000,
+      "query": "Sopa",
+      "cells": [
+        "blank",
+        "A1-0",
+        "V-0",
+        "C0-0",
+        "A1-long2000",
+        "V-long2000",
+        "C0-long2000",
+        "A1-holdout-2000",
+        "V-holdout-2000",
+        "C0-holdout-2000",
+        "A1-mixed-2000",
+        "V-mixed-2000",
+        "C0-mixed-2000"
+      ],
+      "argv": [
+        "--out",
+        "results/v3/variable/confirm-narrow",
+        "--arms",
+        "results/v3/variable/p4-narrow.json",
+        "--block",
+        "5",
+        "--seed",
+        "4302",
+        "--profile",
+        "mobile-emulated"
+      ]
+    },
+    {
+      "date": "2026-12-17T04:55:26.712Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "mobile-emulated",
+      "block": 6,
+      "seed": 4302,
+      "viewport": "390x844 dpr3 mobile emulation, CPU 4x throttle (NOT a real device)",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "early": 2500,
+      "late": 25000,
+      "query": "Sopa",
+      "cells": [
+        "blank",
+        "A1-0",
+        "V-0",
+        "C0-0",
+        "A1-long2000",
+        "V-long2000",
+        "C0-long2000",
+        "A1-holdout-2000",
+        "V-holdout-2000",
+        "C0-holdout-2000",
+        "A1-mixed-2000",
+        "V-mixed-2000",
+        "C0-mixed-2000"
+      ],
+      "argv": [
+        "--out",
+        "results/v3/variable/confirm-narrow",
+        "--arms",
+        "results/v3/variable/p4-narrow.json",
+        "--block",
+        "6",
+        "--seed",
+        "4302",
+        "--profile",
+        "mobile-emulated"
+      ]
+    },
+    {
+      "date": "2026-12-17T05:20:00.915Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "mobile-emulated",
+      "block": 7,
+      "seed": 4302,
+      "viewport": "390x844 dpr3 mobile emulation, CPU 4x throttle (NOT a real device)",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "early": 2500,
+      "late": 25000,
+      "query": "Sopa",
+      "cells": [
+        "blank",
+        "A1-0",
+        "V-0",
+        "C0-0",
+        "A1-long2000",
+        "V-long2000",
+        "C0-long2000",
+        "A1-holdout-2000",
+        "V-holdout-2000",
+        "C0-holdout-2000",
+        "A1-mixed-2000",
+        "V-mixed-2000",
+        "C0-mixed-2000"
+      ],
+      "argv": [
+        "--out",
+        "results/v3/variable/confirm-narrow",
+        "--arms",
+        "results/v3/variable/p4-narrow.json",
+        "--block",
+        "7",
+        "--seed",
+        "4302",
+        "--profile",
+        "mobile-emulated"
+      ]
+    },
+    {
+      "date": "2026-12-17T05:44:40.889Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "mobile-emulated",
+      "block": 8,
+      "seed": 4302,
+      "viewport": "390x844 dpr3 mobile emulation, CPU 4x throttle (NOT a real device)",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "early": 2500,
+      "late": 25000,
+      "query": "Sopa",
+      "cells": [
+        "blank",
+        "A1-0",
+        "V-0",
+        "C0-0",
+        "A1-long2000",
+        "V-long2000",
+        "C0-long2000",
+        "A1-holdout-2000",
+        "V-holdout-2000",
+        "C0-holdout-2000",
+        "A1-mixed-2000",
+        "V-mixed-2000",
+        "C0-mixed-2000"
+      ],
+      "argv": [
+        "--out",
+        "results/v3/variable/confirm-narrow",
+        "--arms",
+        "results/v3/variable/p4-narrow.json",
+        "--block",
+        "8",
+        "--seed",
+        "4302",
+        "--profile",
+        "mobile-emulated"
+      ]
+    },
+    {
+      "date": "2026-12-17T06:09:22.575Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "mobile-emulated",
+      "block": 9,
+      "seed": 4302,
+      "viewport": "390x844 dpr3 mobile emulation, CPU 4x throttle (NOT a real device)",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "early": 2500,
+      "late": 25000,
+      "query": "Sopa",
+      "cells": [
+        "blank",
+        "A1-0",
+        "V-0",
+        "C0-0",
+        "A1-long2000",
+        "V-long2000",
+        "C0-long2000",
+        "A1-holdout-2000",
+        "V-holdout-2000",
+        "C0-holdout-2000",
+        "A1-mixed-2000",
+        "V-mixed-2000",
+        "C0-mixed-2000"
+      ],
+      "argv": [
+        "--out",
+        "results/v3/variable/confirm-narrow",
+        "--arms",
+        "results/v3/variable/p4-narrow.json",
+        "--block",
+        "9",
+        "--seed",
+        "4302",
+        "--profile",
+        "mobile-emulated"
+      ]
+    },
+    {
+      "date": "2026-12-17T06:34:02.931Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "mobile-emulated",
+      "block": 10,
+      "seed": 4302,
+      "viewport": "390x844 dpr3 mobile emulation, CPU 4x throttle (NOT a real device)",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "early": 2500,
+      "late": 25000,
+      "query": "Sopa",
+      "cells": [
+        "blank",
+        "A1-0",
+        "V-0",
+        "C0-0",
+        "A1-long2000",
+        "V-long2000",
+        "C0-long2000",
+        "A1-holdout-2000",
+        "V-holdout-2000",
+        "C0-holdout-2000",
+        "A1-mixed-2000",
+        "V-mixed-2000",
+        "C0-mixed-2000"
+      ],
+      "argv": [
+        "--out",
+        "results/v3/variable/confirm-narrow",
+        "--arms",
+        "results/v3/variable/p4-narrow.json",
+        "--block",
+        "10",
+        "--seed",
+        "4302",
+        "--profile",
+        "mobile-emulated"
+      ]
+    },
+    {
+      "date": "2026-12-17T06:47:55.962Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "mobile-emulated",
+      "block": 11,
+      "seed": 4302,
+      "viewport": "390x844 dpr3 mobile emulation, CPU 4x throttle (NOT a real device)",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "early": 2500,
+      "late": 25000,
+      "query": "Sopa",
+      "cells": [
+        "blank",
+        "A1-0",
+        "V-0",
+        "C0-0",
+        "A1-long2000",
+        "V-long2000",
+        "C0-long2000",
+        "A1-holdout-2000",
+        "V-holdout-2000",
+        "C0-holdout-2000",
+        "A1-mixed-2000",
+        "V-mixed-2000",
+        "C0-mixed-2000"
+      ],
+      "argv": [
+        "--out",
+        "results/v3/variable/confirm-narrow",
+        "--arms",
+        "results/v3/variable/p4-narrow.json",
+        "--block",
+        "11",
+        "--seed",
+        "4302",
+        "--profile",
+        "mobile-emulated"
+      ]
+    },
+    {
+      "date": "2026-12-17T07:01:49.309Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "mobile-emulated",
+      "block": 12,
+      "seed": 4302,
+      "viewport": "390x844 dpr3 mobile emulation, CPU 4x throttle (NOT a real device)",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "early": 2500,
+      "late": 25000,
+      "query": "Sopa",
+      "cells": [
+        "blank",
+        "A1-0",
+        "V-0",
+        "C0-0",
+        "A1-long2000",
+        "V-long2000",
+        "C0-long2000",
+        "A1-holdout-2000",
+        "V-holdout-2000",
+        "C0-holdout-2000",
+        "A1-mixed-2000",
+        "V-mixed-2000",
+        "C0-mixed-2000"
+      ],
+      "argv": [
+        "--out",
+        "results/v3/variable/confirm-narrow",
+        "--arms",
+        "results/v3/variable/p4-narrow.json",
+        "--block",
+        "12",
+        "--seed",
+        "4302",
+        "--profile",
+        "mobile-emulated"
+      ]
+    },
+    {
+      "date": "2026-12-17T07:15:45.569Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "mobile-emulated",
+      "block": 13,
+      "seed": 4302,
+      "viewport": "390x844 dpr3 mobile emulation, CPU 4x throttle (NOT a real device)",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "early": 2500,
+      "late": 25000,
+      "query": "Sopa",
+      "cells": [
+        "blank",
+        "A1-0",
+        "V-0",
+        "C0-0",
+        "A1-long2000",
+        "V-long2000",
+        "C0-long2000",
+        "A1-holdout-2000",
+        "V-holdout-2000",
+        "C0-holdout-2000",
+        "A1-mixed-2000",
+        "V-mixed-2000",
+        "C0-mixed-2000"
+      ],
+      "argv": [
+        "--out",
+        "results/v3/variable/confirm-narrow",
+        "--arms",
+        "results/v3/variable/p4-narrow.json",
+        "--block",
+        "13",
+        "--seed",
+        "4302",
+        "--profile",
+        "mobile-emulated"
+      ]
+    },
+    {
+      "date": "2026-12-17T07:29:40.395Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "mobile-emulated",
+      "block": 14,
+      "seed": 4302,
+      "viewport": "390x844 dpr3 mobile emulation, CPU 4x throttle (NOT a real device)",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "early": 2500,
+      "late": 25000,
+      "query": "Sopa",
+      "cells": [
+        "blank",
+        "A1-0",
+        "V-0",
+        "C0-0",
+        "A1-long2000",
+        "V-long2000",
+        "C0-long2000",
+        "A1-holdout-2000",
+        "V-holdout-2000",
+        "C0-holdout-2000",
+        "A1-mixed-2000",
+        "V-mixed-2000",
+        "C0-mixed-2000"
+      ],
+      "argv": [
+        "--out",
+        "results/v3/variable/confirm-narrow",
+        "--arms",
+        "results/v3/variable/p4-narrow.json",
+        "--block",
+        "14",
+        "--seed",
+        "4302",
+        "--profile",
+        "mobile-emulated"
+      ]
+    },
+    {
+      "date": "2026-12-17T07:43:32.860Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "mobile-emulated",
+      "block": 15,
+      "seed": 4302,
+      "viewport": "390x844 dpr3 mobile emulation, CPU 4x throttle (NOT a real device)",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "early": 2500,
+      "late": 25000,
+      "query": "Sopa",
+      "cells": [
+        "blank",
+        "A1-0",
+        "V-0",
+        "C0-0",
+        "A1-long2000",
+        "V-long2000",
+        "C0-long2000",
+        "A1-holdout-2000",
+        "V-holdout-2000",
+        "C0-holdout-2000",
+        "A1-mixed-2000",
+        "V-mixed-2000",
+        "C0-mixed-2000"
+      ],
+      "argv": [
+        "--out",
+        "results/v3/variable/confirm-narrow",
+        "--arms",
+        "results/v3/variable/p4-narrow.json",
+        "--block",
+        "15",
+        "--seed",
+        "4302",
+        "--profile",
+        "mobile-emulated"
+      ]
+    },
+    {
+      "date": "2026-12-17T07:57:25.279Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "mobile-emulated",
+      "block": 16,
+      "seed": 4302,
+      "viewport": "390x844 dpr3 mobile emulation, CPU 4x throttle (NOT a real device)",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "early": 2500,
+      "late": 25000,
+      "query": "Sopa",
+      "cells": [
+        "blank",
+        "A1-0",
+        "V-0",
+        "C0-0",
+        "A1-long2000",
+        "V-long2000",
+        "C0-long2000",
+        "A1-holdout-2000",
+        "V-holdout-2000",
+        "C0-holdout-2000",
+        "A1-mixed-2000",
+        "V-mixed-2000",
+        "C0-mixed-2000"
+      ],
+      "argv": [
+        "--out",
+        "results/v3/variable/confirm-narrow",
+        "--arms",
+        "results/v3/variable/p4-narrow.json",
+        "--block",
+        "16",
+        "--seed",
+        "4302",
+        "--profile",
+        "mobile-emulated"
+      ]
+    },
+    {
+      "date": "2026-12-17T08:11:17.487Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "mobile-emulated",
+      "block": 17,
+      "seed": 4302,
+      "viewport": "390x844 dpr3 mobile emulation, CPU 4x throttle (NOT a real device)",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "early": 2500,
+      "late": 25000,
+      "query": "Sopa",
+      "cells": [
+        "blank",
+        "A1-0",
+        "V-0",
+        "C0-0",
+        "A1-long2000",
+        "V-long2000",
+        "C0-long2000",
+        "A1-holdout-2000",
+        "V-holdout-2000",
+        "C0-holdout-2000",
+        "A1-mixed-2000",
+        "V-mixed-2000",
+        "C0-mixed-2000"
+      ],
+      "argv": [
+        "--out",
+        "results/v3/variable/confirm-narrow",
+        "--arms",
+        "results/v3/variable/p4-narrow.json",
+        "--block",
+        "17",
+        "--seed",
+        "4302",
+        "--profile",
+        "mobile-emulated"
+      ]
+    },
+    {
+      "date": "2026-12-17T08:25:09.899Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "mobile-emulated",
+      "block": 18,
+      "seed": 4302,
+      "viewport": "390x844 dpr3 mobile emulation, CPU 4x throttle (NOT a real device)",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "early": 2500,
+      "late": 25000,
+      "query": "Sopa",
+      "cells": [
+        "blank",
+        "A1-0",
+        "V-0",
+        "C0-0",
+        "A1-long2000",
+        "V-long2000",
+        "C0-long2000",
+        "A1-holdout-2000",
+        "V-holdout-2000",
+        "C0-holdout-2000",
+        "A1-mixed-2000",
+        "V-mixed-2000",
+        "C0-mixed-2000"
+      ],
+      "argv": [
+        "--out",
+        "results/v3/variable/confirm-narrow",
+        "--arms",
+        "results/v3/variable/p4-narrow.json",
+        "--block",
+        "18",
+        "--seed",
+        "4302",
+        "--profile",
+        "mobile-emulated"
+      ]
+    },
+    {
+      "date": "2026-12-17T08:39:01.512Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "mobile-emulated",
+      "block": 19,
+      "seed": 4302,
+      "viewport": "390x844 dpr3 mobile emulation, CPU 4x throttle (NOT a real device)",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "early": 2500,
+      "late": 25000,
+      "query": "Sopa",
+      "cells": [
+        "blank",
+        "A1-0",
+        "V-0",
+        "C0-0",
+        "A1-long2000",
+        "V-long2000",
+        "C0-long2000",
+        "A1-holdout-2000",
+        "V-holdout-2000",
+        "C0-holdout-2000",
+        "A1-mixed-2000",
+        "V-mixed-2000",
+        "C0-mixed-2000"
+      ],
+      "argv": [
+        "--out",
+        "results/v3/variable/confirm-narrow",
+        "--arms",
+        "results/v3/variable/p4-narrow.json",
+        "--block",
+        "19",
+        "--seed",
+        "4302",
+        "--profile",
+        "mobile-emulated"
+      ]
+    }
+  ],
+  "records": {
+    "A1-0": {
+      "arm": {
+        "arm": "A1-0",
+        "fixture": "0",
+        "renderer": "full",
+        "features": "all",
+        "card": "grid",
+        "scrollRoot": "inner",
+        "section": true,
+        "containment": "none"
+      },
+      "experimentRevision": "v3-exp-1",
+      "spec": {
+        "experimentVersion": 1,
+        "app": "app.json",
+        "card": "grid",
+        "scrollRoot": "inner",
+        "section": true,
+        "containment": "none",
+        "renderer": "full",
+        "debugHooks": false
+      },
+      "strategy": "full",
+      "rows": 0,
+      "files": [
+        {
+          "name": "index.html",
+          "bytes": 1447,
+          "gzipBytes": 514,
+          "sha256": "248c8f15e8690cd520a9d301941640046d8671d660e6a90d0683daebefc047b3"
+        },
+        {
+          "name": "app.css",
+          "bytes": 1031,
+          "gzipBytes": 508,
+          "sha256": "db04d82b27c150d5f242cd9439748b388705123714d1f67c0e8d6a24b662071e"
+        },
+        {
+          "name": "app.js",
+          "bytes": 1676,
+          "gzipBytes": 830,
+          "sha256": "6d86b9bfa70b9e2e80fe2d10681491af448362459209e9ecd2550e492c03f487"
+        }
+      ]
+    },
+    "V-0": {
+      "arm": {
+        "arm": "V-0",
+        "fixture": "0",
+        "renderer": "measured",
+        "features": "all",
+        "card": "grid",
+        "scrollRoot": "inner",
+        "section": true,
+        "containment": "none"
+      },
+      "experimentRevision": "v3-exp-1",
+      "spec": {
+        "experimentVersion": 1,
+        "app": "app.json",
+        "card": "grid",
+        "scrollRoot": "inner",
+        "section": true,
+        "containment": "none",
+        "renderer": "measured",
+        "debugHooks": false
+      },
+      "strategy": "windowed",
+      "rows": 0,
+      "files": [
+        {
+          "name": "index.html",
+          "bytes": 1572,
+          "gzipBytes": 574,
+          "sha256": "13bc964f9163f41ebee25cdb19f3ede7098a6e93bdddbe7eee45e4e7c2dc5005"
+        },
+        {
+          "name": "app.css",
+          "bytes": 1212,
+          "gzipBytes": 592,
+          "sha256": "aa5b95cb8f62ede2d32b9d0acef3761d7a384ba70c84230fc9057d6c41ec4c58"
+        },
+        {
+          "name": "app.js",
+          "bytes": 15548,
+          "gzipBytes": 5715,
+          "sha256": "e0850079f7806a4622c31eb5c2605c5ddfd35d80e0a90fa319688af3d7bd4fee"
+        }
+      ]
+    },
+    "C0-0": {
+      "arm": {
+        "arm": "C0-0",
+        "fixture": "0",
+        "renderer": "fixed",
+        "features": "all",
+        "card": "grid",
+        "scrollRoot": "inner",
+        "section": true,
+        "containment": "none"
+      },
+      "experimentRevision": "v3-exp-1",
+      "spec": {
+        "experimentVersion": 1,
+        "app": "app.json",
+        "card": "grid",
+        "scrollRoot": "inner",
+        "section": true,
+        "containment": "none",
+        "renderer": "fixed",
+        "debugHooks": false
+      },
+      "strategy": "windowed",
+      "rows": 0,
+      "files": [
+        {
+          "name": "index.html",
+          "bytes": 1572,
+          "gzipBytes": 574,
+          "sha256": "13bc964f9163f41ebee25cdb19f3ede7098a6e93bdddbe7eee45e4e7c2dc5005"
+        },
+        {
+          "name": "app.css",
+          "bytes": 1131,
+          "gzipBytes": 566,
+          "sha256": "a5fbf5f456d79b9a5364f25dce95da429221d0f5e43cfca989aaf9eb4955a715"
+        },
+        {
+          "name": "app.js",
+          "bytes": 6260,
+          "gzipBytes": 2513,
+          "sha256": "038feecf735cd9b04bb841dc8dddfb2ed5b2c4881fabbe08beb9a8239a02908a"
+        }
+      ]
+    },
+    "A1-long2000": {
+      "arm": {
+        "arm": "A1-long2000",
+        "fixture": "holdout-2000-long",
+        "renderer": "full",
+        "features": "all",
+        "card": "grid",
+        "scrollRoot": "inner",
+        "section": true,
+        "containment": "none"
+      },
+      "experimentRevision": "v3-exp-1",
+      "spec": {
+        "experimentVersion": 1,
+        "app": "app.json",
+        "card": "grid",
+        "scrollRoot": "inner",
+        "section": true,
+        "containment": "none",
+        "renderer": "full",
+        "debugHooks": false
+      },
+      "strategy": "full",
+      "rows": 2000,
+      "files": [
+        {
+          "name": "index.html",
+          "bytes": 784694,
+          "gzipBytes": 32820,
+          "sha256": "a9615597eceb57d4007a0e168b78a3bf5139b7e87c352a51591c2bca0355552e"
+        },
+        {
+          "name": "app.css",
+          "bytes": 1031,
+          "gzipBytes": 508,
+          "sha256": "db04d82b27c150d5f242cd9439748b388705123714d1f67c0e8d6a24b662071e"
+        },
+        {
+          "name": "app.js",
+          "bytes": 1679,
+          "gzipBytes": 834,
+          "sha256": "f11020998f3f13d50846874e19deba2dde8fcbe5cb89445c966eb707015a2baf"
+        }
+      ]
+    },
+    "V-long2000": {
+      "arm": {
+        "arm": "V-long2000",
+        "fixture": "holdout-2000-long",
+        "renderer": "measured",
+        "features": "all",
+        "card": "grid",
+        "scrollRoot": "inner",
+        "section": true,
+        "containment": "none"
+      },
+      "experimentRevision": "v3-exp-1",
+      "spec": {
+        "experimentVersion": 1,
+        "app": "app.json",
+        "card": "grid",
+        "scrollRoot": "inner",
+        "section": true,
+        "containment": "none",
+        "renderer": "measured",
+        "debugHooks": false
+      },
+      "strategy": "windowed",
+      "rows": 2000,
+      "files": [
+        {
+          "name": "index.html",
+          "bytes": 226998,
+          "gzipBytes": 24136,
+          "sha256": "1aadf808a2f0f00428f3f3b7a4986b276719058bb4c993166223f8eb41053d0b"
+        },
+        {
+          "name": "app.css",
+          "bytes": 1212,
+          "gzipBytes": 592,
+          "sha256": "aa5b95cb8f62ede2d32b9d0acef3761d7a384ba70c84230fc9057d6c41ec4c58"
+        },
+        {
+          "name": "app.js",
+          "bytes": 15548,
+          "gzipBytes": 5715,
+          "sha256": "e0850079f7806a4622c31eb5c2605c5ddfd35d80e0a90fa319688af3d7bd4fee"
+        }
+      ]
+    },
+    "C0-long2000": {
+      "arm": {
+        "arm": "C0-long2000",
+        "fixture": "holdout-2000-long",
+        "renderer": "fixed",
+        "features": "all",
+        "card": "grid",
+        "scrollRoot": "inner",
+        "section": true,
+        "containment": "none"
+      },
+      "experimentRevision": "v3-exp-1",
+      "spec": {
+        "experimentVersion": 1,
+        "app": "app.json",
+        "card": "grid",
+        "scrollRoot": "inner",
+        "section": true,
+        "containment": "none",
+        "renderer": "fixed",
+        "debugHooks": false
+      },
+      "strategy": "windowed",
+      "rows": 2000,
+      "files": [
+        {
+          "name": "index.html",
+          "bytes": 226998,
+          "gzipBytes": 24136,
+          "sha256": "1aadf808a2f0f00428f3f3b7a4986b276719058bb4c993166223f8eb41053d0b"
+        },
+        {
+          "name": "app.css",
+          "bytes": 1131,
+          "gzipBytes": 566,
+          "sha256": "a5fbf5f456d79b9a5364f25dce95da429221d0f5e43cfca989aaf9eb4955a715"
+        },
+        {
+          "name": "app.js",
+          "bytes": 6260,
+          "gzipBytes": 2513,
+          "sha256": "038feecf735cd9b04bb841dc8dddfb2ed5b2c4881fabbe08beb9a8239a02908a"
+        }
+      ]
+    },
+    "A1-holdout-2000": {
+      "arm": {
+        "arm": "A1-holdout-2000",
+        "fixture": "holdout-2000",
+        "renderer": "full",
+        "features": "all",
+        "card": "grid",
+        "scrollRoot": "inner",
+        "section": true,
+        "containment": "none"
+      },
+      "experimentRevision": "v3-exp-1",
+      "spec": {
+        "experimentVersion": 1,
+        "app": "app.json",
+        "card": "grid",
+        "scrollRoot": "inner",
+        "section": true,
+        "containment": "none",
+        "renderer": "full",
+        "debugHooks": false
+      },
+      "strategy": "full",
+      "rows": 2000,
+      "files": [
+        {
+          "name": "index.html",
+          "bytes": 591129,
+          "gzipBytes": 58049,
+          "sha256": "da0b56442ca51a076f437cfcef7a5bc9c7df858a2dbca7e27f470345bae4dc6f"
+        },
+        {
+          "name": "app.css",
+          "bytes": 1031,
+          "gzipBytes": 508,
+          "sha256": "db04d82b27c150d5f242cd9439748b388705123714d1f67c0e8d6a24b662071e"
+        },
+        {
+          "name": "app.js",
+          "bytes": 1679,
+          "gzipBytes": 834,
+          "sha256": "f11020998f3f13d50846874e19deba2dde8fcbe5cb89445c966eb707015a2baf"
+        }
+      ]
+    },
+    "V-holdout-2000": {
+      "arm": {
+        "arm": "V-holdout-2000",
+        "fixture": "holdout-2000",
+        "renderer": "measured",
+        "features": "all",
+        "card": "grid",
+        "scrollRoot": "inner",
+        "section": true,
+        "containment": "none"
+      },
+      "experimentRevision": "v3-exp-1",
+      "spec": {
+        "experimentVersion": 1,
+        "app": "app.json",
+        "card": "grid",
+        "scrollRoot": "inner",
+        "section": true,
+        "containment": "none",
+        "renderer": "measured",
+        "debugHooks": false
+      },
+      "strategy": "windowed",
+      "rows": 2000,
+      "files": [
+        {
+          "name": "index.html",
+          "bytes": 156779,
+          "gzipBytes": 38503,
+          "sha256": "0f716f340eb5a6393a44b590bc8acb8048aa06bdb7d25594ecbb62519e4fca3d"
+        },
+        {
+          "name": "app.css",
+          "bytes": 1212,
+          "gzipBytes": 592,
+          "sha256": "aa5b95cb8f62ede2d32b9d0acef3761d7a384ba70c84230fc9057d6c41ec4c58"
+        },
+        {
+          "name": "app.js",
+          "bytes": 15548,
+          "gzipBytes": 5715,
+          "sha256": "e0850079f7806a4622c31eb5c2605c5ddfd35d80e0a90fa319688af3d7bd4fee"
+        }
+      ]
+    },
+    "C0-holdout-2000": {
+      "arm": {
+        "arm": "C0-holdout-2000",
+        "fixture": "holdout-2000",
+        "renderer": "fixed",
+        "features": "all",
+        "card": "grid",
+        "scrollRoot": "inner",
+        "section": true,
+        "containment": "none"
+      },
+      "experimentRevision": "v3-exp-1",
+      "spec": {
+        "experimentVersion": 1,
+        "app": "app.json",
+        "card": "grid",
+        "scrollRoot": "inner",
+        "section": true,
+        "containment": "none",
+        "renderer": "fixed",
+        "debugHooks": false
+      },
+      "strategy": "windowed",
+      "rows": 2000,
+      "files": [
+        {
+          "name": "index.html",
+          "bytes": 156779,
+          "gzipBytes": 38503,
+          "sha256": "0f716f340eb5a6393a44b590bc8acb8048aa06bdb7d25594ecbb62519e4fca3d"
+        },
+        {
+          "name": "app.css",
+          "bytes": 1131,
+          "gzipBytes": 566,
+          "sha256": "a5fbf5f456d79b9a5364f25dce95da429221d0f5e43cfca989aaf9eb4955a715"
+        },
+        {
+          "name": "app.js",
+          "bytes": 6260,
+          "gzipBytes": 2513,
+          "sha256": "038feecf735cd9b04bb841dc8dddfb2ed5b2c4881fabbe08beb9a8239a02908a"
+        }
+      ]
+    },
+    "A1-mixed-2000": {
+      "arm": {
+        "arm": "A1-mixed-2000",
+        "fixture": "mixed-2000",
+        "renderer": "full",
+        "features": "all",
+        "card": "grid",
+        "scrollRoot": "inner",
+        "section": true,
+        "containment": "none"
+      },
+      "experimentRevision": "v3-exp-1",
+      "spec": {
+        "experimentVersion": 1,
+        "app": "app.json",
+        "card": "grid",
+        "scrollRoot": "inner",
+        "section": true,
+        "containment": "none",
+        "renderer": "full",
+        "debugHooks": false
+      },
+      "strategy": "full",
+      "rows": 2000,
+      "files": [
+        {
+          "name": "index.html",
+          "bytes": 684473,
+          "gzipBytes": 66897,
+          "sha256": "e66d836efe7a34adef7bac4157eea88ff1f122aeebb6955bf273223b615143e7"
+        },
+        {
+          "name": "app.css",
+          "bytes": 1031,
+          "gzipBytes": 508,
+          "sha256": "db04d82b27c150d5f242cd9439748b388705123714d1f67c0e8d6a24b662071e"
+        },
+        {
+          "name": "app.js",
+          "bytes": 1679,
+          "gzipBytes": 834,
+          "sha256": "f11020998f3f13d50846874e19deba2dde8fcbe5cb89445c966eb707015a2baf"
+        }
+      ]
+    },
+    "V-mixed-2000": {
+      "arm": {
+        "arm": "V-mixed-2000",
+        "fixture": "mixed-2000",
+        "renderer": "measured",
+        "features": "all",
+        "card": "grid",
+        "scrollRoot": "inner",
+        "section": true,
+        "containment": "none"
+      },
+      "experimentRevision": "v3-exp-1",
+      "spec": {
+        "experimentVersion": 1,
+        "app": "app.json",
+        "card": "grid",
+        "scrollRoot": "inner",
+        "section": true,
+        "containment": "none",
+        "renderer": "measured",
+        "debugHooks": false
+      },
+      "strategy": "windowed",
+      "rows": 2000,
+      "files": [
+        {
+          "name": "index.html",
+          "bytes": 189857,
+          "gzipBytes": 45796,
+          "sha256": "f90107a616f1880f09468fe12b266f6b4eb8d0e58b7466d7e4b5f942172c60ed"
+        },
+        {
+          "name": "app.css",
+          "bytes": 1212,
+          "gzipBytes": 592,
+          "sha256": "aa5b95cb8f62ede2d32b9d0acef3761d7a384ba70c84230fc9057d6c41ec4c58"
+        },
+        {
+          "name": "app.js",
+          "bytes": 15548,
+          "gzipBytes": 5715,
+          "sha256": "e0850079f7806a4622c31eb5c2605c5ddfd35d80e0a90fa319688af3d7bd4fee"
+        }
+      ]
+    },
+    "C0-mixed-2000": {
+      "arm": {
+        "arm": "C0-mixed-2000",
+        "fixture": "mixed-2000",
+        "renderer": "fixed",
+        "features": "all",
+        "card": "grid",
+        "scrollRoot": "inner",
+        "section": true,
+        "containment": "none"
+      },
+      "experimentRevision": "v3-exp-1",
+      "spec": {
+        "experimentVersion": 1,
+        "app": "app.json",
+        "card": "grid",
+        "scrollRoot": "inner",
+        "section": true,
+        "containment": "none",
+        "renderer": "fixed",
+        "debugHooks": false
+      },
+      "strategy": "windowed",
+      "rows": 2000,
+      "files": [
+        {
+          "name": "index.html",
+          "bytes": 189857,
+          "gzipBytes": 45796,
+          "sha256": "f90107a616f1880f09468fe12b266f6b4eb8d0e58b7466d7e4b5f942172c60ed"
+        },
+        {
+          "name": "app.css",
+          "bytes": 1131,
+          "gzipBytes": 566,
+          "sha256": "a5fbf5f456d79b9a5364f25dce95da429221d0f5e43cfca989aaf9eb4955a715"
+        },
+        {
+          "name": "app.js",
+          "bytes": 6260,
+          "gzipBytes": 2513,
+          "sha256": "038feecf735cd9b04bb841dc8dddfb2ed5b2c4881fabbe08beb9a8239a02908a"
+        }
+      ]
+    }
+  }
+}

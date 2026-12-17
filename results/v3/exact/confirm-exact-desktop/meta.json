@@ -1,0 +1,862 @@
+{
+  "runs": [
+    {
+      "date": "2026-12-17T02:35:57.161Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "desktop",
+      "block": 0,
+      "seed": 4304,
+      "viewport": "1280x900",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "early": 2500,
+      "late": 25000,
+      "query": "Sopa",
+      "cells": [
+        "blank",
+        "E0-0",
+        "EV-0",
+        "A1r-0",
+        "Vr-0",
+        "E0-1000",
+        "EV-1000",
+        "A1r-1000",
+        "Vr-1000",
+        "E0-5000",
+        "EV-5000",
+        "A1r-5000",
+        "Vr-5000"
+      ],
+      "argv": [
+        "--out",
+        "results/v3/exact/confirm-exact-desktop",
+        "--arms",
+        "results/v3/exact/p4-exact-desktop.json",
+        "--block",
+        "0",
+        "--seed",
+        "4304",
+        "--profile",
+        "desktop"
+      ]
+    },
+    {
+      "date": "2026-12-17T03:00:30.762Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "desktop",
+      "block": 1,
+      "seed": 4304,
+      "viewport": "1280x900",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "early": 2500,
+      "late": 25000,
+      "query": "Sopa",
+      "cells": [
+        "blank",
+        "E0-0",
+        "EV-0",
+        "A1r-0",
+        "Vr-0",
+        "E0-1000",
+        "EV-1000",
+        "A1r-1000",
+        "Vr-1000",
+        "E0-5000",
+        "EV-5000",
+        "A1r-5000",
+        "Vr-5000"
+      ],
+      "argv": [
+        "--out",
+        "results/v3/exact/confirm-exact-desktop",
+        "--arms",
+        "results/v3/exact/p4-exact-desktop.json",
+        "--block",
+        "1",
+        "--seed",
+        "4304",
+        "--profile",
+        "desktop"
+      ]
+    },
+    {
+      "date": "2026-12-17T03:25:03.870Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "desktop",
+      "block": 2,
+      "seed": 4304,
+      "viewport": "1280x900",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "early": 2500,
+      "late": 25000,
+      "query": "Sopa",
+      "cells": [
+        "blank",
+        "E0-0",
+        "EV-0",
+        "A1r-0",
+        "Vr-0",
+        "E0-1000",
+        "EV-1000",
+        "A1r-1000",
+        "Vr-1000",
+        "E0-5000",
+        "EV-5000",
+        "A1r-5000",
+        "Vr-5000"
+      ],
+      "argv": [
+        "--out",
+        "results/v3/exact/confirm-exact-desktop",
+        "--arms",
+        "results/v3/exact/p4-exact-desktop.json",
+        "--block",
+        "2",
+        "--seed",
+        "4304",
+        "--profile",
+        "desktop"
+      ]
+    },
+    {
+      "date": "2026-12-17T03:49:37.947Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "desktop",
+      "block": 3,
+      "seed": 4304,
+      "viewport": "1280x900",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "early": 2500,
+      "late": 25000,
+      "query": "Sopa",
+      "cells": [
+        "blank",
+        "E0-0",
+        "EV-0",
+        "A1r-0",
+        "Vr-0",
+        "E0-1000",
+        "EV-1000",
+        "A1r-1000",
+        "Vr-1000",
+        "E0-5000",
+        "EV-5000",
+        "A1r-5000",
+        "Vr-5000"
+      ],
+      "argv": [
+        "--out",
+        "results/v3/exact/confirm-exact-desktop",
+        "--arms",
+        "results/v3/exact/p4-exact-desktop.json",
+        "--block",
+        "3",
+        "--seed",
+        "4304",
+        "--profile",
+        "desktop"
+      ]
+    },
+    {
+      "date": "2026-12-17T04:14:10.557Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "desktop",
+      "block": 4,
+      "seed": 4304,
+      "viewport": "1280x900",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "early": 2500,
+      "late": 25000,
+      "query": "Sopa",
+      "cells": [
+        "blank",
+        "E0-0",
+        "EV-0",
+        "A1r-0",
+        "Vr-0",
+        "E0-1000",
+        "EV-1000",
+        "A1r-1000",
+        "Vr-1000",
+        "E0-5000",
+        "EV-5000",
+        "A1r-5000",
+        "Vr-5000"
+      ],
+      "argv": [
+        "--out",
+        "results/v3/exact/confirm-exact-desktop",
+        "--arms",
+        "results/v3/exact/p4-exact-desktop.json",
+        "--block",
+        "4",
+        "--seed",
+        "4304",
+        "--profile",
+        "desktop"
+      ]
+    },
+    {
+      "date": "2026-12-17T04:38:44.152Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "desktop",
+      "block": 5,
+      "seed": 4304,
+      "viewport": "1280x900",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "early": 2500,
+      "late": 25000,
+      "query": "Sopa",
+      "cells": [
+        "blank",
+        "E0-0",
+        "EV-0",
+        "A1r-0",
+        "Vr-0",
+        "E0-1000",
+        "EV-1000",
+        "A1r-1000",
+        "Vr-1000",
+        "E0-5000",
+        "EV-5000",
+        "A1r-5000",
+        "Vr-5000"
+      ],
+      "argv": [
+        "--out",
+        "results/v3/exact/confirm-exact-desktop",
+        "--arms",
+        "results/v3/exact/p4-exact-desktop.json",
+        "--block",
+        "5",
+        "--seed",
+        "4304",
+        "--profile",
+        "desktop"
+      ]
+    },
+    {
+      "date": "2026-12-17T05:03:19.351Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "desktop",
+      "block": 6,
+      "seed": 4304,
+      "viewport": "1280x900",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "early": 2500,
+      "late": 25000,
+      "query": "Sopa",
+      "cells": [
+        "blank",
+        "E0-0",
+        "EV-0",
+        "A1r-0",
+        "Vr-0",
+        "E0-1000",
+        "EV-1000",
+        "A1r-1000",
+        "Vr-1000",
+        "E0-5000",
+        "EV-5000",
+        "A1r-5000",
+        "Vr-5000"
+      ],
+      "argv": [
+        "--out",
+        "results/v3/exact/confirm-exact-desktop",
+        "--arms",
+        "results/v3/exact/p4-exact-desktop.json",
+        "--block",
+        "6",
+        "--seed",
+        "4304",
+        "--profile",
+        "desktop"
+      ]
+    },
+    {
+      "date": "2026-12-17T05:27:56.587Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "desktop",
+      "block": 7,
+      "seed": 4304,
+      "viewport": "1280x900",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "early": 2500,
+      "late": 25000,
+      "query": "Sopa",
+      "cells": [
+        "blank",
+        "E0-0",
+        "EV-0",
+        "A1r-0",
+        "Vr-0",
+        "E0-1000",
+        "EV-1000",
+        "A1r-1000",
+        "Vr-1000",
+        "E0-5000",
+        "EV-5000",
+        "A1r-5000",
+        "Vr-5000"
+      ],
+      "argv": [
+        "--out",
+        "results/v3/exact/confirm-exact-desktop",
+        "--arms",
+        "results/v3/exact/p4-exact-desktop.json",
+        "--block",
+        "7",
+        "--seed",
+        "4304",
+        "--profile",
+        "desktop"
+      ]
+    },
+    {
+      "date": "2026-12-17T05:52:37.977Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "desktop",
+      "block": 8,
+      "seed": 4304,
+      "viewport": "1280x900",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "early": 2500,
+      "late": 25000,
+      "query": "Sopa",
+      "cells": [
+        "blank",
+        "E0-0",
+        "EV-0",
+        "A1r-0",
+        "Vr-0",
+        "E0-1000",
+        "EV-1000",
+        "A1r-1000",
+        "Vr-1000",
+        "E0-5000",
+        "EV-5000",
+        "A1r-5000",
+        "Vr-5000"
+      ],
+      "argv": [
+        "--out",
+        "results/v3/exact/confirm-exact-desktop",
+        "--arms",
+        "results/v3/exact/p4-exact-desktop.json",
+        "--block",
+        "8",
+        "--seed",
+        "4304",
+        "--profile",
+        "desktop"
+      ]
+    },
+    {
+      "date": "2026-12-17T06:17:18.506Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "desktop",
+      "block": 9,
+      "seed": 4304,
+      "viewport": "1280x900",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "early": 2500,
+      "late": 25000,
+      "query": "Sopa",
+      "cells": [
+        "blank",
+        "E0-0",
+        "EV-0",
+        "A1r-0",
+        "Vr-0",
+        "E0-1000",
+        "EV-1000",
+        "A1r-1000",
+        "Vr-1000",
+        "E0-5000",
+        "EV-5000",
+        "A1r-5000",
+        "Vr-5000"
+      ],
+      "argv": [
+        "--out",
+        "results/v3/exact/confirm-exact-desktop",
+        "--arms",
+        "results/v3/exact/p4-exact-desktop.json",
+        "--block",
+        "9",
+        "--seed",
+        "4304",
+        "--profile",
+        "desktop"
+      ]
+    }
+  ],
+  "records": {
+    "E0-0": {
+      "arm": {
+        "arm": "E0-0",
+        "fixture": "0",
+        "renderer": "exact",
+        "features": "list-search",
+        "exactMode": "full",
+        "scrollRoot": "inner",
+        "portPx": 630
+      },
+      "exact": {
+        "commit": "caaaea2f2e946a72007f3dfe2644328131530b21",
+        "mode": "full",
+        "scrollRoot": "inner"
+      }
+    },
+    "EV-0": {
+      "arm": {
+        "arm": "EV-0",
+        "fixture": "0",
+        "renderer": "exact",
+        "features": "list-search",
+        "exactMode": "virtualized",
+        "scrollRoot": "inner",
+        "portPx": 630
+      },
+      "exact": {
+        "commit": "caaaea2f2e946a72007f3dfe2644328131530b21",
+        "mode": "virtualized",
+        "scrollRoot": "inner"
+      }
+    },
+    "A1r-0": {
+      "arm": {
+        "arm": "A1r-0",
+        "fixture": "0",
+        "renderer": "full",
+        "features": "list-search",
+        "card": "grid",
+        "scrollRoot": "inner",
+        "section": true,
+        "containment": "none"
+      },
+      "experimentRevision": "v3-exp-1",
+      "spec": {
+        "experimentVersion": 1,
+        "app": "app.json",
+        "card": "grid",
+        "scrollRoot": "inner",
+        "section": true,
+        "containment": "none",
+        "renderer": "full",
+        "debugHooks": false
+      },
+      "strategy": "full",
+      "rows": 0,
+      "files": [
+        {
+          "name": "index.html",
+          "bytes": 485,
+          "gzipBytes": 321,
+          "sha256": "72ce4b62c71282894ce0545472489d5ac055987120ba46b880bfe47f137493a6"
+        },
+        {
+          "name": "app.css",
+          "bytes": 677,
+          "gzipBytes": 393,
+          "sha256": "307c07fd4e0224ca5a1300df62e3892e6345e2182d38c780c29c262986df8871"
+        },
+        {
+          "name": "app.js",
+          "bytes": 577,
+          "gzipBytes": 359,
+          "sha256": "18ea7441ab7d6615b534f6fd592222641e8b9552ab983d7586bc04afd94c1004"
+        }
+      ]
+    },
+    "Vr-0": {
+      "arm": {
+        "arm": "Vr-0",
+        "fixture": "0",
+        "renderer": "measured",
+        "features": "list-search",
+        "card": "grid",
+        "scrollRoot": "inner",
+        "section": true,
+        "containment": "none"
+      },
+      "experimentRevision": "v3-exp-1",
+      "spec": {
+        "experimentVersion": 1,
+        "app": "app.json",
+        "card": "grid",
+        "scrollRoot": "inner",
+        "section": true,
+        "containment": "none",
+        "renderer": "measured",
+        "debugHooks": false
+      },
+      "strategy": "windowed",
+      "rows": 0,
+      "files": [
+        {
+          "name": "index.html",
+          "bytes": 610,
+          "gzipBytes": 381,
+          "sha256": "15bbebeed66ce62140b43d635f037b7267913b1c8356367cccae58b2345b6e2f"
+        },
+        {
+          "name": "app.css",
+          "bytes": 858,
+          "gzipBytes": 476,
+          "sha256": "0cdbee6ad01d0ed3e94511684fb9ef50aaee3794e0f936a70317be32b17e94eb"
+        },
+        {
+          "name": "app.js",
+          "bytes": 15554,
+          "gzipBytes": 5714,
+          "sha256": "3c0a7ec6b27204988143748d1c2cb6abb05833929f43c3999b3f0304aeb5c119"
+        }
+      ]
+    },
+    "E0-1000": {
+      "arm": {
+        "arm": "E0-1000",
+        "fixture": "1000",
+        "renderer": "exact",
+        "features": "list-search",
+        "exactMode": "full",
+        "scrollRoot": "inner",
+        "portPx": 630
+      },
+      "exact": {
+        "commit": "caaaea2f2e946a72007f3dfe2644328131530b21",
+        "mode": "full",
+        "scrollRoot": "inner"
+      }
+    },
+    "EV-1000": {
+      "arm": {
+        "arm": "EV-1000",
+        "fixture": "1000",
+        "renderer": "exact",
+        "features": "list-search",
+        "exactMode": "virtualized",
+        "scrollRoot": "inner",
+        "portPx": 630
+      },
+      "exact": {
+        "commit": "caaaea2f2e946a72007f3dfe2644328131530b21",
+        "mode": "virtualized",
+        "scrollRoot": "inner"
+      }
+    },
+    "A1r-1000": {
+      "arm": {
+        "arm": "A1r-1000",
+        "fixture": "1000",
+        "renderer": "full",
+        "features": "list-search",
+        "card": "grid",
+        "scrollRoot": "inner",
+        "section": true,
+        "containment": "none"
+      },
+      "experimentRevision": "v3-exp-1",
+      "spec": {
+        "experimentVersion": 1,
+        "app": "app.json",
+        "card": "grid",
+        "scrollRoot": "inner",
+        "section": true,
+        "containment": "none",
+        "renderer": "full",
+        "debugHooks": false
+      },
+      "strategy": "full",
+      "rows": 1000,
+      "files": [
+        {
+          "name": "index.html",
+          "bytes": 53775,
+          "gzipBytes": 5936,
+          "sha256": "2b7ac573f5868b21851b0f830f9e7162681fd627ea5a42747404249bff8c0060"
+        },
+        {
+          "name": "app.css",
+          "bytes": 677,
+          "gzipBytes": 393,
+          "sha256": "307c07fd4e0224ca5a1300df62e3892e6345e2182d38c780c29c262986df8871"
+        },
+        {
+          "name": "app.js",
+          "bytes": 577,
+          "gzipBytes": 359,
+          "sha256": "18ea7441ab7d6615b534f6fd592222641e8b9552ab983d7586bc04afd94c1004"
+        }
+      ]
+    },
+    "Vr-1000": {
+      "arm": {
+        "arm": "Vr-1000",
+        "fixture": "1000",
+        "renderer": "measured",
+        "features": "list-search",
+        "card": "grid",
+        "scrollRoot": "inner",
+        "section": true,
+        "containment": "none"
+      },
+      "experimentRevision": "v3-exp-1",
+      "spec": {
+        "experimentVersion": 1,
+        "app": "app.json",
+        "card": "grid",
+        "scrollRoot": "inner",
+        "section": true,
+        "containment": "none",
+        "renderer": "measured",
+        "debugHooks": false
+      },
+      "strategy": "windowed",
+      "rows": 1000,
+      "files": [
+        {
+          "name": "index.html",
+          "bytes": 44238,
+          "gzipBytes": 8769,
+          "sha256": "9c436afea1bf8df18957ca56bd9fada4fc1c116d25760d95e246850c76f0a2af"
+        },
+        {
+          "name": "app.css",
+          "bytes": 858,
+          "gzipBytes": 476,
+          "sha256": "0cdbee6ad01d0ed3e94511684fb9ef50aaee3794e0f936a70317be32b17e94eb"
+        },
+        {
+          "name": "app.js",
+          "bytes": 15554,
+          "gzipBytes": 5714,
+          "sha256": "3c0a7ec6b27204988143748d1c2cb6abb05833929f43c3999b3f0304aeb5c119"
+        }
+      ]
+    },
+    "E0-5000": {
+      "arm": {
+        "arm": "E0-5000",
+        "fixture": "5000",
+        "renderer": "exact",
+        "features": "list-search",
+        "exactMode": "full",
+        "scrollRoot": "inner",
+        "portPx": 630
+      },
+      "exact": {
+        "commit": "caaaea2f2e946a72007f3dfe2644328131530b21",
+        "mode": "full",
+        "scrollRoot": "inner"
+      }
+    },
+    "EV-5000": {
+      "arm": {
+        "arm": "EV-5000",
+        "fixture": "5000",
+        "renderer": "exact",
+        "features": "list-search",
+        "exactMode": "virtualized",
+        "scrollRoot": "inner",
+        "portPx": 630
+      },
+      "exact": {
+        "commit": "caaaea2f2e946a72007f3dfe2644328131530b21",
+        "mode": "virtualized",
+        "scrollRoot": "inner"
+      }
+    },
+    "A1r-5000": {
+      "arm": {
+        "arm": "A1r-5000",
+        "fixture": "5000",
+        "renderer": "full",
+        "features": "list-search",
+        "card": "grid",
+        "scrollRoot": "inner",
+        "section": true,
+        "containment": "none"
+      },
+      "experimentRevision": "v3-exp-1",
+      "spec": {
+        "experimentVersion": 1,
+        "app": "app.json",
+        "card": "grid",
+        "scrollRoot": "inner",
+        "section": true,
+        "containment": "none",
+        "renderer": "full",
+        "debugHooks": false
+      },
+      "strategy": "full",
+      "rows": 5000,
+      "files": [
+        {
+          "name": "index.html",
+          "bytes": 275108,
+          "gzipBytes": 27629,
+          "sha256": "9ffc9bd94d8e6f9ef9745d7434913504b4d6a51c527c0c35fb2324a0f6617ba3"
+        },
+        {
+          "name": "app.css",
+          "bytes": 677,
+          "gzipBytes": 393,
+          "sha256": "307c07fd4e0224ca5a1300df62e3892e6345e2182d38c780c29c262986df8871"
+        },
+        {
+          "name": "app.js",
+          "bytes": 577,
+          "gzipBytes": 359,
+          "sha256": "18ea7441ab7d6615b534f6fd592222641e8b9552ab983d7586bc04afd94c1004"
+        }
+      ]
+    },
+    "Vr-5000": {
+      "arm": {
+        "arm": "Vr-5000",
+        "fixture": "5000",
+        "renderer": "measured",
+        "features": "list-search",
+        "card": "grid",
+        "scrollRoot": "inner",
+        "section": true,
+        "containment": "none"
+      },
+      "experimentRevision": "v3-exp-1",
+      "spec": {
+        "experimentVersion": 1,
+        "app": "app.json",
+        "card": "grid",
+        "scrollRoot": "inner",
+        "section": true,
+        "containment": "none",
+        "renderer": "measured",
+        "debugHooks": false
+      },
+      "strategy": "windowed",
+      "rows": 5000,
+      "files": [
+        {
+          "name": "index.html",
+          "bytes": 225572,
+          "gzipBytes": 39934,
+          "sha256": "1c832d3514138cb1453d3de6b6e1a1f3b61980a2bd83615203c4a076f5154df9"
+        },
+        {
+          "name": "app.css",
+          "bytes": 858,
+          "gzipBytes": 476,
+          "sha256": "0cdbee6ad01d0ed3e94511684fb9ef50aaee3794e0f936a70317be32b17e94eb"
+        },
+        {
+          "name": "app.js",
+          "bytes": 15554,
+          "gzipBytes": 5714,
+          "sha256": "3c0a7ec6b27204988143748d1c2cb6abb05833929f43c3999b3f0304aeb5c119"
+        }
+      ]
+    }
+  }
+}

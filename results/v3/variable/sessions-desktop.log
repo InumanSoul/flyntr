@@ -1,0 +1,6 @@
+A1-1000 s0 fail={"search":0,"category":0,"scroll":0,"top":0,"cart":0} wheel=132/0/0/0 focusDrop=0 live=1000 pss=118351 peak=178519 err=0
+V-5000 s0 fail={"search":0,"category":0,"scroll":0,"top":0,"cart":0} wheel=132/0/0/0 focusDrop=0 live=16 pss=95054 peak=125910 err=0
+C1-1000 s0 fail={"search":0,"category":0,"scroll":0,"top":0,"cart":0} wheel=132/0/0/0 focusDrop=0 live=12 pss=91826 peak=109397 err=0
+V-1000 s0 fail={"search":0,"category":0,"scroll":0,"top":0,"cart":0} wheel=132/0/0/0 focusDrop=0 live=16 pss=92290 peak=112995 err=0
+C1-5000 s0 fail={"search":0,"category":0,"scroll":0,"top":0,"cart":0} wheel=132/0/0/0 focusDrop=0 live=12 pss=94639 peak=121729 err=0
+A1-5000 s0 fail={"search":0,"category":0,"scroll":0,"top":0,"cart":0} wheel=136/0/0/0 focusDrop=0 live=5000 pss=205654 peak=314449 err=0

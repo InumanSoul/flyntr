@@ -120,7 +120,10 @@ else for (const f of ["long2000", "holdout-2000", "mixed-2000"]) {
 if (hold) for (const f of ["holdout-500", "holdout-2000"]) {
   fallbacks(hold, "desktop", `V-${f}`, "holdout-fallback");
   for (const m of ["firstCorrectViewportMs", "searchMs"]) guard(hold, "desktop", `V-${f}`, `A1-${f}`, m, "holdout-UX");
-  incSaving(hold, "desktop", `V-${f}`, `A1-${f}`, 0.4, "holdout-memory (info)");
+  // The holdout group has no zero-product shells (a design omission), so
+  // only the paired total PSS reduction is reported for it.
+  reduction(hold, "desktop", `V-${f}`, `A1-${f}`, "pssLateKiB", 0, "holdout-total-pss (info, no shell)");
+  reduction(hold, "desktop", `V-${f}`, `A1-${f}`, "elements", 0.8, "holdout-elements");
 }
 
 // ------------------------------------------------------------- sessions
@@ -157,4 +160,4 @@ const summary = {};
 for (const r of rows) { summary[r.gate] ??= {}; summary[r.gate][r.status] = (summary[r.gate][r.status] || 0) + 1; }
 writeFileSync(OUT, JSON.stringify({ method: { draws: DRAWS, seed: SEED, ci: "95% percentile bootstrap over blocks/sessions",
   rule: "pass if the interval is on the passing side of the threshold, fail if wholly on the other side, else inconclusive" }, summary, rows }, null, 1) + "\n");
-for (const r of rows) console.log(`${r.status.padEnd(12)} ${r.gate.padEnd(34)} ${r.cell}${r.ci95 ? `  ci=[${r.ci95.map(x => x.toFixed(3)).join(", ")}]` : ""}${r.reason ? "  " + r.reason : ""}`);
+for (const r of rows) console.log(`${r.status.padEnd(12)} ${r.gate.padEnd(34)} ${r.cell}${r.metric && !r.cell.includes(r.metric) ? " [" + r.metric + "]" : ""}${r.cand != null && r.ref != null ? ` cand=${(+r.cand).toFixed(1)} ref=${(+r.ref).toFixed(1)}` : ""}${r.ci95 ? `  ci=[${r.ci95.map(x => x.toFixed(3)).join(", ")}]` : ""}${r.reason ? "  " + r.reason : ""}`);
