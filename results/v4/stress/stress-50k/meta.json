@@ -1,0 +1,418 @@
+{
+  "runs": [
+    {
+      "date": "2026-12-18T01:25:46.334Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "desktop",
+      "mode": "cold",
+      "block": 0,
+      "session": 0,
+      "seed": 6401,
+      "cycles": 0,
+      "viewport": "1280x900",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "early": 2500,
+      "late": 25000,
+      "catalogQuery": "Sopa",
+      "inventoryQuery": "CA-",
+      "cells": [
+        "inv-F-empty",
+        "inv-vanilla-empty",
+        "inv-react-empty",
+        "inv-F-items-50000",
+        "inv-vanilla-items-50000",
+        "inv-react-items-50000"
+      ],
+      "argv": [
+        "--out",
+        "results/v4/stress/stress-50k",
+        "--arms",
+        "results/v4/manifests/stress-50k.json",
+        "--block",
+        "0",
+        "--seed",
+        "6401",
+        "--profile",
+        "desktop"
+      ]
+    },
+    {
+      "date": "2026-12-18T01:28:24.463Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "desktop",
+      "mode": "cold",
+      "block": 1,
+      "session": 0,
+      "seed": 6401,
+      "cycles": 0,
+      "viewport": "1280x900",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "early": 2500,
+      "late": 25000,
+      "catalogQuery": "Sopa",
+      "inventoryQuery": "CA-",
+      "cells": [
+        "inv-F-empty",
+        "inv-vanilla-empty",
+        "inv-react-empty",
+        "inv-F-items-50000",
+        "inv-vanilla-items-50000",
+        "inv-react-items-50000"
+      ],
+      "argv": [
+        "--out",
+        "results/v4/stress/stress-50k",
+        "--arms",
+        "results/v4/manifests/stress-50k.json",
+        "--block",
+        "1",
+        "--seed",
+        "6401",
+        "--profile",
+        "desktop"
+      ]
+    },
+    {
+      "date": "2026-12-18T01:31:02.570Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "desktop",
+      "mode": "cold",
+      "block": 2,
+      "session": 0,
+      "seed": 6401,
+      "cycles": 0,
+      "viewport": "1280x900",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "early": 2500,
+      "late": 25000,
+      "catalogQuery": "Sopa",
+      "inventoryQuery": "CA-",
+      "cells": [
+        "inv-F-empty",
+        "inv-vanilla-empty",
+        "inv-react-empty",
+        "inv-F-items-50000",
+        "inv-vanilla-items-50000",
+        "inv-react-items-50000"
+      ],
+      "argv": [
+        "--out",
+        "results/v4/stress/stress-50k",
+        "--arms",
+        "results/v4/manifests/stress-50k.json",
+        "--block",
+        "2",
+        "--seed",
+        "6401",
+        "--profile",
+        "desktop"
+      ]
+    },
+    {
+      "date": "2026-12-18T01:33:40.583Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "desktop",
+      "mode": "cold",
+      "block": 3,
+      "session": 0,
+      "seed": 6401,
+      "cycles": 0,
+      "viewport": "1280x900",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "early": 2500,
+      "late": 25000,
+      "catalogQuery": "Sopa",
+      "inventoryQuery": "CA-",
+      "cells": [
+        "inv-F-empty",
+        "inv-vanilla-empty",
+        "inv-react-empty",
+        "inv-F-items-50000",
+        "inv-vanilla-items-50000",
+        "inv-react-items-50000"
+      ],
+      "argv": [
+        "--out",
+        "results/v4/stress/stress-50k",
+        "--arms",
+        "results/v4/manifests/stress-50k.json",
+        "--block",
+        "3",
+        "--seed",
+        "6401",
+        "--profile",
+        "desktop"
+      ]
+    },
+    {
+      "date": "2026-12-18T01:36:18.830Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "desktop",
+      "mode": "cold",
+      "block": 4,
+      "session": 0,
+      "seed": 6401,
+      "cycles": 0,
+      "viewport": "1280x900",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "early": 2500,
+      "late": 25000,
+      "catalogQuery": "Sopa",
+      "inventoryQuery": "CA-",
+      "cells": [
+        "inv-F-empty",
+        "inv-vanilla-empty",
+        "inv-react-empty",
+        "inv-F-items-50000",
+        "inv-vanilla-items-50000",
+        "inv-react-items-50000"
+      ],
+      "argv": [
+        "--out",
+        "results/v4/stress/stress-50k",
+        "--arms",
+        "results/v4/manifests/stress-50k.json",
+        "--block",
+        "4",
+        "--seed",
+        "6401",
+        "--profile",
+        "desktop"
+      ]
+    }
+  ],
+  "records": {
+    "inv-F-empty": {
+      "arm": {
+        "arm": "inv-F-empty",
+        "kind": "inventory-flyntr",
+        "data": "empty",
+        "renderer": "measured"
+      },
+      "files": [
+        {
+          "name": "index.html",
+          "bytes": 3018,
+          "gzipBytes": 1010,
+          "sha256": "ffee45a0f5145660afdad9c48b9940c602d89fadb2066ffb4356d502981fa60d"
+        },
+        {
+          "name": "app.css",
+          "bytes": 1753,
+          "gzipBytes": 792,
+          "sha256": "7f1159af358c1a9ebe0efd85731aa9b4c3a28b332f6046762f3b77bdc8a5a5d5"
+        },
+        {
+          "name": "app.js",
+          "bytes": 36180,
+          "gzipBytes": 12639,
+          "sha256": "7c51f54bfb4c09acf221a47bf0ba136e57962f8d8ea3cd6397fce6355d88c4ec"
+        },
+        {
+          "name": "fragments.json",
+          "bytes": 1372,
+          "gzipBytes": 619,
+          "sha256": "3ce33eaccd49dceae76ebfdd11c5b8dae555e5630132ecb1291a45b9709d0aed"
+        }
+      ],
+      "source": "flyntr build"
+    },
+    "inv-vanilla-empty": {
+      "arm": {
+        "arm": "inv-vanilla-empty",
+        "kind": "inventory-vanilla",
+        "data": "empty"
+      },
+      "files": [
+        {
+          "name": "index.html",
+          "bytes": 3598,
+          "gzipBytes": 1129,
+          "sha256": "6d88b59671f51c07f8dbf0ce7b30ac1c62aa37338928e70ce746a557d7c8bc51"
+        },
+        {
+          "name": "app.css",
+          "bytes": 1753,
+          "gzipBytes": 792,
+          "sha256": "7f1159af358c1a9ebe0efd85731aa9b4c3a28b332f6046762f3b77bdc8a5a5d5"
+        },
+        {
+          "name": "app.js",
+          "bytes": 19461,
+          "gzipBytes": 6358,
+          "sha256": "50bd0738a24360c2fbc4caba98cb1a130c2513bf76a059b9567a1a1b7173bd4d"
+        }
+      ],
+      "source": "benchmarks/inventory/vanilla"
+    },
+    "inv-react-empty": {
+      "arm": {
+        "arm": "inv-react-empty",
+        "kind": "inventory-react",
+        "data": "empty"
+      },
+      "files": [
+        {
+          "name": "index.html",
+          "bytes": 1031,
+          "gzipBytes": 487,
+          "sha256": "482560424a4f30e8683460ac732290919eefb32b4f0191543279638dd338bc0d"
+        },
+        {
+          "name": "app.css",
+          "bytes": 1753,
+          "gzipBytes": 792,
+          "sha256": "7f1159af358c1a9ebe0efd85731aa9b4c3a28b332f6046762f3b77bdc8a5a5d5"
+        },
+        {
+          "name": "app.js",
+          "bytes": 279135,
+          "gzipBytes": 86122,
+          "sha256": "2da6832467910a977550a2ee669098cef0facb8e782853596e51f2662e4fa288"
+        }
+      ],
+      "source": "benchmarks/inventory/react"
+    },
+    "inv-F-items-50000": {
+      "arm": {
+        "arm": "inv-F-items-50000",
+        "kind": "inventory-flyntr",
+        "data": "items-50000",
+        "renderer": "measured"
+      },
+      "files": [
+        {
+          "name": "index.html",
+          "bytes": 5180655,
+          "gzipBytes": 1178214,
+          "sha256": "1156523ce3ab64a9c7c17dd5069de13e4f7565e6af157210adc2d732e4f11320"
+        },
+        {
+          "name": "app.css",
+          "bytes": 1753,
+          "gzipBytes": 792,
+          "sha256": "7f1159af358c1a9ebe0efd85731aa9b4c3a28b332f6046762f3b77bdc8a5a5d5"
+        },
+        {
+          "name": "app.js",
+          "bytes": 36180,
+          "gzipBytes": 12639,
+          "sha256": "7c51f54bfb4c09acf221a47bf0ba136e57962f8d8ea3cd6397fce6355d88c4ec"
+        },
+        {
+          "name": "fragments.json",
+          "bytes": 1372,
+          "gzipBytes": 619,
+          "sha256": "3ce33eaccd49dceae76ebfdd11c5b8dae555e5630132ecb1291a45b9709d0aed"
+        }
+      ],
+      "source": "flyntr build"
+    },
+    "inv-vanilla-items-50000": {
+      "arm": {
+        "arm": "inv-vanilla-items-50000",
+        "kind": "inventory-vanilla",
+        "data": "items-50000"
+      },
+      "files": [
+        {
+          "name": "index.html",
+          "bytes": 9870599,
+          "gzipBytes": 1346142,
+          "sha256": "3b5b2ebabeb915d64081131ca3e808c37421be84e77ea71826cb4811a878ecbc"
+        },
+        {
+          "name": "app.css",
+          "bytes": 1753,
+          "gzipBytes": 792,
+          "sha256": "7f1159af358c1a9ebe0efd85731aa9b4c3a28b332f6046762f3b77bdc8a5a5d5"
+        },
+        {
+          "name": "app.js",
+          "bytes": 19461,
+          "gzipBytes": 6358,
+          "sha256": "50bd0738a24360c2fbc4caba98cb1a130c2513bf76a059b9567a1a1b7173bd4d"
+        }
+      ],
+      "source": "benchmarks/inventory/vanilla"
+    },
+    "inv-react-items-50000": {
+      "arm": {
+        "arm": "inv-react-items-50000",
+        "kind": "inventory-react",
+        "data": "items-50000"
+      },
+      "files": [
+        {
+          "name": "index.html",
+          "bytes": 9868028,
+          "gzipBytes": 1345341,
+          "sha256": "2255bab6b11a0d01deaac6586cda21d7f43a1e2d3acf5e4bf5735c5e403f02ee"
+        },
+        {
+          "name": "app.css",
+          "bytes": 1753,
+          "gzipBytes": 792,
+          "sha256": "7f1159af358c1a9ebe0efd85731aa9b4c3a28b332f6046762f3b77bdc8a5a5d5"
+        },
+        {
+          "name": "app.js",
+          "bytes": 279135,
+          "gzipBytes": 86122,
+          "sha256": "2da6832467910a977550a2ee669098cef0facb8e782853596e51f2662e4fa288"
+        }
+      ],
+      "source": "benchmarks/inventory/react"
+    }
+  }
+}

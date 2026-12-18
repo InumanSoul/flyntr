@@ -1,0 +1,70 @@
+{
+ "stage": "confirm",
+ "cell": "catalog-narrow-cycles",
+ "sha256": "adfc69275770651d030782ed3fd694e916c59b421bdc29bcd2a5bfd594bae800",
+ "samples": 640,
+ "profiles": {
+  "mobile-emulated": {
+   "F-holdout-2000-long": {
+    "kind": "catalog-flyntr",
+    "renderer": "measured",
+    "features": "all",
+    "transport": null,
+    "mutation": null,
+    "fixture": "neutral/holdout-2000-long",
+    "n": 2000,
+    "workload": "catalog",
+    "shell": null,
+    "blocks": 1,
+    "pssAfterGcKiB": {
+     "median": 81602,
+     "ci95": [
+      81602,
+      81602
+     ]
+    },
+    "heapPostGcBytes": {
+     "median": 2347364,
+     "ci95": [
+      2347364,
+      2347364
+     ]
+    },
+    "inc_pssLateKiB": null,
+    "inc_pssEarlyKiB": null,
+    "inc_pssUnforcedPeakKiB": null,
+    "inc_pssAnonLateKiB": null
+   },
+   "V-holdout-2000-long": {
+    "kind": "catalog-frozen",
+    "renderer": "measured",
+    "features": "all",
+    "transport": null,
+    "mutation": null,
+    "fixture": "neutral/holdout-2000-long",
+    "n": 2000,
+    "workload": "catalog",
+    "shell": null,
+    "blocks": 1,
+    "pssAfterGcKiB": {
+     "median": 79063,
+     "ci95": [
+      79063,
+      79063
+     ]
+    },
+    "heapPostGcBytes": {
+     "median": 2031468,
+     "ci95": [
+      2031468,
+      2031468
+     ]
+    },
+    "inc_pssLateKiB": null,
+    "inc_pssEarlyKiB": null,
+    "inc_pssUnforcedPeakKiB": null,
+    "inc_pssAnonLateKiB": null
+   }
+  }
+ }
+}

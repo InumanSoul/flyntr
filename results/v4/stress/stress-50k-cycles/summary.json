@@ -1,0 +1,100 @@
+{
+ "stage": "stress",
+ "cell": "stress-50k-cycles",
+ "sha256": "69577c95f30e04701655b20e67776dc6dce37787cf9f4760fb289fbbd8fcbb75",
+ "samples": 288,
+ "profiles": {
+  "desktop": {
+   "inv-vanilla-items-50000": {
+    "kind": "inventory-vanilla",
+    "renderer": null,
+    "features": null,
+    "transport": null,
+    "mutation": null,
+    "fixture": "items-50000",
+    "n": 50000,
+    "workload": "inventory",
+    "shell": null,
+    "blocks": 1,
+    "pssAfterGcKiB": {
+     "median": 122078,
+     "ci95": [
+      122078,
+      122078
+     ]
+    },
+    "heapPostGcBytes": {
+     "median": 21135796,
+     "ci95": [
+      21135796,
+      21135796
+     ]
+    },
+    "inc_pssLateKiB": null,
+    "inc_pssEarlyKiB": null,
+    "inc_pssUnforcedPeakKiB": null,
+    "inc_pssAnonLateKiB": null
+   },
+   "inv-F-items-50000": {
+    "kind": "inventory-flyntr",
+    "renderer": "measured",
+    "features": null,
+    "transport": null,
+    "mutation": null,
+    "fixture": "items-50000",
+    "n": 50000,
+    "workload": "inventory",
+    "shell": null,
+    "blocks": 1,
+    "pssAfterGcKiB": {
+     "median": 117723,
+     "ci95": [
+      117723,
+      117723
+     ]
+    },
+    "heapPostGcBytes": {
+     "median": 19473484,
+     "ci95": [
+      19473484,
+      19473484
+     ]
+    },
+    "inc_pssLateKiB": null,
+    "inc_pssEarlyKiB": null,
+    "inc_pssUnforcedPeakKiB": null,
+    "inc_pssAnonLateKiB": null
+   },
+   "inv-react-items-50000": {
+    "kind": "inventory-react",
+    "renderer": null,
+    "features": null,
+    "transport": null,
+    "mutation": null,
+    "fixture": "items-50000",
+    "n": 50000,
+    "workload": "inventory",
+    "shell": null,
+    "blocks": 1,
+    "pssAfterGcKiB": {
+     "median": 131648,
+     "ci95": [
+      131648,
+      131648
+     ]
+    },
+    "heapPostGcBytes": {
+     "median": 24014028,
+     "ci95": [
+      24014028,
+      24014028
+     ]
+    },
+    "inc_pssLateKiB": null,
+    "inc_pssEarlyKiB": null,
+    "inc_pssUnforcedPeakKiB": null,
+    "inc_pssAnonLateKiB": null
+   }
+  }
+ }
+}

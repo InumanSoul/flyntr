@@ -1,0 +1,9 @@
+0 inv-vanilla-items-50000        ok=476.1 dcl=- pss=152633/212786 r=1 correct=wrong:0 err=0
+0 inv-F-items-50000              ok=52.5 dcl=- pss=140015/215981 r=1 correct=wrong:0 err=0
+0 inv-react-items-50000          ok=363.5 dcl=- pss=150941/285925 r=1 correct=wrong:0 err=0
+1 inv-F-items-50000              ok=69.3 dcl=- pss=131982/192105 r=1 correct=wrong:0 err=0
+1 inv-vanilla-items-50000        ok=453.8 dcl=- pss=153714/219445 r=1 correct=wrong:0 err=0
+1 inv-react-items-50000          ok=353.9 dcl=- pss=150218/294511 r=1 correct=wrong:0 err=0
+2 inv-react-items-50000          ok=386.1 dcl=- pss=150916/285754 r=1 correct=wrong:0 err=0
+2 inv-F-items-50000              ok=56.8 dcl=- pss=141231/191857 r=1 correct=wrong:0 err=0
+2 inv-vanilla-items-50000        ok=449.8 dcl=- pss=153896/217936 r=1 correct=wrong:0 err=0

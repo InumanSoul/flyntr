@@ -5,7 +5,8 @@
 **Short answer.** The shared *runtime* holds up. The same collection core and measured runtime drive both catalog cards and an inventory table, and the fragments are byte-identical between the two. The generated inventory is correct on every oracle step and uses 4–17% less incremental memory than an optimized vanilla build. It reaches the first correct viewport 14–47 ms sooner, and it beats React + TanStack Virtual on almost every metric.
 
 The *compiler* earned much less than it cost:
-- Its measurable wins are validation, feature pruning and one compile-time data transform (compact presorted rows). A build script could do that transform too.
+- Its measurable wins are validation, feature pruning and one compile-time data transform (compact presorted rows and baked first rows). That transform is behind every large startup win, including 58 ms against vanilla's 464 ms to first viewport at 50,000 rows. A build script in front of a handwritten app could do the same.
+- After 100 interaction cycles, the inventory's memory advantage over vanilla shrinks to 0–3%. It is a cold-start property.
 - The table view needed about 1,000 lines of view-specific code, nearly three times the whole vanilla control.
 - The catalog did not get better than the frozen Phase 3 renderer. On narrow emulation it got measurably worse: first search is +8.8 ms and anonymous memory is +26%.
 - The documentation site ships zero JavaScript, but it paints later than a bare handwritten page because of its theme.
@@ -95,7 +96,15 @@ The table view needed column layout, one-active-editor rules, Tab and Escape sem
 
 **Spec-only mutations** (`tests/v3.rs`). Making `name` unsortable and removing the warehouse filter needs only configuration. The UI and the emitted dependencies change, and every fragment hash stays the same. Determinism (byte-identical builds, and `flyntr` equal to `pedilac`), stable error codes with JSON pointers, the 50-diagnostic cap (D19), stale-file cleanup and the refusal to overwrite inputs are all tested and pass.
 
-**Third, unseen mutation after the freeze.** TBD-UNSEEN
+**Third, unseen mutation after the freeze.** The change was written into `browser/v4/unseen.test.mjs` before any confirmation run and was run only after the freeze:
+- `reserved` becomes sortable;
+- the default sort becomes `available` descending;
+- selection is turned off;
+- the totals label is renamed.
+
+It passed on its first run with no compiler or runtime change (`unseen.log`). The fragment hashes are identical to the frozen build, the initial order and a new sort match the independent oracle, select-all and row checkboxes are gone, and the renamed totals stay correct after an edit. That is evidence the configuration surface is real for *this kind* of change. It says nothing about changes outside the closed vocabulary. A new column type or a new interaction would need code.
+
+**7,500-row holdout** (new seed and longer names, never used for tuning). Flyntr was correct on every oracle step in all 20 cold blocks and 10 sessions. Against vanilla it was 33 ms faster to first correct viewport, 30 ms faster to DCL, 4.5 ms faster to search, and 15% lighter in incremental PSS. Sort and scroll-end were inconclusive (section 4). The holdout behaved like the seen sizes; nothing degraded.
 
 ## 4. Inventory (4.2) against vanilla and React (4.5)
 
@@ -120,7 +129,17 @@ The worst case for Flyntr is sort at 1,000 rows: +3.4 ms against a 2 ms toleranc
 
 **Where the advantage comes from, honestly.** The startup and memory wins at 7.5k and 10k come mostly from D12. Flyntr inlines records as compact arrays of declared fields, already sorted, and bakes 17 rows into the HTML. The controls inline the canonical fixture objects and sort at runtime. The HTML is 1.05 MB for Flyntr against 1.98 MB for vanilla at 10k. This is a real compile-time benefit, but it is a data-preprocessing step. A 30-line build script in front of the vanilla app would capture most of it. Script size goes the other way: Flyntr ships 12.6 KB gzip of JS against vanilla's 6.4 KB and React's 86 KB. The shipped fragments also include their source comments (L9).
 
-**50k stress** (measured lists only, 5 cold blocks plus 3 sessions). TBD-STRESS
+**50k stress** (measured lists only, 5 cold blocks and 3 sessions, reported and not gated, `stress/`). All arms were oracle-correct.
+
+| 50,000 rows | Flyntr | vanilla | React |
+|---|---|---|---|
+| first correct viewport | 58 ms | 464 ms | 394 ms |
+| DCL | 167 ms | 456 ms | 203 ms |
+| PSS at 25 s | 122.9 MiB | 145.4 MiB | 137.0 MiB |
+| post-GC PSS after 100 cycles | 118.6 MiB | 122.1 MiB | 131.3 MiB |
+| edit | 7.6 ms faster than vanilla, 84 ms faster than React | | |
+
+Flyntr paints its baked rows *before* its own DCL. This is the clearest win of the phase, and it is entirely D12 (presorted compact data and baked rows). After 100 cycles the cold-start memory advantage over vanilla shrinks from 30% to 3%.
 
 ## 5. Local API and races (4.3)
 
@@ -141,7 +160,7 @@ Drafts, focus, selection and totals are asserted in each case where they apply.
 
 **Two real bugs this found.** First, Chrome transparently re-sends a PATCH after a connection reset (U1). The first copy is applied, the retry gets a 409, and a naive client shows a false conflict. The client now treats a 409 that echoes its own write as committed (D22), and the mock separates "drop" (never answer) from "reset" (D23). Second, two fragments declared the same top-level name, which broke the API build with a syntax error (D21). Nothing in the Rust tests would have caught it (L8).
 
-**Memory under API cycles.** TBD-CYCLES
+**Memory under API cycles.** The cycle sessions run snapshot data, not the API; the API races are covered by the deterministic tests above, not by a long-running benchmark. **The memory behaviour of the API transport under sustained load is therefore unmeasured** (null, not zero).
 
 ## 6. Documentation site (4.4)
 
@@ -178,7 +197,25 @@ Results: 5 passes, 1 fail and 7 inconclusive. **The shared runtime did not prese
 
 On desktop the total-PSS gate is noisy. The interval reaches 1.25 because renderer PSS has a ~5 MiB bimodal step in shared Chrome code pages (D30, `diag/smaps-split/`), which lands unevenly across blocks. The anonymous measure is steadier and says F costs 7% more than V.
 
-## 8. Cycles TBD-CYCLES
+## 8. Repeated interaction (10 sessions × 100 cycles per arm)
+
+Every session of every arm had 0 incorrect steps and 0 page errors (130 sessions in confirm, 9 in stress). The cycle pacing is fixed at 500 ms, so cycle time is not a performance result. Medians over sessions:
+
+| | PSS at cycle 0 | unforced PSS at cycle 100 | post-GC PSS | post-GC anonymous PSS | post-GC JS heap |
+|---|---|---|---|---|---|
+| catalog desktop V-1000 | 78.9 MiB | 147.9 | 83.5 | 20.7 | 1.81 MB |
+| catalog desktop F-1000 | 79.2 | 147.1 | 85.3 | 22.7 | 1.90 MB |
+| catalog narrow V long-2000 | 73.9 | 144.2 | 79.1 | 21.2 | 2.03 MB |
+| catalog narrow F long-2000 | 75.1 | 142.8 | 80.8 | 23.2 | 2.35 MB |
+| inventory 10k vanilla | 107.6 | 154.0 | 98.1 | 30.5 | 5.84 MB |
+| inventory 10k Flyntr | 101.6 | 157.0 | 97.6 | 30.3 | 5.54 MB |
+| inventory 10k React | 110.7 | 190.0 | 102.0 | 34.0 | 8.05 MB |
+| inventory 7.5k vanilla | 103.3 | 153.4 | 96.3 | 29.4 | 5.57 MB |
+| inventory 7.5k Flyntr | 98.7 | 155.2 | 95.4 | 29.0 | 5.57 MB |
+
+Unforced PSS roughly doubles over 100 cycles in every implementation, including frozen V, and returns to within ~6 MiB of the start after a forced GC. That is uncollected garbage, not a leak. After use, Flyntr's inventory is level with vanilla, so its cold-start memory advantage is a startup property. React holds 4–5 MiB more.
+
+**Memory that remains unexplained.** After 100 cycles, F's catalog keeps about 2 MiB more anonymous memory than V, but only 0.1–0.3 MB more JS heap. Roughly 1.7 MiB of non-heap anonymous memory (allocator, DOM or layout objects) is not attributed. The per-mapping split cannot name it, because Chrome's anonymous regions are unnamed on this kernel.
 
 ## 9. Regressions, discoveries and limitations
 
@@ -202,4 +239,44 @@ Limitations L1–L9 are in `decisions.md`. The most important are L1 (no physica
 
 ## 10. Recommendation
 
-TBD-REC
+*One page. Every claim points to a section above or a raw file.*
+
+**1. What did the Flyntr migration change, and can the historical CLI and benchmarks still run?**
+The change was a name, a second binary and a new v3 input path. `pedilac` still works byte for byte, and v1/v2 inputs never touch the new code. Every Phase 1–3 test passes unmodified. The frozen Phase 3 harness re-ran, and its memory numbers reproduce within ±6%. Absolute timings do not reproduce: even a blank page is 26–75% slower on today's VM. Historical milliseconds cannot be compared with new ones, only paired same-run results (§1).
+
+**2. Did first successful interaction improve, and what happened to the original DCL regression?**
+Against full HTML, yes, by a lot: category correct at 131 vs 209 ms on desktop, and 367 vs 1,646 ms narrow. Against V it is equal, except typed search, which is faster thanks to the cached normalized text. **The DCL regression is not fixed.** The trace shows it is a forced layout (`geoNow`), not parsing, so Phase 3's "lazy parse" advice was wrong. F sits ~9 ms behind full HTML. A startup-frame regression introduced in this phase was caught in the pilot and fixed before the freeze (§2, D28).
+
+**3. Which parts did catalog and inventory truly share? What behavior required custom code?**
+They shared the collection core, the measured geometry and the windowing runtime: 19.4 KB of byte-identical fragments, 78% of the catalog script and 54% of the inventory script. The table required 1,004 lines of its own code: editing rules, Tab and Escape, validation, selection, totals, sticky headers, an in-flow pin, a minimum table width and font handling. That is 3× the entire vanilla control. Generalizing the view layer did not pay (§3).
+
+**4. What happened on the unseen configuration change and the 7,500-row holdout?**
+Both passed without touching code. The unseen change (new sortable field, new default sort, selection off, renamed totals) built with frozen fragment hashes and matched the oracle. The holdout was correct in every sample, and as fast and as light as the seen sizes (§3, §4).
+
+**5. How did generated inventory compare with optimized vanilla and React under equal behavior?**
+Equal behavior was enforced by one oracle and one CSS file, and both controls were brought up to the same scroll contract first.
+- **Vanilla:** G4 has 15 passes, 6 inconclusive and 0 fails. Flyntr is 14–47 ms faster to first viewport, and its incremental PSS ratio is 0.83–0.96. One probable small loss: sort at 1k, +3.4 ms.
+- **React:** Flyntr is faster on almost everything, uses ~17% less memory and ships 12.6 KB of JS against 86 KB.
+
+The wins come from presorted compact data and baked rows (D12), not from the runtime, and they mostly disappear after 100 cycles. Flyntr's JS is twice vanilla's (§4, §8).
+
+**6. Did API updates preserve drafts, focus, selection and totals under races? What memory remains unexplained?**
+Yes, in all 10 scripted race tests, including the browser's silent PATCH re-send, which a naive client gets wrong (U1, D22). Two gaps remain. First, API memory under sustained load was never benchmarked (null). Second, about 1.7 MiB of non-heap anonymous memory that F's catalog keeps over V after 100 cycles, and a ~5 MiB bimodal PSS step in shared Chrome code pages that makes total-PSS gates fragile, are both unattributed (§5, §8, D30).
+
+**7. Did documentation ship zero JS? Which checks used actual hardware?**
+Yes, zero JS: no script, no hydration, two requests, and it works with scripting off. Its first paint is 8–20 ms slower than the minimal handwritten page because of the 2.4 KB theme, so G5 fails (D29). **No check used actual hardware.** Every number is from one Linux VM; every "narrow" number is emulation. No phone was available or authorized (L1).
+
+**8. Which path should continue?**
+**Continue the shared runtime plus validator. Stop investing in the compiler as a code generator, and do not build application-specific templates.**
+
+The runtime is the part that measurably works across two different views. The validator (closed input vocabulary, stable errors, feature pruning) is the compiler's only clearly reusable contribution. Code generation itself bought nothing that a data build step could not buy. It cost a 1,004-line second view, a heavier script than handwritten, and catalog regressions on narrow emulation. Concretely, the next shape is:
+- `flyntr check` and `flyntr build-data` (validate the spec, then emit compact presorted data, baked rows and the fragment list);
+- a hand-maintained runtime library;
+- one hand-written view per application kind.
+
+That is a simplification, and per the brief it counts as a successful outcome. The weakest point of this conclusion is that it rests on emulation and on one machine.
+
+**The smallest experiment that could overturn it:** take the vanilla inventory control and put a ~30-line data step in front of it that emits the same compact presorted data and the same 17 baked rows, with no other change. Run the confirm cell (inventory 10k and 7.5k desktop, 20 blocks), plus the same cells on one real mid-range Android phone if one can be authorized.
+- If the hand-written app with that data step **does not** recover Flyntr's startup and memory lead (within the G4 tolerances), the generated runtime is doing real work and the compiler path deserves another phase.
+- If it **does**, which is what D12 predicts, the decision above stands.
+

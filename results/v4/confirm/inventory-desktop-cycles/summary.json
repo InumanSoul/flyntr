@@ -1,0 +1,280 @@
+{
+ "stage": "confirm",
+ "cell": "inventory-desktop-cycles",
+ "sha256": "1ae50e236f1c1ff994cee7fa82b924ddbcdd23d7619b695f603b5b0c3b73d5c8",
+ "samples": 2880,
+ "profiles": {
+  "desktop": {
+   "inv-vanilla-items-1000": {
+    "kind": "inventory-vanilla",
+    "renderer": null,
+    "features": null,
+    "transport": null,
+    "mutation": null,
+    "fixture": "items-1000",
+    "n": 1000,
+    "workload": "inventory",
+    "shell": null,
+    "blocks": 1,
+    "pssAfterGcKiB": {
+     "median": 96703,
+     "ci95": [
+      96703,
+      96703
+     ]
+    },
+    "heapPostGcBytes": {
+     "median": 2161212,
+     "ci95": [
+      2161212,
+      2161212
+     ]
+    },
+    "inc_pssLateKiB": null,
+    "inc_pssEarlyKiB": null,
+    "inc_pssUnforcedPeakKiB": null,
+    "inc_pssAnonLateKiB": null
+   },
+   "inv-vanilla-items-10000": {
+    "kind": "inventory-vanilla",
+    "renderer": null,
+    "features": null,
+    "transport": null,
+    "mutation": null,
+    "fixture": "items-10000",
+    "n": 10000,
+    "workload": "inventory",
+    "shell": null,
+    "blocks": 1,
+    "pssAfterGcKiB": {
+     "median": 103142,
+     "ci95": [
+      103142,
+      103142
+     ]
+    },
+    "heapPostGcBytes": {
+     "median": 5835500,
+     "ci95": [
+      5835500,
+      5835500
+     ]
+    },
+    "inc_pssLateKiB": null,
+    "inc_pssEarlyKiB": null,
+    "inc_pssUnforcedPeakKiB": null,
+    "inc_pssAnonLateKiB": null
+   },
+   "inv-react-holdout-7500": {
+    "kind": "inventory-react",
+    "renderer": null,
+    "features": null,
+    "transport": null,
+    "mutation": null,
+    "fixture": "holdout-7500",
+    "n": 7500,
+    "workload": "inventory",
+    "shell": null,
+    "blocks": 1,
+    "pssAfterGcKiB": {
+     "median": 108656,
+     "ci95": [
+      108656,
+      108656
+     ]
+    },
+    "heapPostGcBytes": {
+     "median": 7735380,
+     "ci95": [
+      7735380,
+      7735380
+     ]
+    },
+    "inc_pssLateKiB": null,
+    "inc_pssEarlyKiB": null,
+    "inc_pssUnforcedPeakKiB": null,
+    "inc_pssAnonLateKiB": null
+   },
+   "inv-vanilla-holdout-7500": {
+    "kind": "inventory-vanilla",
+    "renderer": null,
+    "features": null,
+    "transport": null,
+    "mutation": null,
+    "fixture": "holdout-7500",
+    "n": 7500,
+    "workload": "inventory",
+    "shell": null,
+    "blocks": 1,
+    "pssAfterGcKiB": {
+     "median": 101531,
+     "ci95": [
+      101531,
+      101531
+     ]
+    },
+    "heapPostGcBytes": {
+     "median": 5578120,
+     "ci95": [
+      5578120,
+      5578120
+     ]
+    },
+    "inc_pssLateKiB": null,
+    "inc_pssEarlyKiB": null,
+    "inc_pssUnforcedPeakKiB": null,
+    "inc_pssAnonLateKiB": null
+   },
+   "inv-F-items-1000": {
+    "kind": "inventory-flyntr",
+    "renderer": "measured",
+    "features": null,
+    "transport": null,
+    "mutation": null,
+    "fixture": "items-1000",
+    "n": 1000,
+    "workload": "inventory",
+    "shell": null,
+    "blocks": 1,
+    "pssAfterGcKiB": {
+     "median": 96626,
+     "ci95": [
+      96626,
+      96626
+     ]
+    },
+    "heapPostGcBytes": {
+     "median": 2306644,
+     "ci95": [
+      2306644,
+      2306644
+     ]
+    },
+    "inc_pssLateKiB": null,
+    "inc_pssEarlyKiB": null,
+    "inc_pssUnforcedPeakKiB": null,
+    "inc_pssAnonLateKiB": null
+   },
+   "inv-F-items-10000": {
+    "kind": "inventory-flyntr",
+    "renderer": "measured",
+    "features": null,
+    "transport": null,
+    "mutation": null,
+    "fixture": "items-10000",
+    "n": 10000,
+    "workload": "inventory",
+    "shell": null,
+    "blocks": 1,
+    "pssAfterGcKiB": {
+     "median": 102813,
+     "ci95": [
+      102813,
+      102813
+     ]
+    },
+    "heapPostGcBytes": {
+     "median": 5536096,
+     "ci95": [
+      5536096,
+      5536096
+     ]
+    },
+    "inc_pssLateKiB": null,
+    "inc_pssEarlyKiB": null,
+    "inc_pssUnforcedPeakKiB": null,
+    "inc_pssAnonLateKiB": null
+   },
+   "inv-F-holdout-7500": {
+    "kind": "inventory-flyntr",
+    "renderer": "measured",
+    "features": null,
+    "transport": null,
+    "mutation": null,
+    "fixture": "holdout-7500",
+    "n": 7500,
+    "workload": "inventory",
+    "shell": null,
+    "blocks": 1,
+    "pssAfterGcKiB": {
+     "median": 101129,
+     "ci95": [
+      101129,
+      101129
+     ]
+    },
+    "heapPostGcBytes": {
+     "median": 5569892,
+     "ci95": [
+      5569892,
+      5569892
+     ]
+    },
+    "inc_pssLateKiB": null,
+    "inc_pssEarlyKiB": null,
+    "inc_pssUnforcedPeakKiB": null,
+    "inc_pssAnonLateKiB": null
+   },
+   "inv-react-items-1000": {
+    "kind": "inventory-react",
+    "renderer": null,
+    "features": null,
+    "transport": null,
+    "mutation": null,
+    "fixture": "items-1000",
+    "n": 1000,
+    "workload": "inventory",
+    "shell": null,
+    "blocks": 1,
+    "pssAfterGcKiB": {
+     "median": 99944,
+     "ci95": [
+      99944,
+      99944
+     ]
+    },
+    "heapPostGcBytes": {
+     "median": 4214096,
+     "ci95": [
+      4214096,
+      4214096
+     ]
+    },
+    "inc_pssLateKiB": null,
+    "inc_pssEarlyKiB": null,
+    "inc_pssUnforcedPeakKiB": null,
+    "inc_pssAnonLateKiB": null
+   },
+   "inv-react-items-10000": {
+    "kind": "inventory-react",
+    "renderer": null,
+    "features": null,
+    "transport": null,
+    "mutation": null,
+    "fixture": "items-10000",
+    "n": 10000,
+    "workload": "inventory",
+    "shell": null,
+    "blocks": 1,
+    "pssAfterGcKiB": {
+     "median": 107238,
+     "ci95": [
+      107238,
+      107238
+     ]
+    },
+    "heapPostGcBytes": {
+     "median": 8312240,
+     "ci95": [
+      8312240,
+      8312240
+     ]
+    },
+    "inc_pssLateKiB": null,
+    "inc_pssEarlyKiB": null,
+    "inc_pssUnforcedPeakKiB": null,
+    "inc_pssAnonLateKiB": null
+   }
+  }
+ }
+}

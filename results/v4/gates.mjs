@@ -105,6 +105,15 @@ for (const [k, n] of [["cd", "catalog desktop cold"], ["cn", "catalog narrow col
   }
 }
 
+// ------------------------------------------------------------ 50k stress (reported, not gating; 5 blocks)
+{
+  const f = join(HERE, "stress", "stress-50k", "samples.jsonl"), S = existsSync(f) ? lines(f) : null;
+  for (const c of ["vanilla", "react"]) {
+    for (const m of ["firstCorrectViewportMs", "domContentLoadedMs", "searchTaskMs", "sortTaskMs", "scrollEndTaskMs", "editMs"]) timeGuard(S, "desktop", "inv-F-items-50000", `inv-${c}-items-50000`, m, "S 50k stress (reported, not gating)");
+    memGuard(S, "desktop", "inv-F-items-50000", `inv-${c}-items-50000`, "S 50k stress (reported, not gating)");
+  }
+}
+
 // ------------------------------------------------------------ static site
 {
   const f = join(HERE, "diag/docs-desktop/docs.jsonl");

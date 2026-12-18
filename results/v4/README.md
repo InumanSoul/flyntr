@@ -20,6 +20,8 @@ Phase 4 asked whether one compiler and one rendering runtime can generate effici
 | `parity.json` | Flyntr catalog vs frozen V: HTML and CSS byte equality, script sizes |
 | `effort.json` | Implementation-effort metrics |
 | `checks.log` | fmt, clippy, Rust and browser suites, as they were run |
+| `unseen.log` | The post-freeze unseen configuration change |
+| `diag/startup-ab/`, `diag/smaps-split/`, `diag/docs-css-split/` | Pre-freeze investigations (D28-D30) |
 
 Each raw file has one JSON object per line. A missing value is `null`, never `0`. Renderer PSS is recorded only when exactly one renderer process exists. Heap and PSS are never added together.
 
@@ -69,7 +71,10 @@ node results/v4/freeze.mjs                    # freeze manifests, rebuild arms, 
 STAGE=confirm results/v4/run.sh               # 20 paired cold blocks + 10 sessions x 100 cycles
 STAGE=stress results/v4/run.sh                # 50k, measured lists only
 node results/v4/gates.mjs                     # recompute gates.json / gates.txt from raw samples
-node results/v4/summarize.mjs                 # summary tables (summary.json, summary.md)
+node results/v4/summarize.mjs [--stage stress] # summary tables (summary.json, summary.md, SHA256SUMS)
+node results/v4/effort.mjs > results/v4/effort.json; node results/v4/parity.mjs > results/v4/parity.json
+node benchmarks/screenshots.mjs                # screenshots/
+node results/v4/make-manifest.mjs             # manifest.json (raw file index with sha256)
 ```
 
 ## What is not here

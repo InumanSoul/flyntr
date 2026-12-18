@@ -1,0 +1,45 @@
+# Phase 4 final checks, 2026-12-18T01:59:28Z, commit 236a963
+$ cargo fmt --check
+FMT_OK
+$ cargo clippy --release --all-targets --locked -- -D warnings
+    Checking pedilac v0.1.0 (/home/user/pedila)
+    Finished `release` profile [optimized] target(s) in 7.92s
+$ cargo test --release --locked
+     Running unittests src/lib.rs (target/release/deps/pedilac-a270044f0123c44b)
+test result: ok. 12 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+     Running unittests src/bin/flyntr.rs (target/release/deps/flyntr-1ac154b8bb1dd700)
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+     Running unittests src/main.rs (target/release/deps/pedilac-d3541bd5ab2ea99f)
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+     Running tests/cli.rs (target/release/deps/cli-c74edfb321bc7f28)
+test result: ok. 27 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.10s
+     Running tests/experiment.rs (target/release/deps/experiment-ae039569dcb54800)
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.18s
+     Running tests/flyntr.rs (target/release/deps/flyntr-b2a59a345d37a224)
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+     Running tests/select.rs (target/release/deps/select-29915dbd8ace7fe0)
+test result: ok. 11 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.40s
+     Running tests/v2.rs (target/release/deps/v2-4b0c8da0b11cbe00)
+test result: ok. 17 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.09s
+     Running tests/v3.rs (target/release/deps/v3-be617bfc8b275ce5)
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.05s
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+$ node --test --test-concurrency=1 browser/v4/inventory.test.mjs browser/v4/api.test.mjs browser/v4/docs.test.mjs
+# tests 56
+# pass 56
+# fail 0
+$ IMPL=flyntr CARD=grid ROOTS=inner node --test --test-concurrency=1 browser/v3/measured.test.mjs
+# tests 13
+# pass 13
+# fail 0
+$ node --test --test-concurrency=1 browser/behavior.test.mjs browser/v2-features.test.mjs browser/window.test.mjs browser/v3/measured-core.test.mjs
+# tests 90
+# pass 90
+# fail 0
+$ CARD=grid node --test --test-concurrency=1 browser/v3/measured.test.mjs
+# tests 26
+# pass 26
+# fail 0
+$ node --test browser/v4/unseen.test.mjs (see unseen.log)
+# pass 1
+# fail 0

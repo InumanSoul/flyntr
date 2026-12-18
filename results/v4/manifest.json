@@ -1,0 +1,560 @@
+{
+ "phase": "4",
+ "project": "Flyntr (package id pedilac)",
+ "environment": {
+  "cpus": 4,
+  "os": "Linux VM, headless",
+  "rust": "rustc 1.97.0 (2d8144b78 2026-07-07)",
+  "node": "v22.23.5",
+  "chrome": "Google Chrome for Testing 158.0.8127.88",
+  "playwright": "1.63",
+  "device": null,
+  "deviceReason": "no physical device was available or authorized; all narrow cells are Chrome mobile emulation"
+ },
+ "frozen": {
+  "commit": "456dc53f1de20eb883e86651b54dbe456ba8232a",
+  "date": "2026-12-17T19:30:36.313Z",
+  "files": 113,
+  "hashes": "frozen/manifest.sha256"
+ },
+ "stages": {
+  "baseline": {
+   "harness": "browser/v3/bench-v3.mjs (frozen Phase 3)",
+   "blocks": 5,
+   "seeds": {
+    "desktop": 5001,
+    "narrow": 5002
+   }
+  },
+  "pilot": {
+   "blocks": 3,
+   "seeds": [
+    6101,
+    6102,
+    6103
+   ],
+   "note": "pre-D28 builds"
+  },
+  "screen": {
+   "blocks": 5,
+   "seeds": [
+    6201,
+    6202,
+    6203
+   ]
+  },
+  "confirm": {
+   "blocks": 20,
+   "seeds": [
+    6301,
+    6302,
+    6303
+   ],
+   "cycles": {
+    "sessions": 10,
+    "cycles": 100,
+    "seeds": [
+     6311,
+     6312,
+     6313
+    ]
+   },
+   "interruptions": [
+    "VM restart at ~00:43 UTC 2026-12-18 during inventory cycles session 6; resumed (frozen hashes re-verified, finished cells skipped, the interrupted session had written nothing)"
+   ]
+  },
+  "stress": {
+   "blocks": 5,
+   "sessions": 3,
+   "seeds": [
+    6401,
+    6411
+   ]
+  }
+ },
+ "fixtures": {
+  "catalog": "fixtures/neutral (checksums.json)",
+  "inventory": "examples/inventory/data (seeds 7001-7004, holdout 7105; checksums.json)"
+ },
+ "gates": {
+  "time": "candidate - reference <= max(10% of reference, 2 ms) over the 95% bootstrap interval of the paired median difference",
+  "memory": "incremental PSS (arm minus its own zero shell, same block) ratio <= 1.10 over the interval",
+  "bootstrap": {
+   "draws": 10000,
+   "seed": 3301,
+   "unit": "block"
+  },
+  "verdicts": "pass = whole interval inside, fail = whole interval outside, otherwise inconclusive; missing data = unavailable",
+  "file": "gates.json",
+  "recompute": "node results/v4/gates.mjs"
+ },
+ "arms": {
+  "catalog-desktop": {
+   "note": "Catalog 1k desktop (neutral fixtures). V = frozen Phase 3 renderer (src/experiment), A1 = full reference, F = Flyntr shared runtime; each with its zero shell.",
+   "profile": "desktop",
+   "query": "Gris",
+   "arms": [
+    {
+     "arm": "V-0",
+     "kind": "catalog-frozen",
+     "fixture": "neutral/0",
+     "renderer": "measured",
+     "features": "all"
+    },
+    {
+     "arm": "A1-0",
+     "kind": "catalog-frozen",
+     "fixture": "neutral/0",
+     "renderer": "full",
+     "features": "all"
+    },
+    {
+     "arm": "F-0",
+     "kind": "catalog-flyntr",
+     "fixture": "neutral/0",
+     "renderer": "measured",
+     "features": "all",
+     "title": "Pedila · Cocina del barrio"
+    },
+    {
+     "arm": "V-1000",
+     "kind": "catalog-frozen",
+     "fixture": "neutral/1000",
+     "renderer": "measured",
+     "features": "all"
+    },
+    {
+     "arm": "A1-1000",
+     "kind": "catalog-frozen",
+     "fixture": "neutral/1000",
+     "renderer": "full",
+     "features": "all"
+    },
+    {
+     "arm": "F-1000",
+     "kind": "catalog-flyntr",
+     "fixture": "neutral/1000",
+     "renderer": "measured",
+     "features": "all",
+     "title": "Pedila · Cocina del barrio"
+    }
+   ]
+  },
+  "catalog-narrow": {
+   "note": "Catalog narrow long2000 (390x844 DPR3 emulation, CPU 4x; NOT a device).",
+   "profile": "mobile-emulated",
+   "query": "Gris",
+   "arms": [
+    {
+     "arm": "V-0",
+     "kind": "catalog-frozen",
+     "fixture": "neutral/0",
+     "renderer": "measured",
+     "features": "all"
+    },
+    {
+     "arm": "A1-0",
+     "kind": "catalog-frozen",
+     "fixture": "neutral/0",
+     "renderer": "full",
+     "features": "all"
+    },
+    {
+     "arm": "F-0",
+     "kind": "catalog-flyntr",
+     "fixture": "neutral/0",
+     "renderer": "measured",
+     "features": "all",
+     "title": "Pedila · Cocina del barrio"
+    },
+    {
+     "arm": "V-holdout-2000-long",
+     "kind": "catalog-frozen",
+     "fixture": "neutral/holdout-2000-long",
+     "renderer": "measured",
+     "features": "all"
+    },
+    {
+     "arm": "A1-holdout-2000-long",
+     "kind": "catalog-frozen",
+     "fixture": "neutral/holdout-2000-long",
+     "renderer": "full",
+     "features": "all"
+    },
+    {
+     "arm": "F-holdout-2000-long",
+     "kind": "catalog-flyntr",
+     "fixture": "neutral/holdout-2000-long",
+     "renderer": "measured",
+     "features": "all",
+     "title": "Pedila · Cocina del barrio"
+    }
+   ]
+  },
+  "inventory-desktop": {
+   "note": "Inventory 1k, 10k and holdout 7.5k desktop: Flyntr vs optimized vanilla vs React+TanStack Virtual; shells = same build with zero items.",
+   "profile": "desktop",
+   "invQuery": "CA-",
+   "arms": [
+    {
+     "arm": "inv-F-empty",
+     "kind": "inventory-flyntr",
+     "data": "empty",
+     "renderer": "measured"
+    },
+    {
+     "arm": "inv-vanilla-empty",
+     "kind": "inventory-vanilla",
+     "data": "empty"
+    },
+    {
+     "arm": "inv-react-empty",
+     "kind": "inventory-react",
+     "data": "empty"
+    },
+    {
+     "arm": "inv-F-items-1000",
+     "kind": "inventory-flyntr",
+     "data": "items-1000",
+     "renderer": "measured"
+    },
+    {
+     "arm": "inv-vanilla-items-1000",
+     "kind": "inventory-vanilla",
+     "data": "items-1000"
+    },
+    {
+     "arm": "inv-react-items-1000",
+     "kind": "inventory-react",
+     "data": "items-1000"
+    },
+    {
+     "arm": "inv-F-items-10000",
+     "kind": "inventory-flyntr",
+     "data": "items-10000",
+     "renderer": "measured"
+    },
+    {
+     "arm": "inv-vanilla-items-10000",
+     "kind": "inventory-vanilla",
+     "data": "items-10000"
+    },
+    {
+     "arm": "inv-react-items-10000",
+     "kind": "inventory-react",
+     "data": "items-10000"
+    },
+    {
+     "arm": "inv-F-holdout-7500",
+     "kind": "inventory-flyntr",
+     "data": "holdout-7500",
+     "renderer": "measured"
+    },
+    {
+     "arm": "inv-vanilla-holdout-7500",
+     "kind": "inventory-vanilla",
+     "data": "holdout-7500"
+    },
+    {
+     "arm": "inv-react-holdout-7500",
+     "kind": "inventory-react",
+     "data": "holdout-7500"
+    }
+   ]
+  },
+  "stress-50k": {
+   "note": "50k stress, measured lists only (no full arms).",
+   "profile": "desktop",
+   "invQuery": "CA-",
+   "arms": [
+    {
+     "arm": "inv-F-empty",
+     "kind": "inventory-flyntr",
+     "data": "empty",
+     "renderer": "measured"
+    },
+    {
+     "arm": "inv-vanilla-empty",
+     "kind": "inventory-vanilla",
+     "data": "empty"
+    },
+    {
+     "arm": "inv-react-empty",
+     "kind": "inventory-react",
+     "data": "empty"
+    },
+    {
+     "arm": "inv-F-items-50000",
+     "kind": "inventory-flyntr",
+     "data": "items-50000",
+     "renderer": "measured"
+    },
+    {
+     "arm": "inv-vanilla-items-50000",
+     "kind": "inventory-vanilla",
+     "data": "items-50000"
+    },
+    {
+     "arm": "inv-react-items-50000",
+     "kind": "inventory-react",
+     "data": "items-50000"
+    }
+   ]
+  },
+  "images": {
+   "note": "4.0 image sidecar, catalog 1k desktop, Flyntr measured.",
+   "profile": "desktop",
+   "arms": [
+    {
+     "arm": "img-none-1000",
+     "kind": "catalog-flyntr",
+     "fixture": "neutral/1000",
+     "renderer": "measured",
+     "features": "all",
+     "images": "none"
+    },
+    {
+     "arm": "img-reserved-1000",
+     "kind": "catalog-flyntr",
+     "fixture": "neutral/1000",
+     "renderer": "measured",
+     "features": "all",
+     "images": "reserved"
+    },
+    {
+     "arm": "img-natural-1000",
+     "kind": "catalog-flyntr",
+     "fixture": "neutral/1000",
+     "renderer": "measured",
+     "features": "all",
+     "images": "natural"
+    }
+   ]
+  },
+  "readiness": {
+   "note": "4.0 readiness probes, desktop 1k historical fixture (Phase 3 cell) + Flyntr extracted.",
+   "profile": "desktop",
+   "arms": [
+    {
+     "arm": "rd-A1-1000",
+     "kind": "catalog-frozen",
+     "fixture": "1000",
+     "renderer": "full",
+     "features": "all"
+    },
+    {
+     "arm": "rd-V-1000",
+     "kind": "catalog-frozen",
+     "fixture": "1000",
+     "renderer": "measured",
+     "features": "all"
+    },
+    {
+     "arm": "rd-F-1000",
+     "kind": "catalog-flyntr",
+     "fixture": "1000",
+     "renderer": "measured",
+     "features": "all",
+     "title": "Pedila · Cocina del barrio"
+    }
+   ]
+  },
+  "readiness-narrow": {
+   "note": "4.0 readiness probes, narrow long2000 (emulation).",
+   "profile": "mobile-emulated",
+   "arms": [
+    {
+     "arm": "rdn-A1-long",
+     "kind": "catalog-frozen",
+     "fixture": "holdout-2000-long",
+     "renderer": "full",
+     "features": "all"
+    },
+    {
+     "arm": "rdn-V-long",
+     "kind": "catalog-frozen",
+     "fixture": "holdout-2000-long",
+     "renderer": "measured",
+     "features": "all"
+    },
+    {
+     "arm": "rdn-F-long",
+     "kind": "catalog-flyntr",
+     "fixture": "holdout-2000-long",
+     "renderer": "measured",
+     "features": "all",
+     "title": "Pedila · Cocina del barrio"
+    }
+   ]
+  },
+  "dcl": {
+   "note": "4.0 DCL trace, desktop 1k historical fixture.",
+   "arms": [
+    {
+     "arm": "dcl-A1-1000",
+     "kind": "catalog-frozen",
+     "fixture": "1000",
+     "renderer": "full",
+     "features": "all"
+    },
+    {
+     "arm": "dcl-V-1000",
+     "kind": "catalog-frozen",
+     "fixture": "1000",
+     "renderer": "measured",
+     "features": "all"
+    },
+    {
+     "arm": "dcl-F-1000",
+     "kind": "catalog-flyntr",
+     "fixture": "1000",
+     "renderer": "measured",
+     "features": "all",
+     "title": "Pedila · Cocina del barrio"
+    }
+   ]
+  }
+ },
+ "raw": [
+  {
+   "path": "baseline/repro-desktop/samples.jsonl",
+   "sha256": "6afb8b5ae99a15c9fb0d0d8bbeb7fa0bf84f2171350b3c650ebc074c69a49685",
+   "lines": 2700
+  },
+  {
+   "path": "baseline/repro-narrow/samples.jsonl",
+   "sha256": "6103c81241af98461508f46d8dec8bed2699ea817d8ed1e1691661b209bf4eaa",
+   "lines": 2250
+  },
+  {
+   "path": "baseline/smoke-desktop/samples.jsonl",
+   "sha256": "605d03d565fc1000f09af5515afb5e866dfd0b0bf8d9bdc9c6a1f00e1e45e3db",
+   "lines": 540
+  },
+  {
+   "path": "baseline/smoke-narrow/samples.jsonl",
+   "sha256": "541dd14ff45c7de21aea05d55789dd57e110f19e176875069435aa0b213a1436",
+   "lines": 450
+  },
+  {
+   "path": "confirm/catalog-desktop-cycles/samples.jsonl",
+   "sha256": "981fb5219d296644f80477afcdf337e315807d3621b701526f68416361c5bd96",
+   "lines": 640
+  },
+  {
+   "path": "confirm/catalog-desktop/samples.jsonl",
+   "sha256": "6e67ff051c45174e2c1436c833de0d00fb7355ba2388f4af2f69a37548409184",
+   "lines": 5280
+  },
+  {
+   "path": "confirm/catalog-narrow-cycles/samples.jsonl",
+   "sha256": "adfc69275770651d030782ed3fd694e916c59b421bdc29bcd2a5bfd594bae800",
+   "lines": 640
+  },
+  {
+   "path": "confirm/catalog-narrow/samples.jsonl",
+   "sha256": "0ba443517c085b32be981a01794353f91e885124cbeef6a1eed0acd892d082a1",
+   "lines": 5280
+  },
+  {
+   "path": "confirm/inventory-desktop-cycles/samples.jsonl",
+   "sha256": "1ae50e236f1c1ff994cee7fa82b924ddbcdd23d7619b695f603b5b0c3b73d5c8",
+   "lines": 2880
+  },
+  {
+   "path": "confirm/inventory-desktop/samples.jsonl",
+   "sha256": "598a8c295aa341e625e4ed7e9f72a40541623d92f16d2af68b35bdf21bf14951",
+   "lines": 12960
+  },
+  {
+   "path": "diag/c0-rowcopy/rowcopy.jsonl",
+   "sha256": "cd7b0d383f1ab558f284a4786ee59cad6207e51481132b1e87d883d2047394e3",
+   "lines": 20
+  },
+  {
+   "path": "diag/dcl-prefix/trace.jsonl",
+   "sha256": "202f8946dec6868b459e7bdebaf1dd8c1fea1e33d12f622505188e8a708c5a54",
+   "lines": 30
+  },
+  {
+   "path": "diag/dcl/trace.jsonl",
+   "sha256": "b8e02904bd460bcea0637c9b4441938543267f9074cf726a57cac73e8e857e09",
+   "lines": 30
+  },
+  {
+   "path": "diag/docs-css-split/docs.jsonl",
+   "sha256": "98dc78f3d0786ce74a40681cee76bd30bd62b3484ae94705e0f76dfc051f8719",
+   "lines": 60
+  },
+  {
+   "path": "diag/docs-desktop/docs.jsonl",
+   "sha256": "a53207bdf7b48e93f3338986a5b4c95ab9ea8baa32294a5c6237919923eb5e15",
+   "lines": 60
+  },
+  {
+   "path": "diag/docs-narrow/docs.jsonl",
+   "sha256": "f60acd1e328effc434f64433d962ab6b9007b5e6b563d166672c35215bd25ec4",
+   "lines": 60
+  },
+  {
+   "path": "diag/images/images.jsonl",
+   "sha256": "2f0c45c4de77417c105bf9c6220103d5476af70b4dea679af36cbd495fd2c29f",
+   "lines": 30
+  },
+  {
+   "path": "diag/readiness-desktop/probes.jsonl",
+   "sha256": "00fe8f7cd57566318e778a068afc7a999a1c0ac2fd095e0afde18f67b4d09a1d",
+   "lines": 90
+  },
+  {
+   "path": "diag/readiness-narrow/probes.jsonl",
+   "sha256": "96be01ff9dc0471576bdde69c8abf2eec690c2357e00f4a7d9ec514cfe0b354a",
+   "lines": 90
+  },
+  {
+   "path": "diag/smaps-split/smaps.jsonl",
+   "sha256": "10092ac7e4d220c06a6a7071dc5d77ef6174af6357ecfbd94e468d84bffddcf5",
+   "lines": 20
+  },
+  {
+   "path": "pilot/catalog-desktop/samples.jsonl",
+   "sha256": "5a0d0f2bb7ad47d8f5bea0d6ed3aa9be62605ac16c9ac52c50e8685cb47fe364",
+   "lines": 756
+  },
+  {
+   "path": "pilot/catalog-narrow/samples.jsonl",
+   "sha256": "4ab670e7436c4b9ab86e984ac4c4cc3e439954ae92f7689e671c28b91531da25",
+   "lines": 756
+  },
+  {
+   "path": "pilot/inventory-desktop/samples.jsonl",
+   "sha256": "a11b90bc1f96b6557eb9707554018496832b4719445a5c37864c387ae2280242",
+   "lines": 1872
+  },
+  {
+   "path": "screen/catalog-desktop/samples.jsonl",
+   "sha256": "bcaa30c7e3c9ddc3ee261e3131423e52ebd29cb4b9e78e996cbbcf96f2b6acec",
+   "lines": 1260
+  },
+  {
+   "path": "screen/catalog-narrow/samples.jsonl",
+   "sha256": "41b728978a45e30ee132f8eb633fac31077d079ab2117cfaaf47d3449d341cdd",
+   "lines": 1260
+  },
+  {
+   "path": "screen/inventory-desktop/samples.jsonl",
+   "sha256": "484b25ec0aadbd74b2385ce2789de315e233f92e35bcbc89ef5c3fdf0d76beb4",
+   "lines": 3120
+  },
+  {
+   "path": "stress/stress-50k-cycles/samples.jsonl",
+   "sha256": "69577c95f30e04701655b20e67776dc6dce37787cf9f4760fb289fbbd8fcbb75",
+   "lines": 288
+  },
+  {
+   "path": "stress/stress-50k/samples.jsonl",
+   "sha256": "31989af25074bd3f375972c960dd6766da9b9b1d6e11376d471fe13699c3cc07",
+   "lines": 1620
+  }
+ ]
+}

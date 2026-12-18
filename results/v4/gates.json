@@ -1,0 +1,1420 @@
+{
+ "stage": "confirm",
+ "generated": "2026-12-18T02:04:18.646Z",
+ "method": {
+  "draws": 10000,
+  "seed": 3301,
+  "time": "max(10%, 2 ms)",
+  "memory": "incremental PSS +10%"
+ },
+ "summary": {
+  "G1 correctness": {
+   "pass": 6,
+   "fail": 0,
+   "inconclusive": 0,
+   "unavailable": 0
+  },
+  "G2 shared architecture": {
+   "pass": 1,
+   "fail": 0,
+   "inconclusive": 0,
+   "unavailable": 0
+  },
+  "G3 catalog preservation": {
+   "pass": 5,
+   "fail": 1,
+   "inconclusive": 7,
+   "unavailable": 0
+  },
+  "A anonymous PSS": {
+   "pass": 3,
+   "fail": 1,
+   "inconclusive": 1,
+   "unavailable": 0
+  },
+  "G4 inventory vs vanilla": {
+   "pass": 15,
+   "fail": 0,
+   "inconclusive": 6,
+   "unavailable": 0
+  },
+  "R inventory vs React": {
+   "pass": 18,
+   "fail": 0,
+   "inconclusive": 3,
+   "unavailable": 0
+  },
+  "S 50k stress": {
+   "pass": 13,
+   "fail": 0,
+   "inconclusive": 1,
+   "unavailable": 0
+  },
+  "G5 static site": {
+   "pass": 0,
+   "fail": 1,
+   "inconclusive": 0,
+   "unavailable": 0
+  }
+ },
+ "rows": [
+  {
+   "gate": "G1 correctness",
+   "cell": "catalog desktop cold",
+   "checks": 600,
+   "violations": 0,
+   "unknown": 0,
+   "detail": {},
+   "status": "pass"
+  },
+  {
+   "gate": "G1 correctness",
+   "cell": "catalog narrow cold",
+   "checks": 600,
+   "violations": 0,
+   "unknown": 0,
+   "detail": {},
+   "status": "pass"
+  },
+  {
+   "gate": "G1 correctness",
+   "cell": "inventory desktop cold",
+   "checks": 1680,
+   "violations": 0,
+   "unknown": 0,
+   "detail": {},
+   "status": "pass"
+  },
+  {
+   "gate": "G1 correctness",
+   "cell": "catalog desktop cycles",
+   "checks": 40,
+   "violations": 0,
+   "unknown": 0,
+   "detail": {},
+   "status": "pass"
+  },
+  {
+   "gate": "G1 correctness",
+   "cell": "catalog narrow cycles",
+   "checks": 40,
+   "violations": 0,
+   "unknown": 0,
+   "detail": {},
+   "status": "pass"
+  },
+  {
+   "gate": "G1 correctness",
+   "cell": "inventory desktop cycles",
+   "checks": 180,
+   "violations": 0,
+   "unknown": 0,
+   "detail": {},
+   "status": "pass"
+  },
+  {
+   "gate": "G2 shared architecture",
+   "cell": "catalog cards vs inventory table",
+   "sharedFragments": [
+    "collection-core",
+    "measured-core",
+    "measured-runtime"
+   ],
+   "sharedBytes": 19408,
+   "catalogScriptBytes": 24884,
+   "inventoryScriptBytes": 36180,
+   "sharedShareOfCatalog": 0.7799389165728983,
+   "sharedShareOfInventory": 0.5364289662797126,
+   "status": "pass",
+   "rule": "the collection core and measured runtime are byte-identical fragments in both workloads; spec-only mutations reuse every fragment (tests/v3.rs)"
+  },
+  {
+   "gate": "G3 catalog preservation (time)",
+   "cell": "F-1000 vs V-1000",
+   "profile": "desktop",
+   "blocks": 20,
+   "metric": "firstCorrectViewportMs",
+   "unit": "ms",
+   "cand": 40.95000000111759,
+   "ref": 40.40000000037253,
+   "diff": 0.5500000007450581,
+   "ci95": [
+    -5.650000000372529,
+    8.550000000745058
+   ],
+   "tolerance": 4.040000000037253,
+   "status": "inconclusive"
+  },
+  {
+   "gate": "G3 catalog preservation (time)",
+   "cell": "F-1000 vs V-1000",
+   "profile": "desktop",
+   "blocks": 20,
+   "metric": "domContentLoadedMs",
+   "unit": "ms",
+   "cand": 46.65000000037253,
+   "ref": 50.25,
+   "diff": -3.599999999627471,
+   "ci95": [
+    -8.900000002235174,
+    4.550000000745058
+   ],
+   "tolerance": 5.025,
+   "status": "pass"
+  },
+  {
+   "gate": "G3 catalog preservation (time)",
+   "cell": "F-1000 vs V-1000",
+   "profile": "desktop",
+   "blocks": 20,
+   "metric": "lcpMs",
+   "unit": "ms",
+   "cand": 62,
+   "ref": 60,
+   "diff": 2,
+   "ci95": [
+    -8,
+    10
+   ],
+   "tolerance": 6,
+   "status": "inconclusive"
+  },
+  {
+   "gate": "G3 catalog preservation (time)",
+   "cell": "F-1000 vs V-1000",
+   "profile": "desktop",
+   "blocks": 20,
+   "metric": "searchTaskMs",
+   "unit": "ms",
+   "cand": 13.009500000000006,
+   "ref": 11.560999999999996,
+   "diff": 1.44850000000001,
+   "ci95": [
+    -0.35199999999999676,
+    2.205499999999997
+   ],
+   "tolerance": 2,
+   "status": "inconclusive"
+  },
+  {
+   "gate": "G3 catalog preservation (time)",
+   "cell": "F-1000 vs V-1000",
+   "profile": "desktop",
+   "blocks": 20,
+   "metric": "scrollEndTaskMs",
+   "unit": "ms",
+   "cand": 6.565499999999995,
+   "ref": 6.986000000000006,
+   "diff": -0.4205000000000112,
+   "ci95": [
+    -0.9299999999999935,
+    0.19800000000001816
+   ],
+   "tolerance": 2,
+   "status": "pass"
+  },
+  {
+   "gate": "G3 catalog preservation (memory)",
+   "cell": "F-1000 vs V-1000",
+   "profile": "desktop",
+   "blocks": 20,
+   "metric": "incremental pssLateKiB",
+   "candIncKiB": 8722.5,
+   "refIncKiB": 8631,
+   "candShell": "F-0",
+   "refShell": "V-0",
+   "ratio": 1.0106013208202989,
+   "ci95": [
+    -0.04314097555530749,
+    0.24785276073619622
+   ],
+   "tolerance": 0.1,
+   "status": "inconclusive"
+  },
+  {
+   "gate": "A anonymous PSS (reported, not gating; D30)",
+   "cell": "F-1000 vs V-1000",
+   "profile": "desktop",
+   "blocks": 20,
+   "metric": "incremental pssAnonLateKiB",
+   "candIncKiB": 2175,
+   "refIncKiB": 2034,
+   "candShell": "F-0",
+   "refShell": "V-0",
+   "ratio": 1.0693215339233038,
+   "ci95": [
+    0.024994049035943933,
+    0.13544813695871105
+   ],
+   "tolerance": 0.1,
+   "status": "inconclusive"
+  },
+  {
+   "gate": "G3 catalog preservation (time)",
+   "cell": "F-holdout-2000-long vs V-holdout-2000-long",
+   "profile": "mobile-emulated",
+   "blocks": 20,
+   "metric": "firstCorrectViewportMs",
+   "unit": "ms",
+   "cand": 130.80000000074506,
+   "ref": 130.2999999988824,
+   "diff": 0.5000000018626451,
+   "ci95": [
+    -10.049999998882413,
+    10.049999998882413
+   ],
+   "tolerance": 13.029999999888242,
+   "status": "pass"
+  },
+  {
+   "gate": "G3 catalog preservation (time)",
+   "cell": "F-holdout-2000-long vs V-holdout-2000-long",
+   "profile": "mobile-emulated",
+   "blocks": 20,
+   "metric": "domContentLoadedMs",
+   "unit": "ms",
+   "cand": 122.95000000111759,
+   "ref": 120.14999999850988,
+   "diff": 2.800000002607703,
+   "ci95": [
+    -6.499999998137355,
+    12.349999999627471
+   ],
+   "tolerance": 12.014999999850989,
+   "status": "inconclusive"
+  },
+  {
+   "gate": "G3 catalog preservation (time)",
+   "cell": "F-holdout-2000-long vs V-holdout-2000-long",
+   "profile": "mobile-emulated",
+   "blocks": 20,
+   "metric": "lcpMs",
+   "unit": "ms",
+   "cand": 162,
+   "ref": 164,
+   "diff": -2,
+   "ci95": [
+    -10,
+    12
+   ],
+   "tolerance": 16.400000000000002,
+   "status": "pass"
+  },
+  {
+   "gate": "G3 catalog preservation (time)",
+   "cell": "F-holdout-2000-long vs V-holdout-2000-long",
+   "profile": "mobile-emulated",
+   "blocks": 20,
+   "metric": "searchTaskMs",
+   "unit": "ms",
+   "cand": 43.93849999999999,
+   "ref": 35.15950000000001,
+   "diff": 8.778999999999982,
+   "ci95": [
+    4.896499999999996,
+    16.516000000000005
+   ],
+   "tolerance": 3.515950000000001,
+   "status": "fail"
+  },
+  {
+   "gate": "G3 catalog preservation (time)",
+   "cell": "F-holdout-2000-long vs V-holdout-2000-long",
+   "profile": "mobile-emulated",
+   "blocks": 20,
+   "metric": "scrollEndTaskMs",
+   "unit": "ms",
+   "cand": 21.81650000000002,
+   "ref": 20.397,
+   "diff": 1.4195000000000206,
+   "ci95": [
+    -0.9270000000000103,
+    3.1740000000000137
+   ],
+   "tolerance": 2.0397,
+   "status": "inconclusive"
+  },
+  {
+   "gate": "G3 catalog preservation (memory)",
+   "cell": "F-holdout-2000-long vs V-holdout-2000-long",
+   "profile": "mobile-emulated",
+   "blocks": 20,
+   "metric": "incremental pssLateKiB",
+   "candIncKiB": 11866,
+   "refIncKiB": 10764.5,
+   "candShell": "F-0",
+   "refShell": "V-0",
+   "ratio": 1.1023270936875842,
+   "ci95": [
+    0.0868355134984693,
+    0.15084122993618254
+   ],
+   "tolerance": 0.1,
+   "status": "inconclusive"
+  },
+  {
+   "gate": "A anonymous PSS (reported, not gating; D30)",
+   "cell": "F-holdout-2000-long vs V-holdout-2000-long",
+   "profile": "mobile-emulated",
+   "blocks": 20,
+   "metric": "incremental pssAnonLateKiB",
+   "candIncKiB": 3826.5,
+   "refIncKiB": 3033,
+   "candShell": "F-0",
+   "refShell": "V-0",
+   "ratio": 1.26162215628091,
+   "ci95": [
+    0.23450750163078937,
+    0.2829534192269574
+   ],
+   "tolerance": 0.1,
+   "status": "fail"
+  },
+  {
+   "gate": "G3 catalog preservation (size)",
+   "cell": "F-1000 app.js",
+   "gzipBytes": 9073,
+   "limit": 10240,
+   "status": "pass"
+  },
+  {
+   "gate": "G4 inventory vs vanilla (time)",
+   "cell": "inv-F-items-1000 vs inv-vanilla-items-1000",
+   "profile": "desktop",
+   "blocks": 20,
+   "metric": "firstCorrectViewportMs",
+   "unit": "ms",
+   "cand": 37.29999999888241,
+   "ref": 50.84999999962747,
+   "diff": -13.550000000745058,
+   "ci95": [
+    -20.09999999962747,
+    -5.199999997392297
+   ],
+   "tolerance": 5.084999999962747,
+   "status": "pass"
+  },
+  {
+   "gate": "G4 inventory vs vanilla (time)",
+   "cell": "inv-F-items-1000 vs inv-vanilla-items-1000",
+   "profile": "desktop",
+   "blocks": 20,
+   "metric": "domContentLoadedMs",
+   "unit": "ms",
+   "cand": 46.100000001490116,
+   "ref": 44.899999998509884,
+   "diff": 1.2000000029802322,
+   "ci95": [
+    -3.900000000372529,
+    4.849999999627471
+   ],
+   "tolerance": 4.489999999850989,
+   "status": "inconclusive"
+  },
+  {
+   "gate": "G4 inventory vs vanilla (time)",
+   "cell": "inv-F-items-1000 vs inv-vanilla-items-1000",
+   "profile": "desktop",
+   "blocks": 20,
+   "metric": "searchTaskMs",
+   "unit": "ms",
+   "cand": 16.077499999999986,
+   "ref": 14.607999999999997,
+   "diff": 1.4694999999999894,
+   "ci95": [
+    -0.8499999999999961,
+    3.066499999999998
+   ],
+   "tolerance": 2,
+   "status": "inconclusive"
+  },
+  {
+   "gate": "G4 inventory vs vanilla (time)",
+   "cell": "inv-F-items-1000 vs inv-vanilla-items-1000",
+   "profile": "desktop",
+   "blocks": 20,
+   "metric": "sortTaskMs",
+   "unit": "ms",
+   "cand": 17.077499999999993,
+   "ref": 13.694999999999991,
+   "diff": 3.382500000000002,
+   "ci95": [
+    1.8240000000000194,
+    4.319499999999991
+   ],
+   "tolerance": 2,
+   "status": "inconclusive"
+  },
+  {
+   "gate": "G4 inventory vs vanilla (time)",
+   "cell": "inv-F-items-1000 vs inv-vanilla-items-1000",
+   "profile": "desktop",
+   "blocks": 20,
+   "metric": "scrollEndTaskMs",
+   "unit": "ms",
+   "cand": 10.110499999999995,
+   "ref": 11.698499999999987,
+   "diff": -1.587999999999992,
+   "ci95": [
+    -2.2904999999999998,
+    -0.08649999999999025
+   ],
+   "tolerance": 2,
+   "status": "pass"
+  },
+  {
+   "gate": "G4 inventory vs vanilla (time)",
+   "cell": "inv-F-items-1000 vs inv-vanilla-items-1000",
+   "profile": "desktop",
+   "blocks": 20,
+   "metric": "editMs",
+   "unit": "ms",
+   "cand": 24.000000001862645,
+   "ref": 24.400000002235174,
+   "diff": -0.40000000037252903,
+   "ci95": [
+    -1.5000000037252903,
+    0.8499999977648258
+   ],
+   "tolerance": 2.4400000002235176,
+   "status": "pass"
+  },
+  {
+   "gate": "G4 inventory vs vanilla (memory)",
+   "cell": "inv-F-items-1000 vs inv-vanilla-items-1000",
+   "profile": "desktop",
+   "blocks": 20,
+   "metric": "incremental pssLateKiB",
+   "candIncKiB": 11719,
+   "refIncKiB": 12189.5,
+   "candShell": "inv-F-empty",
+   "refShell": "inv-vanilla-empty",
+   "ratio": 0.9614012059559457,
+   "ci95": [
+    -0.0891712087207438,
+    0.007759248938997709
+   ],
+   "tolerance": 0.1,
+   "status": "pass"
+  },
+  {
+   "gate": "A anonymous PSS (reported, not gating; D30)",
+   "cell": "inv-F-items-1000 vs inv-vanilla-items-1000",
+   "profile": "desktop",
+   "blocks": 20,
+   "metric": "incremental pssAnonLateKiB",
+   "candIncKiB": 5359,
+   "refIncKiB": 6453,
+   "candShell": "inv-F-empty",
+   "refShell": "inv-vanilla-empty",
+   "ratio": 0.8304664497133116,
+   "ci95": [
+    -0.18195672051203904,
+    -0.1435832274459975
+   ],
+   "tolerance": 0.1,
+   "status": "pass"
+  },
+  {
+   "gate": "R inventory vs React (reported, not gating)",
+   "cell": "inv-F-items-1000 vs inv-react-items-1000",
+   "profile": "desktop",
+   "blocks": 20,
+   "metric": "firstCorrectViewportMs",
+   "unit": "ms",
+   "cand": 37.29999999888241,
+   "ref": 83.90000000037253,
+   "diff": -46.600000001490116,
+   "ci95": [
+    -53.19999999925494,
+    -37.899999998509884
+   ],
+   "tolerance": 8.390000000037253,
+   "status": "pass"
+  },
+  {
+   "gate": "R inventory vs React (reported, not gating)",
+   "cell": "inv-F-items-1000 vs inv-react-items-1000",
+   "profile": "desktop",
+   "blocks": 20,
+   "metric": "domContentLoadedMs",
+   "unit": "ms",
+   "cand": 46.100000001490116,
+   "ref": 43.79999999888241,
+   "diff": 2.300000002607703,
+   "ci95": [
+    -2.800000000745058,
+    5.099999999627471
+   ],
+   "tolerance": 4.379999999888241,
+   "status": "inconclusive"
+  },
+  {
+   "gate": "R inventory vs React (reported, not gating)",
+   "cell": "inv-F-items-1000 vs inv-react-items-1000",
+   "profile": "desktop",
+   "blocks": 20,
+   "metric": "searchTaskMs",
+   "unit": "ms",
+   "cand": 16.077499999999986,
+   "ref": 20.201499999999996,
+   "diff": -4.124000000000009,
+   "ci95": [
+    -5.96200000000001,
+    -2.6784999999999926
+   ],
+   "tolerance": 2.0201499999999997,
+   "status": "pass"
+  },
+  {
+   "gate": "R inventory vs React (reported, not gating)",
+   "cell": "inv-F-items-1000 vs inv-react-items-1000",
+   "profile": "desktop",
+   "blocks": 20,
+   "metric": "sortTaskMs",
+   "unit": "ms",
+   "cand": 17.077499999999993,
+   "ref": 16.737500000000004,
+   "diff": 0.3399999999999892,
+   "ci95": [
+    -2.3274999999999935,
+    1.2820000000000054
+   ],
+   "tolerance": 2,
+   "status": "pass"
+  },
+  {
+   "gate": "R inventory vs React (reported, not gating)",
+   "cell": "inv-F-items-1000 vs inv-react-items-1000",
+   "profile": "desktop",
+   "blocks": 20,
+   "metric": "scrollEndTaskMs",
+   "unit": "ms",
+   "cand": 10.110499999999995,
+   "ref": 15.017000000000003,
+   "diff": -4.906500000000008,
+   "ci95": [
+    -6.149499999999987,
+    -3.1680000000000312
+   ],
+   "tolerance": 2,
+   "status": "pass"
+  },
+  {
+   "gate": "R inventory vs React (reported, not gating)",
+   "cell": "inv-F-items-1000 vs inv-react-items-1000",
+   "profile": "desktop",
+   "blocks": 20,
+   "metric": "editMs",
+   "unit": "ms",
+   "cand": 24.000000001862645,
+   "ref": 40.65000000037253,
+   "diff": -16.649999998509884,
+   "ci95": [
+    -17.65000000409782,
+    -15.399999994784594
+   ],
+   "tolerance": 4.065000000037253,
+   "status": "pass"
+  },
+  {
+   "gate": "R inventory vs React (reported, not gating)",
+   "cell": "inv-F-items-1000 vs inv-react-items-1000",
+   "profile": "desktop",
+   "blocks": 20,
+   "metric": "incremental pssLateKiB",
+   "candIncKiB": 11719,
+   "refIncKiB": 14050,
+   "candShell": "inv-F-empty",
+   "refShell": "inv-react-empty",
+   "ratio": 0.8340925266903915,
+   "ci95": [
+    -0.20511283497884347,
+    -0.09049980923311718
+   ],
+   "tolerance": 0.1,
+   "status": "pass"
+  },
+  {
+   "gate": "G4 inventory vs vanilla (time)",
+   "cell": "inv-F-items-10000 vs inv-vanilla-items-10000",
+   "profile": "desktop",
+   "blocks": 20,
+   "metric": "firstCorrectViewportMs",
+   "unit": "ms",
+   "cand": 75.45000000111759,
+   "ref": 122.40000000223517,
+   "diff": -46.95000000111759,
+   "ci95": [
+    -56.749999998137355,
+    -40.00000000372529
+   ],
+   "tolerance": 12.240000000223517,
+   "status": "pass"
+  },
+  {
+   "gate": "G4 inventory vs vanilla (time)",
+   "cell": "inv-F-items-10000 vs inv-vanilla-items-10000",
+   "profile": "desktop",
+   "blocks": 20,
+   "metric": "domContentLoadedMs",
+   "unit": "ms",
+   "cand": 70.55000000074506,
+   "ref": 115.60000000149012,
+   "diff": -45.05000000074506,
+   "ci95": [
+    -54.25,
+    -37.9499999973923
+   ],
+   "tolerance": 11.560000000149012,
+   "status": "pass"
+  },
+  {
+   "gate": "G4 inventory vs vanilla (time)",
+   "cell": "inv-F-items-10000 vs inv-vanilla-items-10000",
+   "profile": "desktop",
+   "blocks": 20,
+   "metric": "searchTaskMs",
+   "unit": "ms",
+   "cand": 29.842499999999994,
+   "ref": 28.176500000000004,
+   "diff": 1.6659999999999897,
+   "ci95": [
+    -3.373999999999988,
+    5.378000000000021
+   ],
+   "tolerance": 2.8176500000000004,
+   "status": "inconclusive"
+  },
+  {
+   "gate": "G4 inventory vs vanilla (time)",
+   "cell": "inv-F-items-10000 vs inv-vanilla-items-10000",
+   "profile": "desktop",
+   "blocks": 20,
+   "metric": "sortTaskMs",
+   "unit": "ms",
+   "cand": 29.485499999999995,
+   "ref": 31.198999999999977,
+   "diff": -1.713499999999982,
+   "ci95": [
+    -4.475999999999953,
+    0.32800000000002427
+   ],
+   "tolerance": 3.1198999999999977,
+   "status": "pass"
+  },
+  {
+   "gate": "G4 inventory vs vanilla (time)",
+   "cell": "inv-F-items-10000 vs inv-vanilla-items-10000",
+   "profile": "desktop",
+   "blocks": 20,
+   "metric": "scrollEndTaskMs",
+   "unit": "ms",
+   "cand": 9.570999999999996,
+   "ref": 12.518,
+   "diff": -2.9470000000000045,
+   "ci95": [
+    -4.67500000000004,
+    -0.7344999999999704
+   ],
+   "tolerance": 2,
+   "status": "pass"
+  },
+  {
+   "gate": "G4 inventory vs vanilla (time)",
+   "cell": "inv-F-items-10000 vs inv-vanilla-items-10000",
+   "profile": "desktop",
+   "blocks": 20,
+   "metric": "editMs",
+   "unit": "ms",
+   "cand": 15.25,
+   "ref": 16.200000001117587,
+   "diff": -0.9500000011175871,
+   "ci95": [
+    -1.700000001117587,
+    0.5499999951571226
+   ],
+   "tolerance": 2,
+   "status": "pass"
+  },
+  {
+   "gate": "G4 inventory vs vanilla (memory)",
+   "cell": "inv-F-items-10000 vs inv-vanilla-items-10000",
+   "profile": "desktop",
+   "blocks": 20,
+   "metric": "incremental pssLateKiB",
+   "candIncKiB": 27731,
+   "refIncKiB": 33449.5,
+   "candShell": "inv-F-empty",
+   "refShell": "inv-vanilla-empty",
+   "ratio": 0.8290407928369632,
+   "ci95": [
+    -0.18434252955929775,
+    -0.1621927823683137
+   ],
+   "tolerance": 0.1,
+   "status": "pass"
+  },
+  {
+   "gate": "A anonymous PSS (reported, not gating; D30)",
+   "cell": "inv-F-items-10000 vs inv-vanilla-items-10000",
+   "profile": "desktop",
+   "blocks": 20,
+   "metric": "incremental pssAnonLateKiB",
+   "candIncKiB": 17338,
+   "refIncKiB": 22990.5,
+   "candShell": "inv-F-empty",
+   "refShell": "inv-vanilla-empty",
+   "ratio": 0.7541375785650595,
+   "ci95": [
+    -0.25722943722943725,
+    -0.23654884206860527
+   ],
+   "tolerance": 0.1,
+   "status": "pass"
+  },
+  {
+   "gate": "R inventory vs React (reported, not gating)",
+   "cell": "inv-F-items-10000 vs inv-react-items-10000",
+   "profile": "desktop",
+   "blocks": 20,
+   "metric": "firstCorrectViewportMs",
+   "unit": "ms",
+   "cand": 75.45000000111759,
+   "ref": 139.34999999962747,
+   "diff": -63.899999998509884,
+   "ci95": [
+    -72,
+    -59.04999999888241
+   ],
+   "tolerance": 13.934999999962749,
+   "status": "pass"
+  },
+  {
+   "gate": "R inventory vs React (reported, not gating)",
+   "cell": "inv-F-items-10000 vs inv-react-items-10000",
+   "profile": "desktop",
+   "blocks": 20,
+   "metric": "domContentLoadedMs",
+   "unit": "ms",
+   "cand": 70.55000000074506,
+   "ref": 68.34999999962747,
+   "diff": 2.200000001117587,
+   "ci95": [
+    -2.949999999254942,
+    7.449999997392297
+   ],
+   "tolerance": 6.834999999962747,
+   "status": "inconclusive"
+  },
+  {
+   "gate": "R inventory vs React (reported, not gating)",
+   "cell": "inv-F-items-10000 vs inv-react-items-10000",
+   "profile": "desktop",
+   "blocks": 20,
+   "metric": "searchTaskMs",
+   "unit": "ms",
+   "cand": 29.842499999999994,
+   "ref": 33.714000000000006,
+   "diff": -3.8715000000000117,
+   "ci95": [
+    -6.64699999999997,
+    -0.380999999999986
+   ],
+   "tolerance": 3.371400000000001,
+   "status": "pass"
+  },
+  {
+   "gate": "R inventory vs React (reported, not gating)",
+   "cell": "inv-F-items-10000 vs inv-react-items-10000",
+   "profile": "desktop",
+   "blocks": 20,
+   "metric": "sortTaskMs",
+   "unit": "ms",
+   "cand": 29.485499999999995,
+   "ref": 37.924000000000014,
+   "diff": -8.438500000000019,
+   "ci95": [
+    -13.157000000000004,
+    -5.660000000000029
+   ],
+   "tolerance": 3.7924000000000015,
+   "status": "pass"
+  },
+  {
+   "gate": "R inventory vs React (reported, not gating)",
+   "cell": "inv-F-items-10000 vs inv-react-items-10000",
+   "profile": "desktop",
+   "blocks": 20,
+   "metric": "scrollEndTaskMs",
+   "unit": "ms",
+   "cand": 9.570999999999996,
+   "ref": 15.724000000000016,
+   "diff": -6.15300000000002,
+   "ci95": [
+    -6.829999999999989,
+    -4.470000000000015
+   ],
+   "tolerance": 2,
+   "status": "pass"
+  },
+  {
+   "gate": "R inventory vs React (reported, not gating)",
+   "cell": "inv-F-items-10000 vs inv-react-items-10000",
+   "profile": "desktop",
+   "blocks": 20,
+   "metric": "editMs",
+   "unit": "ms",
+   "cand": 15.25,
+   "ref": 34.69999999925494,
+   "diff": -19.449999999254942,
+   "ci95": [
+    -28.449999999254942,
+    -17.40000000037253
+   ],
+   "tolerance": 3.4699999999254945,
+   "status": "pass"
+  },
+  {
+   "gate": "R inventory vs React (reported, not gating)",
+   "cell": "inv-F-items-10000 vs inv-react-items-10000",
+   "profile": "desktop",
+   "blocks": 20,
+   "metric": "incremental pssLateKiB",
+   "candIncKiB": 27731,
+   "refIncKiB": 33620.5,
+   "candShell": "inv-F-empty",
+   "refShell": "inv-react-empty",
+   "ratio": 0.8248241400336105,
+   "ci95": [
+    -0.19526292095670994,
+    -0.16225498282817674
+   ],
+   "tolerance": 0.1,
+   "status": "pass"
+  },
+  {
+   "gate": "G4 inventory vs vanilla (time)",
+   "cell": "inv-F-holdout-7500 vs inv-vanilla-holdout-7500",
+   "profile": "desktop",
+   "blocks": 20,
+   "metric": "firstCorrectViewportMs",
+   "unit": "ms",
+   "cand": 70.49999999813735,
+   "ref": 103.80000000074506,
+   "diff": -33.3000000026077,
+   "ci95": [
+    -41.399999994784594,
+    -27.94999999552965
+   ],
+   "tolerance": 10.380000000074507,
+   "status": "pass"
+  },
+  {
+   "gate": "G4 inventory vs vanilla (time)",
+   "cell": "inv-F-holdout-7500 vs inv-vanilla-holdout-7500",
+   "profile": "desktop",
+   "blocks": 20,
+   "metric": "domContentLoadedMs",
+   "unit": "ms",
+   "cand": 67.40000000037253,
+   "ref": 97.10000000149012,
+   "diff": -29.700000001117587,
+   "ci95": [
+    -35.899999998509884,
+    -24.75
+   ],
+   "tolerance": 9.710000000149012,
+   "status": "pass"
+  },
+  {
+   "gate": "G4 inventory vs vanilla (time)",
+   "cell": "inv-F-holdout-7500 vs inv-vanilla-holdout-7500",
+   "profile": "desktop",
+   "blocks": 20,
+   "metric": "searchTaskMs",
+   "unit": "ms",
+   "cand": 25.655499999999996,
+   "ref": 30.10800000000001,
+   "diff": -4.452500000000015,
+   "ci95": [
+    -7.194000000000006,
+    -0.29750000000002075
+   ],
+   "tolerance": 3.0108000000000015,
+   "status": "pass"
+  },
+  {
+   "gate": "G4 inventory vs vanilla (time)",
+   "cell": "inv-F-holdout-7500 vs inv-vanilla-holdout-7500",
+   "profile": "desktop",
+   "blocks": 20,
+   "metric": "sortTaskMs",
+   "unit": "ms",
+   "cand": 29.967999999999996,
+   "ref": 29.164999999999985,
+   "diff": 0.8030000000000115,
+   "ci95": [
+    -1.044000000000004,
+    3.660499999999999
+   ],
+   "tolerance": 2.9164999999999988,
+   "status": "inconclusive"
+  },
+  {
+   "gate": "G4 inventory vs vanilla (time)",
+   "cell": "inv-F-holdout-7500 vs inv-vanilla-holdout-7500",
+   "profile": "desktop",
+   "blocks": 20,
+   "metric": "scrollEndTaskMs",
+   "unit": "ms",
+   "cand": 11.936000000000002,
+   "ref": 11.426000000000005,
+   "diff": 0.5099999999999962,
+   "ci95": [
+    -1.1270000000000184,
+    2.3699999999999832
+   ],
+   "tolerance": 2,
+   "status": "inconclusive"
+  },
+  {
+   "gate": "G4 inventory vs vanilla (time)",
+   "cell": "inv-F-holdout-7500 vs inv-vanilla-holdout-7500",
+   "profile": "desktop",
+   "blocks": 20,
+   "metric": "editMs",
+   "unit": "ms",
+   "cand": 17.100000001490116,
+   "ref": 18.050000000745058,
+   "diff": -0.9499999992549419,
+   "ci95": [
+    -2.700000001117587,
+    0.6999999992549419
+   ],
+   "tolerance": 2,
+   "status": "pass"
+  },
+  {
+   "gate": "G4 inventory vs vanilla (memory)",
+   "cell": "inv-F-holdout-7500 vs inv-vanilla-holdout-7500",
+   "profile": "desktop",
+   "blocks": 20,
+   "metric": "incremental pssLateKiB",
+   "candIncKiB": 24998.5,
+   "refIncKiB": 29492,
+   "candShell": "inv-F-empty",
+   "refShell": "inv-vanilla-empty",
+   "ratio": 0.8476366472263664,
+   "ci95": [
+    -0.16700456158134824,
+    -0.13873775843307945
+   ],
+   "tolerance": 0.1,
+   "status": "pass"
+  },
+  {
+   "gate": "A anonymous PSS (reported, not gating; D30)",
+   "cell": "inv-F-holdout-7500 vs inv-vanilla-holdout-7500",
+   "profile": "desktop",
+   "blocks": 20,
+   "metric": "incremental pssAnonLateKiB",
+   "candIncKiB": 14639,
+   "refIncKiB": 19178,
+   "candShell": "inv-F-empty",
+   "refShell": "inv-vanilla-empty",
+   "ratio": 0.7633225570966733,
+   "ci95": [
+    -0.24042420136536558,
+    -0.23259336641420736
+   ],
+   "tolerance": 0.1,
+   "status": "pass"
+  },
+  {
+   "gate": "R inventory vs React (reported, not gating)",
+   "cell": "inv-F-holdout-7500 vs inv-react-holdout-7500",
+   "profile": "desktop",
+   "blocks": 20,
+   "metric": "firstCorrectViewportMs",
+   "unit": "ms",
+   "cand": 70.49999999813735,
+   "ref": 128.05000000074506,
+   "diff": -57.5500000026077,
+   "ci95": [
+    -70.59999999776483,
+    -49.04999999701977
+   ],
+   "tolerance": 12.805000000074507,
+   "status": "pass"
+  },
+  {
+   "gate": "R inventory vs React (reported, not gating)",
+   "cell": "inv-F-holdout-7500 vs inv-react-holdout-7500",
+   "profile": "desktop",
+   "blocks": 20,
+   "metric": "domContentLoadedMs",
+   "unit": "ms",
+   "cand": 67.40000000037253,
+   "ref": 63.79999999888241,
+   "diff": 3.600000001490116,
+   "ci95": [
+    -3.7999999970197678,
+    8.449999999254942
+   ],
+   "tolerance": 6.379999999888241,
+   "status": "inconclusive"
+  },
+  {
+   "gate": "R inventory vs React (reported, not gating)",
+   "cell": "inv-F-holdout-7500 vs inv-react-holdout-7500",
+   "profile": "desktop",
+   "blocks": 20,
+   "metric": "searchTaskMs",
+   "unit": "ms",
+   "cand": 25.655499999999996,
+   "ref": 34.745,
+   "diff": -9.089500000000001,
+   "ci95": [
+    -14.137,
+    -4.433999999999962
+   ],
+   "tolerance": 3.4745,
+   "status": "pass"
+  },
+  {
+   "gate": "R inventory vs React (reported, not gating)",
+   "cell": "inv-F-holdout-7500 vs inv-react-holdout-7500",
+   "profile": "desktop",
+   "blocks": 20,
+   "metric": "sortTaskMs",
+   "unit": "ms",
+   "cand": 29.967999999999996,
+   "ref": 33.85249999999998,
+   "diff": -3.8844999999999814,
+   "ci95": [
+    -6.343999999999994,
+    0.33649999999997604
+   ],
+   "tolerance": 3.385249999999998,
+   "status": "pass"
+  },
+  {
+   "gate": "R inventory vs React (reported, not gating)",
+   "cell": "inv-F-holdout-7500 vs inv-react-holdout-7500",
+   "profile": "desktop",
+   "blocks": 20,
+   "metric": "scrollEndTaskMs",
+   "unit": "ms",
+   "cand": 11.936000000000002,
+   "ref": 17.916500000000028,
+   "diff": -5.980500000000026,
+   "ci95": [
+    -7.733999999999993,
+    -3.701500000000024
+   ],
+   "tolerance": 2,
+   "status": "pass"
+  },
+  {
+   "gate": "R inventory vs React (reported, not gating)",
+   "cell": "inv-F-holdout-7500 vs inv-react-holdout-7500",
+   "profile": "desktop",
+   "blocks": 20,
+   "metric": "editMs",
+   "unit": "ms",
+   "cand": 17.100000001490116,
+   "ref": 34.65000000037253,
+   "diff": -17.549999998882413,
+   "ci95": [
+    -19.450000002980232,
+    -15.299999998882413
+   ],
+   "tolerance": 3.465000000037253,
+   "status": "pass"
+  },
+  {
+   "gate": "R inventory vs React (reported, not gating)",
+   "cell": "inv-F-holdout-7500 vs inv-react-holdout-7500",
+   "profile": "desktop",
+   "blocks": 20,
+   "metric": "incremental pssLateKiB",
+   "candIncKiB": 24998.5,
+   "refIncKiB": 30810.5,
+   "candShell": "inv-F-empty",
+   "refShell": "inv-react-empty",
+   "ratio": 0.811363009363691,
+   "ci95": [
+    -0.21088087864372151,
+    -0.17024924172491096
+   ],
+   "tolerance": 0.1,
+   "status": "pass"
+  },
+  {
+   "gate": "S 50k stress (reported, not gating)",
+   "cell": "inv-F-items-50000 vs inv-vanilla-items-50000",
+   "profile": "desktop",
+   "blocks": 5,
+   "metric": "firstCorrectViewportMs",
+   "unit": "ms",
+   "cand": 58.39999999990687,
+   "ref": 464.10000000009313,
+   "diff": -405.70000000018626,
+   "ci95": [
+    -424.10000000009313,
+    -372.3000000002794
+   ],
+   "tolerance": 46.41000000000932,
+   "status": "pass"
+  },
+  {
+   "gate": "S 50k stress (reported, not gating)",
+   "cell": "inv-F-items-50000 vs inv-vanilla-items-50000",
+   "profile": "desktop",
+   "blocks": 5,
+   "metric": "domContentLoadedMs",
+   "unit": "ms",
+   "cand": 166.89999999990687,
+   "ref": 456.39999999990687,
+   "diff": -289.5,
+   "ci95": [
+    -311.70000000018626,
+    -225
+   ],
+   "tolerance": 45.63999999999069,
+   "status": "pass"
+  },
+  {
+   "gate": "S 50k stress (reported, not gating)",
+   "cell": "inv-F-items-50000 vs inv-vanilla-items-50000",
+   "profile": "desktop",
+   "blocks": 5,
+   "metric": "searchTaskMs",
+   "unit": "ms",
+   "cand": 79.67800000000003,
+   "ref": 100.44200000000004,
+   "diff": -20.76400000000001,
+   "ci95": [
+    -29.016000000000105,
+    2.474000000000032
+   ],
+   "tolerance": 10.044200000000004,
+   "status": "pass"
+  },
+  {
+   "gate": "S 50k stress (reported, not gating)",
+   "cell": "inv-F-items-50000 vs inv-vanilla-items-50000",
+   "profile": "desktop",
+   "blocks": 5,
+   "metric": "sortTaskMs",
+   "unit": "ms",
+   "cand": 58.672000000000004,
+   "ref": 56.52099999999993,
+   "diff": 2.1510000000000744,
+   "ci95": [
+    -1.2250000000000298,
+    5.763999999999996
+   ],
+   "tolerance": 5.652099999999994,
+   "status": "inconclusive"
+  },
+  {
+   "gate": "S 50k stress (reported, not gating)",
+   "cell": "inv-F-items-50000 vs inv-vanilla-items-50000",
+   "profile": "desktop",
+   "blocks": 5,
+   "metric": "scrollEndTaskMs",
+   "unit": "ms",
+   "cand": 11.709000000000024,
+   "ref": 17.507999999999967,
+   "diff": -5.798999999999943,
+   "ci95": [
+    -8.942000000000004,
+    -3.214999999999913
+   ],
+   "tolerance": 2,
+   "status": "pass"
+  },
+  {
+   "gate": "S 50k stress (reported, not gating)",
+   "cell": "inv-F-items-50000 vs inv-vanilla-items-50000",
+   "profile": "desktop",
+   "blocks": 5,
+   "metric": "editMs",
+   "unit": "ms",
+   "cand": 17.600000000093132,
+   "ref": 25.200000000186265,
+   "diff": -7.600000000093132,
+   "ci95": [
+    -9.300000000279397,
+    -5.800000000279397
+   ],
+   "tolerance": 2.5200000000186265,
+   "status": "pass"
+  },
+  {
+   "gate": "S 50k stress (reported, not gating)",
+   "cell": "inv-F-items-50000 vs inv-vanilla-items-50000",
+   "profile": "desktop",
+   "blocks": 5,
+   "metric": "incremental pssLateKiB",
+   "candIncKiB": 56126,
+   "refIncKiB": 79823,
+   "candShell": "inv-F-empty",
+   "refShell": "inv-vanilla-empty",
+   "ratio": 0.7031306766220262,
+   "ci95": [
+    -0.3053025051985345,
+    -0.1120980168623078
+   ],
+   "tolerance": 0.1,
+   "status": "pass"
+  },
+  {
+   "gate": "S 50k stress (reported, not gating)",
+   "cell": "inv-F-items-50000 vs inv-react-items-50000",
+   "profile": "desktop",
+   "blocks": 5,
+   "metric": "firstCorrectViewportMs",
+   "unit": "ms",
+   "cand": 58.39999999990687,
+   "ref": 394,
+   "diff": -335.60000000009313,
+   "ci95": [
+    -377.60000000009313,
+    -311.29999999981374
+   ],
+   "tolerance": 39.400000000000006,
+   "status": "pass"
+  },
+  {
+   "gate": "S 50k stress (reported, not gating)",
+   "cell": "inv-F-items-50000 vs inv-react-items-50000",
+   "profile": "desktop",
+   "blocks": 5,
+   "metric": "domContentLoadedMs",
+   "unit": "ms",
+   "cand": 166.89999999990687,
+   "ref": 202.89999999990687,
+   "diff": -36,
+   "ci95": [
+    -39.60000000009313,
+    -11.200000000186265
+   ],
+   "tolerance": 20.289999999990687,
+   "status": "pass"
+  },
+  {
+   "gate": "S 50k stress (reported, not gating)",
+   "cell": "inv-F-items-50000 vs inv-react-items-50000",
+   "profile": "desktop",
+   "blocks": 5,
+   "metric": "searchTaskMs",
+   "unit": "ms",
+   "cand": 79.67800000000003,
+   "ref": 97.75800000000001,
+   "diff": -18.079999999999984,
+   "ci95": [
+    -31.863000000000028,
+    0.28599999999995873
+   ],
+   "tolerance": 9.775800000000002,
+   "status": "pass"
+  },
+  {
+   "gate": "S 50k stress (reported, not gating)",
+   "cell": "inv-F-items-50000 vs inv-react-items-50000",
+   "profile": "desktop",
+   "blocks": 5,
+   "metric": "sortTaskMs",
+   "unit": "ms",
+   "cand": 58.672000000000004,
+   "ref": 81.94000000000001,
+   "diff": -23.268000000000008,
+   "ci95": [
+    -27.291999999999923,
+    -18.792999999999942
+   ],
+   "tolerance": 8.194,
+   "status": "pass"
+  },
+  {
+   "gate": "S 50k stress (reported, not gating)",
+   "cell": "inv-F-items-50000 vs inv-react-items-50000",
+   "profile": "desktop",
+   "blocks": 5,
+   "metric": "scrollEndTaskMs",
+   "unit": "ms",
+   "cand": 11.709000000000024,
+   "ref": 27.14799999999995,
+   "diff": -15.438999999999925,
+   "ci95": [
+    -16.024999999999956,
+    -12.667999999999957
+   ],
+   "tolerance": 2.714799999999995,
+   "status": "pass"
+  },
+  {
+   "gate": "S 50k stress (reported, not gating)",
+   "cell": "inv-F-items-50000 vs inv-react-items-50000",
+   "profile": "desktop",
+   "blocks": 5,
+   "metric": "editMs",
+   "unit": "ms",
+   "cand": 17.600000000093132,
+   "ref": 101.5,
+   "diff": -83.89999999990687,
+   "ci95": [
+    -88.10000000009313,
+    -80.79999999981374
+   ],
+   "tolerance": 10.15,
+   "status": "pass"
+  },
+  {
+   "gate": "S 50k stress (reported, not gating)",
+   "cell": "inv-F-items-50000 vs inv-react-items-50000",
+   "profile": "desktop",
+   "blocks": 5,
+   "metric": "incremental pssLateKiB",
+   "candIncKiB": 56126,
+   "refIncKiB": 68744,
+   "candShell": "inv-F-empty",
+   "refShell": "inv-react-empty",
+   "ratio": 0.8164494355871058,
+   "ci95": [
+    -0.25545651394184143,
+    0.02128047668267774
+   ],
+   "tolerance": 0.1,
+   "status": "pass"
+  },
+  {
+   "gate": "G5 static site",
+   "cell": "flyntr default vs handwritten (home page, desktop)",
+   "samples": 20,
+   "flyntrScriptBytes": 0,
+   "flyntrScriptElements": 0,
+   "fcpMs": [
+    60,
+    52
+   ],
+   "pssLateKiB": [
+    61906,
+    59425
+   ],
+   "requests": [
+    3,
+    3
+   ],
+   "transferBytes": [
+    3013,
+    2241
+   ],
+   "rule": "zero script bytes and elements; FCP within max(10%, 2 ms) of handwritten (medians; descriptive, 20 alternating samples)",
+   "status": "fail"
+  }
+ ]
+}
