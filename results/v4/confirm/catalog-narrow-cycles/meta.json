@@ -1,0 +1,533 @@
+{
+  "runs": [
+    {
+      "date": "2026-12-17T23:15:39.496Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "mobile-emulated",
+      "mode": "cycles",
+      "block": 0,
+      "session": 0,
+      "seed": 6312,
+      "cycles": 100,
+      "viewport": "390x844 dpr3 mobile emulation, CPU 4x throttle (NOT a real device)",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "early": 2500,
+      "late": 25000,
+      "catalogQuery": "Gris",
+      "inventoryQuery": "CA-",
+      "cells": [
+        "V-holdout-2000-long",
+        "F-holdout-2000-long"
+      ],
+      "argv": [
+        "--out",
+        "results/v4/confirm/catalog-narrow-cycles",
+        "--arms",
+        "results/v4/frozen/catalog-narrow.json",
+        "--cycles",
+        "100",
+        "--session",
+        "0",
+        "--seed",
+        "6312",
+        "--profile",
+        "mobile-emulated",
+        "--only",
+        "V-holdout-2000-long,F-holdout-2000-long"
+      ]
+    },
+    {
+      "date": "2026-12-17T23:17:26.919Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "mobile-emulated",
+      "mode": "cycles",
+      "block": 0,
+      "session": 1,
+      "seed": 6312,
+      "cycles": 100,
+      "viewport": "390x844 dpr3 mobile emulation, CPU 4x throttle (NOT a real device)",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "early": 2500,
+      "late": 25000,
+      "catalogQuery": "Gris",
+      "inventoryQuery": "CA-",
+      "cells": [
+        "V-holdout-2000-long",
+        "F-holdout-2000-long"
+      ],
+      "argv": [
+        "--out",
+        "results/v4/confirm/catalog-narrow-cycles",
+        "--arms",
+        "results/v4/frozen/catalog-narrow.json",
+        "--cycles",
+        "100",
+        "--session",
+        "1",
+        "--seed",
+        "6312",
+        "--profile",
+        "mobile-emulated",
+        "--only",
+        "V-holdout-2000-long,F-holdout-2000-long"
+      ]
+    },
+    {
+      "date": "2026-12-17T23:19:14.180Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "mobile-emulated",
+      "mode": "cycles",
+      "block": 0,
+      "session": 2,
+      "seed": 6312,
+      "cycles": 100,
+      "viewport": "390x844 dpr3 mobile emulation, CPU 4x throttle (NOT a real device)",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "early": 2500,
+      "late": 25000,
+      "catalogQuery": "Gris",
+      "inventoryQuery": "CA-",
+      "cells": [
+        "V-holdout-2000-long",
+        "F-holdout-2000-long"
+      ],
+      "argv": [
+        "--out",
+        "results/v4/confirm/catalog-narrow-cycles",
+        "--arms",
+        "results/v4/frozen/catalog-narrow.json",
+        "--cycles",
+        "100",
+        "--session",
+        "2",
+        "--seed",
+        "6312",
+        "--profile",
+        "mobile-emulated",
+        "--only",
+        "V-holdout-2000-long,F-holdout-2000-long"
+      ]
+    },
+    {
+      "date": "2026-12-17T23:21:01.558Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "mobile-emulated",
+      "mode": "cycles",
+      "block": 0,
+      "session": 3,
+      "seed": 6312,
+      "cycles": 100,
+      "viewport": "390x844 dpr3 mobile emulation, CPU 4x throttle (NOT a real device)",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "early": 2500,
+      "late": 25000,
+      "catalogQuery": "Gris",
+      "inventoryQuery": "CA-",
+      "cells": [
+        "V-holdout-2000-long",
+        "F-holdout-2000-long"
+      ],
+      "argv": [
+        "--out",
+        "results/v4/confirm/catalog-narrow-cycles",
+        "--arms",
+        "results/v4/frozen/catalog-narrow.json",
+        "--cycles",
+        "100",
+        "--session",
+        "3",
+        "--seed",
+        "6312",
+        "--profile",
+        "mobile-emulated",
+        "--only",
+        "V-holdout-2000-long,F-holdout-2000-long"
+      ]
+    },
+    {
+      "date": "2026-12-17T23:22:49.543Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "mobile-emulated",
+      "mode": "cycles",
+      "block": 0,
+      "session": 4,
+      "seed": 6312,
+      "cycles": 100,
+      "viewport": "390x844 dpr3 mobile emulation, CPU 4x throttle (NOT a real device)",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "early": 2500,
+      "late": 25000,
+      "catalogQuery": "Gris",
+      "inventoryQuery": "CA-",
+      "cells": [
+        "V-holdout-2000-long",
+        "F-holdout-2000-long"
+      ],
+      "argv": [
+        "--out",
+        "results/v4/confirm/catalog-narrow-cycles",
+        "--arms",
+        "results/v4/frozen/catalog-narrow.json",
+        "--cycles",
+        "100",
+        "--session",
+        "4",
+        "--seed",
+        "6312",
+        "--profile",
+        "mobile-emulated",
+        "--only",
+        "V-holdout-2000-long,F-holdout-2000-long"
+      ]
+    },
+    {
+      "date": "2026-12-17T23:24:37.424Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "mobile-emulated",
+      "mode": "cycles",
+      "block": 0,
+      "session": 5,
+      "seed": 6312,
+      "cycles": 100,
+      "viewport": "390x844 dpr3 mobile emulation, CPU 4x throttle (NOT a real device)",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "early": 2500,
+      "late": 25000,
+      "catalogQuery": "Gris",
+      "inventoryQuery": "CA-",
+      "cells": [
+        "V-holdout-2000-long",
+        "F-holdout-2000-long"
+      ],
+      "argv": [
+        "--out",
+        "results/v4/confirm/catalog-narrow-cycles",
+        "--arms",
+        "results/v4/frozen/catalog-narrow.json",
+        "--cycles",
+        "100",
+        "--session",
+        "5",
+        "--seed",
+        "6312",
+        "--profile",
+        "mobile-emulated",
+        "--only",
+        "V-holdout-2000-long,F-holdout-2000-long"
+      ]
+    },
+    {
+      "date": "2026-12-17T23:26:25.555Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "mobile-emulated",
+      "mode": "cycles",
+      "block": 0,
+      "session": 6,
+      "seed": 6312,
+      "cycles": 100,
+      "viewport": "390x844 dpr3 mobile emulation, CPU 4x throttle (NOT a real device)",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "early": 2500,
+      "late": 25000,
+      "catalogQuery": "Gris",
+      "inventoryQuery": "CA-",
+      "cells": [
+        "V-holdout-2000-long",
+        "F-holdout-2000-long"
+      ],
+      "argv": [
+        "--out",
+        "results/v4/confirm/catalog-narrow-cycles",
+        "--arms",
+        "results/v4/frozen/catalog-narrow.json",
+        "--cycles",
+        "100",
+        "--session",
+        "6",
+        "--seed",
+        "6312",
+        "--profile",
+        "mobile-emulated",
+        "--only",
+        "V-holdout-2000-long,F-holdout-2000-long"
+      ]
+    },
+    {
+      "date": "2026-12-17T23:28:13.116Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "mobile-emulated",
+      "mode": "cycles",
+      "block": 0,
+      "session": 7,
+      "seed": 6312,
+      "cycles": 100,
+      "viewport": "390x844 dpr3 mobile emulation, CPU 4x throttle (NOT a real device)",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "early": 2500,
+      "late": 25000,
+      "catalogQuery": "Gris",
+      "inventoryQuery": "CA-",
+      "cells": [
+        "V-holdout-2000-long",
+        "F-holdout-2000-long"
+      ],
+      "argv": [
+        "--out",
+        "results/v4/confirm/catalog-narrow-cycles",
+        "--arms",
+        "results/v4/frozen/catalog-narrow.json",
+        "--cycles",
+        "100",
+        "--session",
+        "7",
+        "--seed",
+        "6312",
+        "--profile",
+        "mobile-emulated",
+        "--only",
+        "V-holdout-2000-long,F-holdout-2000-long"
+      ]
+    },
+    {
+      "date": "2026-12-17T23:30:01.342Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "mobile-emulated",
+      "mode": "cycles",
+      "block": 0,
+      "session": 8,
+      "seed": 6312,
+      "cycles": 100,
+      "viewport": "390x844 dpr3 mobile emulation, CPU 4x throttle (NOT a real device)",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "early": 2500,
+      "late": 25000,
+      "catalogQuery": "Gris",
+      "inventoryQuery": "CA-",
+      "cells": [
+        "V-holdout-2000-long",
+        "F-holdout-2000-long"
+      ],
+      "argv": [
+        "--out",
+        "results/v4/confirm/catalog-narrow-cycles",
+        "--arms",
+        "results/v4/frozen/catalog-narrow.json",
+        "--cycles",
+        "100",
+        "--session",
+        "8",
+        "--seed",
+        "6312",
+        "--profile",
+        "mobile-emulated",
+        "--only",
+        "V-holdout-2000-long,F-holdout-2000-long"
+      ]
+    },
+    {
+      "date": "2026-12-17T23:31:49.319Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "mobile-emulated",
+      "mode": "cycles",
+      "block": 0,
+      "session": 9,
+      "seed": 6312,
+      "cycles": 100,
+      "viewport": "390x844 dpr3 mobile emulation, CPU 4x throttle (NOT a real device)",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "early": 2500,
+      "late": 25000,
+      "catalogQuery": "Gris",
+      "inventoryQuery": "CA-",
+      "cells": [
+        "V-holdout-2000-long",
+        "F-holdout-2000-long"
+      ],
+      "argv": [
+        "--out",
+        "results/v4/confirm/catalog-narrow-cycles",
+        "--arms",
+        "results/v4/frozen/catalog-narrow.json",
+        "--cycles",
+        "100",
+        "--session",
+        "9",
+        "--seed",
+        "6312",
+        "--profile",
+        "mobile-emulated",
+        "--only",
+        "V-holdout-2000-long,F-holdout-2000-long"
+      ]
+    }
+  ],
+  "records": {
+    "V-holdout-2000-long": {
+      "arm": {
+        "arm": "V-holdout-2000-long",
+        "kind": "catalog-frozen",
+        "fixture": "neutral/holdout-2000-long",
+        "renderer": "measured",
+        "features": "all"
+      },
+      "files": [
+        {
+          "name": "index.html",
+          "bytes": 227678,
+          "gzipBytes": 23798,
+          "sha256": "099914619e2feecd2341793db30e3c6f4ee16c4527bb2a5b700ddfa472e2e1da"
+        },
+        {
+          "name": "app.css",
+          "bytes": 1212,
+          "gzipBytes": 591,
+          "sha256": "aa5b95cb8f62ede2d32b9d0acef3761d7a384ba70c84230fc9057d6c41ec4c58"
+        },
+        {
+          "name": "app.js",
+          "bytes": 15548,
+          "gzipBytes": 5734,
+          "sha256": "e0850079f7806a4622c31eb5c2605c5ddfd35d80e0a90fa319688af3d7bd4fee"
+        }
+      ],
+      "source": "browser/v3/arms.mjs (Phase 3 experiment build)"
+    },
+    "F-holdout-2000-long": {
+      "arm": {
+        "arm": "F-holdout-2000-long",
+        "kind": "catalog-flyntr",
+        "fixture": "neutral/holdout-2000-long",
+        "renderer": "measured",
+        "features": "all",
+        "title": "Pedila · Cocina del barrio"
+      },
+      "files": [
+        {
+          "name": "index.html",
+          "bytes": 227678,
+          "gzipBytes": 23798,
+          "sha256": "099914619e2feecd2341793db30e3c6f4ee16c4527bb2a5b700ddfa472e2e1da"
+        },
+        {
+          "name": "app.css",
+          "bytes": 1212,
+          "gzipBytes": 591,
+          "sha256": "aa5b95cb8f62ede2d32b9d0acef3761d7a384ba70c84230fc9057d6c41ec4c58"
+        },
+        {
+          "name": "app.js",
+          "bytes": 24884,
+          "gzipBytes": 9073,
+          "sha256": "bebbabed57e4d18a9573639bcd1832c683f07264cecf7c961a7923ca5334857e"
+        },
+        {
+          "name": "fragments.json",
+          "bytes": 1305,
+          "gzipBytes": 563,
+          "sha256": "033bcf44a9cd212e48b420255555aaca79626496eace88abebcf1d85824a4ea3"
+        }
+      ],
+      "source": "flyntr build"
+    }
+  }
+}

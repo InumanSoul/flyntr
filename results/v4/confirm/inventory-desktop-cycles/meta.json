@@ -1,0 +1,650 @@
+{
+  "runs": [
+    {
+      "date": "2026-12-17T23:33:38.114Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "desktop",
+      "mode": "cycles",
+      "block": 0,
+      "session": 0,
+      "seed": 6313,
+      "cycles": 100,
+      "viewport": "1280x900",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "early": 2500,
+      "late": 25000,
+      "catalogQuery": "Sopa",
+      "inventoryQuery": "CA-",
+      "cells": [
+        "inv-F-items-1000",
+        "inv-vanilla-items-1000",
+        "inv-react-items-1000",
+        "inv-F-items-10000",
+        "inv-vanilla-items-10000",
+        "inv-react-items-10000",
+        "inv-F-holdout-7500",
+        "inv-vanilla-holdout-7500",
+        "inv-react-holdout-7500"
+      ],
+      "argv": [
+        "--out",
+        "results/v4/confirm/inventory-desktop-cycles",
+        "--arms",
+        "results/v4/frozen/inventory-desktop.json",
+        "--cycles",
+        "100",
+        "--session",
+        "0",
+        "--seed",
+        "6313",
+        "--profile",
+        "desktop",
+        "--only",
+        "inv-F-items-1000,inv-vanilla-items-1000,inv-react-items-1000,inv-F-items-10000,inv-vanilla-items-10000,inv-react-items-10000,inv-F-holdout-7500,inv-vanilla-holdout-7500,inv-react-holdout-7500"
+      ]
+    },
+    {
+      "date": "2026-12-17T23:44:41.512Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "desktop",
+      "mode": "cycles",
+      "block": 0,
+      "session": 1,
+      "seed": 6313,
+      "cycles": 100,
+      "viewport": "1280x900",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "early": 2500,
+      "late": 25000,
+      "catalogQuery": "Sopa",
+      "inventoryQuery": "CA-",
+      "cells": [
+        "inv-F-items-1000",
+        "inv-vanilla-items-1000",
+        "inv-react-items-1000",
+        "inv-F-items-10000",
+        "inv-vanilla-items-10000",
+        "inv-react-items-10000",
+        "inv-F-holdout-7500",
+        "inv-vanilla-holdout-7500",
+        "inv-react-holdout-7500"
+      ],
+      "argv": [
+        "--out",
+        "results/v4/confirm/inventory-desktop-cycles",
+        "--arms",
+        "results/v4/frozen/inventory-desktop.json",
+        "--cycles",
+        "100",
+        "--session",
+        "1",
+        "--seed",
+        "6313",
+        "--profile",
+        "desktop",
+        "--only",
+        "inv-F-items-1000,inv-vanilla-items-1000,inv-react-items-1000,inv-F-items-10000,inv-vanilla-items-10000,inv-react-items-10000,inv-F-holdout-7500,inv-vanilla-holdout-7500,inv-react-holdout-7500"
+      ]
+    },
+    {
+      "date": "2026-12-17T23:55:44.563Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "desktop",
+      "mode": "cycles",
+      "block": 0,
+      "session": 2,
+      "seed": 6313,
+      "cycles": 100,
+      "viewport": "1280x900",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "early": 2500,
+      "late": 25000,
+      "catalogQuery": "Sopa",
+      "inventoryQuery": "CA-",
+      "cells": [
+        "inv-F-items-1000",
+        "inv-vanilla-items-1000",
+        "inv-react-items-1000",
+        "inv-F-items-10000",
+        "inv-vanilla-items-10000",
+        "inv-react-items-10000",
+        "inv-F-holdout-7500",
+        "inv-vanilla-holdout-7500",
+        "inv-react-holdout-7500"
+      ],
+      "argv": [
+        "--out",
+        "results/v4/confirm/inventory-desktop-cycles",
+        "--arms",
+        "results/v4/frozen/inventory-desktop.json",
+        "--cycles",
+        "100",
+        "--session",
+        "2",
+        "--seed",
+        "6313",
+        "--profile",
+        "desktop",
+        "--only",
+        "inv-F-items-1000,inv-vanilla-items-1000,inv-react-items-1000,inv-F-items-10000,inv-vanilla-items-10000,inv-react-items-10000,inv-F-holdout-7500,inv-vanilla-holdout-7500,inv-react-holdout-7500"
+      ]
+    },
+    {
+      "date": "2026-12-18T00:06:48.167Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "desktop",
+      "mode": "cycles",
+      "block": 0,
+      "session": 3,
+      "seed": 6313,
+      "cycles": 100,
+      "viewport": "1280x900",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "early": 2500,
+      "late": 25000,
+      "catalogQuery": "Sopa",
+      "inventoryQuery": "CA-",
+      "cells": [
+        "inv-F-items-1000",
+        "inv-vanilla-items-1000",
+        "inv-react-items-1000",
+        "inv-F-items-10000",
+        "inv-vanilla-items-10000",
+        "inv-react-items-10000",
+        "inv-F-holdout-7500",
+        "inv-vanilla-holdout-7500",
+        "inv-react-holdout-7500"
+      ],
+      "argv": [
+        "--out",
+        "results/v4/confirm/inventory-desktop-cycles",
+        "--arms",
+        "results/v4/frozen/inventory-desktop.json",
+        "--cycles",
+        "100",
+        "--session",
+        "3",
+        "--seed",
+        "6313",
+        "--profile",
+        "desktop",
+        "--only",
+        "inv-F-items-1000,inv-vanilla-items-1000,inv-react-items-1000,inv-F-items-10000,inv-vanilla-items-10000,inv-react-items-10000,inv-F-holdout-7500,inv-vanilla-holdout-7500,inv-react-holdout-7500"
+      ]
+    },
+    {
+      "date": "2026-12-18T00:17:51.485Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "desktop",
+      "mode": "cycles",
+      "block": 0,
+      "session": 4,
+      "seed": 6313,
+      "cycles": 100,
+      "viewport": "1280x900",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "early": 2500,
+      "late": 25000,
+      "catalogQuery": "Sopa",
+      "inventoryQuery": "CA-",
+      "cells": [
+        "inv-F-items-1000",
+        "inv-vanilla-items-1000",
+        "inv-react-items-1000",
+        "inv-F-items-10000",
+        "inv-vanilla-items-10000",
+        "inv-react-items-10000",
+        "inv-F-holdout-7500",
+        "inv-vanilla-holdout-7500",
+        "inv-react-holdout-7500"
+      ],
+      "argv": [
+        "--out",
+        "results/v4/confirm/inventory-desktop-cycles",
+        "--arms",
+        "results/v4/frozen/inventory-desktop.json",
+        "--cycles",
+        "100",
+        "--session",
+        "4",
+        "--seed",
+        "6313",
+        "--profile",
+        "desktop",
+        "--only",
+        "inv-F-items-1000,inv-vanilla-items-1000,inv-react-items-1000,inv-F-items-10000,inv-vanilla-items-10000,inv-react-items-10000,inv-F-holdout-7500,inv-vanilla-holdout-7500,inv-react-holdout-7500"
+      ]
+    },
+    {
+      "date": "2026-12-18T00:28:54.252Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "desktop",
+      "mode": "cycles",
+      "block": 0,
+      "session": 5,
+      "seed": 6313,
+      "cycles": 100,
+      "viewport": "1280x900",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "early": 2500,
+      "late": 25000,
+      "catalogQuery": "Sopa",
+      "inventoryQuery": "CA-",
+      "cells": [
+        "inv-F-items-1000",
+        "inv-vanilla-items-1000",
+        "inv-react-items-1000",
+        "inv-F-items-10000",
+        "inv-vanilla-items-10000",
+        "inv-react-items-10000",
+        "inv-F-holdout-7500",
+        "inv-vanilla-holdout-7500",
+        "inv-react-holdout-7500"
+      ],
+      "argv": [
+        "--out",
+        "results/v4/confirm/inventory-desktop-cycles",
+        "--arms",
+        "results/v4/frozen/inventory-desktop.json",
+        "--cycles",
+        "100",
+        "--session",
+        "5",
+        "--seed",
+        "6313",
+        "--profile",
+        "desktop",
+        "--only",
+        "inv-F-items-1000,inv-vanilla-items-1000,inv-react-items-1000,inv-F-items-10000,inv-vanilla-items-10000,inv-react-items-10000,inv-F-holdout-7500,inv-vanilla-holdout-7500,inv-react-holdout-7500"
+      ]
+    },
+    {
+      "date": "2026-12-18T00:39:57.008Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "desktop",
+      "mode": "cycles",
+      "block": 0,
+      "session": 6,
+      "seed": 6313,
+      "cycles": 100,
+      "viewport": "1280x900",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "early": 2500,
+      "late": 25000,
+      "catalogQuery": "Sopa",
+      "inventoryQuery": "CA-",
+      "cells": [
+        "inv-F-items-1000",
+        "inv-vanilla-items-1000",
+        "inv-react-items-1000",
+        "inv-F-items-10000",
+        "inv-vanilla-items-10000",
+        "inv-react-items-10000",
+        "inv-F-holdout-7500",
+        "inv-vanilla-holdout-7500",
+        "inv-react-holdout-7500"
+      ],
+      "argv": [
+        "--out",
+        "results/v4/confirm/inventory-desktop-cycles",
+        "--arms",
+        "results/v4/frozen/inventory-desktop.json",
+        "--cycles",
+        "100",
+        "--session",
+        "6",
+        "--seed",
+        "6313",
+        "--profile",
+        "desktop",
+        "--only",
+        "inv-F-items-1000,inv-vanilla-items-1000,inv-react-items-1000,inv-F-items-10000,inv-vanilla-items-10000,inv-react-items-10000,inv-F-holdout-7500,inv-vanilla-holdout-7500,inv-react-holdout-7500"
+      ]
+    }
+  ],
+  "records": {
+    "inv-F-items-1000": {
+      "arm": {
+        "arm": "inv-F-items-1000",
+        "kind": "inventory-flyntr",
+        "data": "items-1000",
+        "renderer": "measured"
+      },
+      "files": [
+        {
+          "name": "index.html",
+          "bytes": 115133,
+          "gzipBytes": 26251,
+          "sha256": "f880bb1b5cc77508baa42db74347c2d264e71855dce79fb2fc6e979e1c97b428"
+        },
+        {
+          "name": "app.css",
+          "bytes": 1753,
+          "gzipBytes": 792,
+          "sha256": "7f1159af358c1a9ebe0efd85731aa9b4c3a28b332f6046762f3b77bdc8a5a5d5"
+        },
+        {
+          "name": "app.js",
+          "bytes": 36180,
+          "gzipBytes": 12639,
+          "sha256": "7c51f54bfb4c09acf221a47bf0ba136e57962f8d8ea3cd6397fce6355d88c4ec"
+        },
+        {
+          "name": "fragments.json",
+          "bytes": 1372,
+          "gzipBytes": 619,
+          "sha256": "3ce33eaccd49dceae76ebfdd11c5b8dae555e5630132ecb1291a45b9709d0aed"
+        }
+      ],
+      "source": "flyntr build"
+    },
+    "inv-vanilla-items-1000": {
+      "arm": {
+        "arm": "inv-vanilla-items-1000",
+        "kind": "inventory-vanilla",
+        "data": "items-1000"
+      },
+      "files": [
+        {
+          "name": "index.html",
+          "bytes": 199253,
+          "gzipBytes": 28171,
+          "sha256": "75f86f2d36edf5014c281a52c71938bd99fcae1e8110b3262e57c0f6c8eccbfa"
+        },
+        {
+          "name": "app.css",
+          "bytes": 1753,
+          "gzipBytes": 792,
+          "sha256": "7f1159af358c1a9ebe0efd85731aa9b4c3a28b332f6046762f3b77bdc8a5a5d5"
+        },
+        {
+          "name": "app.js",
+          "bytes": 19461,
+          "gzipBytes": 6358,
+          "sha256": "50bd0738a24360c2fbc4caba98cb1a130c2513bf76a059b9567a1a1b7173bd4d"
+        }
+      ],
+      "source": "benchmarks/inventory/vanilla"
+    },
+    "inv-react-items-1000": {
+      "arm": {
+        "arm": "inv-react-items-1000",
+        "kind": "inventory-react",
+        "data": "items-1000"
+      },
+      "files": [
+        {
+          "name": "index.html",
+          "bytes": 196683,
+          "gzipBytes": 27352,
+          "sha256": "545b7f651ffabc9264df3b8338eda7c1a2e6740c9752e0b1c793d94c73ca72c6"
+        },
+        {
+          "name": "app.css",
+          "bytes": 1753,
+          "gzipBytes": 792,
+          "sha256": "7f1159af358c1a9ebe0efd85731aa9b4c3a28b332f6046762f3b77bdc8a5a5d5"
+        },
+        {
+          "name": "app.js",
+          "bytes": 279135,
+          "gzipBytes": 86122,
+          "sha256": "2da6832467910a977550a2ee669098cef0facb8e782853596e51f2662e4fa288"
+        }
+      ],
+      "source": "benchmarks/inventory/react"
+    },
+    "inv-F-items-10000": {
+      "arm": {
+        "arm": "inv-F-items-10000",
+        "kind": "inventory-flyntr",
+        "data": "items-10000",
+        "renderer": "measured"
+      },
+      "files": [
+        {
+          "name": "index.html",
+          "bytes": 1049957,
+          "gzipBytes": 235298,
+          "sha256": "f4dc66f586a0d9ad8bc455c90f812ddd91f05e5ec02b02e6f9d8c65188e69517"
+        },
+        {
+          "name": "app.css",
+          "bytes": 1753,
+          "gzipBytes": 792,
+          "sha256": "7f1159af358c1a9ebe0efd85731aa9b4c3a28b332f6046762f3b77bdc8a5a5d5"
+        },
+        {
+          "name": "app.js",
+          "bytes": 36180,
+          "gzipBytes": 12639,
+          "sha256": "7c51f54bfb4c09acf221a47bf0ba136e57962f8d8ea3cd6397fce6355d88c4ec"
+        },
+        {
+          "name": "fragments.json",
+          "bytes": 1372,
+          "gzipBytes": 619,
+          "sha256": "3ce33eaccd49dceae76ebfdd11c5b8dae555e5630132ecb1291a45b9709d0aed"
+        }
+      ],
+      "source": "flyntr build"
+    },
+    "inv-vanilla-items-10000": {
+      "arm": {
+        "arm": "inv-vanilla-items-10000",
+        "kind": "inventory-vanilla",
+        "data": "items-10000"
+      },
+      "files": [
+        {
+          "name": "index.html",
+          "bytes": 1980046,
+          "gzipBytes": 267628,
+          "sha256": "5fd928ce1a4514225da8cb45da5be79f9607acf4bf7ef8feb8e5ff956959c98b"
+        },
+        {
+          "name": "app.css",
+          "bytes": 1753,
+          "gzipBytes": 792,
+          "sha256": "7f1159af358c1a9ebe0efd85731aa9b4c3a28b332f6046762f3b77bdc8a5a5d5"
+        },
+        {
+          "name": "app.js",
+          "bytes": 19461,
+          "gzipBytes": 6358,
+          "sha256": "50bd0738a24360c2fbc4caba98cb1a130c2513bf76a059b9567a1a1b7173bd4d"
+        }
+      ],
+      "source": "benchmarks/inventory/vanilla"
+    },
+    "inv-react-items-10000": {
+      "arm": {
+        "arm": "inv-react-items-10000",
+        "kind": "inventory-react",
+        "data": "items-10000"
+      },
+      "files": [
+        {
+          "name": "index.html",
+          "bytes": 1977475,
+          "gzipBytes": 266838,
+          "sha256": "478c3d352a92372fb2cca986564861e2edc8a20079a45382a1e4a60501c30cea"
+        },
+        {
+          "name": "app.css",
+          "bytes": 1753,
+          "gzipBytes": 792,
+          "sha256": "7f1159af358c1a9ebe0efd85731aa9b4c3a28b332f6046762f3b77bdc8a5a5d5"
+        },
+        {
+          "name": "app.js",
+          "bytes": 279135,
+          "gzipBytes": 86122,
+          "sha256": "2da6832467910a977550a2ee669098cef0facb8e782853596e51f2662e4fa288"
+        }
+      ],
+      "source": "benchmarks/inventory/react"
+    },
+    "inv-F-holdout-7500": {
+      "arm": {
+        "arm": "inv-F-holdout-7500",
+        "kind": "inventory-flyntr",
+        "data": "holdout-7500",
+        "renderer": "measured"
+      },
+      "files": [
+        {
+          "name": "index.html",
+          "bytes": 1108870,
+          "gzipBytes": 226935,
+          "sha256": "ac0d751cfc4a92cd3bc074113bb8db35c1fefd2b823a812b491276dd291c2e77"
+        },
+        {
+          "name": "app.css",
+          "bytes": 1753,
+          "gzipBytes": 792,
+          "sha256": "7f1159af358c1a9ebe0efd85731aa9b4c3a28b332f6046762f3b77bdc8a5a5d5"
+        },
+        {
+          "name": "app.js",
+          "bytes": 36180,
+          "gzipBytes": 12639,
+          "sha256": "7c51f54bfb4c09acf221a47bf0ba136e57962f8d8ea3cd6397fce6355d88c4ec"
+        },
+        {
+          "name": "fragments.json",
+          "bytes": 1372,
+          "gzipBytes": 619,
+          "sha256": "3ce33eaccd49dceae76ebfdd11c5b8dae555e5630132ecb1291a45b9709d0aed"
+        }
+      ],
+      "source": "flyntr build"
+    },
+    "inv-vanilla-holdout-7500": {
+      "arm": {
+        "arm": "inv-vanilla-holdout-7500",
+        "kind": "inventory-vanilla",
+        "data": "holdout-7500"
+      },
+      "files": [
+        {
+          "name": "index.html",
+          "bytes": 1803259,
+          "gzipBytes": 252113,
+          "sha256": "73947cb983062fca2c3b2b277dc683a4b6ab919eceb042f24333d9f5b2be760c"
+        },
+        {
+          "name": "app.css",
+          "bytes": 1753,
+          "gzipBytes": 792,
+          "sha256": "7f1159af358c1a9ebe0efd85731aa9b4c3a28b332f6046762f3b77bdc8a5a5d5"
+        },
+        {
+          "name": "app.js",
+          "bytes": 19461,
+          "gzipBytes": 6358,
+          "sha256": "50bd0738a24360c2fbc4caba98cb1a130c2513bf76a059b9567a1a1b7173bd4d"
+        }
+      ],
+      "source": "benchmarks/inventory/vanilla"
+    },
+    "inv-react-holdout-7500": {
+      "arm": {
+        "arm": "inv-react-holdout-7500",
+        "kind": "inventory-react",
+        "data": "holdout-7500"
+      },
+      "files": [
+        {
+          "name": "index.html",
+          "bytes": 1800689,
+          "gzipBytes": 251315,
+          "sha256": "b9e5e841e349b8d4547a8bcac7419655649eedd152c0eeedb712eac3e34c63f6"
+        },
+        {
+          "name": "app.css",
+          "bytes": 1753,
+          "gzipBytes": 792,
+          "sha256": "7f1159af358c1a9ebe0efd85731aa9b4c3a28b332f6046762f3b77bdc8a5a5d5"
+        },
+        {
+          "name": "app.js",
+          "bytes": 279135,
+          "gzipBytes": 86122,
+          "sha256": "2da6832467910a977550a2ee669098cef0facb8e782853596e51f2662e4fa288"
+        }
+      ],
+      "source": "benchmarks/inventory/react"
+    }
+  }
+}

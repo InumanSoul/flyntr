@@ -1,0 +1,1120 @@
+{
+  "runs": [
+    {
+      "date": "2026-12-17T19:30:44.713Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "desktop",
+      "mode": "cold",
+      "block": 0,
+      "session": 0,
+      "seed": 6301,
+      "cycles": 0,
+      "viewport": "1280x900",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "early": 2500,
+      "late": 25000,
+      "catalogQuery": "Gris",
+      "inventoryQuery": "CA-",
+      "cells": [
+        "V-0",
+        "A1-0",
+        "F-0",
+        "V-1000",
+        "A1-1000",
+        "F-1000"
+      ],
+      "argv": [
+        "--out",
+        "results/v4/confirm/catalog-desktop",
+        "--arms",
+        "results/v4/frozen/catalog-desktop.json",
+        "--block",
+        "0",
+        "--seed",
+        "6301",
+        "--profile",
+        "desktop"
+      ]
+    },
+    {
+      "date": "2026-12-17T19:33:19.267Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "desktop",
+      "mode": "cold",
+      "block": 1,
+      "session": 0,
+      "seed": 6301,
+      "cycles": 0,
+      "viewport": "1280x900",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "early": 2500,
+      "late": 25000,
+      "catalogQuery": "Gris",
+      "inventoryQuery": "CA-",
+      "cells": [
+        "V-0",
+        "A1-0",
+        "F-0",
+        "V-1000",
+        "A1-1000",
+        "F-1000"
+      ],
+      "argv": [
+        "--out",
+        "results/v4/confirm/catalog-desktop",
+        "--arms",
+        "results/v4/frozen/catalog-desktop.json",
+        "--block",
+        "1",
+        "--seed",
+        "6301",
+        "--profile",
+        "desktop"
+      ]
+    },
+    {
+      "date": "2026-12-17T19:35:54.358Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "desktop",
+      "mode": "cold",
+      "block": 2,
+      "session": 0,
+      "seed": 6301,
+      "cycles": 0,
+      "viewport": "1280x900",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "early": 2500,
+      "late": 25000,
+      "catalogQuery": "Gris",
+      "inventoryQuery": "CA-",
+      "cells": [
+        "V-0",
+        "A1-0",
+        "F-0",
+        "V-1000",
+        "A1-1000",
+        "F-1000"
+      ],
+      "argv": [
+        "--out",
+        "results/v4/confirm/catalog-desktop",
+        "--arms",
+        "results/v4/frozen/catalog-desktop.json",
+        "--block",
+        "2",
+        "--seed",
+        "6301",
+        "--profile",
+        "desktop"
+      ]
+    },
+    {
+      "date": "2026-12-17T19:38:29.259Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "desktop",
+      "mode": "cold",
+      "block": 3,
+      "session": 0,
+      "seed": 6301,
+      "cycles": 0,
+      "viewport": "1280x900",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "early": 2500,
+      "late": 25000,
+      "catalogQuery": "Gris",
+      "inventoryQuery": "CA-",
+      "cells": [
+        "V-0",
+        "A1-0",
+        "F-0",
+        "V-1000",
+        "A1-1000",
+        "F-1000"
+      ],
+      "argv": [
+        "--out",
+        "results/v4/confirm/catalog-desktop",
+        "--arms",
+        "results/v4/frozen/catalog-desktop.json",
+        "--block",
+        "3",
+        "--seed",
+        "6301",
+        "--profile",
+        "desktop"
+      ]
+    },
+    {
+      "date": "2026-12-17T19:41:03.955Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "desktop",
+      "mode": "cold",
+      "block": 4,
+      "session": 0,
+      "seed": 6301,
+      "cycles": 0,
+      "viewport": "1280x900",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "early": 2500,
+      "late": 25000,
+      "catalogQuery": "Gris",
+      "inventoryQuery": "CA-",
+      "cells": [
+        "V-0",
+        "A1-0",
+        "F-0",
+        "V-1000",
+        "A1-1000",
+        "F-1000"
+      ],
+      "argv": [
+        "--out",
+        "results/v4/confirm/catalog-desktop",
+        "--arms",
+        "results/v4/frozen/catalog-desktop.json",
+        "--block",
+        "4",
+        "--seed",
+        "6301",
+        "--profile",
+        "desktop"
+      ]
+    },
+    {
+      "date": "2026-12-17T19:43:38.849Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "desktop",
+      "mode": "cold",
+      "block": 5,
+      "session": 0,
+      "seed": 6301,
+      "cycles": 0,
+      "viewport": "1280x900",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "early": 2500,
+      "late": 25000,
+      "catalogQuery": "Gris",
+      "inventoryQuery": "CA-",
+      "cells": [
+        "V-0",
+        "A1-0",
+        "F-0",
+        "V-1000",
+        "A1-1000",
+        "F-1000"
+      ],
+      "argv": [
+        "--out",
+        "results/v4/confirm/catalog-desktop",
+        "--arms",
+        "results/v4/frozen/catalog-desktop.json",
+        "--block",
+        "5",
+        "--seed",
+        "6301",
+        "--profile",
+        "desktop"
+      ]
+    },
+    {
+      "date": "2026-12-17T19:46:13.587Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "desktop",
+      "mode": "cold",
+      "block": 6,
+      "session": 0,
+      "seed": 6301,
+      "cycles": 0,
+      "viewport": "1280x900",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "early": 2500,
+      "late": 25000,
+      "catalogQuery": "Gris",
+      "inventoryQuery": "CA-",
+      "cells": [
+        "V-0",
+        "A1-0",
+        "F-0",
+        "V-1000",
+        "A1-1000",
+        "F-1000"
+      ],
+      "argv": [
+        "--out",
+        "results/v4/confirm/catalog-desktop",
+        "--arms",
+        "results/v4/frozen/catalog-desktop.json",
+        "--block",
+        "6",
+        "--seed",
+        "6301",
+        "--profile",
+        "desktop"
+      ]
+    },
+    {
+      "date": "2026-12-17T19:48:48.492Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "desktop",
+      "mode": "cold",
+      "block": 7,
+      "session": 0,
+      "seed": 6301,
+      "cycles": 0,
+      "viewport": "1280x900",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "early": 2500,
+      "late": 25000,
+      "catalogQuery": "Gris",
+      "inventoryQuery": "CA-",
+      "cells": [
+        "V-0",
+        "A1-0",
+        "F-0",
+        "V-1000",
+        "A1-1000",
+        "F-1000"
+      ],
+      "argv": [
+        "--out",
+        "results/v4/confirm/catalog-desktop",
+        "--arms",
+        "results/v4/frozen/catalog-desktop.json",
+        "--block",
+        "7",
+        "--seed",
+        "6301",
+        "--profile",
+        "desktop"
+      ]
+    },
+    {
+      "date": "2026-12-17T19:51:22.986Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "desktop",
+      "mode": "cold",
+      "block": 8,
+      "session": 0,
+      "seed": 6301,
+      "cycles": 0,
+      "viewport": "1280x900",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "early": 2500,
+      "late": 25000,
+      "catalogQuery": "Gris",
+      "inventoryQuery": "CA-",
+      "cells": [
+        "V-0",
+        "A1-0",
+        "F-0",
+        "V-1000",
+        "A1-1000",
+        "F-1000"
+      ],
+      "argv": [
+        "--out",
+        "results/v4/confirm/catalog-desktop",
+        "--arms",
+        "results/v4/frozen/catalog-desktop.json",
+        "--block",
+        "8",
+        "--seed",
+        "6301",
+        "--profile",
+        "desktop"
+      ]
+    },
+    {
+      "date": "2026-12-17T19:53:57.382Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "desktop",
+      "mode": "cold",
+      "block": 9,
+      "session": 0,
+      "seed": 6301,
+      "cycles": 0,
+      "viewport": "1280x900",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "early": 2500,
+      "late": 25000,
+      "catalogQuery": "Gris",
+      "inventoryQuery": "CA-",
+      "cells": [
+        "V-0",
+        "A1-0",
+        "F-0",
+        "V-1000",
+        "A1-1000",
+        "F-1000"
+      ],
+      "argv": [
+        "--out",
+        "results/v4/confirm/catalog-desktop",
+        "--arms",
+        "results/v4/frozen/catalog-desktop.json",
+        "--block",
+        "9",
+        "--seed",
+        "6301",
+        "--profile",
+        "desktop"
+      ]
+    },
+    {
+      "date": "2026-12-17T19:56:32.172Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "desktop",
+      "mode": "cold",
+      "block": 10,
+      "session": 0,
+      "seed": 6301,
+      "cycles": 0,
+      "viewport": "1280x900",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "early": 2500,
+      "late": 25000,
+      "catalogQuery": "Gris",
+      "inventoryQuery": "CA-",
+      "cells": [
+        "V-0",
+        "A1-0",
+        "F-0",
+        "V-1000",
+        "A1-1000",
+        "F-1000"
+      ],
+      "argv": [
+        "--out",
+        "results/v4/confirm/catalog-desktop",
+        "--arms",
+        "results/v4/frozen/catalog-desktop.json",
+        "--block",
+        "10",
+        "--seed",
+        "6301",
+        "--profile",
+        "desktop"
+      ]
+    },
+    {
+      "date": "2026-12-17T19:59:06.682Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "desktop",
+      "mode": "cold",
+      "block": 11,
+      "session": 0,
+      "seed": 6301,
+      "cycles": 0,
+      "viewport": "1280x900",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "early": 2500,
+      "late": 25000,
+      "catalogQuery": "Gris",
+      "inventoryQuery": "CA-",
+      "cells": [
+        "V-0",
+        "A1-0",
+        "F-0",
+        "V-1000",
+        "A1-1000",
+        "F-1000"
+      ],
+      "argv": [
+        "--out",
+        "results/v4/confirm/catalog-desktop",
+        "--arms",
+        "results/v4/frozen/catalog-desktop.json",
+        "--block",
+        "11",
+        "--seed",
+        "6301",
+        "--profile",
+        "desktop"
+      ]
+    },
+    {
+      "date": "2026-12-17T20:01:41.167Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "desktop",
+      "mode": "cold",
+      "block": 12,
+      "session": 0,
+      "seed": 6301,
+      "cycles": 0,
+      "viewport": "1280x900",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "early": 2500,
+      "late": 25000,
+      "catalogQuery": "Gris",
+      "inventoryQuery": "CA-",
+      "cells": [
+        "V-0",
+        "A1-0",
+        "F-0",
+        "V-1000",
+        "A1-1000",
+        "F-1000"
+      ],
+      "argv": [
+        "--out",
+        "results/v4/confirm/catalog-desktop",
+        "--arms",
+        "results/v4/frozen/catalog-desktop.json",
+        "--block",
+        "12",
+        "--seed",
+        "6301",
+        "--profile",
+        "desktop"
+      ]
+    },
+    {
+      "date": "2026-12-17T20:04:15.616Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "desktop",
+      "mode": "cold",
+      "block": 13,
+      "session": 0,
+      "seed": 6301,
+      "cycles": 0,
+      "viewport": "1280x900",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "early": 2500,
+      "late": 25000,
+      "catalogQuery": "Gris",
+      "inventoryQuery": "CA-",
+      "cells": [
+        "V-0",
+        "A1-0",
+        "F-0",
+        "V-1000",
+        "A1-1000",
+        "F-1000"
+      ],
+      "argv": [
+        "--out",
+        "results/v4/confirm/catalog-desktop",
+        "--arms",
+        "results/v4/frozen/catalog-desktop.json",
+        "--block",
+        "13",
+        "--seed",
+        "6301",
+        "--profile",
+        "desktop"
+      ]
+    },
+    {
+      "date": "2026-12-17T20:06:50.360Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "desktop",
+      "mode": "cold",
+      "block": 14,
+      "session": 0,
+      "seed": 6301,
+      "cycles": 0,
+      "viewport": "1280x900",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "early": 2500,
+      "late": 25000,
+      "catalogQuery": "Gris",
+      "inventoryQuery": "CA-",
+      "cells": [
+        "V-0",
+        "A1-0",
+        "F-0",
+        "V-1000",
+        "A1-1000",
+        "F-1000"
+      ],
+      "argv": [
+        "--out",
+        "results/v4/confirm/catalog-desktop",
+        "--arms",
+        "results/v4/frozen/catalog-desktop.json",
+        "--block",
+        "14",
+        "--seed",
+        "6301",
+        "--profile",
+        "desktop"
+      ]
+    },
+    {
+      "date": "2026-12-17T20:09:25.014Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "desktop",
+      "mode": "cold",
+      "block": 15,
+      "session": 0,
+      "seed": 6301,
+      "cycles": 0,
+      "viewport": "1280x900",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "early": 2500,
+      "late": 25000,
+      "catalogQuery": "Gris",
+      "inventoryQuery": "CA-",
+      "cells": [
+        "V-0",
+        "A1-0",
+        "F-0",
+        "V-1000",
+        "A1-1000",
+        "F-1000"
+      ],
+      "argv": [
+        "--out",
+        "results/v4/confirm/catalog-desktop",
+        "--arms",
+        "results/v4/frozen/catalog-desktop.json",
+        "--block",
+        "15",
+        "--seed",
+        "6301",
+        "--profile",
+        "desktop"
+      ]
+    },
+    {
+      "date": "2026-12-17T20:11:59.580Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "desktop",
+      "mode": "cold",
+      "block": 16,
+      "session": 0,
+      "seed": 6301,
+      "cycles": 0,
+      "viewport": "1280x900",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "early": 2500,
+      "late": 25000,
+      "catalogQuery": "Gris",
+      "inventoryQuery": "CA-",
+      "cells": [
+        "V-0",
+        "A1-0",
+        "F-0",
+        "V-1000",
+        "A1-1000",
+        "F-1000"
+      ],
+      "argv": [
+        "--out",
+        "results/v4/confirm/catalog-desktop",
+        "--arms",
+        "results/v4/frozen/catalog-desktop.json",
+        "--block",
+        "16",
+        "--seed",
+        "6301",
+        "--profile",
+        "desktop"
+      ]
+    },
+    {
+      "date": "2026-12-17T20:14:33.798Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "desktop",
+      "mode": "cold",
+      "block": 17,
+      "session": 0,
+      "seed": 6301,
+      "cycles": 0,
+      "viewport": "1280x900",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "early": 2500,
+      "late": 25000,
+      "catalogQuery": "Gris",
+      "inventoryQuery": "CA-",
+      "cells": [
+        "V-0",
+        "A1-0",
+        "F-0",
+        "V-1000",
+        "A1-1000",
+        "F-1000"
+      ],
+      "argv": [
+        "--out",
+        "results/v4/confirm/catalog-desktop",
+        "--arms",
+        "results/v4/frozen/catalog-desktop.json",
+        "--block",
+        "17",
+        "--seed",
+        "6301",
+        "--profile",
+        "desktop"
+      ]
+    },
+    {
+      "date": "2026-12-17T20:17:07.816Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "desktop",
+      "mode": "cold",
+      "block": 18,
+      "session": 0,
+      "seed": 6301,
+      "cycles": 0,
+      "viewport": "1280x900",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "early": 2500,
+      "late": 25000,
+      "catalogQuery": "Gris",
+      "inventoryQuery": "CA-",
+      "cells": [
+        "V-0",
+        "A1-0",
+        "F-0",
+        "V-1000",
+        "A1-1000",
+        "F-1000"
+      ],
+      "argv": [
+        "--out",
+        "results/v4/confirm/catalog-desktop",
+        "--arms",
+        "results/v4/frozen/catalog-desktop.json",
+        "--block",
+        "18",
+        "--seed",
+        "6301",
+        "--profile",
+        "desktop"
+      ]
+    },
+    {
+      "date": "2026-12-17T20:19:41.943Z",
+      "chrome": "158.0.8127.88",
+      "node": "v22.23.5",
+      "profile": "desktop",
+      "mode": "cold",
+      "block": 19,
+      "session": 0,
+      "seed": 6301,
+      "cycles": 0,
+      "viewport": "1280x900",
+      "args": [
+        "--disable-background-networking",
+        "--disable-component-update",
+        "--no-first-run",
+        "--disable-default-apps",
+        "--disable-extensions",
+        "--disable-sync",
+        "--metrics-recording-only",
+        "--disable-features=SpareRendererForSitePerProcess"
+      ],
+      "early": 2500,
+      "late": 25000,
+      "catalogQuery": "Gris",
+      "inventoryQuery": "CA-",
+      "cells": [
+        "V-0",
+        "A1-0",
+        "F-0",
+        "V-1000",
+        "A1-1000",
+        "F-1000"
+      ],
+      "argv": [
+        "--out",
+        "results/v4/confirm/catalog-desktop",
+        "--arms",
+        "results/v4/frozen/catalog-desktop.json",
+        "--block",
+        "19",
+        "--seed",
+        "6301",
+        "--profile",
+        "desktop"
+      ]
+    }
+  ],
+  "records": {
+    "V-0": {
+      "arm": {
+        "arm": "V-0",
+        "kind": "catalog-frozen",
+        "fixture": "neutral/0",
+        "renderer": "measured",
+        "features": "all"
+      },
+      "files": [
+        {
+          "name": "index.html",
+          "bytes": 1572,
+          "gzipBytes": 571,
+          "sha256": "13bc964f9163f41ebee25cdb19f3ede7098a6e93bdddbe7eee45e4e7c2dc5005"
+        },
+        {
+          "name": "app.css",
+          "bytes": 1212,
+          "gzipBytes": 591,
+          "sha256": "aa5b95cb8f62ede2d32b9d0acef3761d7a384ba70c84230fc9057d6c41ec4c58"
+        },
+        {
+          "name": "app.js",
+          "bytes": 15548,
+          "gzipBytes": 5734,
+          "sha256": "e0850079f7806a4622c31eb5c2605c5ddfd35d80e0a90fa319688af3d7bd4fee"
+        }
+      ],
+      "source": "browser/v3/arms.mjs (Phase 3 experiment build)"
+    },
+    "A1-0": {
+      "arm": {
+        "arm": "A1-0",
+        "kind": "catalog-frozen",
+        "fixture": "neutral/0",
+        "renderer": "full",
+        "features": "all"
+      },
+      "files": [
+        {
+          "name": "index.html",
+          "bytes": 1447,
+          "gzipBytes": 511,
+          "sha256": "248c8f15e8690cd520a9d301941640046d8671d660e6a90d0683daebefc047b3"
+        },
+        {
+          "name": "app.css",
+          "bytes": 1031,
+          "gzipBytes": 507,
+          "sha256": "db04d82b27c150d5f242cd9439748b388705123714d1f67c0e8d6a24b662071e"
+        },
+        {
+          "name": "app.js",
+          "bytes": 1676,
+          "gzipBytes": 824,
+          "sha256": "6d86b9bfa70b9e2e80fe2d10681491af448362459209e9ecd2550e492c03f487"
+        }
+      ],
+      "source": "browser/v3/arms.mjs (Phase 3 experiment build)"
+    },
+    "F-0": {
+      "arm": {
+        "arm": "F-0",
+        "kind": "catalog-flyntr",
+        "fixture": "neutral/0",
+        "renderer": "measured",
+        "features": "all",
+        "title": "Pedila · Cocina del barrio"
+      },
+      "files": [
+        {
+          "name": "index.html",
+          "bytes": 1572,
+          "gzipBytes": 571,
+          "sha256": "13bc964f9163f41ebee25cdb19f3ede7098a6e93bdddbe7eee45e4e7c2dc5005"
+        },
+        {
+          "name": "app.css",
+          "bytes": 1212,
+          "gzipBytes": 591,
+          "sha256": "aa5b95cb8f62ede2d32b9d0acef3761d7a384ba70c84230fc9057d6c41ec4c58"
+        },
+        {
+          "name": "app.js",
+          "bytes": 24884,
+          "gzipBytes": 9073,
+          "sha256": "bebbabed57e4d18a9573639bcd1832c683f07264cecf7c961a7923ca5334857e"
+        },
+        {
+          "name": "fragments.json",
+          "bytes": 1302,
+          "gzipBytes": 561,
+          "sha256": "6dac5f164d71a82a95af4be6e1c5a131dae9d5a235a12fd1f2fc8395a335b03a"
+        }
+      ],
+      "source": "flyntr build"
+    },
+    "V-1000": {
+      "arm": {
+        "arm": "V-1000",
+        "kind": "catalog-frozen",
+        "fixture": "neutral/1000",
+        "renderer": "measured",
+        "features": "all"
+      },
+      "files": [
+        {
+          "name": "index.html",
+          "bytes": 61035,
+          "gzipBytes": 12146,
+          "sha256": "71be153946ed620387314f5435f28c08cb7ff6a94c2166ebe407c351c5ec846a"
+        },
+        {
+          "name": "app.css",
+          "bytes": 1212,
+          "gzipBytes": 591,
+          "sha256": "aa5b95cb8f62ede2d32b9d0acef3761d7a384ba70c84230fc9057d6c41ec4c58"
+        },
+        {
+          "name": "app.js",
+          "bytes": 15548,
+          "gzipBytes": 5734,
+          "sha256": "e0850079f7806a4622c31eb5c2605c5ddfd35d80e0a90fa319688af3d7bd4fee"
+        }
+      ],
+      "source": "browser/v3/arms.mjs (Phase 3 experiment build)"
+    },
+    "A1-1000": {
+      "arm": {
+        "arm": "A1-1000",
+        "kind": "catalog-frozen",
+        "fixture": "neutral/1000",
+        "renderer": "full",
+        "features": "all"
+      },
+      "files": [
+        {
+          "name": "index.html",
+          "bytes": 244079,
+          "gzipBytes": 16251,
+          "sha256": "4d66577b56c9de03191054b2782e7ccb9d61ab1fef46ef4a31be7c1ca1c35827"
+        },
+        {
+          "name": "app.css",
+          "bytes": 1031,
+          "gzipBytes": 507,
+          "sha256": "db04d82b27c150d5f242cd9439748b388705123714d1f67c0e8d6a24b662071e"
+        },
+        {
+          "name": "app.js",
+          "bytes": 1679,
+          "gzipBytes": 828,
+          "sha256": "9b6ee07a87468615d63e0586fe9c8837d432f666c461ce73629b2a866bca0f27"
+        }
+      ],
+      "source": "browser/v3/arms.mjs (Phase 3 experiment build)"
+    },
+    "F-1000": {
+      "arm": {
+        "arm": "F-1000",
+        "kind": "catalog-flyntr",
+        "fixture": "neutral/1000",
+        "renderer": "measured",
+        "features": "all",
+        "title": "Pedila · Cocina del barrio"
+      },
+      "files": [
+        {
+          "name": "index.html",
+          "bytes": 61035,
+          "gzipBytes": 12146,
+          "sha256": "71be153946ed620387314f5435f28c08cb7ff6a94c2166ebe407c351c5ec846a"
+        },
+        {
+          "name": "app.css",
+          "bytes": 1212,
+          "gzipBytes": 591,
+          "sha256": "aa5b95cb8f62ede2d32b9d0acef3761d7a384ba70c84230fc9057d6c41ec4c58"
+        },
+        {
+          "name": "app.js",
+          "bytes": 24884,
+          "gzipBytes": 9073,
+          "sha256": "bebbabed57e4d18a9573639bcd1832c683f07264cecf7c961a7923ca5334857e"
+        },
+        {
+          "name": "fragments.json",
+          "bytes": 1305,
+          "gzipBytes": 563,
+          "sha256": "c3363e866475e87d4bc6d36de79633cdd8c6e18f72baffed9618766aebd2cb72"
+        }
+      ],
+      "source": "flyntr build"
+    }
+  }
+}

@@ -54,6 +54,7 @@ Every architectural decision, limitation, regression and surprise is recorded he
 - **L6. The 4.0 baseline repro's s41 search correctness is 0.** The Phase 3 query "Sopa" does not occur in the neutral s41 fixture. Memory and startup metrics are unaffected; the historical-fixture repro is the comparison that counts.
 - **L7. One machine, one browser.** Chrome 158 on Linux only. No Safari, no Firefox.
 - **L8. Fragment name collisions are caught only by browser tests** (D21).
+- **L9. Shipped fragments include their source comments.** The emitter concatenates runtime sources verbatim, without minification. The D28 comment alone added about 400 B to every collection script (catalog 24,466 → 24,884 B; gzip 8,873 → 9,073 B). The 10 KiB gzip catalog limit still passes, with 1.2 KB to spare.
 
 ## Unexpected discoveries
 
